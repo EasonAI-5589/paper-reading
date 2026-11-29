@@ -1,2 +1,6 @@
 result.zip
 layout.json
+
+# PDFs live in Dropbox Zotero-PDF/ as Zotero linked attachments (2026-11-29)
+*.pdf
+*.PDF

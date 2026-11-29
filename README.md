@@ -4,6 +4,8 @@
 
 Eason 的文献阅读仓库，按课题组织。每篇论文都有「批读格式」阅读笔记：原文完整保留 + 内嵌批注。
 
+> **2026-11-29 起在 Zotero 里读论文。** 条目、PDF、高亮和短笔记都在 Zotero 个人库（按课题分 collection，PDF 放 Dropbox `Zotero-PDF/`），agent 通过 Zotero 本地 API 维护。本仓库保存逐节批读笔记，并由 Zotero 导出镜像到 [`zotero-export/`](./zotero-export/)；仓库目录和 Zotero 条目的对照见 [`zotero/INDEX.md`](./zotero/INDEX.md)，分工和每台机器的设置见 [`zotero/README.md`](./zotero/README.md)。仓库里不再放 PDF。
+
 ---
 
 ## 课题列表
@@ -18,7 +20,7 @@ Eason 的文献阅读仓库，按课题组织。每篇论文都有「批读格�
 | [FastV](./MLLM-Token-Compression/%5BECCV%202024%5D%20FastV/) | ECCV 2024 | 第 2 层后固定剪枝，简单高效 |
 | [SparseVLM](./MLLM-Token-Compression/%5BICML%202025%5D%20SparseVLM/) | ICML 2025 | 文本引导 + Token 回收 |
 | [PyramidDrop](./MLLM-Token-Compression/%5BCVPR%202025%5D%20PyramidDrop/) | CVPR 2025 | 金字塔式渐进剪枝 |
-| [SwiftVLM](./MLLM-Token-Compression/%5BArxiv%202403.12178%5D%20SwiftVLM/) | arXiv 2403.12178 | Bypass 范式 + DP 选层 |
+| [SwiftVLM](./MLLM-Token-Compression/%5BArxiv%202602.03134%5D%20SwiftVLM/) | arXiv 2602.03134 | Bypass 范式 + DP 选层 |
 | [DivPrune](./MLLM-Token-Compression/%5BCVPR%202025%5D%20DivPrune/) | CVPR 2025 | MMDP 最大化 token 多样性 |
 | [VisionZip](./MLLM-Token-Compression/%5BCVPR%202025%5D%20VisionZip/) | CVPR 2025 | Text-agnostic, [CLS] attention + similarity merging |
 | [CDPruner](./MLLM-Token-Compression/%5BNeurIPS%202025%5D%20CDPruner/) | NeurIPS 2025 | DPP 条件多样性剪枝 |
@@ -172,7 +174,7 @@ paper-reading/
 │   ├── [CVPR 2025] PyramidDrop/
 │   ├── [CVPR 2025] DivPrune/
 │   ├── [CVPR 2025] VisionZip/
-│   ├── [Arxiv 2403.12178] SwiftVLM/
+│   ├── [Arxiv 2602.03134] SwiftVLM/
 │   ├── [NeurIPS 2025] CDPruner/
 │   ├── [NeurIPS 2025] SCOPE/
 │   ├── [Arxiv 2505.22654] VScan/
@@ -243,6 +245,8 @@ paper-reading/
 ├── RLHF/                           # 强化学习人类反馈 (1 篇)
 │   └── [ICML 2025] MM-RLHF/
 │
+├── zotero/                          # 和 Zotero 的分工、插件清单、目录↔条目对照
+├── zotero-export/                   # Zotero 笔记和批注的 Markdown 镜像（zot.py export 生成，不手改）
 └── README.md                        # 本文件
 ```
 
@@ -262,7 +266,7 @@ paper-reading/
 ├── images/             # 论文图片（MinerU 提取）
 ├── content_list.json   # 结构化内容
 ├── layout.json         # 版面分析
-└── paper.pdf           # 原始 PDF
+└── （PDF 不进仓库，在 Zotero / Dropbox `Zotero-PDF/<课题>/`）
 ```
 
 ---

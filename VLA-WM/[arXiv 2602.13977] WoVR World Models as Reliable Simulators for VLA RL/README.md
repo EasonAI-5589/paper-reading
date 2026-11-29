@@ -3,7 +3,7 @@
 **作者**: Zhennan Jiang\*, Shangqing Zhou\*, Yutong Jiang, Zefang Huang, Mingjie Wei, Yuhui Chen, Tianxing Zhou, Zhen Guo, Hao Lin, Quanlu Zhang, Yu Wang, Haoran Li†, Chao Yu†, Dongbin Zhao  
 **机构**: Tsinghua University / Institute of Automation CAS / Zhongguancun Academy / Infinigence AI  
 **年份**: 2026 | **arXiv**: [2602.13977](https://arxiv.org/abs/2602.13977)  
-**链接**: [PDF](https://arxiv.org/pdf/2602.13977) · [HuggingFace](https://huggingface.co/Collections/RLinf/wovr) · [GitHub](https://github.com/RLinf/RLinf) · [paper.pdf](paper.pdf)
+**链接**: [PDF](https://arxiv.org/pdf/2602.13977) · [HuggingFace](https://huggingface.co/Collections/RLinf/wovr) · [GitHub](https://github.com/RLinf/RLinf) · 本地 PDF 见 Zotero（Dropbox `Zotero-PDF/VLA-WM/`）
 
 ---
 

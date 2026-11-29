@@ -16,7 +16,7 @@
 | [VScan](./[TMLR%202026]%20VScan/) | TMLR 2026 | Two-stage: global-local scan + middle-layer pruning |
 | [VisionTrim](./[ICLR%202026]%20VisionTrim/) | ICLR 2026 | DVTS + text-guided merge |
 | [HiDivDrop](./[ICLR%202026]%20HiDivDrop/) | ICLR 2026 | Late injection + concave pyramid pruning |
-| [SwiftVLM](./[Arxiv%202403.12178]%20SwiftVLM/) | Arxiv | Bypass + DP layer selection |
+| [SwiftVLM](./[Arxiv%202602.03134]%20SwiftVLM/) | Arxiv | Bypass + DP layer selection |
 | [StopLooking / DART](./[Arxiv%202502.11494]%20StopLooking/) | Arxiv | Duplication-based pruning (challenges importance paradigm) |
 | [ToDRE](./[Arxiv%202505.18757]%20ToDRE/) | Arxiv | Diversity + task relevance two-stage |
 | [Nüwa](./[Arxiv%202602.02951]%20Nuwa/) | Arxiv | Spatial integrity + RPME |
