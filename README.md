@@ -6,6 +6,13 @@ Eason 的文献阅读仓库，按课题组织。每篇论文都有「批读格�
 
 > **2026-11-29 起在 Zotero 里读论文。** 条目、PDF、高亮和短笔记都在 Zotero 个人库（按课题分 collection，PDF 放 Dropbox `Zotero-PDF/`），agent 通过 Zotero 本地 API 维护。本仓库保存逐节批读笔记，并由 Zotero 导出镜像到 [`zotero-export/`](./zotero-export/)；仓库目录和 Zotero 条目的对照见 [`zotero/INDEX.md`](./zotero/INDEX.md)，分工和每台机器的设置见 [`zotero/README.md`](./zotero/README.md)。仓库里不再放 PDF。
 
+## 怎么用这个仓库
+
+- **放论文**：把 arXiv 号、DOI 或 PDF 丢给 agent，说清要「收录」还是「批读」。agent 先在 Zotero 建条目，再把笔记写进对应课题目录，读完自动提交并推到 `main`。
+- **读图**：架构图、方法图在原图副本上打编号红框逐框讲；读到画得好的图记进 [FIGURES.md](./FIGURES.md)，作为画图参考图库的候选。
+- **经验回流**：每篇读完把学到的读法、写法、画图做法记进 [LESSONS.md](./LESSONS.md)，攒够了给技能库 [agent-skills](https://github.com/EasonAI-5589/agent-skills) 开 PR。技能都在技能库，本仓库不放技能。
+- agent 的完整约定见 [AGENTS.md](./AGENTS.md)，批读格式见 [docs/batch-reading-format.md](./docs/batch-reading-format.md)。
+
 ---
 
 ## 课题列表
@@ -25,7 +32,7 @@ Eason 的文献阅读仓库，按课题组织。每篇论文都有「批读格�
 | [VisionZip](./MLLM-Token-Compression/%5BCVPR%202025%5D%20VisionZip/) | CVPR 2025 | Text-agnostic, [CLS] attention + similarity merging |
 | [CDPruner](./MLLM-Token-Compression/%5BNeurIPS%202025%5D%20CDPruner/) | NeurIPS 2025 | DPP 条件多样性剪枝 |
 | [SCOPE](./MLLM-Token-Compression/%5BNeurIPS%202025%5D%20SCOPE/) | NeurIPS 2025 | Saliency + Coverage 联合优化 |
-| [VScan](./MLLM-Token-Compression/%5BArxiv%202505.22654%5D%20VScan/) | TMLR 2026 | 两阶段 Global+Local Scan + Middle Layer Pruning |
+| [VScan](./MLLM-Token-Compression/%5BTMLR%202026%5D%20VScan/) | TMLR 2026 | 两阶段 Global+Local Scan + Middle Layer Pruning |
 | [VisionTrim](./MLLM-Token-Compression/%5BICLR%202026%5D%20VisionTrim/) | ICLR 2026 | Training-free, DVTS (global-local 选) + TGVC (text-guided 补), 两阶段统一压缩 |
 | [HoloV](./MLLM-Token-Compression/%5BNeurIPS%202025%5D%20HoloV/) | NeurIPS 2025 | Crop-wise 自适应分配 + Diversity Variance, 88.9% 剪枝保留 95.8% 性能 |
 
@@ -97,12 +104,17 @@ Agent 记忆机制
 
 ---
 
-### 🔗 LLM Web3 Agent
-LLM 驱动的 Web3 智能代理
+### 💹 AI Finance
+以 FinChain 为起点，扩展可验证金融推理 benchmark、金融模型与可训练基线
 
-| 论文 | 会议 | 方法特点 |
-|------|------|----------|
-| [Web3Agent](./LLM-Web3-Agent/%5BACM%20TWEB%202026%5D%20Web3Agent/) | ACM TWEB 2026 | LLM Agent 端到端链上操作，六模块流水线 + 领域专用 RAG (Operation/API/Error chunks)，94.1% Query SR / 80.3% Op SR |
+| 模块 | 范围 | 内容 |
+|------|------|------|
+| [FinChain](./AI%20Finance/Financial-Benchmarks/%5BarXiv%202506.02515%5D%20FinChain/) | 核心起点 | 可执行 trace、步骤级验证与 ChainEval |
+| [Financial Benchmarks](./AI%20Finance/Financial-Benchmarks/) | 2014-2026 | FinQA、FinChain、FinEval、Finova、FinanceIQ、RealFin、FinMMEval 等 24 个评测集 |
+| [Financial Models](./AI%20Finance/Financial-Models/) | 2020-2026 | FinChain 对比模型、金融专项、过程奖励、检索、多模态与交易决策等 27 个模型系统 |
+| [Research Map](./AI%20Finance/) | 研究索引 | FinChain 引用关系、扩展文献与候选训练基线 |
+| [Web3Agent](./AI%20Finance/LLM-Web3-Agent/%5BACM%20TWEB%202026%5D%20Web3Agent/) | ACM TWEB 2026 | LLM Agent 端到端链上操作，六模块流水线 + 领域专用 RAG，94.1% Query SR / 80.3% Op SR（已批读） |
+| [Eliza](./AI%20Finance/%5BarXiv%202501.06781%5D%20Eliza/) | arXiv 2501.06781 | Web3 友好的 AI Agent 操作系统（已批读） |
 
 ---
 
@@ -177,7 +189,7 @@ paper-reading/
 │   ├── [Arxiv 2602.03134] SwiftVLM/
 │   ├── [NeurIPS 2025] CDPruner/
 │   ├── [NeurIPS 2025] SCOPE/
-│   ├── [Arxiv 2505.22654] VScan/
+│   ├── [TMLR 2026] VScan/
 │   ├── [ICLR 2026] VisionTrim/
 │   └── methods-list.md
 │
@@ -217,9 +229,13 @@ paper-reading/
 │   ├── [Arxiv 2602.03036] LatentMem/
 │   └── [ICLR 2026] MemGen/
 │
-│
-├── LLM-Web3-Agent/                  # LLM Web3 Agent (1 篇)
-│   └── [ACM TWEB 2026] Web3Agent/
+├── AI Finance/                     # 以 FinChain 为起点的金融推理研究地图
+│   ├── Financial-Benchmarks/       # 金融评测集 (24 个)
+│   ├── Financial-Models/           # 金融与 FinChain 对比模型系统 (27 个)
+│   ├── LLM-Web3-Agent/             # Web3Agent（已批读）
+│   ├── [arXiv 2311.13743] FinMem/
+│   ├── [arXiv 2402.18485] FinAgent/
+│   └── [arXiv 2501.06781] Eliza/   # 已批读
 ├── Medical VQA Benchmark/           # 医学视觉问答基准 (0 篇)
 │
 ├── [ICLR 2026 Rejected] MedFrameQA/ # Medical AI (未分组, 3 篇)
@@ -247,6 +263,11 @@ paper-reading/
 │
 ├── zotero/                          # 和 Zotero 的分工、插件清单、目录↔条目对照
 ├── zotero-export/                   # Zotero 笔记和批注的 Markdown 镜像（zot.py export 生成，不手改）
+├── docs/batch-reading-format.md     # 批读格式与 MinerU 解析参考
+├── scripts/                         # check_repository.py、verify_bibtex.sh
+├── AGENTS.md                        # agent 在本仓库的工作约定（CLAUDE.md 导入它）
+├── LESSONS.md                       # 读论文学到的做法，待回流到 agent-skills
+├── FIGURES.md                       # 读到的好图，figure-skills 参考图库候选
 └── README.md                        # 本文件
 ```
 
@@ -264,9 +285,9 @@ paper-reading/
 │   └── ...
 ├── full.md             # MinerU 解析的完整内容
 ├── images/             # 论文图片（MinerU 提取）
+├── images/annotated/   # 原图副本上的编号红框标注图（有才建）
 ├── content_list.json   # 结构化内容
-├── layout.json         # 版面分析
-└── （PDF 不进仓库，在 Zotero / Dropbox `Zotero-PDF/<课题>/`）
+└── （PDF、layout.json、result.zip 不进仓库，在 Zotero / Dropbox `Zotero-PDF/<课题>/`）
 ```
 
 ---
@@ -277,6 +298,23 @@ paper-reading/
 - 例: `[CVPR 2025] Chapter-Llama`
 - 例: `[NeurIPS 2025] CDPruner`
 - 例: `[Arxiv 2507.20198] Survey-Token-Compression`
+
+## 仓库维护
+
+提交前运行本地结构检查，验证 Markdown 本地链接、论文目录 README 和大文件：
+
+```bash
+python3 scripts/check_repository.py
+```
+
+验证单篇论文的 BibTeX 元数据：
+
+```bash
+scripts/verify_bibtex.sh "Agent-Memory/[ICLR 2026] MemGen"
+```
+
+不传目录时会检查仓库内所有包含 `README.md` 的目录。可通过
+`REQUEST_DELAY=2` 调整 Semantic Scholar API 请求间隔。
 
 ---
 
@@ -316,4 +354,4 @@ paper-reading/
 
 ---
 
-*由 3号机 协助整理 📚 | 更新: 2026-05-18 | 共 48 篇论文 + 14 篇待读*
+*更新: 2026-11-30 | 篇数以各课题目录和 [zotero/INDEX.md](./zotero/INDEX.md) 为准*

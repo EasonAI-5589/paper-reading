@@ -1,10 +1,8 @@
-# 📖 Paper Reading 完整工作流 Skills
+# 批读格式与 MinerU 解析参考
 
-> 本文档包含论文批读的完整工作流所需的两个 Skill：
-> 1. **MinerU** — PDF 解析为 Markdown
-> 2. **Paper Reader** — 按 Section 拆分 + 批读批注
->
-> 工作流：`arXiv/PDF URL` → MinerU 解析 → Paper Reader 批读 → GitHub Push
+> 这是本仓库的**格式参考**，不是技能。读论文的技能在 agent-skills 仓库的 `paper-reading`，本仓库的工作方式见根目录 [AGENTS.md](../AGENTS.md)。
+> 两部分内容：Part 1 是 MinerU 把 PDF 解析成 Markdown 的接口用法，Part 2 是「批读」（原文 + 内嵌批注）的格式规则。
+> 2026-11-30 由旧的 `PAPER-READER-SKILL.md` 改名迁入，去掉了旧环境的路径和已不适用的提交步骤。
 
 ---
 
@@ -132,7 +130,7 @@ output/
 
 ---
 
-## 🔧 OpenClaw 集成工作流
+## 🔧 解析流程
 
 ### 论文解析流程
 
@@ -156,7 +154,7 @@ unzip result.zip -d .
 
 ### 环境变量
 
-在 `~/.bashrc` 或 OpenClaw config 中设置：
+在本机 shell 环境里设置，token 不写进仓库：
 
 ```bash
 export MINERU_TOKEN="your_api_key_here"
@@ -368,21 +366,16 @@ curl -X POST "https://api.semanticscholar.org/recommendations/v1/papers/?fields=
 - Semantic Scholar 链接：从 paper detail 的 `paperId` 构造
 
 #### 参考示例
-见 `/mnt/eason/paper-reading/Agent-Memory/[Arxiv 2602.03036] LatentMem/README.md` 的 📊 Citation Landscape section。
+见 [LatentMem 的 README](../Agent-Memory/%5BArxiv%202602.03036%5D%20LatentMem/README.md) 的 📊 Citation Landscape section。
 
 ---
 
-### 规则 8：完成后必须推送到 GitHub 并更新大仓库 README
+### 规则 8：完成后更新索引并同步
 
-批读完成后：
-1. `git add -A` **整个论文目录**（不要只 add sections/，必须包含 images/、full.md、content_list.json、PDF 等所有文件）
-2. **更新 `/mnt/eason/paper-reading/README.md`**：确保新论文出现在对应课题的表格中，格式与现有条目一致
-3. `git add README.md`
-4. `git commit -m "feat: [论文名] 批读完成"`
-5. `git push`
-6. 把 GitHub 链接发给用户
+批读完成后按根目录 [AGENTS.md](../AGENTS.md) 的「读完一篇之后」执行：更新课题 README 和根 README、跑检查、提交并推送。
 
-⚠️ **特别注意**：如果 MinerU 解析和批读分开执行（如主会话解压、子任务批读），确保 images/ 等源文件也被 push。子任务中用 `git add -A 论文目录/` 而非只 `git add sections/`。
+- 提交整个论文目录（`README.md`、`sections/`、`images/`、`full.md`、`content_list.json`），不要只提交 `sections/`。
+- PDF、`result.zip`、`layout.json` 不进仓库（`.gitignore` 已排除），PDF 放 Zotero 的链接附件目录。
 
 ---
 
@@ -463,7 +456,7 @@ Step 3: Agent 补充详细解释，更新到对应 section 文件
 
 | 配置项 | 值 |
 |--------|-----|
-| 论文库位置 | `/mnt/eason/paper-reading/` |
+| 论文库位置 | 本仓库根目录，按课题分目录 |
 | 目录命名 | `[会议 年份] 论文名` |
 | Section 文件命名 | `XX-section-name.md` |
 | 批注标记 | `> 💡 **标题**: 内容` |
@@ -475,8 +468,8 @@ Step 3: Agent 补充详细解释，更新到对应 section 文件
 
 | 论文 | 位置 |
 |------|------|
-| RoboBrain (CVPR 2025) | `/mnt/eason/paper-reading/VLA/[CVPR 2025] RoboBrain/` |
-| RoboBrain 2.0 | `/mnt/eason/paper-reading/VLA/[Arxiv 2507.02029] RoboBrain-2.0/` |
+| RoboBrain (CVPR 2025) | [VLA-WM/[CVPR 2025] RoboBrain](../VLA-WM/%5BCVPR%202025%5D%20RoboBrain/) |
+| RoboBrain 2.0 | [VLA-WM/[Arxiv 2507.02029] RoboBrain-2.0](../VLA-WM/%5BArxiv%202507.02029%5D%20RoboBrain-2.0/) |
 
 ---
 

@@ -21,7 +21,7 @@
 
 ## 库的组织
 
-- 一个个人库，顶层按研究主题建 collection：`Metacase-ACL27`、`MLLM-Token-Compression`、`VLA-WM`、`VLA-RTC`、`Agent-Memory`、`Latent Memory`、`Parametric Memory`、`RLHF`、`Video-Chaptering`、`AI Finance`、`Medical AI`。
+- 一个个人库，顶层按研究主题建 collection：`MLLM-Token-Compression`、`VLA-WM`、`VLA-RTC`、`Agent-Memory`、`Latent Memory`、`Parametric Memory`、`RLHF`、`Video-Chaptering`、`AI Finance`、`Medical AI`。投稿用的 collection 另放，不公开，不导出到本仓库。
 - 阅读状态标签只用三个：`to-read`、`reading`、`read`。从本仓库迁过去的都标了 `read` 和 `paper-reading`；元数据不全的（作者匿名、只有前几位作者）另标 `metadata-incomplete`，引用前先补全。
 - 从仓库 README 生成的那条 Zotero 笔记带标签 `from-repo`。
 
@@ -47,5 +47,5 @@ python3 $Z add-doi 10.1145/3777446 --collection "AI Finance"
 python3 $Z attach-pdf <KEY> paper.pdf --dest-dir ~/Library/CloudStorage/Dropbox/Zotero-PDF/VLA-WM
 python3 $Z add-note <KEY> --file notes.md
 python3 $Z tag <KEY> --add read --remove reading
-python3 $Z export --out zotero-export              # 刷新镜像后提交
+python3 $Z export --collection VLA-WM --out zotero-export   # 刷新镜像后提交；必须带 --collection，整库导出会带出不公开的 collection
 ```

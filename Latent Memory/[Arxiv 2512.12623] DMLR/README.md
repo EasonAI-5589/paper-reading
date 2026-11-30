@@ -151,4 +151,4 @@ DMLR 是一个 **训练免费 (training-free) 的 test-time 多模态隐空间�
 
 ---
 
-*Generated via MinerU + 批读 SKILL（参见 `/mnt/eason/paper-reading/PAPER-READER-SKILL.md`）*
+*Generated via MinerU + 批读 SKILL（格式见 [docs/batch-reading-format.md](../../docs/batch-reading-format.md)）*
