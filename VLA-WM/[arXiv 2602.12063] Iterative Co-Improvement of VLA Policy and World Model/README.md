@@ -3,7 +3,7 @@
 **作者**: Yanjiang Guo*, Tony Lee*, Lucy Xiaoyang Shi*, Jianyu Chen, Percy Liang, Chelsea Finn  
 **机构**: Stanford University, Tsinghua University  
 **年份**: 2026 | **arXiv**: [2602.12063](https://arxiv.org/abs/2602.12063)  
-**链接**: [PDF](https://arxiv.org/pdf/2602.12063) · [Project Page](https://sites.google.com/view/vlaw-arxiv) · [paper.pdf](paper.pdf)
+**链接**: [PDF](https://arxiv.org/pdf/2602.12063) · [Project Page](https://sites.google.com/view/vlaw-arxiv) · 本地 PDF 见 Zotero（Dropbox `Zotero-PDF/VLA-WM/`）
 
 ---
 

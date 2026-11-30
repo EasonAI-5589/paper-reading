@@ -2,7 +2,7 @@
 
 **作者**: Saeed Ranjbar Alvar, Gursimran Singh, Mohammad Akbari, Yong Zhang (Huawei Technologies Canada)
 **会议**: CVPR 2025
-**链接**: [arXiv](https://arxiv.org/abs/2412.11408)
+**链接**: [arXiv](https://arxiv.org/abs/2503.02175)
 
 ## 一句话总结
 
