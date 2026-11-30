@@ -1,0 +1,63 @@
+# paper-reading · agent 须知
+
+Eason 的论文阅读仓库（公开）。要读的论文都放进这里：在 Zotero 里读，逐节批读和课题索引写在本仓库，读出来的经验回流到技能库 `EasonAI-5589/agent-skills`。
+
+**技能都在 agent-skills，本仓库不放技能副本。** 这里只写本仓库特有的约定。
+
+## 用哪个技能
+
+| 事情 | 技能 |
+|---|---|
+| 收录、读、批读、维护索引、操作 Zotero | `paper-reading`（Zotero 用它的 `scripts/zot.py`） |
+| BibTeX、发表去向核实 | `paper-citation-bibtex` |
+| 好图入参考图库、自己画图 | `figure-skills` |
+| 把记下的经验写进技能并开 PR | `update-skill` |
+
+## 命令
+
+```sh
+python3 scripts/check_repository.py            # 提交前必跑：本地链接、论文目录 README、大文件、导出范围
+scripts/verify_bibtex.sh "<课题>/<论文目录>"     # 核对单篇 BibTeX
+python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否连得上
+```
+
+## 新论文进来
+
+1. **先查重再建条目**：`zot.py find`，没有再 `add-arxiv` / `add-doi`，放进课题 collection，标 `to-read` 或 `reading`。PDF 用 `attach-pdf` 放到 Zotero 的链接附件目录，不进仓库。各机器的 Zotero 设置见 [zotero/README.md](zotero/README.md)。
+2. **按 Eason 说的深度读**。没说深度时：写一张收录卡片，再按 `paper-reading` 的「Ordinary reading」在聊天里讲解。
+   - 「收录」「先放着」：只写卡片（`<课题>/<论文目录>/README.md`），标明仅基础收录。
+   - 「批读」「继续读」：写 `<课题>/[会议 年份] 短名/`，含 `README.md`、`sections/`、`images/`，格式按 [docs/batch-reading-format.md](docs/batch-reading-format.md)（原文完整保留，批注插在段落之间）。
+3. **目录命名**：已确认发表用 `[CVPR 2025] 短名`，预印本用 `[Arxiv 2507.20198] 短名`。课题目录不够用时先问 Eason 再新建。
+4. **原文和图**来自 MinerU 解析（`full.md`、`images/`、`content_list.json`）。本机没有 `MINERU_TOKEN` 时停下告诉 Eason，不自己找替代来源冒充原文。
+
+## 读图
+
+- 讲架构图、方法图、实验图时，在原图**副本**上打编号红框再逐框讲（做法见 `paper-reading` 的「Visual figures & red-box walkthrough」）。标注图存成 `images/annotated/<原文件名>-boxes.png`，在对应 section 的原图下面引用。不覆盖原图。
+- 读到画得好的图，往 [FIGURES.md](FIGURES.md) 记一行。是否进 `figure-skills` 的参考图库由 Eason 看图后定，按该技能 `references/user-preferences.md` 的流程入库，不自己直接加。
+
+## 读完一篇之后
+
+1. 更新课题 `README.md` 和根 `README.md` 的表格，篇数和实际目录一致。
+2. Zotero：标签改成 `read`，把仓库 README 用 `add-note` 写成一条笔记（带 `from-repo` 标签）。
+3. 刷新镜像：`zot.py export --collection "<课题>" --out zotero-export`。**必须带 `--collection`**，见禁区第 1 条。
+4. 往 [LESSONS.md](LESSONS.md) 记 0–3 条这篇论文教会我们的做法（读法、写法、画图、表格），没有就不记。
+5. 跑 `python3 scripts/check_repository.py`，报的错误修完（警告里新增的也看一眼）。
+6. **提交并直接推到 `main`**（Eason 2026-11-30 定的长期授权，不用再问）。提交信息：`feat: [短名] 批读完成` 或 `docs: [短名] 收录`。只提交这篇论文和它带来的索引改动。
+
+## 经验回流
+
+- `LESSONS.md` 是账本，不是技能。平时只记账，不打断阅读。
+- Eason 说「沉淀一下」，或某个目标技能下攒到 5 条未回流的，就调 `update-skill`：给 agent-skills 开一个待审 PR（不合并），然后把这些条目的状态改成 PR 链接。
+- 只回流做法。论文的结论、数字、领域知识留在批读笔记里，不写进技能。
+
+## 禁区
+
+1. **投稿相关的 collection 不导出、不提交。** 这是公开仓库：`zot.py export` 不带 `--collection` 会把整个库导出来，包括匿名投稿用的资料。`zotero-export/` 下只允许检查脚本里列出的课题目录。
+2. PDF、`result.zip`、`layout.json`、MinerU token 不进仓库。
+3. `zotero-export/` 是生成物，不手改；要改内容去改 Zotero 里的笔记再导出。
+4. 不删、不挪已有的论文目录（Zotero 笔记和 [zotero/INDEX.md](zotero/INDEX.md) 里有指向它们的链接）；确实要动先问 Eason。
+5. 不重写 git 历史。
+
+## 完成标准
+
+检查脚本 0 个错误；索引篇数对得上；Zotero 条目读回了标签和笔记；`git status` 干净且已推送；回复里给出 GitHub 上该论文目录的链接。
