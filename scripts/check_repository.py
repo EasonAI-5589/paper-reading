@@ -11,7 +11,8 @@ from urllib.parse import unquote, urlsplit
 
 
 ROOT = Path(__file__).resolve().parent.parent
-LINK_PATTERN = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
+# Link text may hold one level of brackets, e.g. [Topic/[CVPR 2025] Name](path).
+LINK_PATTERN = re.compile(r"!?\[(?:[^\[\]]|\[[^\]]*\])*\]\(([^)]+)\)")
 LARGE_FILE_BYTES = 25 * 1024 * 1024
 # This repository is public. Only these Zotero collections may be mirrored into
 # zotero-export/; anything else (e.g. submission material) must stay out.
