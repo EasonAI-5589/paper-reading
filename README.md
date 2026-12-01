@@ -85,6 +85,18 @@ Latent 空间的隐式记忆/推理机制
 |------|------|----------|
 | [Letting Models Manage Their Own Context](./Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/) | arXiv 2611.34147 | NVIDIA 实证报告（收录 + 通读）：同一框架 NOOA 里对比「框架管」和「模型自己管」上下文压缩，GPT-6.1 Sol 在 32K 预算下 21%→56%，但 Opus 5.5 几乎不用 API、紧预算下反而更低；后缀 KV 复用每次请求再省 4–15% prefill |
 
+#### 🧬 Skill Evolution
+技能库演化、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化；路线图见 [Agent/Skill-Evolution/README.md](./Agent/Skill-Evolution/README.md)
+
+| 论文 | 会议 | 方法特点 |
+|------|------|----------|
+| [FunSearch](./Agent/Skill-Evolution/%5BNature%202024%5D%20FunSearch/) | Nature 2024 | 奠基作：LLM + 沙盒自动评估器 + 岛屿种群，在函数空间搜索发现数学与装箱新算法（仅收录） |
+| [AlphaEvolve](./Agent/Skill-Evolution/%5BArxiv%202506.13131%5D%20AlphaEvolve/) | arXiv 2506.13131 | DeepMind 工业级代码演化：完整源码 diff 变异 + 大小模型混编 + 级联评估，破 56 年矩阵乘纪录并落地 TPU/集群（仅收录） |
+| [ShinkaEvolve](./Agent/Skill-Evolution/%5BICLR%202026%5D%20ShinkaEvolve/) | ICLR 2026 | Sakana AI 高样本效率开源演化框架：新颖度拒绝采样 + 岛屿交叉 + Bandit 选模型，适合有限 Token 预算（仅收录） |
+| [DGM](./Agent/Skill-Evolution/%5BArxiv%202505.22954%5D%20DGM/) | arXiv 2505.22954 | Darwin Gödel Machine：开放式踏脚石归档 + Agent 改写自身源码，代码级 RSI 代表作（仅收录） |
+| [GEPA](./Agent/Skill-Evolution/%5BICLR%202026%5D%20GEPA/) | ICLR 2026 Oral | 读完整执行轨迹做自然语言反思变异 + 逐题帕累托采样，几百次 rollout 胜过数万次 GRPO（仅收录） |
+| [RRSI](./Agent/Skill-Evolution/%5BArxiv%202609.24972%5D%20RRSI/) | arXiv 2609.24972 | Google & Stanford 六项正则化治 Harness 自进化过拟合与 Token 膨胀，降 36.3% Token 且 OOD 正迁移（仅收录） |
+
 #### 💹 Finance Agent
 金融与交易 Agent；评测集和模型在 [AI Finance](./AI%20Finance/)
 
