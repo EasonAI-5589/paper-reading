@@ -24,8 +24,8 @@
 仓库里 Agent 相关的论文目录在 2026-12-02 迁到了 `Agent/` 下（对照表见 [Agent/README.md](../Agent/README.md) 的「迁移记录」）。当时 Zotero 的本地接口连不上（进程在，但连接一建立就被重置，也没有窗口），Eason 定了先只改仓库。Zotero 恢复后按顺序做，做完删掉这一节和 AGENTS.md 里指向它的那一行：
 
 1. **改笔记里的链接。** 23 条带 `from-repo` 标签的笔记里有 181 处 `github.com/EasonAI-5589/paper-reading/tree/main/<旧路径>` 链接，现在点开是 404：`Agent-Memory` 12 条 104 处、`Parametric Memory` 8 条 49 处、`Latent Memory` 1 条 9 处、`AI Finance` 里 Eliza 和 Web3Agent 2 条 19 处。按迁移记录把旧路径前缀换成新的。改之前先把这些笔记的原文备份到本地。`zot.py` 现在只有 `add-note`，没有改笔记的命令，要先给它加一个（走 `update-skill` 给 agent-skills 提 PR）。
-2. **调 collection。** 现在的 collection 还是 `Agent-Memory`、`Parametric Memory`、`Latent Memory`、`AI Finance`。目标：建顶层 `Agent`，下面放 `Memory`、`Parametric-Memory`、`Latent-Memory`、`Harness`、`Finance-Agent`，和仓库目录一一对应。动之前问 Eason 一句，这会改他在 Zotero 里看到的结构。
-3. **补录。** `Agent/Harness/` 下那篇 Letting Models Manage Their Own Context（arXiv 2611.34147）以及 `Agent/Skill-Evolution/` 下首批 6 篇（FunSearch `10.1038/s41586-023-06924-6`、AlphaEvolve `2506.13131`、ShinkaEvolve `2509.19349`、DGM `2505.22954`、GEPA `2507.19457`、RRSI `2609.24972`）收录时 Zotero 未开，还没有条目：`add-arxiv` / `add-doi`、打 `to-read` 标签、`add-note`，再把它们加进 [INDEX.md](INDEX.md)。
+2. **调 collection。** 现在的 collection 还是 `Agent-Memory`、`Parametric Memory`、`Latent Memory`、`AI Finance`。目标：建顶层 `Agent`，下面放 `Memory`、`Parametric-Memory`、`Latent-Memory`、`Harness`、`Skill-Evolution`、`Finance-Agent`，和仓库目录一一对应。动之前问 Eason 一句，这会改他在 Zotero 里看到的结构。
+3. **补录。** `Agent/Harness/` 下那篇 Letting Models Manage Their Own Context（arXiv 2611.34147，已通读）以及 `Agent/Skill-Evolution/` 下首批 6 篇（FunSearch `10.1038/s41586-023-06924-6`、AlphaEvolve `2506.13131`［已通读］、ShinkaEvolve `2509.19349`、DGM `2505.22954`、GEPA `2507.19457`、RRSI `2609.24972`）收录时 Zotero 未开，还没有条目：`add-arxiv` / `add-doi`、打对应阅读状态标签（已通读标 `read`，其余 `to-read`）、`add-note`，再把它们加进 [INDEX.md](INDEX.md)。
 4. **重新导出。** `zot.py export --collection Agent --out zotero-export`，删掉 `zotero-export/` 下旧的 `Agent-Memory`、`Parametric-Memory`、`Latent-Memory` 三个目录，把 `scripts/check_repository.py` 里 `PUBLIC_EXPORT_COLLECTIONS` 的这三项换成 `Agent`，更新 [INDEX.md](INDEX.md) 的「Zotero collection」一列和下面「库的组织」里的 collection 名单。
 
 在这之前，新读的 Agent 论文在 Zotero 里先放进现有的 `Agent-Memory` 等 collection。

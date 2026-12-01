@@ -26,3 +26,4 @@
 |---|---|---|---|---|---|---|
 | 2026-12-02 | Letting Models Manage Their Own Context (2611.34147) | Figure 1 | 3. Agent 机制 | 上下双轨 Before/After 对齐，极简灰/橙/绿三色区分「原事件、选区、摘要」，虚线框表达归档，零多余箭头装饰 | [fig1-harness-vs-model-driven.png](Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/images/fig1-harness-vs-model-driven.png) | 候选 |
 | 2026-12-02 | Letting Models Manage Their Own Context (2611.34147) | Figure 13 | 7. 柱图、表格与可视化 | 左右双面板同排对照「效率提升（反向水平柱图+误差棒）vs 精度无损（居中 0 线点图+误差棒）」，同色深浅配对两套策略，一眼看懂帕累托改进 | [fig13-suffix-kv-reuse.png](Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/images/fig13-suffix-kv-reuse.png) | 候选 |
+| 2026-12-02 | AlphaEvolve (2506.13131) | Figure 2 | 3. Agent 机制 | 上层人类输入、中层四模块虚线框与下层 6 行分布式控制器伪代码纵向对齐，用同色系（蓝/红/黄/绿）直接把模块框映射到伪代码里的对应函数调用，一张图同时交代静态架构与动态主循环 | [fig2-architecture.png](Agent/Skill-Evolution/%5BArxiv%202506.13131%5D%20AlphaEvolve/images/fig2-architecture.png) | 候选 |

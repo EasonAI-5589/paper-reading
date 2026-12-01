@@ -91,7 +91,7 @@ Latent 空间的隐式记忆/推理机制
 | 论文 | 会议 | 方法特点 |
 |------|------|----------|
 | [FunSearch](./Agent/Skill-Evolution/%5BNature%202024%5D%20FunSearch/) | Nature 2024 | 奠基作：LLM + 沙盒自动评估器 + 岛屿种群，在函数空间搜索发现数学与装箱新算法（仅收录） |
-| [AlphaEvolve](./Agent/Skill-Evolution/%5BArxiv%202506.13131%5D%20AlphaEvolve/) | arXiv 2506.13131 | DeepMind 工业级代码演化：完整源码 diff 变异 + 大小模型混编 + 级联评估，破 56 年矩阵乘纪录并落地 TPU/集群（仅收录） |
+| [AlphaEvolve](./Agent/Skill-Evolution/%5BArxiv%202506.13131%5D%20AlphaEvolve/) | arXiv 2506.13131 | DeepMind 工业级代码演化（收录 + 通读）：整文件 `SEARCH/REPLACE` diff 变异 + Gemini 2.0 Flash/Pro 混编 + 级联异步评估 + MAP-Elites/岛屿程序库；54 个矩阵乘目标刷新 14 项 SOTA（含 56 年来首次打破 Strassen 的 $4\times 4$ 复数 48 乘），50+ 数学题约 20% 破 SOTA，并落地 Borg 调度（+0.7%）、Gemini Pallas 核（+23% / 整训 -1%）、FlashAttention XLA IR（+32%）与 TPU Verilog RTL |
 | [ShinkaEvolve](./Agent/Skill-Evolution/%5BICLR%202026%5D%20ShinkaEvolve/) | ICLR 2026 | Sakana AI 高样本效率开源演化框架：新颖度拒绝采样 + 岛屿交叉 + Bandit 选模型，适合有限 Token 预算（仅收录） |
 | [DGM](./Agent/Skill-Evolution/%5BArxiv%202505.22954%5D%20DGM/) | arXiv 2505.22954 | Darwin Gödel Machine：开放式踏脚石归档 + Agent 改写自身源码，代码级 RSI 代表作（仅收录） |
 | [GEPA](./Agent/Skill-Evolution/%5BICLR%202026%5D%20GEPA/) | ICLR 2026 Oral | 读完整执行轨迹做自然语言反思变异 + 逐题帕累托采样，几百次 rollout 胜过数万次 GRPO（仅收录） |

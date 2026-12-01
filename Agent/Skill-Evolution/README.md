@@ -9,7 +9,7 @@
 | 论文 | 发表 / ID | 演化对象 | 核心机制 | 状态 |
 | --- | --- | --- | --- | --- |
 | [FunSearch](./%5BNature%202024%5D%20FunSearch/) | Nature 2024 | 单个函数程序 | LLM 变异 + 沙盒自动评估器 + 岛屿种群，奠基“搜程序而非搜答案” | 仅基础收录 |
-| [AlphaEvolve](./%5BArxiv%202506.13131%5D%20AlphaEvolve/) | arXiv 2506.13131 | 完整工程源码文件 | 大小模型混编 + diff 变异 + MAP-Elites 演化库 + 级联评估 | 仅基础收录 |
+| [AlphaEvolve](./%5BArxiv%202506.13131%5D%20AlphaEvolve/) | arXiv 2506.13131 | 完整工程源码文件 | 大小模型混编 + diff 变异 + MAP-Elites 演化库 + 级联评估 | 已通读（含红框图解） |
 | [ShinkaEvolve](./%5BICLR%202026%5D%20ShinkaEvolve/) | ICLR 2026 (`2509.19349`) | 完整程序与算法 | 拒绝采样 + 归档池选择 + 岛屿交叉，专攻低 Token 预算下的高样本效率 | 仅基础收录 |
 | [DGM](./%5BArxiv%202505.22954%5D%20DGM/) | arXiv 2505.22954 | Agent 自身源码 | 开放式踏脚石归档 + 自指代码改写，打通编码 Agent 的代码级 RSI | 仅基础收录 |
 | [GEPA](./%5BICLR%202026%5D%20GEPA/) | ICLR 2026 Oral (`2507.19457`) | 模块化 Prompt / Skill | 读完整执行轨迹做自然语言反思变异 + 逐题帕累托采样 + 基因重组 | 仅基础收录 |
