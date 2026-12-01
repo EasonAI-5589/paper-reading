@@ -86,7 +86,7 @@ Latent 空间的隐式记忆/推理机制
 | [Letting Models Manage Their Own Context](./Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/) | arXiv 2611.34147 | NVIDIA 实证报告（收录 + 通读）：同一框架 NOOA 里对比「框架管」和「模型自己管」上下文压缩，GPT-6.1 Sol 在 32K 预算下 21%→56%，但 Opus 5.5 几乎不用 API、紧预算下反而更低；后缀 KV 复用每次请求再省 4–15% prefill |
 
 #### 🧬 Skill Evolution
-技能库演化、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化；路线图见 [Agent/Skill-Evolution/README.md](./Agent/Skill-Evolution/README.md)
+技能库演化、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化；路线图见 [Agent/Skill-Evolution/README.md](./Agent/Skill-Evolution/README.md)，186 篇全景时间线见 [TIMELINE.md](./Agent/Skill-Evolution/TIMELINE.md)
 
 | 论文 | 会议 | 方法特点 |
 |------|------|----------|
@@ -95,7 +95,13 @@ Latent 空间的隐式记忆/推理机制
 | [ShinkaEvolve](./Agent/Skill-Evolution/%5BICLR%202026%5D%20ShinkaEvolve/) | ICLR 2026 | Sakana AI 高样本效率开源演化框架：新颖度拒绝采样 + 岛屿交叉 + Bandit 选模型，适合有限 Token 预算（仅收录） |
 | [DGM](./Agent/Skill-Evolution/%5BArxiv%202505.22954%5D%20DGM/) | arXiv 2505.22954 | Darwin Gödel Machine：开放式踏脚石归档 + Agent 改写自身源码，代码级 RSI 代表作（仅收录） |
 | [GEPA](./Agent/Skill-Evolution/%5BICLR%202026%5D%20GEPA/) | ICLR 2026 Oral | 读完整执行轨迹做自然语言反思变异 + 逐题帕累托采样，几百次 rollout 胜过数万次 GRPO（仅收录） |
+| [ReasoningBank](./Agent/Skill-Evolution/%5BICLR%202026%5D%20ReasoningBank/) | ICLR 2026 | 测试题流自评成败并提炼通用策略记忆，固定检索框架对照四种经验载体（仅收录） |
+| [Meta-Harness](./Agent/Skill-Evolution/%5BArxiv%202603.28052%5D%20Meta-Harness/) | arXiv 2603.28052 | 保留全量候选源码与原始轨迹，让编码 Agent 自主翻日志端到端改写 Harness（仅收录） |
+| [Self-Harness](./Agent/Skill-Evolution/%5BArxiv%202606.09498%5D%20Self-Harness/) | arXiv 2606.09498 | 做题模型自己聚类失败证据包，在显式可编辑面逐处改写 + 零退步回归门禁（仅收录） |
+| [Rethinking Harness Evolution](./Agent/Skill-Evolution/%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution/) | arXiv 2607.12227 | 等预算简单搜索基线 + 严格三切分检验，揭示无留出集评测下新题净收益归零风险（仅收录） |
 | [RRSI](./Agent/Skill-Evolution/%5BArxiv%202609.24972%5D%20RRSI/) | arXiv 2609.24972 | Google & Stanford 六项正则化治 Harness 自进化过拟合与 Token 膨胀，降 36.3% Token 且 OOD 正迁移（仅收录） |
+| [Harness²](./Agent/Skill-Evolution/%5BArxiv%202610.14224%5D%20Harness2/) | arXiv 2610.14224 | 开放世界无判分器在线逐题自进化：通用流程与领域知识双轨提议 + 行为对比合成 + 经验库（仅收录） |
+| [SIM](./Agent/Skill-Evolution/%5BArxiv%202611.18856%5D%20SIM/) | arXiv 2611.18856 | 按根因维护结构化自改进记忆，换模型或换基准后带着因果账本接着进化，10 组全拿最高分（仅收录） |
 
 #### 💹 Finance Agent
 金融与交易 Agent；评测集和模型在 [AI Finance](./AI%20Finance/)
