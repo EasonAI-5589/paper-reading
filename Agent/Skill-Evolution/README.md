@@ -2,7 +2,7 @@
 
 本目录收录 **技能库演化、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化（AlphaEvolve 谱系）** 的核心论文与完整文献时间线。
 
-- **全景文献时间线（186 篇，2023–2026-11，按首次发表时间排序）**：[TIMELINE.md](./TIMELINE.md)
+- **全景文献时间线（221 篇，2023–2026-12-02，含 `⭐` 38 篇顶级机构与大佬精选）**：[TIMELINE.md](./TIMELINE.md)
 
 > Zotero 同步状态（2026-12-02）：本目录首批 12 篇重点论文已先在仓库建立卡片（其中 AlphaEvolve 已完成通读与红框图解）；待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 使用 `zot.py add-arxiv` / `add-doi` 补建条目与对应标签。
 
@@ -35,4 +35,4 @@
 1. **代码演化奠基与省预算架构**：`FunSearch` → `AlphaEvolve` → `ShinkaEvolve`。
 2. **Agent 经验记忆与离线 Harness 演化**：`DGM` → `GEPA` → `ReasoningBank` → `Meta-Harness` → `Self-Harness`。
 3. **评测祛魅、防过拟合与跨设置迁移**：`Rethinking Harness Evolution` → `RRSI` → `Harness²` → `SIM`。
-4. **按主题横查更多文献**：直接检索 [TIMELINE.md](./TIMELINE.md)（186 篇全量时间线，含 `CodeEvolve`、`CogAlpha`、`DeepEvolve`、`Hyperagents`、`AIDE²`、`Skill∞`、`MESH-Harness`、`MASS` 等）。
+4. **按主题横查更多文献**：直接检索 [TIMELINE.md](./TIMELINE.md)（221 篇全量时间线，顶部带 `⭐` 顶级机构与大佬精选索引，已补齐 2026-11-19 至 2026-12-02 新增 30 篇）。
