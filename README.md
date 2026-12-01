@@ -101,6 +101,7 @@ Agent 记忆机制
 | [MemSkill](./Agent-Memory/%5BArxiv%202602.02474%5D%20MemSkill/) | arXiv 2602.02474 | Memory 操作→可学习可进化 skill，Controller(RL)+Executor+Designer 闭环，4 benchmark SOTA |
 | [LatentMem](./Agent-Memory/%5BArxiv%202602.03036%5D%20LatentMem/) | arXiv 2602.03036 | 可学习多智能体 latent memory，Memory Composer + LMPO，角色感知+token高效，6 benchmark × 4 MAS SOTA |
 | [MemGen](./Agent-Memory/%5BICLR%202026%5D%20MemGen/) | ICLR 2026 | 生成式隐式记忆，推理-记忆交织，超 ExpeL/AWM 38% |
+| [Letting Models Manage Their Own Context](./Agent-Memory/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/) | arXiv 2611.34147 | NVIDIA 实证报告（基础收录）：NOOA Context API 对比 model-driven vs harness-driven，GPT-6.1@32K 21%→56%，Kimi −41% token，SGLang Suffix KV Reuse 省 15.1% prefill |
 
 ---
 
@@ -215,7 +216,7 @@ paper-reading/
 ├── Latent Memory/                   # Latent 空间隐式记忆/推理 (1 篇)
 │   └── [Arxiv 2512.12623] DMLR/
 │
-├── Agent-Memory/                    # Agent 记忆机制 (12 篇)
+├── Agent-Memory/                    # Agent 记忆机制 (13 篇)
 │   ├── [Arxiv 2512.13564] Memory in the Age of AI Agents/
 │   ├── [ICLR 2025] Coconut/
 │   ├── [CVPR 2024] MA-LMM/
@@ -227,7 +228,8 @@ paper-reading/
 │   ├── [Arxiv 2601.23014] Mem-T/
 │   ├── [Arxiv 2602.02474] MemSkill/
 │   ├── [Arxiv 2602.03036] LatentMem/
-│   └── [ICLR 2026] MemGen/
+│   ├── [ICLR 2026] MemGen/
+│   └── [Arxiv 2611.34147] Letting Models Manage Their Own Context/
 │
 ├── AI Finance/                     # 以 FinChain 为起点的金融推理研究地图
 │   ├── Financial-Benchmarks/       # 金融评测集 (24 个)
@@ -354,4 +356,4 @@ scripts/verify_bibtex.sh "Agent-Memory/[ICLR 2026] MemGen"
 
 ---
 
-*更新: 2026-11-30 | 篇数以各课题目录和 [zotero/INDEX.md](./zotero/INDEX.md) 为准*
+*更新: 2026-12-02 | 篇数以各课题目录和 [zotero/INDEX.md](./zotero/INDEX.md) 为准*
