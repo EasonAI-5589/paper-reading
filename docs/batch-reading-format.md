@@ -370,7 +370,7 @@ curl -X POST "https://api.semanticscholar.org/recommendations/v1/papers/?fields=
 - Semantic Scholar 链接：从 paper detail 的 `paperId` 构造
 
 #### 参考示例
-见 [LatentMem 的 README](../Agent-Memory/%5BArxiv%202602.03036%5D%20LatentMem/README.md) 的 📊 Citation Landscape section。
+见 [LatentMem 的 README](../Agent/Memory/%5BArxiv%202602.03036%5D%20LatentMem/README.md) 的 📊 Citation Landscape section。
 
 ---
 

@@ -2,24 +2,25 @@
 
 2026-11-29 迁移时生成：仓库里每个论文目录对应 Zotero 个人库里的哪个条目（item key）。在 Zotero 里按 key 搜不到时，用标题或 arXiv 号搜。
 同一篇论文在仓库里有两个目录的，两行指向同一个 key（各带一条笔记）。
+2026-12-02 Agent 相关目录迁到 `Agent/` 下，第一列已改成新路径；「Zotero collection」一列是 Zotero 里现在的名字，还没跟着改（待办见 [README.md](README.md)）。
 
 | 仓库目录 | Zotero collection | item key | 标识 | PDF |
 |---|---|---|---|---|
-| [AI Finance/LLM-Web3-Agent/[ACM TWEB 2026] Web3Agent](../AI%20Finance/LLM-Web3-Agent/%5BACM%20TWEB%202026%5D%20Web3Agent) | AI Finance | `MY45FSZC` | DOI 10.1145/3777446 | 有 |
-| [AI Finance/[arXiv 2501.06781] Eliza](../AI%20Finance/%5BarXiv%202501.06781%5D%20Eliza) | AI Finance | `QK5HG5UE` | arXiv 2501.06781 | 无 |
-| [Agent-Memory/[Arxiv 2506.17218] Mirage](../Agent-Memory/%5BArxiv%202506.17218%5D%20Mirage) | Agent-Memory | `H9QKQ8ZG` | arXiv 2506.17218 | 有 |
-| [Agent-Memory/[Arxiv 2511.11007] VisMem](../Agent-Memory/%5BArxiv%202511.11007%5D%20VisMem) | Agent-Memory | `XPHQWIVA` | arXiv 2511.11007 | 有 |
-| [Agent-Memory/[Arxiv 2512.13564] Memory in the Age of AI Agents](../Agent-Memory/%5BArxiv%202512.13564%5D%20Memory%20in%20the%20Age%20of%20AI%20Agents) | Agent-Memory | `GMUF72YP` | arXiv 2512.13564 | 有 |
-| [Agent-Memory/[Arxiv 2512.18746] MemEvolve](../Agent-Memory/%5BArxiv%202512.18746%5D%20MemEvolve) | Agent-Memory | `W6I2YGK5` | arXiv 2512.18746 | 有 |
-| [Agent-Memory/[Arxiv 2601.01885] AgeMem](../Agent-Memory/%5BArxiv%202601.01885%5D%20AgeMem) | Agent-Memory | `QZLM24Z8` | arXiv 2601.01885 | 有 |
-| [Agent-Memory/[Arxiv 2601.23014] Mem-T](../Agent-Memory/%5BArxiv%202601.23014%5D%20Mem-T) | Agent-Memory | `Y2K66HQZ` | arXiv 2601.23014 | 有 |
-| [Agent-Memory/[Arxiv 2602.02474] MemSkill](../Agent-Memory/%5BArxiv%202602.02474%5D%20MemSkill) | Agent-Memory | `4AHTRNKI` | arXiv 2602.02474 | 有 |
-| [Agent-Memory/[Arxiv 2602.03036] LatentMem](../Agent-Memory/%5BArxiv%202602.03036%5D%20LatentMem) | Agent-Memory | `X7QYABYZ` | arXiv 2602.03036 | 有 |
-| [Agent-Memory/[CVPR 2024] MA-LMM](../Agent-Memory/%5BCVPR%202024%5D%20MA-LMM) | Agent-Memory | `EZYUBAUC` | arXiv 2404.05726 | 有 |
-| [Agent-Memory/[ICLR 2025] Coconut](../Agent-Memory/%5BICLR%202025%5D%20Coconut) | Agent-Memory | `K4Q8FELJ` | arXiv 2412.06769 | 有 |
-| [Agent-Memory/[ICLR 2026] MemGen](../Agent-Memory/%5BICLR%202026%5D%20MemGen) | Agent-Memory | `QFLWXQ2A` | arXiv 2509.24704 | 有 |
-| [Agent-Memory/[NeurIPS 2025] G-Memory](../Agent-Memory/%5BNeurIPS%202025%5D%20G-Memory) | Agent-Memory | `KUV624NS` | arXiv 2506.07398 | 有 |
-| [Latent Memory/[Arxiv 2512.12623] DMLR](../Latent%20Memory/%5BArxiv%202512.12623%5D%20DMLR) | Latent Memory | `V39IWYVT` | arXiv 2512.12623 | 有 |
+| [Agent/Finance-Agent/[ACM TWEB 2026] Web3Agent](../Agent/Finance-Agent/%5BACM%20TWEB%202026%5D%20Web3Agent) | AI Finance | `MY45FSZC` | DOI 10.1145/3777446 | 有 |
+| [Agent/Finance-Agent/[arXiv 2501.06781] Eliza](../Agent/Finance-Agent/%5BarXiv%202501.06781%5D%20Eliza) | AI Finance | `QK5HG5UE` | arXiv 2501.06781 | 无 |
+| [Agent/Memory/[Arxiv 2506.17218] Mirage](../Agent/Memory/%5BArxiv%202506.17218%5D%20Mirage) | Agent-Memory | `H9QKQ8ZG` | arXiv 2506.17218 | 有 |
+| [Agent/Memory/[Arxiv 2511.11007] VisMem](../Agent/Memory/%5BArxiv%202511.11007%5D%20VisMem) | Agent-Memory | `XPHQWIVA` | arXiv 2511.11007 | 有 |
+| [Agent/Memory/[Arxiv 2512.13564] Memory in the Age of AI Agents](../Agent/Memory/%5BArxiv%202512.13564%5D%20Memory%20in%20the%20Age%20of%20AI%20Agents) | Agent-Memory | `GMUF72YP` | arXiv 2512.13564 | 有 |
+| [Agent/Memory/[Arxiv 2512.18746] MemEvolve](../Agent/Memory/%5BArxiv%202512.18746%5D%20MemEvolve) | Agent-Memory | `W6I2YGK5` | arXiv 2512.18746 | 有 |
+| [Agent/Memory/[Arxiv 2601.01885] AgeMem](../Agent/Memory/%5BArxiv%202601.01885%5D%20AgeMem) | Agent-Memory | `QZLM24Z8` | arXiv 2601.01885 | 有 |
+| [Agent/Memory/[Arxiv 2601.23014] Mem-T](../Agent/Memory/%5BArxiv%202601.23014%5D%20Mem-T) | Agent-Memory | `Y2K66HQZ` | arXiv 2601.23014 | 有 |
+| [Agent/Memory/[Arxiv 2602.02474] MemSkill](../Agent/Memory/%5BArxiv%202602.02474%5D%20MemSkill) | Agent-Memory | `4AHTRNKI` | arXiv 2602.02474 | 有 |
+| [Agent/Memory/[Arxiv 2602.03036] LatentMem](../Agent/Memory/%5BArxiv%202602.03036%5D%20LatentMem) | Agent-Memory | `X7QYABYZ` | arXiv 2602.03036 | 有 |
+| [Agent/Memory/[CVPR 2024] MA-LMM](../Agent/Memory/%5BCVPR%202024%5D%20MA-LMM) | Agent-Memory | `EZYUBAUC` | arXiv 2404.05726 | 有 |
+| [Agent/Memory/[ICLR 2025] Coconut](../Agent/Memory/%5BICLR%202025%5D%20Coconut) | Agent-Memory | `K4Q8FELJ` | arXiv 2412.06769 | 有 |
+| [Agent/Memory/[ICLR 2026] MemGen](../Agent/Memory/%5BICLR%202026%5D%20MemGen) | Agent-Memory | `QFLWXQ2A` | arXiv 2509.24704 | 有 |
+| [Agent/Memory/[NeurIPS 2025] G-Memory](../Agent/Memory/%5BNeurIPS%202025%5D%20G-Memory) | Agent-Memory | `KUV624NS` | arXiv 2506.07398 | 有 |
+| [Agent/Latent-Memory/[Arxiv 2512.12623] DMLR](../Agent/Latent-Memory/%5BArxiv%202512.12623%5D%20DMLR) | Latent Memory | `V39IWYVT` | arXiv 2512.12623 | 有 |
 | [MLLM-Token-Compression/[Arxiv 2502.11494] StopLooking](../MLLM-Token-Compression/%5BArxiv%202502.11494%5D%20StopLooking) | MLLM-Token-Compression | `6HYTXM4U` | arXiv 2502.11494 | 无 |
 | [MLLM-Token-Compression/[Arxiv 2505.18757] ToDRE](../MLLM-Token-Compression/%5BArxiv%202505.18757%5D%20ToDRE) | MLLM-Token-Compression | `5L8Y8W2I` | arXiv 2505.18757 | 有 |
 | [MLLM-Token-Compression/[Arxiv 2507.20198] Survey-Token-Compression](../MLLM-Token-Compression/%5BArxiv%202507.20198%5D%20Survey-Token-Compression) | MLLM-Token-Compression | `WB2ZF9KG` | arXiv 2507.20198 | 有 |
@@ -43,14 +44,14 @@
 | [[ICLR 2026 Rejected] MedFrameQA](../%5BICLR%202026%20Rejected%5D%20MedFrameQA) | Medical AI | `66H77QLW` | arXiv 2505.16964 | 有 |
 | [[ICLR 2026] Context-Clues](../%5BICLR%202026%5D%20Context-Clues) | Medical AI | `Q7CXLCRT` | arXiv 2412.16178 | 有 |
 | [[NeurIPS 2023] EHRSHOT](../%5BNeurIPS%202023%5D%20EHRSHOT) | Medical AI | `GD2XYZB8` | arXiv 2307.02028 | 有 |
-| [Parametric Memory/[Arxiv 2501.00663] Titans](../Parametric%20Memory/%5BArxiv%202501.00663%5D%20Titans) | Parametric Memory | `MSBLVHEY` | arXiv 2501.00663 | 有 |
-| [Parametric Memory/[Arxiv 2505.23884] TTT-Done-Right](../Parametric%20Memory/%5BArxiv%202505.23884%5D%20TTT-Done-Right) | Parametric Memory | `EQT7ZRX7` | arXiv 2505.23884 | 有 |
-| [Parametric Memory/[Arxiv 2512.23675] E2E-TTT-LongContext](../Parametric%20Memory/%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext) | Parametric Memory | `ZSG3DPGT` | arXiv 2512.23675 | 有 |
-| [Parametric Memory/[Arxiv 2602.23320] ParamMem](../Parametric%20Memory/%5BArxiv%202602.23320%5D%20ParamMem) | Parametric Memory | `SG4UZH25` | arXiv 2602.23320 | 有 |
-| [Parametric Memory/[ICLR 2026] In-Place TTT](../Parametric%20Memory/%5BICLR%202026%5D%20In-Place%20TTT) | Parametric Memory | `3CVE4DMG` | arXiv 2604.06169 | 有 |
-| [Parametric Memory/[ICML 2024] MemoryLLM](../Parametric%20Memory/%5BICML%202024%5D%20MemoryLLM) | Parametric Memory | `J852H96B` | arXiv 2402.04624 | 有 |
-| [Parametric Memory/[ICML 2025] M-Plus](../Parametric%20Memory/%5BICML%202025%5D%20M-Plus) | Parametric Memory | `FAD9NEZY` | arXiv 2502.00592 | 有 |
-| [Parametric Memory/[NeurIPS 2025] Nested-Learning](../Parametric%20Memory/%5BNeurIPS%202025%5D%20Nested-Learning) | Parametric Memory | `MHIUSMPC` | arXiv 2512.24695 | 有 |
+| [Agent/Parametric-Memory/[Arxiv 2501.00663] Titans](../Agent/Parametric-Memory/%5BArxiv%202501.00663%5D%20Titans) | Parametric Memory | `MSBLVHEY` | arXiv 2501.00663 | 有 |
+| [Agent/Parametric-Memory/[Arxiv 2505.23884] TTT-Done-Right](../Agent/Parametric-Memory/%5BArxiv%202505.23884%5D%20TTT-Done-Right) | Parametric Memory | `EQT7ZRX7` | arXiv 2505.23884 | 有 |
+| [Agent/Parametric-Memory/[Arxiv 2512.23675] E2E-TTT-LongContext](../Agent/Parametric-Memory/%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext) | Parametric Memory | `ZSG3DPGT` | arXiv 2512.23675 | 有 |
+| [Agent/Parametric-Memory/[Arxiv 2602.23320] ParamMem](../Agent/Parametric-Memory/%5BArxiv%202602.23320%5D%20ParamMem) | Parametric Memory | `SG4UZH25` | arXiv 2602.23320 | 有 |
+| [Agent/Parametric-Memory/[ICLR 2026] In-Place TTT](../Agent/Parametric-Memory/%5BICLR%202026%5D%20In-Place%20TTT) | Parametric Memory | `3CVE4DMG` | arXiv 2604.06169 | 有 |
+| [Agent/Parametric-Memory/[ICML 2024] MemoryLLM](../Agent/Parametric-Memory/%5BICML%202024%5D%20MemoryLLM) | Parametric Memory | `J852H96B` | arXiv 2402.04624 | 有 |
+| [Agent/Parametric-Memory/[ICML 2025] M-Plus](../Agent/Parametric-Memory/%5BICML%202025%5D%20M-Plus) | Parametric Memory | `FAD9NEZY` | arXiv 2502.00592 | 有 |
+| [Agent/Parametric-Memory/[NeurIPS 2025] Nested-Learning](../Agent/Parametric-Memory/%5BNeurIPS%202025%5D%20Nested-Learning) | Parametric Memory | `MHIUSMPC` | arXiv 2512.24695 | 有 |
 | [RLHF/[ICML 2025] MM-RLHF](../RLHF/%5BICML%202025%5D%20MM-RLHF) | RLHF | `3GXDT39K` | arXiv 2502.10391 | 有 |
 | [VLA-RTC/[Arxiv 2509.23224] A2C2 Leave-No-Observation-Behind](../VLA-RTC/%5BArxiv%202509.23224%5D%20A2C2%20Leave-No-Observation-Behind) | VLA-RTC | `JKY88MVC` | arXiv 2509.23224 | 有 |
 | [VLA-RTC/[Arxiv 2512.01031] VLASH](../VLA-RTC/%5BArxiv%202512.01031%5D%20VLASH) | VLA-RTC | `845BWC3K` | arXiv 2512.01031 | 有 |

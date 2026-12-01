@@ -30,7 +30,8 @@ python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否�
    - 「批读」「继续读」：写 `<课题>/[会议 年份] 短名/`，含 `README.md`、`sections/`、`images/`，格式按 [docs/batch-reading-format.md](docs/batch-reading-format.md)（原文完整保留，批注插在段落之间）。
    - 卡片都带一节「对我们的用处」，1–3 行：哪个模块或做法，对哪个方向的哪件事有用；看不出就写「暂无」。本仓库公开，投稿中的匿名项目只写方向，不写项目名。
 3. **目录命名**：已确认发表用 `[CVPR 2025] 短名`，预印本用 `[Arxiv 2507.20198] 短名`。课题目录不够用时先问 Eason 再新建。
-4. **原文和图**来自 MinerU 解析（`full.md`、`images/`、`content_list.json`）。本机没有 `MINERU_TOKEN` 时停下告诉 Eason，不自己找替代来源冒充原文。
+4. **Agent 是长期主线**：和 Agent 相关的论文都进 `Agent/<子方向>/`，放哪个子方向按 [Agent/README.md](Agent/README.md) 的「收什么 / 不收什么」判断；现有子方向都不合适时先问 Eason，再按那里预留的名字建。
+5. **原文和图**来自 MinerU 解析（`full.md`、`images/`、`content_list.json`）。本机没有 `MINERU_TOKEN` 时停下告诉 Eason，不自己找替代来源冒充原文。
 
 ## 读图
 
@@ -62,6 +63,7 @@ python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否�
 2. PDF、`result.zip`、`layout.json`、MinerU token 不进仓库。
 3. `zotero-export/` 是生成物，不手改；要改内容去改 Zotero 里的笔记再导出。
 4. 不删、不挪已有的论文目录（Zotero 笔记和 [zotero/INDEX.md](zotero/INDEX.md) 里有指向它们的链接）；确实要动先问 Eason。
+   - 2026-12-02 Agent 相关目录已迁到 `Agent/`，Zotero 那边还没跟上。Zotero 连得上时，先做完 [zotero/README.md](zotero/README.md) 的「待办」，再读新的 Agent 论文；做完后删掉这一行。
 5. 不重写 git 历史。
 
 ## 完成标准

@@ -23,7 +23,7 @@
 |------|------|------|
 | [Financial Benchmarks](./Financial-Benchmarks/) | 金融问答、数值推理、RAG、金融知识、Agent、情感与多模态评测 | 24 |
 | [Financial Models](./Financial-Models/) | 金融专项、过程奖励、检索增强、多模态、交易决策与通用基线 | 27 |
-| Financial Agents | [FinMem](./%5BarXiv%202311.13743%5D%20FinMem/)、[FinAgent](./%5BarXiv%202402.18485%5D%20FinAgent/)，作为金融决策与交易 Agent 背景 | 2 |
+| Financial Agents | [FinMem](../Agent/Finance-Agent/%5BarXiv%202311.13743%5D%20FinMem/)、[FinAgent](../Agent/Finance-Agent/%5BarXiv%202402.18485%5D%20FinAgent/)，作为金融决策与交易 Agent 背景 | 2 |
 
 ## 目录结构
 
@@ -41,8 +41,7 @@ AI Finance/
 │   │   ├── MODEL-COMPARISON.md       # FinChain 主实验模型比较
 │   │   └── RELATED-WORK.md           # FinChain 相关文献地图
 │   └── [Benchmark]/README.md         # 单个 benchmark 卡片
-├── [FinMem]/README.md                # 交易 Agent 背景工作
-└── [FinAgent]/README.md              # 多模态交易 Agent 背景工作
+└── （金融与交易 Agent 的论文在 ../Agent/Finance-Agent/：FinMem、FinAgent、Eliza、Web3Agent）
 ```
 
 ## 推荐阅读路线
@@ -75,9 +74,9 @@ FinChain 之后的模型、训练数据、开放状态和候选研究方向见 [
 
 | 论文 | arXiv | 定位 |
 |------|-------|------|
-| [FinMem](./%5BarXiv%202311.13743%5D%20FinMem/) | 2311.13743 | 分层记忆与角色设计的 LLM 交易 Agent |
-| [FinAgent](./%5BarXiv%202402.18485%5D%20FinAgent/) | 2402.18485 | 多模态、工具增强的金融交易 Agent |
-| [Eliza](./%5BarXiv%202501.06781%5D%20Eliza/) | 2501.06781 | Web3 友好的 AI Agent 操作系统（已批读） |
-| [Web3Agent](./LLM-Web3-Agent/%5BACM%20TWEB%202026%5D%20Web3Agent/) | ACM TWEB 2026 | LLM Agent 端到端链上操作（已批读） |
+| [FinMem](../Agent/Finance-Agent/%5BarXiv%202311.13743%5D%20FinMem/) | 2311.13743 | 分层记忆与角色设计的 LLM 交易 Agent |
+| [FinAgent](../Agent/Finance-Agent/%5BarXiv%202402.18485%5D%20FinAgent/) | 2402.18485 | 多模态、工具增强的金融交易 Agent |
+| [Eliza](../Agent/Finance-Agent/%5BarXiv%202501.06781%5D%20Eliza/) | 2501.06781 | Web3 友好的 AI Agent 操作系统（已批读） |
+| [Web3Agent](../Agent/Finance-Agent/%5BACM%20TWEB%202026%5D%20Web3Agent/) | ACM TWEB 2026 | LLM Agent 端到端链上操作（已批读） |
 
 > 当前以文献收录和研究地图为主，尚未对全部论文进行分章节批读。

@@ -24,5 +24,5 @@
 
 | 日期 | 论文（arXiv 号）| 图号 | 图型 | 可借鉴的画法 | 本仓库里的图 | 状态 |
 |---|---|---|---|---|---|---|
-| 2026-12-02 | Letting Models Manage Their Own Context (2611.34147) | Figure 1 | 3. Agent 机制 | 上下双轨 Before/After 对齐，极简灰/橙/绿三色区分「原事件、选区、摘要」，虚线框表达归档，零多余箭头装饰 | [fig1-harness-vs-model-driven.png](Agent-Memory/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/images/fig1-harness-vs-model-driven.png) | 候选 |
-| 2026-12-02 | Letting Models Manage Their Own Context (2611.34147) | Figure 13 | 7. 柱图、表格与可视化 | 左右双面板同排对照「效率提升（反向水平柱图+误差棒）vs 精度无损（居中 0 线点图+误差棒）」，同色深浅配对两套策略，一眼看懂帕累托改进 | [fig13-suffix-kv-reuse.png](Agent-Memory/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/images/fig13-suffix-kv-reuse.png) | 候选 |
+| 2026-12-02 | Letting Models Manage Their Own Context (2611.34147) | Figure 1 | 3. Agent 机制 | 上下双轨 Before/After 对齐，极简灰/橙/绿三色区分「原事件、选区、摘要」，虚线框表达归档，零多余箭头装饰 | [fig1-harness-vs-model-driven.png](Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/images/fig1-harness-vs-model-driven.png) | 候选 |
+| 2026-12-02 | Letting Models Manage Their Own Context (2611.34147) | Figure 13 | 7. 柱图、表格与可视化 | 左右双面板同排对照「效率提升（反向水平柱图+误差棒）vs 精度无损（居中 0 线点图+误差棒）」，同色深浅配对两套策略，一眼看懂帕累托改进 | [fig13-suffix-kv-reuse.png](Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/images/fig13-suffix-kv-reuse.png) | 候选 |

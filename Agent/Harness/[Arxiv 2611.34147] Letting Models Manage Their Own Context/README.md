@@ -44,9 +44,9 @@ NVIDIA 在开源 Agent 框架 NOOA 中把上下文压缩控制权从「框架按
 - [Figure 3：OfficeQA Pro v2 四个模型预算扫频](images/fig3-officeqa-budget.png)
 - [Figure 13：Suffix KV Reuse 算力降幅与精度对比](images/fig13-suffix-kv-reuse.png)
 
-## 与主题（Agent-Memory）的关系
+## 与 Agent 主线的关系
 
-- **定位**：属于「显式文本工作记忆 / 主动上下文管理（Model-driven Context Management）」的实证研究报告，与本目录下 [AgeMem](../%5BArxiv%202601.01885%5D%20AgeMem/)（把 LTM/STM 操作做成 tool 并用 RL 训练）和文中引用的 `MEMENTO`、`AgentFold`、`Context-Folding`、`SelfCompact`、`Context Language Models`、`SideQuest` 同属一条演进路线。
+- **定位**：属于「显式文本工作记忆 / 主动上下文管理（Model-driven Context Management）」的实证研究报告，与 Memory 子方向的 [AgeMem](../../Memory/%5BArxiv%202601.01885%5D%20AgeMem/)（把 LTM/STM 操作做成 tool 并用 RL 训练）和文中引用的 `MEMENTO`、`AgentFold`、`Context-Folding`、`SelfCompact`、`Context Language Models`、`SideQuest` 同属一条演进路线。
 - **差异点**：本文不新训练模型，而是直接用统一 API 横评 4 个前沿模型（GPT-6.1 Sol / Kimi K3 / DeepSeek V4 Pro / Claude Opus 5.5）的原生上下文管理能力与行为差异，并把视角打通到**推理引擎层（SGLang Suffix KV Reuse）**，明确提出「模型训练 × Harness API × KV Cache 编辑引擎」三方协同设计方向。
 
 ## 局限与说明
