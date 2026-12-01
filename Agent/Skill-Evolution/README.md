@@ -4,9 +4,9 @@
 
 - **全景文献时间线（221 篇，2023–2026-12-02，含 `⭐` 38 篇顶级机构与大佬精选）**：[TIMELINE.md](./TIMELINE.md)
 
-> Zotero 同步状态（2026-12-02）：本目录首批 12 篇重点论文已先在仓库建立卡片（其中 AlphaEvolve 已完成通读与红框图解）；待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 使用 `zot.py add-arxiv` / `add-doi` 补建条目与对应标签。
+> Zotero 同步状态（2026-12-02）：本目录已收录 **28 篇**重点论文卡片（其中 `AlphaEvolve` 已完成通读与红框图解）；待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 使用 `zot.py add-arxiv` / `add-doi` 补建条目与对应标签。
 
-## 重点论文收录（12 篇）
+## 重点论文收录（28 篇）
 
 ### 主线 A · 代码 / 算法演化（AlphaEvolve 谱系，3 篇）
 
@@ -16,23 +16,40 @@
 | [AlphaEvolve](./%5BArxiv%202506.13131%5D%20AlphaEvolve/) | arXiv 2506.13131 | 完整工程源码文件 | 大小模型混编 + diff 变异 + MAP-Elites 演化库 + 级联评估 | 已通读（含红框图解） |
 | [ShinkaEvolve](./%5BICLR%202026%5D%20ShinkaEvolve/) | ICLR 2026 (`2509.19349`) | 完整程序与算法 | 新颖度拒绝采样 + 归档池选择 + 岛屿交叉 + Bandit 选模型 | 仅基础收录 |
 
-### 主线 B · Agent / Skill / Harness 自进化与有效性检验（9 篇）
+### 主线 B · Agent / Skill / Harness 自进化与有效性检验（25 篇）
 
-| 论文 | 发表 / ID | 演化对象 | 核心机制 | 状态 |
+| 论文 | 发表 / ID | 机构 / 作者 | 核心机制 | 状态 |
 | --- | --- | --- | --- | --- |
-| [DGM](./%5BArxiv%202505.22954%5D%20DGM/) | arXiv 2505.22954 | Agent 自身源码 | 开放式踏脚石归档 + 自指代码改写，代码级 RSI 代表作 | 仅基础收录 |
-| [GEPA](./%5BICLR%202026%5D%20GEPA/) | ICLR 2026 Oral (`2507.19457`) | 模块化 Prompt / Skill | 读完整执行轨迹做自然语言反思变异 + 逐题帕累托采样 + 重组 | 仅基础收录 |
-| [ReasoningBank](./%5BICLR%202026%5D%20ReasoningBank/) | ICLR 2026 (`2509.25140`) | 策略经验记忆库 | 测试题流自评成败并提炼通用策略记忆，对照四种经验形式 | 仅基础收录 |
-| [Meta-Harness](./%5BArxiv%202603.28052%5D%20Meta-Harness/) | arXiv 2603.28052 | 完整 Harness 源码 | 保留全量历史源码与原始轨迹，由编码 Agent 自主翻日志改代码 | 仅基础收录 |
-| [Self-Harness](./%5BArxiv%202606.09498%5D%20Self-Harness/) | arXiv 2606.09498 | 显式声明可编辑面 | 同模型聚类失败证据包、逐处局部改写 + 零退步回归门禁 | 仅基础收录 |
-| [Rethinking Harness Evolution](./%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution/) | arXiv 2607.12227 | 评测方法论审计 | 等预算简单搜索基线 + 严格三切分测试，检验新题真实净收益 | 仅基础收录 |
-| [RRSI](./%5BArxiv%202609.24972%5D%20RRSI/) | arXiv 2609.24972 | Agent Harness 源码与指令 | 六项正则化（退火稀疏、负账本、防泄漏、噪声地板、Token 自证、剪枝） | 仅基础收录 |
-| [Harness²](./%5BArxiv%202610.14224%5D%20Harness2/) | arXiv 2610.14224 | 在线无判分器 Harness | 开放世界逐题双轨提议（通用流程 + 领域知识）+ 行为对比合成 + 经验库 | 仅基础收录 |
-| [SIM](./%5BArxiv%202611.18856%5D%20SIM/) | arXiv 2611.18856 | 跨模型/跨基准延续演化 | 按根因结构化记录改进理由、预测、实测与出处，缓解换模型负迁移 | 仅基础收录 |
+| [DGM](./%5BArxiv%202505.22954%5D%20DGM/) | arXiv 2505.22954 | Sakana AI / UBC | 开放式踏脚石归档 + Agent 改写自身源码，代码级 RSI 代表作 | 仅基础收录 |
+| [GEPA](./%5BICLR%202026%5D%20GEPA/) | ICLR 2026 Oral (`2507.19457`) | UC Berkeley / Stanford | 读完整执行轨迹做自然语言反思变异 + 逐题帕累托采样 + 重组 | 仅基础收录 |
+| [ReasoningBank](./%5BICLR%202026%5D%20ReasoningBank/) | ICLR 2026 (`2509.25140`) | Google Cloud AI Research | 测试题流自评成败并提炼通用策略记忆，对照四种经验形式 | 仅基础收录 |
+| [AutoHarness](./%5BArxiv%202603.03329%5D%20AutoHarness/) | arXiv 2603.03329 | Google DeepMind | 自动合成代码 Harness 消除非法动作，乃至蒸馏全代码策略 | 仅基础收录 |
+| [Hyperagents](./%5BArxiv%202603.19461%5D%20Hyperagents/) | arXiv 2603.19461 | Meta / UBC | 任务 Agent 与元修改器合一，实现跨领域元认知自修改 | 仅基础收录 |
+| [Meta-Harness](./%5BArxiv%202603.28052%5D%20Meta-Harness/) | arXiv 2603.28052 | Stanford / KRAFTON | 保留全量历史源码与原始轨迹，由编码 Agent 自主翻日志改代码 | 仅基础收录 |
+| [Self-Harness](./%5BArxiv%202606.09498%5D%20Self-Harness/) | arXiv 2606.09498 | Shanghai AI Lab | 同模型聚类失败证据包、逐处局部改写 + 零退步回归门禁 | 仅基础收录 |
+| [Rethinking Harness Evolution](./%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution/) | arXiv 2607.12227 | UW 等 | 等预算简单搜索基线 + 严格三切分测试，检验新题真实净收益 | 仅基础收录 |
+| [RHI](./%5BArxiv%202607.15524%5D%20RHI/) | arXiv 2607.15524 | Sakana AI / UC Berkeley | 成对历史反馈递归改 Harness，低推理设置反超满推理并省 60% 成本 | 仅基础收录 |
+| [RRSI](./%5BArxiv%202609.24972%5D%20RRSI/) | arXiv 2609.24972 | Google Cloud AI / Stanford | 六项正则化（退火稀疏、负账本、防泄漏、噪声地板、Token 自证、剪枝） | 仅基础收录 |
+| [MASS](./%5BArxiv%202610.12176%5D%20MASS/) | arXiv 2610.12176 | UC Berkeley / Sakana AI | 多智能体工作流演化与高分轨迹 SFT 交替自举（27B 内化协作） | 仅基础收录 |
+| [Harness²](./%5BArxiv%202610.14224%5D%20Harness2/) | arXiv 2610.14224 | Northwestern / Google Cloud AI | 无判分器逐题双轨提议（通用流程 + 领域知识）+ 行为对比合成 | 仅基础收录 |
+| [Harmony Harness](./%5BArxiv%202610.15150%5D%20Harmony-Harness/) | arXiv 2610.15150 | Google Cloud AI / DeepMind | 多目标帕累托分解 + 通用机制与环境适配因子化组合演化 | 仅基础收录 |
+| [SIM](./%5BArxiv%202611.18856%5D%20SIM/) | arXiv 2611.18856 | Google Cloud AI / DeepMind | 按根因结构化记录改进理由、预测、实测与出处，缓解换模型负迁移 | 仅基础收录 |
+| [GUARD](./%5BArxiv%202611.23476%5D%20GUARD/) | arXiv 2611.23476 | Google Cloud AI Research | 执行前自检项 + 方向性 Regret + Soft-HURT 门控防回归与膨胀 | 仅基础收录 |
+| [Demystifying Autoresearch Harness](./%5BArxiv%202611.28244%5D%20Demystifying-Autoresearch-Harness/) | arXiv 2611.28244 | HKUST / UTokyo / NTU / NVIDIA | 独立实验记录+Context Folding 胜摘要，选择性删旧技能（Skill Deletion）最优 | 仅基础收录 |
+| [HyperHarness](./%5BArxiv%202611.29062%5D%20HyperHarness/) | arXiv 2611.29062 | Notre Dame / UCSB / Microsoft | 共享历史→Harness 生成器单遍按对象合成个性化代码 Harness（省 90% Token） | 仅基础收录 |
+| [Which Failure Does an Intervention Repair?](./%5BArxiv%202611.29290%5D%20Which-Failure-Intervention-Repairs/) | arXiv 2611.29290 | Zihan Jin 等 | 90 万条轨迹控制变量审计：揭示干预非加性、自进化 Skill 天花板与路由 | 仅基础收录 |
+| [AGL-SKILL](./%5BArxiv%202611.31794%5D%20AGL-SKILL/) | arXiv 2611.31794 | Microsoft Research Asia | 直接用通用 Coding Harness 当 Skill 优化器，5 基准击败专门优化方法 | 仅基础收录 |
+| [Failure Broadens, Success Sharpens](./%5BArxiv%202611.33612%5D%20Failure-Broadens-Success-Sharpens/) | arXiv 2611.33612 | UW / Microsoft | 双极性程序记忆：失败记忆拓宽探索，成功记忆锐化执行 + 周期容量整合 | 仅基础收录 |
+| [TransHarness](./%5BArxiv%202611.33757%5D%20TransHarness/) | arXiv 2611.33757 | Tianze Xia 等 | 同题成败对比演化「触发条件-诊断指导」策略 + 跨任务回放防过拟合 | 仅基础收录 |
+| [When Skills Fail to Compose](./%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/) | arXiv 2611.34398 | Yan Lin 等 | 评测技能间组合兼容性与保持率：显式多步接口远稳于单步隐式叠加 | 仅基础收录 |
+| [Self-Regression-Test](./%5BArxiv%202611.36802%5D%20Self-Regression-Test/) | arXiv 2611.36802 | Xinjian Yi 等 | 为每个 Skill 配持久正负向行为契约回归套件，大幅抑制改写退化 | 仅基础收录 |
+| [MASH](./%5BArxiv%202611.38998%5D%20MASH/) | arXiv 2611.38998 | NUS / USTC / CMU / PolyU | 沿 Node/Edge/Graph 三层做信息缺口根因去重诊断与渐进筛查 | 仅基础收录 |
+| [Where Self-Evolving Memory Loses Gains](./%5BArxiv%202611.39847%5D%20Where-Self-Evolving-Memory-Loses-Gains/) | arXiv 2611.39847 | Bowen Fang 等 | 拆解演化环平台化三失效（重测噪声、共享组件串扰、修复不累积） | 仅基础收录 |
 
 ## 推荐阅读顺序
 
-1. **代码演化奠基与省预算架构**：`FunSearch` → `AlphaEvolve` → `ShinkaEvolve`。
-2. **Agent 经验记忆与离线 Harness 演化**：`DGM` → `GEPA` → `ReasoningBank` → `Meta-Harness` → `Self-Harness`。
-3. **评测祛魅、防过拟合与跨设置迁移**：`Rethinking Harness Evolution` → `RRSI` → `Harness²` → `SIM`。
-4. **按主题横查更多文献**：直接检索 [TIMELINE.md](./TIMELINE.md)（221 篇全量时间线，顶部带 `⭐` 顶级机构与大佬精选索引，已补齐 2026-11-19 至 2026-12-02 新增 30 篇）。
+1. **代码演化奠基与省预算架构**：`FunSearch` → `AlphaEvolve` → `ShinkaEvolve` → `AutoHarness`。
+2. **Agent 经验记忆与离线/元认知 Harness 演化**：`DGM` → `Hyperagents` → `GEPA` → `ReasoningBank` → `Meta-Harness` → `AGL-SKILL` → `RHI` → `MASS`。
+3. **评测祛魅、防过拟合与组合/回归门控（做实验前必读）**：`Rethinking Harness Evolution` → `Which Failure Does an Intervention Repair?` → `Where Self-Evolving Memory Loses Gains` → `RRSI` → `GUARD` → `Self-Regression-Test` → `When Skills Fail to Compose`。
+4. **跨设置迁移与最新机制拆解**：`Demystifying Autoresearch Harness` → `Failure Broadens, Success Sharpens` → `TransHarness` → `Harmony Harness` → `SIM` → `HyperHarness` → `MASH`。
+5. **按主题横查更多文献**：直接检索 [TIMELINE.md](./TIMELINE.md)（221 篇全量时间线，顶部带 `⭐` 顶级机构与大佬精选索引，已补齐 2026-11-19 至 2026-12-02 新增 30 篇）。
