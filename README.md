@@ -83,7 +83,7 @@ Latent 空间的隐式记忆/推理机制
 
 | 论文 | 会议 | 方法特点 |
 |------|------|----------|
-| [Letting Models Manage Their Own Context](./Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/) | arXiv 2611.34147 | NVIDIA 实证报告（基础收录）：NOOA Context API 对比 model-driven vs harness-driven，GPT-6.1@32K 21%→56%，Kimi −41% token，SGLang Suffix KV Reuse 省 15.1% prefill |
+| [Letting Models Manage Their Own Context](./Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/) | arXiv 2611.34147 | NVIDIA 实证报告（收录 + 通读）：同一框架 NOOA 里对比「框架管」和「模型自己管」上下文压缩，GPT-6.1 Sol 在 32K 预算下 21%→56%，但 Opus 5.5 几乎不用 API、紧预算下反而更低；后缀 KV 复用每次请求再省 4–15% prefill |
 
 #### 💹 Finance Agent
 金融与交易 Agent；评测集和模型在 [AI Finance](./AI%20Finance/)

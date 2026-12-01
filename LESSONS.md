@@ -22,3 +22,4 @@
 |---|---|---|---|---|---|---|
 | 2026-12-02 | Letting Models Manage Their Own Context (2611.34147) | 写法 | 评测长程 Agent 上下文策略时，用固定预算扫频（8K→512K）模拟任务压力，再按「调用率→单次压缩倍数与重开率→高压第一反应→有无时机提示的首次压缩时机」四层拆解行为差异，把总分分化归因清楚 | Sec 3–6, Fig 3–8 (p.3–8) | `research-paper-writing` | 待回流 |
 | 2026-12-02 | Letting Models Manage Their Own Context (2611.34147) | 画图 | 论证「加速/省算力且不掉点」时，用左右并排双面板（左反向水平柱图给算力降幅、右 0 线点图给 reward delta，均带误差棒并用同色深浅区分策略）替代分图或堆表格 | Sec 7, Fig 13 (p.12) | `figure-skills` | 待回流 |
+| 2026-12-02 | Letting Models Manage Their Own Context (2611.34147) | 读法 | 遇到「精度无显著变化」这类结论，把图里每个 delta 和它的 ± 逐条对一遍，并按实验臂分开看；同时查清对照组和实验组除了主变量还差了哪些附带条件 | Sec 3, Sec 7, Fig 13 (p.3, p.12) | `paper-reading` | 待回流 |
