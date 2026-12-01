@@ -6,6 +6,25 @@ Eason 的文献阅读仓库，按课题组织。每篇论文都有「批读格�
 
 > **2026-11-29 起在 Zotero 里读论文。** 条目、PDF、高亮和短笔记都在 Zotero 个人库（按课题分 collection，PDF 放 Dropbox `Zotero-PDF/`），agent 通过 Zotero 本地 API 维护。本仓库保存逐节批读笔记，并由 Zotero 导出镜像到 [`zotero-export/`](./zotero-export/)；仓库目录和 Zotero 条目的对照见 [`zotero/INDEX.md`](./zotero/INDEX.md)，分工和每台机器的设置见 [`zotero/README.md`](./zotero/README.md)。仓库里不再放 PDF。
 
+## 为什么有这个仓库
+
+要读的论文很多，难的不是读，而是读完留不下来：读过的找不到，理解了的没归档，归档了的做项目时用不上。这个仓库把「读 → 理解 → 归档 → 用得上」交给 agent 跑成一条流水线，每篇论文读完都留下能检索的东西。
+
+| 环节 | 怎么做 | 留下什么 |
+|---|---|---|
+| 快速拆解 | 丢一个 arXiv 号，agent 用 `paper-reading` 技能解析全文、讲清楚，需要时逐节批读 | 全文 `full.md`、逐节批读 `sections/`、红框图解 |
+| 自动归类 | 按课题放进对应目录和 Zotero collection，首页索引同步更新 | 课题目录、索引表 |
+| 标出用处 | 每篇卡片写明哪个模块或做法对我们哪个方向的哪件事有用 | 卡片里的「对我们的用处」 |
+| 经验回流 | 读出来的读法、写法、画图做法记账，攒够了改进技能 | [LESSONS.md](./LESSONS.md)、[FIGURES.md](./FIGURES.md) |
+
+三个定位：
+
+1. **Agent 是长期主线。** 凡是和 Agent 相关的论文（记忆、上下文与 Harness、工具使用、技能进化、多智能体、评测）都收进来归类；世界模型、VLA、金融与交易、多模态压缩等方向各有自己的课题目录。
+2. **一个课题读到啃透为止。** 同一课题的论文在同一个会话里接着读，上下文一直攒着，不读一篇收一篇。
+3. **这是后续工作的语料库。** 全文、批读和图解都按固定结构留痕，写论文、做实验、让 agent 检索时直接拿来用。
+
+想知道仓库现在读到什么程度，跑 `python3 scripts/repo_status.py`：每个课题的篇数、批读深度、索引漏列和检查警告都是现查的。
+
 ## 怎么用这个仓库
 
 - **放论文**：把 arXiv 号、DOI 或 PDF 丢给 agent，说清要「收录」还是「批读」。agent 先在 Zotero 建条目，再把笔记写进对应课题目录，读完自动提交并推到 `main`。
@@ -266,7 +285,7 @@ paper-reading/
 ├── zotero/                          # 和 Zotero 的分工、插件清单、目录↔条目对照
 ├── zotero-export/                   # Zotero 笔记和批注的 Markdown 镜像（zot.py export 生成，不手改）
 ├── docs/batch-reading-format.md     # 批读格式与 MinerU 解析参考
-├── scripts/                         # check_repository.py、verify_bibtex.sh
+├── scripts/                         # check_repository.py、repo_status.py、verify_bibtex.sh
 ├── AGENTS.md                        # agent 在本仓库的工作约定（CLAUDE.md 导入它）
 ├── LESSONS.md                       # 读论文学到的做法，待回流到 agent-skills
 ├── FIGURES.md                       # 读到的好图，figure-skills 参考图库候选

@@ -17,6 +17,7 @@ Eason 的论文阅读仓库（公开）。要读的论文都放进这里：在 Z
 
 ```sh
 python3 scripts/check_repository.py            # 提交前必跑：本地链接、论文目录 README、大文件、导出范围
+python3 scripts/repo_status.py                 # Eason 问「仓库现在怎么样 / 写得怎么样」时跑，照输出讲，不凭印象答
 scripts/verify_bibtex.sh "<课题>/<论文目录>"     # 核对单篇 BibTeX
 python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否连得上
 ```
@@ -27,6 +28,7 @@ python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否�
 2. **按 Eason 说的深度读**。没说深度时：写一张收录卡片，再按 `paper-reading` 的「Ordinary reading」在聊天里讲解。
    - 「收录」「先放着」：只写卡片（`<课题>/<论文目录>/README.md`），标明仅基础收录。
    - 「批读」「继续读」：写 `<课题>/[会议 年份] 短名/`，含 `README.md`、`sections/`、`images/`，格式按 [docs/batch-reading-format.md](docs/batch-reading-format.md)（原文完整保留，批注插在段落之间）。
+   - 卡片都带一节「对我们的用处」，1–3 行：哪个模块或做法，对哪个方向的哪件事有用；看不出就写「暂无」。本仓库公开，投稿中的匿名项目只写方向，不写项目名。
 3. **目录命名**：已确认发表用 `[CVPR 2025] 短名`，预印本用 `[Arxiv 2507.20198] 短名`。课题目录不够用时先问 Eason 再新建。
 4. **原文和图**来自 MinerU 解析（`full.md`、`images/`、`content_list.json`）。本机没有 `MINERU_TOKEN` 时停下告诉 Eason，不自己找替代来源冒充原文。
 
@@ -43,6 +45,10 @@ python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否�
 4. 往 [LESSONS.md](LESSONS.md) 记 0–3 条这篇论文教会我们的做法（读法、写法、画图、表格），没有就不记。
 5. 跑 `python3 scripts/check_repository.py`，报的错误修完（警告里新增的也看一眼）。
 6. **提交并直接推到 `main`**（Eason 2026-11-30 定的长期授权，不用再问）。提交信息：`feat: [短名] 批读完成` 或 `docs: [短名] 收录`。只提交这篇论文和它带来的索引改动。
+
+## 课题会话
+
+同一课题的论文在同一个会话里接着读。读完单篇照上面提交推送，但不做收尾复检、不提归档；Eason 说「这个课题啃透了」再收尾。
 
 ## 经验回流
 
