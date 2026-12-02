@@ -212,6 +212,34 @@ VLA 实时推理加速 - Action Chunking 的异步执行与校正
 
 ---
 
+### 🌍 Economic World Model（经济世界模型与多智能体仿真）
+面向社会/人群、宏观政策、金融市场微观结构与制度共演化的多智能体经济世界模型；路线图与 L1–L6 能力阶梯见 [Economic-World-Model/README.md](./Economic-World-Model/README.md)（已建 20 篇重点卡片），56 篇实查全景时间线（含 ⭐ 20 篇代表作精选）见 [TIMELINE.md](./Economic-World-Model/TIMELINE.md)
+
+| 论文 | 发表 / ID | 脉络与核心特点 |
+|------|-----------|----------------|
+| ⭐ [Generative Agents](./Economic-World-Model/%5BUIST%202023%5D%20Generative-Agents/) | UIST 2023 (`2304.03442`) | 社会仿真（L3 起点）：Smallville 25 人 AI 小镇，记忆流—反思—规划奠基作（仅收录） |
+| ⭐ [Concordia](./Economic-World-Model/%5BArxiv%202312.03664%5D%20Concordia/) | arXiv 2312.03664 | 社会仿真（DeepMind）：通用 GABM 开源库，首创 Game Master 仲裁物理/社会/数字规则（仅收录） |
+| ⭐ [Generative-Agent-1000](./Economic-World-Model/%5BArxiv%202411.10109%5D%20Generative-Agent-1000/) | arXiv 2411.10109 | 社会仿真校准（Simile 前身）：1,052 真人深访降 GSS 失真 53.5%，**但未消经济博弈超理性**（仅收录） |
+| ⭐ [OASIS](./Economic-World-Model/%5BArxiv%202411.11581%5D%20OASIS/) | arXiv 2411.11581 | 社会仿真（CAMEL-AI / Shanghai AI Lab）：百万级开源社交网络仿真器，复现极化与羊群效应（仅收录） |
+| ⭐ [AgentSociety](./Economic-World-Model/%5BArxiv%202502.08691%5D%20AgentSociety/) | arXiv 2502.08691 | 社会仿真（清华）：万级主体 × 500 万交互城市社会实验平台，覆盖 UBI 与灾害冲击（仅收录） |
+| ⭐ [AI Economist](./Economic-World-Model/%5BScience%20Advances%202022%5D%20AI-Economist/) | Science Advances 2022 (`2108.02755`) | 宏观政策（L5 奠基）：双层深度 MARL 税制演化，面对避税套利仍优于 Saez 理论解（仅收录） |
+| ⭐ [Homo Silicus](./Economic-World-Model/%5BArxiv%202301.07543%5D%20Homo-Silicus/) | arXiv 2301.07543 | 宏观政策（MIT / NBER）：将 LLM 作为“硅基经济人”低成本复刻行为经济学实验（仅收录） |
+| ⭐ [EconAgent](./Economic-World-Model/%5BACL%202024%5D%20EconAgent/) | ACL 2024 (`2310.10436`) | 宏观政策（清华）：LLM 感知与记忆驱动劳动消费决策，涌现菲利普斯曲线等宏观规律（仅收录） |
+| ⭐ [EconGym](./Economic-World-Model/%5BArxiv%202506.12110%5D%20EconGym/) | arXiv 2506.12110 | 宏观政策（中科院自动化所 / 北大 / NTU）：11 角色 × 25+ 经济任务 × 万级主体测试床（仅收录） |
+| ⭐ [LLM Economist](./Economic-World-Model/%5BArxiv%202507.15815%5D%20LLM-Economist/) | arXiv 2507.15815 | 宏观政策（Princeton，L5）：人口普查采样工人 + 上下文 RL 规划者演化分段税率（仅收录） |
+| ⭐ [ABIDES](./Economic-World-Model/%5BArxiv%201904.12066%5D%20ABIDES/) | arXiv 1904.12066 | 金融市场（Georgia Tech / J.P. Morgan，L1/L2）：仿纳斯达克 ITCH/OUCH 的高保真 LOB 市场仿真器（仅收录） |
+| [StockAgent](./Economic-World-Model/%5BACM%20TIST%202026%5D%20StockAgent/) | ACM TIST 2026 (`2407.18957`) | 金融市场：去泄漏受控多智能体股市，隔离测试利率、财报与新闻对交易的影响（仅收录） |
+| ⭐ [TwinMarket](./Economic-World-Model/%5BArxiv%202502.01506%5D%20TwinMarket/) | arXiv 2502.01506 | 金融市场（港中深）：行为金融偏差与情绪传播耦合模拟股市，涌现泡沫与踩踏（仅收录） |
+| ⭐ [LLM-Not-Human-Traders](./Economic-World-Model/%5BArxiv%202502.15800%5D%20LLM-Not-Human-Traders/) | arXiv 2502.15800 | 金融市场祛魅（Caltech / Camerer）：实验金融证实 LLM 过度教科书理性、方差低、难生泡沫（仅收录） |
+| [FinEvo](./Economic-World-Model/%5BArxiv%202602.00948%5D%20FinEvo/) | arXiv 2602.00948 | 金融市场（L3/L4）：规则/DL/RL/LLM 生态市场博弈，取代静态孤立回测揭示策略崩溃与结盟（仅收录） |
+| ⭐ [Agentic-Economies-Blueprint](./Economic-World-Model/%5BArxiv%202608.06020%5D%20Agentic-Economies-Blueprint/) | arXiv 2608.06020 | **EWM 总纲**（港中深 / NTU / Cornell）：737 篇实证综述、L1–L6 能力阶梯与四层运行时蓝图（仅收录） |
+| ⭐ [WonderEcon](./Economic-World-Model/%5BEMNLP%202026%5D%20WonderEcon/) | EMNLP 2026 Best Demo | EWM 前沿（L6 交互）：五大市场宏观闭环 + 四步报价链 + 浏览器人类接管反事实系统（仅收录） |
+| ⭐ [S2-MAS](./Economic-World-Model/%5BArxiv%202610.27746%5D%20S2-MAS/) | arXiv 2610.27746 | EWM 规模化（L4）：5 亿家庭画像 + 显式账本 + 专训小模型策略，14 GPU 4 小时跑 2.88 亿账本态（仅收录） |
+| ⭐ [JaxMARL-BC](./Economic-World-Model/%5BArxiv%202610.28907%5D%20JaxMARL-BC/) | arXiv 2610.28907 | EWM 加速底座（L2/L4）：JAX 提速 75×–724× 秒级跑 20 万 MARL 家庭并校验 DSGE 极限（仅收录） |
+| ⭐ [Economic-World-Model](./Economic-World-Model/%5BArxiv%202611.32663%5D%20Economic-World-Model/) | arXiv 2611.32663 | EWM 同名新作（L5/L6）：微数据学家庭策略 + 宏观校准结构转移，消费分布重合 94.9%（仅收录） |
+
+---
+
 ### 💹 AI Finance
 以 FinChain 为起点，扩展可验证金融推理 benchmark、金融模型与可训练基线。金融与交易 Agent 的论文在 [Agent / Finance Agent](./Agent/Finance-Agent/)
 
@@ -266,6 +294,7 @@ paper-reading/
 │
 ├── VLA-WM/                          # VLA + 世界模型
 ├── VLA-RTC/                         # VLA 实时推理加速
+├── Economic-World-Model/            # 经济世界模型与多智能体社会/宏观/市场仿真
 ├── MLLM-Token-Compression/          # 多模态大模型视觉 Token 压缩
 ├── AI Finance/                      # 以 FinChain 为起点的金融推理研究地图
 │   ├── Financial-Benchmarks/        # 金融评测集卡片

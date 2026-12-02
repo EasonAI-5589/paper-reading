@@ -23,7 +23,7 @@ Agent 是这个仓库的长期主线：凡是和 Agent 相关的论文都收在�
 | 预留名字 | 收什么 |
 |---|---|
 | `Tool-Use/` | 工具调用、函数调用、计算机操作 |
-| `Multi-Agent/` | 多智能体协作、分工和通信 |
+| `Multi-Agent/` | 多智能体协作、分工和通信（面向社会/宏观/金融市场仿真的经济世界模型见顶级目录 [Economic-World-Model](../Economic-World-Model/)） |
 
 ## 迁移记录
 
