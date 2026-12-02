@@ -28,11 +28,14 @@ To transcend this limitation, we propose a dual-evolution process that jointly e
 ![Figure 3](../images/1af20d64cdbcdc45be860047638aecc702bea06d89aceb80791ac3e2be31aaeb.jpg)
 *Figure 3: The overview of our proposed MemEvolve.*
 
-> 💡 **Figure 3 批读**:
-> - 左侧 **Inner Loop**: Agent 用固定记忆架构处理一批任务，生成轨迹和反馈
-> - 右侧 **Outer Loop**: 根据反馈诊断架构缺陷，设计新架构
-> - 底部 **Iteration**: 新架构进入下一轮内层评估
-> - 关键：每轮开始时记忆库 M 是**空的**（从零积累），这样才能公平比较不同架构的学习效率
+![Figure 3 编号红框标注](../images/annotated/1af20d64cdbcdc45be860047638aecc702bea06d89aceb80791ac3e2be31aaeb-boxes.png)
+*Figure 3（红框标注版，原文 p.6）：四区块对应搜索空间、双层演化、Pareto 筛选与 Diagnose-and-Design 代码改写闭环。*
+
+> 💡 **Figure 3 逐框精讲**：
+> - **`[1]` Search Space（§3.2）**：将任意记忆系统拆成 `Encode / Store / Retrieve / Manage` 四个可独立演化的基因位点，用于初始化 $\Omega_1^{(0)}$ 并限定外层改写边界。
+> - **`[2]` MemEvolve Dual-Evolution（§4.1）**：横向推进 Iteration 1 → 2 → 3。每轮开始时各候选架构的记忆库均从**空库**初始化，在批次轨迹上在线积累经验并汇总三维反馈 $\mathbf{F}^{(k)}$（成功率、API 成本、执行延迟），保证公平比较各架构的学习效率。
+> - **`[3]` Architectural Selection（§4.2 上半）**：对候选集按 `(Perf, -Cost, -Delay)` 做 Pareto 非支配排序，同秩内按主性能取 Top-$K$ 作为父代（图中标星 $\Omega_2^{(1)}$）。
+> - **`[4]` Diagnose-and-Design Evolution（§4.2 下半）**：Meta Evolver 通过回放接口查验父代的 PASS/FAIL 任务日志，产出结构化 `Diagnosis Report`（如缺工具提炼、记忆过长、过滤模糊），再输出受限在四组件契约内的 `Proposed Evolution`（如 Encode 扩级、Store 改图、Retrieve 加 LLM Guard），应用到父代生成下一代候选。
 
 ---
 

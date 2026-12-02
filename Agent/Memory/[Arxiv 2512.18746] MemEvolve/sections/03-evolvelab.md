@@ -58,7 +58,7 @@ This modular abstraction allows us to represent each memory system as a specific
 
 ---
 
-![Table 1](../images/698c3f884a7e1af0cc34f06f5fb3427be8d7b869fe6d3b9350674784912fd9b9.jpg)
+![Table 1](../images/6ca46fa0abfd9009660e6a061daf6d526ad3192d6d7c01586da475a751e41571.jpg)
 *Table 1: A taxonomy of self-improving agent memory systems implemented in EvolveLab.*
 
 > 💡 **Table 1 批读 — 12 种记忆系统的详细分类**:

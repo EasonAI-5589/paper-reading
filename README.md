@@ -51,7 +51,7 @@ Agent 记忆机制
 | [G-Memory](./Agent/Memory/%5BNeurIPS%202025%5D%20G-Memory/) | NeurIPS 2025 Spotlight | 三层图记忆 (Query→Insight→Interaction)，双向遍历+agentic update，LatentMem 的前作 |
 | [VisMem](./Agent/Memory/%5BArxiv%202511.11007%5D%20VisMem/) | arXiv 2511.11007 | 短期(视觉)+长期(语义) latent vision memory，特殊 token 按需调用，两阶段 GRPO，+11% |
 | [Mirage](./Agent/Memory/%5BArxiv%202506.17218%5D%20Mirage/) | arXiv 2506.17218 | Machine Mental Imagery，hidden state 重铸为 latent visual token，两阶段 SFT+RL，VisMem 的 latent baseline |
-| [MemEvolve](./Agent/Memory/%5BArxiv%202512.18746%5D%20MemEvolve/) | arXiv 2512.18746 | Meta-evolution of agent memory systems，自动演化记忆架构 |
+| [MemEvolve](./Agent/Memory/%5BArxiv%202512.18746%5D%20MemEvolve/) | ICML 2026 | EvolveLab 四组件统一记忆库（12 套系统）+ 双层元进化（Diagnose-and-Design），Flash-Searcher 最高 +17.06 pp，跨任务/模型/框架迁移（完整批读） |
 | [AgeMem](./Agent/Memory/%5BArxiv%202601.01885%5D%20AgeMem/) | arXiv 2601.01885 | 统一 LTM+STM 为 tool action，三阶段渐进 RL + step-wise GRPO，5 benchmark SOTA |
 | [Mem-T](./Agent/Memory/%5BArxiv%202601.23014%5D%20Mem-T/) | arXiv 2601.23014 | 层次化记忆数据库 + 密集化奖励训练 Memory Agent |
 | [MemSkill](./Agent/Memory/%5BArxiv%202602.02474%5D%20MemSkill/) | arXiv 2602.02474 | Memory 操作→可学习可进化 skill，Controller(RL)+Executor+Designer 闭环，4 benchmark SOTA |

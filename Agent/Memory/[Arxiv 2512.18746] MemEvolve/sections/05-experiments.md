@@ -37,7 +37,7 @@
 
 ## 5.2 Main Results
 
-![Table 2](../images/542db75f004c758281552a12a092c42c952c11575282286c1801c6e219c6bacb.jpg)
+![Table 2](../images/297ba0ebb22070ff06038c54bf7d23956220b82e921f2a3a6e1fe2621ccc8b81.jpg)
 *Table 2: Performance of various agent frameworks on WebWalkerQA, xBench-DS, TaskCraft, and GAIA benchmarks.*
 
 > 💡 **Table 2 批读 — 主实验结果**:
@@ -83,19 +83,19 @@ Recall that the memory systems used on WebWalkerQA and xBench are directly inher
 *Figure 4: The cross-framework generalization analysis. Transfer memory evolved on TaskCraft + Flash-Searcher to OWL and CK-Pro.*
 
 > 💡 **Figure 4 批读**:
-> - 红色百分比是 MemEvolve 相对无记忆基线的提升
-> - OWL: +3.55%~8.49% across benchmarks
-> - CK-Pro: +1.67%~5.0%
-> - 跨框架迁移有效，但增益略低于原框架，合理
+> - 红色百分比是 MemEvolve 相对各自无记忆基线的**相对提升幅度**（relative score gains）
+> - OWL-Workforce: Web +7.1%、xBench +10.9%、TaskCraft +11.9%、GAIA +2.7%
+> - CK-Pro: Web +4.2%、xBench +16.1%、TaskCraft +4.8%、GAIA +8.4%
+> - 跨异构多智能体框架无需重新搜索即可全线提分
 
 ---
 
 ## 5.3 Self-Evolving Memory Comparison
 
-![Table 3](../images/b45d9afc3f02264ae19b605df4428f8d0e284aec1330b5866f2bfeca6a0c7753.jpg)
+![Table 3](../images/f61f21b8515e455950203a8589493a8d0c90bfd5ef5cf482fa38f5e1f5c211df.jpg)
 *Table 3: Performance, cost, delay, and steps across datasets under different memory settings for Flash-Searcher.*
 
-> 💡 **Table 3 批读 — MemEvolve vs 12 种手工记忆系统**:
+> 💡 **Table 3 批读 — MemEvolve vs 7 种人工设计自进化记忆系统**（注意：EvolveLab 实现 12 套，但 Table 3 仅评测其中 7 套，未含 G-Memory / SkillWeaver / Agent-KB / Memp / EvolveR）:
 >
 > **关键发现 1 — 现有记忆系统不稳定**:
 > - ExpeL 在所有 3 个 benchmark 上都**低于** No-Memory！（66.06 vs 69.09 on GAIA）
