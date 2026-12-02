@@ -87,7 +87,7 @@ Latent 空间的隐式记忆/推理机制
 | [Letting Models Manage Their Own Context](./Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/) | arXiv 2611.34147 | NVIDIA 实证报告（收录 + 通读）：同一框架 NOOA 里对比「框架管」和「模型自己管」上下文压缩，GPT-6.1 Sol 在 32K 预算下 21%→56%，但 Opus 5.5 几乎不用 API、紧预算下反而更低；后缀 KV 复用每次请求再省 4–15% prefill |
 
 #### 🧬 Skill Evolution
-技能库演化、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化；路线图见 [Agent/Skill-Evolution/README.md](./Agent/Skill-Evolution/README.md)（已建 28 篇重点卡片），221 篇全景时间线（含 ⭐ 38 篇顶级机构与大佬精选，更新至 2026-12-02）见 [TIMELINE.md](./Agent/Skill-Evolution/TIMELINE.md)
+技能库演化、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化；路线图见 [Agent/Skill-Evolution/README.md](./Agent/Skill-Evolution/README.md)（已建 29 篇重点卡片），221 篇全景时间线（含 ⭐ 38 篇顶级机构与大佬精选，更新至 2026-12-02）见 [TIMELINE.md](./Agent/Skill-Evolution/TIMELINE.md)
 
 | 论文 | 会议 | 方法特点 |
 |------|------|----------|
@@ -109,6 +109,7 @@ Latent 空间的隐式记忆/推理机制
 | [Harmony Harness](./Agent/Skill-Evolution/%5BArxiv%202610.15150%5D%20Harmony-Harness/) | arXiv 2610.15150 | Google Cloud AI / DeepMind：多目标帕累托分解 + 通用机制与环境适配因子化演化（仅收录） |
 | [SIM](./Agent/Skill-Evolution/%5BArxiv%202611.18856%5D%20SIM/) | arXiv 2611.18856 | Google Cloud AI / DeepMind：按根因维护结构化自改进记忆，换模型/基准后延续进化全拿最高分（仅收录） |
 | [GUARD](./Agent/Skill-Evolution/%5BArxiv%202611.23476%5D%20GUARD/) | arXiv 2611.23476 | Google Cloud AI：执行前自检项 + 方向性 Regret + Soft-HURT 门控防持续进化回归（仅收录） |
+| [BaseRSI](./Agent/Skill-Evolution/%5BArxiv%202611.24578%5D%20BaseRSI/) | arXiv 2611.24578 | CUHK-Shenzhen / NUS 等（收录 + 通读）：外层进化 Harness、内层免反传写进 VLM 权重，Qwen3.8-27B 在 ID / OOD 视觉推理均值 +11.7 / +6.1；约 2/3 来自提高看图分辨率，写进神经元的流程部分较小 |
 | [Demystifying Autoresearch Harness](./Agent/Skill-Evolution/%5BArxiv%202611.28244%5D%20Demystifying-Autoresearch-Harness/) | arXiv 2611.28244 | HKUST / UTokyo / NTU / NVIDIA：独立记录+Context Folding 胜摘要，Skill Deletion 胜合并（仅收录） |
 | [HyperHarness](./Agent/Skill-Evolution/%5BArxiv%202611.29062%5D%20HyperHarness/) | arXiv 2611.29062 | Notre Dame / UCSB / Microsoft：训练共享生成器单遍按历史合成个性化 Harness，省 90% Token（仅收录） |
 | [Which Failure Does an Intervention Repair?](./Agent/Skill-Evolution/%5BArxiv%202611.29290%5D%20Which-Failure-Intervention-Repairs/) | arXiv 2611.29290 | 90 万条轨迹控制变量审计：揭示干预非加性、自进化 Skill 天花板与 20 题模型路由（仅收录） |
