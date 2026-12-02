@@ -15,7 +15,7 @@
 
 ## 一句话总结
 
-AlphaEvolve 是一套由**外部程序验证器驱动的演化型 Coding Agent 系统**：它把前沿 LLM（Gemini 2.0 Flash + Pro 混编）当作整文件 `SEARCH/REPLACE` 代码变异算子，配合级联异步评估与类 MAP-Elites/岛屿程序库，在 **54 个矩阵乘张量分解目标中刷新 14 项 SOTA**（含 56 年来首次打破 Strassen 1969 的 $4\times 4$ 复数矩阵 48 次乘法）、在 **50+ 开放数学构造问题中约 20% 打破 SOTA**，并在 Google 计算栈四层落地（Borg 调度持续回收 **0.7%** 集群算力、Gemini Pallas 核提速 **23%** / 整训减时 **1%**、FlashAttention XLA IR 提速 **32%**、TPU Verilog RTL 简化）。
+AlphaEvolve 是一套由**外部程序验证器驱动的演化型 Coding Agent 系统**：它把前沿 LLM（Gemini 2.0 Flash + Pro 混编）当作整文件 `SEARCH/REPLACE` 代码变异算子，配合级联异步评估与兼顾高分和多样性的演化程序库（借鉴 MAP-Elites 与岛屿种群模型），在 **54 个矩阵乘张量分解目标中刷新 14 项 SOTA**（含 56 年来首次打破 Strassen 1969 的 $4\times 4$ 复数矩阵 48 次乘法）、在 **50+ 开放数学构造问题中约 20% 打破 SOTA**，并在 Google 计算栈四层落地（Borg 调度持续回收 **0.7%** 集群算力、Gemini Pallas 核提速 **23%** / 整训减时 **1%**、FlashAttention XLA IR 提速 **32%**、TPU Verilog RTL 简化）。
 
 ## 方案是什么，贡献是什么
 
@@ -33,7 +33,7 @@ AlphaEvolve 是一套由**外部程序验证器驱动的演化型 Coding Agent �
 
 **核心贡献**（按正文第 2–4 节归纳）：
 
-1. **通用演化型 Coding Agent 架构（Sec 2）**：把「人定义 What（骨架 + `evaluate()`）」与「Agent 探索 How（采样→diff 变异→级联并行评估→MAP-Elites/岛屿入库）」解耦，并揭示「**演化搜索算法而非直接演化对象**」是突破复杂数学与算法问题的关键抽象（Sec 2.1, p.5；Sec 3.2, p.12）。
+1. **通用演化型 Coding Agent 架构（Sec 2）**：把「人定义 What（骨架 + `evaluate()`）」与「Agent 探索 How（采样→diff 变异→级联并行评估→按多样性分格/分岛入库）」解耦，并揭示「**演化搜索算法而非直接演化对象**」是突破复杂数学与算法问题的关键抽象（Sec 2.1, p.5；Sec 3.2, p.12）。
 2. **算法与数学发现（Sec 3.1–3.2, Appendix A–B）**：在 54 个矩阵乘张量分解目标上追平 38、超越 14（含 $\langle 4,4,4\rangle$ 复数秩 48，打破 56 年纪录）；在 50+ 开放数学问题上 ~75% 复现 SOTA、~20% 打破 SOTA（含 11D 接吻数 $592 \to 593$、Erdős 最小重叠、有限集和差、分析不等式与几何装填）。
 3. **生产级计算栈落地（Sec 3.3）**：跨越集群调度（Borg）、AI 算子核（Gemini JAX/Pallas）、芯片电路（TPU Verilog RTL）和编译器 IR（XLA FlashAttention）四层系统展示实际收益，其中 Borg 调度与 Gemini 算子核均已上线生产。
 
@@ -51,7 +51,10 @@ AlphaEvolve 是一套由**外部程序验证器驱动的演化型 Coding Agent �
 - **`[2]` Prompt sampler（Sec 2.2, p.5–6）**：从程序库采样当前父程序与若干历史高分灵感程序，组装长上下文 Prompt，支持四项增强：① 显式背景上下文（公式、代码片段、PDF 文献）；② 随机模板占位符（配置文件控概率增多样性）；③ 渲染后的历史执行输出与得分；④ **Meta prompt evolution**（用独立数据库让 LLM 共演化提示词本身）。
 - **`[3]` LLMs ensemble 与整文件 Diff 变异（Sec 2.3, [Figure 3](images/fig3-example-diff.png), p.5–7）**：混编 **Gemini 2.0 Flash**（低延迟高吞吐，铺开探索面）与 **Gemini 2.0 Pro**（低频高质量，提供关键跃迁）。大文件默认要求输出 `<<<<<<< SEARCH / ======= / >>>>>>> REPLACE` 精准 diff 块（极短代码才允许整块重写），一次性联动改写优化器、初始化、Loss 与超参表。
 - **`[4]` Evaluators pool（Sec 2.4, p.7–8）**：执行用户 `evaluate()`，配三套机制：① **级联评估（Evaluation cascade）**先小规模快筛剔除报错/低质程序，再按难度分阶段放行；② **异步集群并行**压低单次百核时评估的墙钟时间；③ **多指标联合打分 + 可选 LLM 软反馈**（如代码简洁度过滤）。
-- **`[5]` Program database（Sec 2.5, p.8）**：借鉴 **MAP-Elites** 与**岛屿种群模型（island-based population）**维护历史程序与评估结果，平衡探索与利用并持续输出最优程序。
+- **`[5]` Program database（Sec 2.5, p.8）**：负责把每轮跑完 `evaluate()` 的新代码存回历史库，并在下一轮挑出父程序送回 `[2]`。这里不能「只留全局最高分」，否则所有变异很快都会长成同一个思路的微调版、卡死在局部最优。为此 AlphaEvolve 借鉴了演化计算里两套经典机制来保住多样性：
+  - **MAP-Elites（按特征分格、每格留一个「赛道冠军」）**：不按总分一刀切，而是先按解法的风格/行为特征（例如代码复杂度、运行速度或不同辅助指标等维度）把搜索空间划成一张网格，**每个格子只保留该特征区间里得分最高的那一个程序**。这样即使某种新思路目前总分还不算全局第一，只要它在自己的特征格子里是最强的，就能被留下来继续繁衍，避免被早期高分路线过早淘汰。
+  - **岛屿种群模型（island-based population，分岛隔离演化 + 定期跨岛交流）**：把程序库拆成多个彼此隔离的「小岛」（独立子种群），平时只在各自岛内采样和变异，让不同技术路线各长各的、互不同化；每隔一段时间再把表现好的岛里的尖子程序迁移到其他岛（或直接重置长期停滞的落后岛），兼顾「多路线独立试错」和「优胜劣汰」。
+  - *注：原文 Sec 2.5 只说明程序库受这两种机制启发，并未公开具体的网格维度切分、岛屿数量与迁移频率。*
 - **`[6]` Distributed Controller Loop（Sec 2.6, p.8）**：基于 Python `asyncio` 的异步计算流水线，目标不是压低单个任务延迟，而是最大化固定算力预算内「提出并验证的想法总数」（总吞吐量）。
 
 另见高层分工图 [Figure 1](images/fig1-overview.png) 与监督学习管线 diff 示例 [Figure 3](images/fig3-example-diff.png)。
