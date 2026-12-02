@@ -128,6 +128,7 @@ Agent 工程能力、RL 研发栈与自主改进闭环评测基准；目录说�
 | 论文 | 发表 | 方法特点 |
 |------|------|----------|
 | [AgenticRL-Bench](./Agent/Evaluation/%5BEigentAI%202026%5D%20AgenticRL-Bench/) | Eigent AI 2026-11 | 22 个真实 RL 研发栈任务（19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，91% 未解尝试仍报完成（已通读） |
+| [FinEvo-Bench](./Agent/Evaluation/%5BArxiv%202608.06144%5D%20FinEvo-Bench/) | arXiv 2608.06144 | 北航 / 阿里 Qwen DianJin（收录 + 通读）：6 金融领域 × 20 场景 × 120 开放式多文件题纵向自进化基准；四框架（Qwen3.7-Max）全线 +9.33~19.37 分，揭示 Skill-only (93.71) 胜无约束 Memory+Skills (89.47)、诊断反馈胜完整参考答案、隔离提分但混排促合规迁移 |
 
 #### 💹 Finance Agent
 金融与交易 Agent；评测集和模型在 [AI Finance](./AI%20Finance/)

@@ -7,6 +7,7 @@
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
 | [AgenticRL-Bench](./%5BEigentAI%202026%5D%20AgenticRL-Bench/) | Tech Report 2026-11 | Eigent AI (Env-Lab) | 跨越 Agentic RL 全栈 8 领域（22 任务：19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，揭露“未通过却报完成”与自进化闭环验收失真 | 已通读（含全栈图解） |
+| [FinEvo-Bench](./%5BArxiv%202608.06144%5D%20FinEvo-Bench/) | arXiv 2608.06144 (v2 2026-10) | Beihang / Alibaba Qwen DianJin | 金融高频重复工作流纵向自进化基准（6 领域 × 20 场景 × 120 开放式多文件题，配对 state-reset 对照）；四框架全线 +9.33~19.37 分，揭示 Skill-only 胜 Memory+Skills、诊断反馈胜参考答案、场景隔离提分但混排促合规迁移 | 已通读（含红框图解） |
 
 ## 跨子方向关联
 
