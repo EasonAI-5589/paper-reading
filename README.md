@@ -119,6 +119,13 @@ Latent 空间的隐式记忆/推理机制
 | [MASH](./Agent/Skill-Evolution/%5BArxiv%202611.38998%5D%20MASH/) | arXiv 2611.38998 | NUS / USTC / CMU / PolyU：沿 Node/Edge/Graph 三层做信息缺口去重诊断与渐进筛查（仅收录） |
 | [Where Self-Evolving Memory Loses Gains](./Agent/Skill-Evolution/%5BArxiv%202611.39847%5D%20Where-Self-Evolving-Memory-Loses-Gains/) | arXiv 2611.39847 | 剖析自进化记忆循环平台化三失效（重测噪声、共享组件串扰、修复不累积）（仅收录） |
 
+#### 🧪 Evaluation
+Agent 工程能力、RL 研发栈与自主改进闭环评测基准；目录说明见 [Agent/Evaluation/README.md](./Agent/Evaluation/README.md)
+
+| 论文 | 发表 | 方法特点 |
+|------|------|----------|
+| [AgenticRL-Bench](./Agent/Evaluation/%5BEigentAI%202026%5D%20AgenticRL-Bench/) | Eigent AI 2026-11 | 22 个真实 RL 研发栈任务（19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，91% 未解尝试仍报完成（已通读） |
+
 #### 💹 Finance Agent
 金融与交易 Agent；评测集和模型在 [AI Finance](./AI%20Finance/)
 

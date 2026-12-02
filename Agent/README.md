@@ -11,6 +11,7 @@ Agent 是这个仓库的长期主线：凡是和 Agent 相关的论文都收在�
 | [Latent-Memory](./Latent-Memory/) | 在 latent 空间里做隐式记忆或推理，不落成文本 | — |
 | [Harness](./Harness/) | Agent 的运行框架和上下文工程：上下文怎么压缩和管理、框架和模型怎么分工、推理引擎怎么配合 | 单讲记忆内容和检索的进 Memory |
 | [Skill-Evolution](./Skill-Evolution/) | 技能库、经验沉淀、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化（AlphaEvolve 谱系） | 纯上下文压缩进 Harness；纯记忆读写进 Memory |
+| [Evaluation](./Evaluation/) | Agent 工程能力、RL 训练栈故障定位与自主研发闭环评测基准 | 只测单一金融决策任务的在 AI Finance；只演进 Harness 本身的进 Skill-Evolution |
 | [Finance-Agent](./Finance-Agent/) | 做金融决策和交易的 Agent，包括链上操作 | 金融评测集和金融模型在 [AI Finance](../AI%20Finance/) |
 
 一篇论文跨两个子方向时，放进它主要贡献所在的那个，在另一个子方向相关论文的笔记里互相链接。现在 Memory 里有几篇做 latent 记忆的（MemGen、LatentMem、VisMem、Mirage、Coconut），是迁移前就放在那的，没有重新归类。
@@ -23,7 +24,6 @@ Agent 是这个仓库的长期主线：凡是和 Agent 相关的论文都收在�
 |---|---|
 | `Tool-Use/` | 工具调用、函数调用、计算机操作 |
 | `Multi-Agent/` | 多智能体协作、分工和通信 |
-| `Evaluation/` | Agent 评测集和评测方法 |
 
 ## 迁移记录
 
