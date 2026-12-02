@@ -87,7 +87,7 @@ Latent 空间的隐式记忆/推理机制
 | [Letting Models Manage Their Own Context](./Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/) | arXiv 2611.34147 | NVIDIA 实证报告（收录 + 通读）：同一框架 NOOA 里对比「框架管」和「模型自己管」上下文压缩，GPT-6.1 Sol 在 32K 预算下 21%→56%，但 Opus 5.5 几乎不用 API、紧预算下反而更低；后缀 KV 复用每次请求再省 4–15% prefill |
 
 #### 🧬 Skill Evolution
-技能库演化、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化；路线图见 [Agent/Skill-Evolution/README.md](./Agent/Skill-Evolution/README.md)（已建 29 篇重点卡片），221 篇全景时间线（含 ⭐ 38 篇顶级机构与大佬精选，更新至 2026-12-02）见 [TIMELINE.md](./Agent/Skill-Evolution/TIMELINE.md)
+技能库演化、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化；路线图见 [Agent/Skill-Evolution/README.md](./Agent/Skill-Evolution/README.md)（已建 30 篇重点卡片），222 篇全景时间线（含 ⭐ 38 篇顶级机构与大佬精选，更新至 2026-12-02）见 [TIMELINE.md](./Agent/Skill-Evolution/TIMELINE.md)
 
 | 论文 | 会议 | 方法特点 |
 |------|------|----------|
@@ -103,6 +103,7 @@ Latent 空间的隐式记忆/推理机制
 | [Self-Harness](./Agent/Skill-Evolution/%5BArxiv%202606.09498%5D%20Self-Harness/) | arXiv 2606.09498 | 做题模型自己聚类失败证据包，在显式可编辑面逐处改写 + 零退步回归门禁（仅收录） |
 | [Rethinking Harness Evolution](./Agent/Skill-Evolution/%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution/) | arXiv 2607.12227 | UW 等：等预算简单搜索基线 + 严格三切分检验，揭示无留出集评测下新题净收益归零风险（仅收录） |
 | [RHI](./Agent/Skill-Evolution/%5BArxiv%202607.15524%5D%20RHI/) | arXiv 2607.15524 | Sakana AI / UC Berkeley：历史成对反馈递归改 Harness，低推理设置反超满推理并省 60% 成本（仅收录） |
+| [JIT-Agent](./Agent/Skill-Evolution/%5BArxiv%202608.25593%5D%20JIT-Agent/) | arXiv 2608.25593 | NUS / EverMind AI / NTU（收录 + 通读）：训练 27B 模型按题现写四模块 Harness 给别的模型执行，9 基准均值 GLM-5.2 +7.7、DeepSeek-V4-Flash +8.8；全文无消融，公开训练数据与 DeepPlanning 两个测试集的题一一对应 |
 | [RRSI](./Agent/Skill-Evolution/%5BArxiv%202609.24972%5D%20RRSI/) | arXiv 2609.24972 | Google & Stanford：六项正则化治 Harness 自进化过拟合与 Token 膨胀，降 36.3% Token 且 OOD 正迁移（仅收录） |
 | [MASS](./Agent/Skill-Evolution/%5BArxiv%202610.12176%5D%20MASS/) | arXiv 2610.12176 | UC Berkeley / Sakana AI：多智能体工作流演化与高分轨迹 SFT 交替自举，27B 内化协作（仅收录） |
 | [Harness²](./Agent/Skill-Evolution/%5BArxiv%202610.14224%5D%20Harness2/) | arXiv 2610.14224 | Google Cloud AI：开放世界无判分器逐题双轨提议 + 行为对比合成 + 经验库（仅收录） |

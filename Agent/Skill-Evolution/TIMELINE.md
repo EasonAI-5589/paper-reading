@@ -1,6 +1,6 @@
-# Agent 自进化与 Harness 演化文献时间线（221 篇）
+# Agent 自进化与 Harness 演化文献时间线（222 篇）
 
-整理日期：2026-11-25 基础版 + 2026-12-02 补录至 2026-11-30（脱敏归档，共 221 篇，其中 `⭐` 标注顶级机构与代表大佬工作 38 篇）。
+整理日期：2026-11-25 基础版 + 2026-12-02 补录至 2026-11-30（脱敏归档，共 222 篇，其中 `⭐` 标注顶级机构与代表大佬工作 38 篇）。
 
 - 路线图与首批 12 篇重点论文卡片见 [README.md](./README.md)。
 
@@ -72,7 +72,7 @@
 | 综述 | 9 | 综述文章 |
 | 其他 | 1 | 不属于以上几类 |
 
-## 全部文献时间线（共 221 篇）
+## 全部文献时间线（共 222 篇）
 
 
 ### 2023 年及以前（5 篇）
@@ -195,7 +195,7 @@
 | 2026-07-28 | [SigLeak](https://arxiv.org/abs/2607.25560) | Jianing Geng 等 | 检验 | 表明能从正常轨迹重建出专有技能，重建的技能让成功率比不用技能高 6.88 个点。 |
 | 2026-07-30 | [MemHarness](https://arxiv.org/abs/2607.28272) | Rong Wu 等 | 检验 | 原样回放检索到的经验常造成负迁移，改用 GRPO 训练的策略按状态重构记忆，在 ALFWorld 和 WebShop 上测试。 |
 
-### 2026 年 8 月（11 篇）
+### 2026 年 8 月（12 篇）
 
 | 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 |
 |---|---|---|---|---|
@@ -208,6 +208,7 @@
 | 2026-08-17 | [ClawGym II](https://arxiv.org/abs/2608.16798) | IQuest Research、Renmin University of China | 同时改权重 | 把 Harness 当黑盒做强化学习，ClawGym-Bench 的 Pass@1 提高 9.98 和 14.81 分。 |
 | 2026-08-20 | [EnvHarness](https://arxiv.org/abs/2608.19880) | Chengsong Huang 等 | 其他 | 给静态环境套一层可编程组件，针对被测策略的弱点改造环境、保留原判分器；改的是环境，不是 Harness。 |
 | 2026-08-24 | ⭐ [Prime Agent](https://arxiv.org/abs/2608.23552) | Princeton University、Prime Intellect 等 | 改 Harness | 单次运行内自改进的开源 Harness，ARC-AGI-3 RHAE Best@1 从 30% 到 95.5%。 |
+| 2026-08-26 | [JIT-Agent](https://arxiv.org/abs/2608.25593) | NUS、EverMind AI、NTU（Guibin Zhang 等） | 改 Harness | 训练 27B 生成器按题现写四模块 Harness 给别的模型执行，含修复和在线演化训练（2026-12-02 补录）。 |
 | 2026-08-27 | [BCIT（Knowing When Not to Reuse）](https://arxiv.org/abs/2608.26730) | Tingyun Li 等 | 领域应用 | 后训练中的条件式经验迁移，判断何时不该复用，在金融推理、text-to-SQL 和函数调用上减少有害的权重更新。 |
 | 2026-08-31 | [AutoSciRub](https://arxiv.org/abs/2608.31076) | Xuehai Wang 等 | 评分与验证 | 研究任务开始前先归纳可执行评分细则，再用它指导执行和修订。 |
 

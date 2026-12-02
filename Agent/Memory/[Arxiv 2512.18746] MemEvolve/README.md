@@ -82,6 +82,7 @@
 | **[MemGen](../%5BICLR%202026%5D%20MemGen/)**（同作者） | 生成式隐式记忆；MemEvolve 面向显式记忆系统的上层架构搜索 |
 | **[MemSkill](../%5BArxiv%202602.02474%5D%20MemSkill/)** | 将记忆操作本身变成可学习可进化 skill，与 MemEvolve 在「元层改写记忆机制」上高度互补 |
 | **[AlphaEvolve](../../Skill-Evolution/%5BArxiv%202506.13131%5D%20AlphaEvolve/) / [Meta-Harness](../../Skill-Evolution/%5BArxiv%202603.28052%5D%20Meta-Harness/)** | 同属 `Agent/Skill-Evolution` 代码级演化谱系，MemEvolve 将演化对象约束在 Memory 四组件接口内 |
+| **[JIT-Agent](../../Skill-Evolution/%5BArxiv%202608.25593%5D%20JIT-Agent/)**（同一作） | 后续工作：从演化记忆一个模块，扩到训练模型按题现写整套 Harness |
 
 ## BibTeX
 
