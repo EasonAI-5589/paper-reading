@@ -3,169 +3,223 @@
 | 元信息 | |
 |---|---|
 | **标题** | JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution |
-| **作者** | Guibin Zhang, Leo Lu, Fangzhou Xie（三人为 Core Contributors），Kang Zhu, Junhao Wang, Zhifei Xie, Zhaochen Yu, Zihang Liu, Zhongxiang Sun, Qiankun Li, Yue Liao, Heng Chang, Xiaobin Hu, Qibing Ren；通讯 Wangchunshu Zhou, Chuanrui Hu, Yafeng Deng, Shuicheng Yan |
-| **机构** | NUS、EverMind AI、NTU |
+| **作者** | Guibin Zhang, Leo Lu, Fangzhou Xie（三人为 Core Contributors；v1 标 Guibin Zhang 为 Project Lead），Kang Zhu, Junhao Wang, Zhifei Xie, Zhaochen Yu, Zihang Liu, Zhongxiang Sun, Qiankun Li, Yue Liao, Heng Chang, Xiaobin Hu, Qibing Ren；通讯 Wangchunshu Zhou, Chuanrui Hu, Yafeng Deng, Shuicheng Yan |
+| **机构** | NUS、EverMind AI、NTU（v1 署名 LV-NUS Lab，v2 署名 JIT-Agent Team） |
 | **发表** | arXiv 预印本（v1 2026-08-26，32 页；v2 2026-09-03，24 页；cs.CL；未见会议发表信息） |
-| **arXiv** | [arXiv:2608.25593](https://arxiv.org/abs/2608.25593) |
-| **代码 / 权重 / 数据** | [bingreeky/JIT](https://github.com/bingreeky/JIT)（MIT，只有推理和评测，没有训练代码）、[JIT-Agent/jit-27b](https://huggingface.co/JIT-Agent/jit-27b)（Apache-2.0）、[jit-meta-harness](https://huggingface.co/datasets/JIT-Agent/jit-meta-harness)（训练数据的一个子集，2,852 条） |
-| **类型** | 方法论文（训练一个专门写 Harness 的模型） |
-| **Zotero** | 待补录（2026-12-02 阅读时本机 Zotero 没开，`Connection refused`） |
+| **arXiv / 主页** | [arXiv:2608.25593](https://arxiv.org/abs/2608.25593) · [Project Site](https://bingreeky.github.io/JIT-site)（v1 首页给出，v2 删去） |
+| **代码 / 权重 / 数据** | [bingreeky/JIT](https://github.com/bingreeky/JIT)（MIT，仅推理与评测，无训练代码）、[HF Org](https://huggingface.co/JIT-Agent) / [JIT-Agent/jit-27b](https://huggingface.co/JIT-Agent/jit-27b)（Apache-2.0）、[jit-meta-harness](https://huggingface.co/datasets/JIT-Agent/jit-meta-harness)（公开训练数据子集，2,852 条） |
+| **类型** | 方法论文（训练专用于按题即时生成 Agent Harness 的元模型） |
+| **Zotero** | 待补录（2026-12-02 两次阅读时本机 Zotero 桌面端未启动，`Connection refused`） |
 
-> 当前深度：收录 + 通读（2026-12-02 读完 v2 正文和附录；附录 C 的 9 张案例图里 C.1–C.3 看了图，C.4–C.9 只读了图注和文字）。
-> 图表都截自官方 v2 PDF。另外读了 v1、官方代码（commit `ababa06`）、模型卡和公开训练数据，用来核对论文没写清的地方；没有运行代码。
+> **当前深度**：完整通读 + 全图表视觉核验（2026-12-02 重读 v2 正文与附录全文，视觉核验正文全部 Figure/Table 及附录 C.1–C.9 全部 9 张案例图；对照 v1、官方代码 `bingreeky/JIT`、模型卡和公开训练数据做交叉核验；未在本地运行代码）。
 
 ## 一句话总结
 
-训练一个 27B 模型，让它看到任务后当场写出一套 Harness（记忆、规划、动作、工具四个模块的代码），再交给别的模型去执行：9 个基准上 GLM-5.2 平均 74.1 → 81.8，DeepSeek-V4-Flash 66.7 → 75.5（Table 2，p.8）。读的时候要记住两点：**全文没有消融，看不出这些提升里有多少来自训练**；涨得最多的两个规划基准，公开训练数据里有和测试题一一对应的改写题。
+提出 **Model-as-a-Harness** 范式：基于 Qwen3.6-27B 训练一个专门写代码框架（Harness）的元模型 **JIT-Agent-27B**，在推理时看到新任务后按固定四模块协议当场合成一套可执行 Harness，交给任意冻结的执行模型运行。在 9 个基准上，GLM-5.2 均值从 74.1 升至 **81.8**（+7.7），DeepSeek-V4-Flash 从 66.7 升至 **75.5**（+8.8）（Table 2，p.8）。但证据存在明显短板：**全文缺少任何消融实验**；涨幅最大的两个规划基准在公开训练数据中存在与测试集逐题一一对应的改写题；流式在线演化（Eq. 8）依赖测试时每题的真值评测反馈；且正文 Figure 1 存在图文错配瑕疵。
 
 ## 核心贡献
 
-1. **Model-as-a-Harness（Sec 1）**：Harness 不再是提前搜好、到处复用的一份，而是由模型按每道题现写。
-2. **四模块协议 + HarnessFactory（Sec 3）**：把 Harness 固定成记忆、规划、动作、能力编排四个接口，并把 13 套已有框架重写成同一接口，作参考库和训练素材。
-3. **三阶段训练（Sec 4）**：先学会写，再学会修，最后用强化学习学会「写得比库里现有的更好、更快、更便宜」（Evo-GDPO）。
+1. **范式与定义（Sec 1）**：将 **Harness Intelligence** 定义为可训练、可迁移、独立于底座缩放的能力维度，包含三要素：**适应性（adaptivity）**、**可靠性（reliability）**、**可演化性（evolvability）**，推动 Harness 构造从 **AOT（提前搜好一套复用）** 转向 **JIT（见题现写）**。
+2. **四模块可执行协议 + HarnessFactory（Sec 3）**：将任意 Harness 形式化为固定接口的四元组 $h = (\mathbf{M}, \mathbf{P}, \mathbf{A}, \mathbf{F})$，并在统一内核下重写 13 套代表性框架形成种子库 $\mathcal{B}_0$，把自由程序生成约束在可静态校验的结构化代码空间内。
+3. **三阶段训练流水线（Sec 4.1）**：Stage I 教师合成 SFT + 严格 Pareto 价值加权 DPO（学写）→ Stage II 两轮内有界诊断修复轨迹模仿（学修）→ Stage III **Evo-GDPO** 在线强化学习，将任务分、延迟、成本三路优势在候选组内**解耦归一化**并加保守前沿留存门控（学超越标杆）。
 
 ## 对我们的用处
 
-- **按题生成 Harness 的最小接口**：`memory / planning / action / tool_policy` 四个 Python 文件加一个 `prompt.yaml`，由固定内核加载执行。想让 Agent 自己改 Harness 时，这个接口比「随便改整个仓库」好控制，也好比较。
-- **留存规则可以直接抄**：新 Harness 分数不低于库里最好的，并且至少在分数、延迟、成本里有一项严格变好，才进库；效率奖励只有在分数不掉时才给（Eq. 6，p.6）。
-- **做对照实验时的反面提醒**：要证明「训练出来的 Harness 生成器」有用，至少要跑三个对照：没训练的底座来写、直接用参考库里最好的一套、随机选一个候选。这篇一个都没跑。
+- **按题定制 Harness 的受控接口**：用 `memory / planning / action / tool_policy` 四个 Python 模块 + `prompt.yaml` 配合固定执行内核，比放任 Agent 自由修改整仓更容易做静态校验、对照归因和沙箱隔离。
+- **可复用的多目标留存与奖励门控**：Evo-GDPO 的三路解耦归一化 + 门控规则值得直接借鉴——仅当任务分不低于现有标杆（$r_i \ge \bar{r}$）时才激活延迟与成本正向奖励（Eq. 6），且仅当「分数不降且三者至少一项严格变好」才允许入库。
+- **高启发性的 4 类运行时控制原语**（来自 Atlas 01–10）：门控工具暴露（Turnstile：证据桶未满不解锁 `final_answer`）、单写者阶段寄存器（Gearbox）、解释器计算写入强类型持久状态（Abacus）、非 LLM 确定性逐文件校验与失败步原地重试（Player Piano / Mulligan）。
+- **实验设计的反面清单**：若做 Harness 生成器论文，必须补齐「未训练底座直写」「直接复用最强种子」「单候选 $N=1$」「去掉 Stage II/III」等消融，并将生成 Harness 本身的 token/延迟算入总成本，同时严查训练任务与测试环境（如商品库/路线）的同源对应。
 
-## 1. 它要解决什么？
+---
 
-现在的做法大多是提前搜出一套 Harness，以后所有任务都用它，作者叫 AOT（ahead-of-time）。但不同任务要的框架不一样：广度搜索要并行，终端任务用简单的串行循环就好，深度研究要管理证据。作者改成 JIT（just-in-time）：题来了再写。
+## 1. 问题与范式：为什么从 AOT 转向 JIT？
 
-![Figure 1](images/fig1-overview.png)
+主流自动 Harness 优化（如 AutoHarness、Meta-Harness、AHE、RHI）都隐含 **Ahead-of-Time (AOT)** 假设：离线或在线打磨出一套持久框架，指望它泛化到未来所有任务。但不同任务的最优执行脚手架差异极大——广度检索需要并行探索，终端操作适合精简串行循环，深度研究需要证据矩阵，产物构建需要依赖 DAG。JIT-Agent 将搜索摊销进一个专用元模型：看清具体题目后再即时合成该题专属的 Harness，执行模型本身参数冻结。
 
-*Figure 1（原文 p.2）：左边三类任务进来，中间 JIT-Agent 按协议 $\Pi$ 生成四个模块，右边得到三套结构不同的 Harness：深度研究用「候选 × 线索 × 文档」证据表，产物生成用 DAG 加产物库，自动研究用进度板加确定性校验。执行的是别的现成模型（图中 Off-the-shelf agentic LLM）。*
+![Figure 1 编号红框标注](images/annotated/fig1-overview-boxes.png)
+
+*Figure 1（原文 p.2，红框标注版；[原图](images/fig1-overview.png)）：JIT-Agent 的核心设想是不同任务结构诱导不同执行协议。*
+
+- **`[1]` 左侧任务输入**：以 Deep Research（多线索交叉验证）与 Product Generation（收集 → 过滤 → 排序 → 构建 → 发送）展示不同任务的依赖结构。
+- **`[2]` 中间协议与合成核心**：JIT-Agent 遵循可执行协议 $\Pi$，实例化 $h = (\mathbf{M}, \mathbf{P}, \mathbf{A}, \mathbf{F})$ 四个模块，包裹外部现成的 Off-the-shelf agentic LLM 执行。
+- **`[3]` 右侧异构输出**：深度研究生成 `candidate × clue × doc` 证据表与缺口定向重规划；产物生成得到限宽 $\le 2$、限深 $\le 3$ 的 DAG 执行器与 Artifact Store。
+- **`[4]` & `[5]` 图文错配实证（阅读发现）**：左下角标题和题目写的是 `Auto Research: Explain why browser agents fail on long-horizon tasks...`，但底下四个标签却是 `DB host / DB name / log level / API endpoint`，右下角对应的整套 Harness 也是 `discover → current file → edit → verify` 与 `Progress board: file 01 / file 02`——实际直接搬自附录 C.8 的配置文件批量迁移案例 **Player Piano**（见下节图 C.8），改图时只改了任务标题与正文描述。
 
 ![Table 4](images/table4-paradigms.png)
 
-*Table 4（原文 p.17）：作者对同类工作的划分。和它最近的是 Harness-R1，同样训练生成器、学修复、在线演化，差别只在「是不是按题现写」。这张表只比结构，没有比分数。*
+*Table 4（原文 Appendix A，p.17）：结构范式对比。最接近的对手是 Harness-R1（同样训练 Harness 模型、学修复、支持在线演化，仅差「是否按题即时合成」），但全文未与表内任何对手做实证跑分对比。*
 
-## 2. Harness 被拆成哪四块？
+---
 
-每一步按固定顺序走（Eq. 3，p.4）：
+## 2. 协议与种子库：Harness 如何被拆成四块？
 
-1. **记忆 M**：把完整历史压成这一步要看的内容。
-2. **规划 P**：根据任务和当前视图给出这一步的局部指令，可以为空。
-3. **能力编排 F**：从工具和技能里挑这一步能用的子集。
-4. **动作 A**：更新控制状态，发出工具调用或最终答案。
+论文把生成空间按合法性收窄为嵌套层级：原始文本生成空间 $\mathcal{G} \supseteq$ 语法合法 $\mathcal{H}_{\text{syn}} \supseteq$ 符合协议 $\mathcal{H}_\Pi \supseteq$ 可执行 $\mathcal{H}^{\text{exec}}_\Pi$（Sec 3.1，p.3–4）。给定任务 $\tau$、冻结执行器 $\pi_\psi$ 和能力注册表 $\mathcal{C}_\tau$（含 bash/API/MCP 工具及高层 Skills），运行一个 Harness $h = (\mathbf{M}, \mathbf{P}, \mathbf{A}, \mathbf{F})$ 产生轨迹 $\xi = (s_1, e_1, o_1, \dots, s_T, e_T, o_T)$（Eq. 1–2）。每一步按固定运行时依赖顺序 $\mathbf{M} \to \mathbf{P} \to \mathbf{F} \to \mathbf{A}$ 推进（Eq. 3，p.4）：
+
+1. **记忆 $\mathbf{M}$**：$v_t = \mathbf{M}(\xi_{<t}, s_t) \in \mathcal{V}$ —— 将不可变完整历史与可变控制状态投影为当前步工作视图。
+2. **规划 $\mathbf{P}$**：$d_t = \mathbf{P}(\tau, s_t, v_t) \in \mathcal{D}_{\text{dir}}$ —— 产出局部指令（无显式规划器时返回空指令 $d_\varnothing$ 以保持类型一致）。
+3. **能力编排 $\mathbf{F}$**：$\mathcal{C}_t = \mathbf{F}(\mathcal{C}_\tau, s_t, v_t, d_t) \subseteq \mathcal{C}_\tau$ —— 按当前状态与局部指令动态过滤/暴露本步可用工具与技能子集。
+4. **动作 $\mathbf{A}$**：$(s_{t+1}, e_t) = \mathbf{A}(s_t, \tau, v_t, d_t, \mathcal{C}_t) \in \mathcal{S} \times (\mathcal{U} \sqcup \mathcal{Y})$ —— 更新控制状态，发出工具调用 $e_t \in \mathcal{U}$ 或终止输出 $e_t \in \mathcal{Y}$；共享内核 $\text{Exec}(e_t; \mathcal{C}_t)$ 返回观测 $o_t$ 并追加进 $\xi_{\le t}$。
 
 ![Table 1](images/table1-seed-bank.png)
 
-*Table 1（原文 p.5）：种子库里的 13 套手写 Harness。最后一列几乎全是 Full registry，说明「按步骤收放工具」在种子库里基本没有，生成的 Harness 里才多起来（例如下面的 Turnstile）。代码里只放了 11 套，少了 ReAct 和 AOrchestra。*
+*Table 1（原文 p.5）：HarnessFactory 种子库 $\mathcal{B}_0$（$K_0 = 13$ 套手写代表性框架）。关键观察：最后一列能力编排 $\mathbf{F}$ 中 11/13 套都是 `Full registry`，仅 DeepAgent 用 `Tool search`、AOrchestra 用 `Agent Delegation`——「按阶段动态门控工具」几乎不在种子库里，而是在后续生成的 Harness 中涌现（如 Turnstile、Gearbox、Mulligan）。公开代码里仅包含 11 套（少了 ReAct 与 AOrchestra）。*
 
-## 3. 怎么训练出来的？
+---
 
-底座是 Qwen3.6-27B。
+## 3. 训练流水线与推理架构
+
+生成器底座为 **Qwen3.6-27B**，输入上下文为 $c_\tau = (\tau, \Pi, \mathcal{C}_\tau, \mathcal{E}_\tau)$（任务、协议、工具表、从库中检索的参考 Harness），由协议与执行校验器 $\text{Valid}_\Pi(h; \tau, \pi_\psi, \mathcal{C}_\tau) \in \{0, 1\}$ 输出通过标记或结构化诊断。
 
 ![Figure 2 编号红框标注](images/annotated/fig2-training-pipeline-boxes.png)
 
-*Figure 2（原文 p.5，红框标注版；[原图](images/fig2-training-pipeline.png)）*
+*Figure 2（原文 p.5，红框标注版；[原图](images/fig2-training-pipeline.png)）：三阶段「写 → 修 → 演化」训练流程。*
 
-- **`[1]` 学会写（Stage I）**。更强的冻结教师给每道题写 Harness，每次看 3 套同类型的种子作参考，只留下通过协议检查并跑得通的做 SFT。再做 DPO：只有分数更高、延迟和成本都不变差、且至少一项变好的才算更优（Eq. 4）。
-- **`[2]` 学会修（Stage II）**。跑挂的 Harness 配上结构化报错，让教师改，只保留两轮内修好的轨迹来模仿（Eq. 5）。
-- **`[3]` 学会超过现有的（Stage III，Evo-GDPO）**。同一道题采样一组候选，和库里检索到的最好一套用同样的执行模型、预算、种子来比。
-- **`[4]` 三路奖励分开归一化（Eq. 6–7）**。分数一路，延迟一路，成本一路，各自在候选组内归一化再加权，分数权重大于后两者之和；后两路只有在分数不低于现有最好时才生效。最后按留存规则更新库。
+- **`[1]` Stage I — 学会按题定制（SFT + 价值加权 DPO，Eq. 4）**：
+  - 用冻结的更强教师 $q_\phi$ 看到同任务类型抽样的 3 套种子 $\mathcal{E}_\tau \subset \mathcal{B}_0^{(d(\tau))}$ 后合成 Harness，仅保留通过静态与执行校验的样本做 SFT。
+  - 再在同一执行模型与相同随机种子下比较候选，按严格 Pareto 改善规则构造偏好对：仅当 $r^+ > r^-$ 且 $\ell^+ \le \ell^- \land \kappa^+ \le \kappa^-$ 且至少一个效率轴严格更优时才计入 $h^+ \succ_\tau h^-$，并按综合收益差 $\Delta_{\text{val}} = \alpha_r(r^+ - r^-) + \alpha_\ell[\ell^- - \ell^+]_+ + \alpha_\kappa[\kappa^- - \kappa^+]_+$ 加权做锚定于 SFT checkpoint 的 DPO。
+- **`[2]` Stage II — 学会有界修复（Repair Imitation，Eq. 5）**：
+  - 收集编译错、接口不匹配、工具调用失败或运行时异常的失败 Harness $\tilde{h}^{(0)}$ 及结构化诊断 $g^{(0)}$，让教师输出局部补丁 $\Delta^{(k+1)}$ 并确定性应用 $\tilde{h}^{(k+1)} = \text{Apply}(\tilde{h}^{(k)}, \Delta^{(k+1)})$。
+  - **只保留 $K^\star \le 2$ 轮内修通的轨迹**做教师强制模仿，聚焦可局部恢复的常见故障，而非推倒重写。
+- **`[3]` Stage III — 在线超越标杆（Evo-GDPO 采样与对照）**：
+  - 在线轮次 $n$ 从当前库 $\mathcal{B}_n$ 检索高质量先验 $\mathcal{E}_{\tau,n}$，采样 $G > 1$ 个候选，与库中当前标杆（取最高分，平手依次比低延迟、低成本，记为 $(\bar{r}, \bar{\ell}, \bar{\kappa})$）在**同执行模型、同预算、同种子**下评估；修不通的候选给最低分，但其修复耗时与费用照样计入效率指标。
+- **`[4]` 三路解耦优势与保守库更新（Eq. 6–7）**：
+  - 三路奖励定义为：
+    - $R_i^{\text{rew}} = r_i + \lambda_{\text{evo}}[r_i - \bar{r}]_+$（超过现任标杆给额外演化奖）
+    - $R_i^{\text{lat}} = \mathbb{I}[r_i \ge \bar{r}][\bar{\ell} - \bar{\ell}_i]_+$、$R_i^{\text{cost}} = \mathbb{I}[r_i \ge \bar{r}][\bar{\kappa} - \bar{\kappa}_i]_+$（**只有分数不掉才奖励省时省钱**）
+  - 为防止三个量纲互相淹没，先在组内分别 z-score 标准化得到 $A_i^{\text{rew}}, A_i^{\text{lat}}, A_i^{\text{cost}}$，再按 $w_{\text{rew}} > w_{\text{lat}} + w_{\text{cost}}$ 加权求和得到 $A_i^\Sigma$，做批归一化后输入 clipped PPO（带对 Stage-II checkpoint 的 token 级 KL 惩罚）。
+  - **库更新规则**：仅当候选分数 $\ge$ 当前前沿且在分数、延迟、成本中至少一项严格占优时，才写入 $\mathcal{B}_{n+1}$。
 
-推理有两种模式（Sec 4.2）：**静态**是并行写 N 套、选 1 套、只执行这 1 套；**流式**是做完一题把结果用来更新库，下一题检索新库，模型参数不动。
+**两种推理模式（Sec 4.2，p.7）**：
+- **Static inference**：并行生成 $N$ 套候选、选出 1 套、只执行这 1 套（附带两轮内校验修复）。论文未写如何选那 1 套；核对官方代码 `jit/selector.py` 可知，默认 `N = 3`，先静态过滤出写全 5 个模块块（`n_sub == 5`）的候选，再按 `auto` 策略优先用自托管端点的 `prompt_logprobs` 计算 **completion tokens 的对数概率之和**取 argmax（闭源接口回退为 LLM-as-a-Judge 选 JSON；若无有效分则兜底取 rollout 0）。
+- **Streaming inference（Eq. 8）**：按任务流逐题从 $\mathcal{B}_n$ 检索先验、生成并执行 1 套 $h^\dagger_n$，得到环境评测 $m_n = \text{Eval}(\xi_n) = (r_n, \bar{\ell}_n, \bar{\kappa}_n)$ 后，按 Stage-III 留存规则决定是否更新 $\mathcal{B}_{n+1}$ 供后续题目检索；生成器参数 $\theta$ 冻结不动。
 
-怎么选那 1 套，论文没写。代码里是用生成模型自己给每个候选算对数概率之和，取最大的；用闭源接口时改成让模型当裁判（`jit/selector.py`）。N 默认 3。
+---
 
-## 4. 效果怎么样？
+## 4. 实验结果与核心数字
+
+评测覆盖 4 类共 **9 个基准**（全部归一化至 0–100，越高越好，Sec 5.1，p.7）：
+- **Deep Research**：BrowseComp-Plus（Acc）、DeepSearchQA（Answer F1）、xBench-DS（Acc）
+- **Daily Work**：AgentIF-Oneday（归一化加权 rubric 分）、PinchBench（均分）
+- **Planning**：DeepPlanning-Shopping（购物车匹配率）、DeepPlanning-Travel（复合约束分）
+- **Workspace**：OfficeBench（成功率）、OdysseyBench（成功率）
 
 ![Table 2](images/table2-main-results.png)
 
-*Table 2（原文 p.8）：9 个基准，JIT 两行和同名裸模型配对。18 对全涨；GLM-5.2 那行在 7 列第一，V4-Flash 那行在 Shopping 第一，只有 Travel 输给 GPT-5.6（83.0 对 84.9）。*
+*Table 2（原文 p.8）：9 个基准主表。JIT 两行与同名裸模型配对，18 对全部提升；GLM-5.2 均值 74.1 → 81.8（+7.7），占 7 列第 1；DeepSeek-V4-Flash 均值 66.7 → 75.5（+8.8），占 Shopping 第 1（83.9），且在全部 9 列平均反超裸 DeepSeek-V4-Pro +8.7。*
 
-- 涨幅很不均匀：最大的是 V4-Flash 的 Shopping +24.8 和 GLM-5.2 的 Travel +20.2；工作区类最小，V4-Flash 的 Office +2.4、Odyssey +2.0。
-- 摘要说 V4-Flash 在 DeepSearchQA 超过 GPT-5.6（+9.1），但同一列裸的 GLM-5.2（89.2）、Gemini 3.5 Flash（88.0）、Kimi（87.8）都高于它的 85.1。
+- 涨幅极度不均：最大在规划类（V4-Flash Shopping **+24.8**，GLM-5.2 Travel **+20.2**），最小在工作区类（V4-Flash Office **+2.4**、Odyssey **+2.0**）。
+- 摘要强调 V4-Flash 在 DeepSearchQA 超过 GPT-5.6（+9.1，85.1 vs 76.0），但同列裸 GLM-5.2（89.2）、Gemini 3.5 Flash（88.0）、Kimi K2.7 Code（87.8）其实都高于 85.1。
 
 ![Table 3](images/table3-harness-comparison.png)
 
-*Table 3（原文 p.8）：固定执行模型，和 5 个现成 Harness 比。6 个格子里 4 个分数第一；V4-Flash 的 AgentIF 输给 Claude Code（63.8 对 66.9），Qwen3.6-Flash 的 DeepSearchQA 输给 NanoBot（70.3 对 74.2）。token 和成本 6 格全部最低。*
+*Table 3（原文 p.8）：固定执行模型对比 5 个成熟固定 Harness（Claude Code、Codex、OpenCode、Hermes、NanoBot）。6 个格子里 JIT-Agent 拿下 4 个分数第 1，且 6 个格子的 token 与 API 成本全部最低（较最便宜固定 Harness 省 14.9%–54.1%，均省 36.0%）。两处分数未登顶：V4-Flash AgentIF 输给 Claude Code（63.8 vs 66.9），Qwen3.6-Flash DeepSearchQA 输给 NanoBot（70.3 vs 74.2）。*
 
 ![Figure 3](images/fig3-cost-performance.png)
 
-*Figure 3（原文 p.9）：横轴单题成本，纵轴分数，实心是 V4-Flash，空心是 Qwen3.6-Flash。DeepSearchQA 的前沿上只有 JIT + V4-Flash（85.1，$0.066）；AgentIF 前沿是两个 JIT 点加 Claude Code。*
+*Figure 3（原文 p.9）：DeepSearchQA 与 AgentIF 的成本–性能帕累托前沿（实心为 DeepSeek-V4-Flash，空心为 Qwen3.6-Flash）。DeepSearchQA 前沿由 JIT + V4-Flash（85.1 / $0.066）独占；AgentIF 前沿由两个 JIT 点与 Claude Code + V4-Flash 共同构成。*
 
 ![Figure 4 编号红框标注](images/annotated/fig4-model-pairs-boxes.png)
 
-*Figure 4（原文 p.9，红框标注版；[原图](images/fig4-model-pairs.png)）：6 个执行模型 × 4 个基准，24 对都高于 ReAct，平均 +7.6（DeepSeek V4 +10.2、Qwen3.6 +4.0、Mimo-V2.5 +8.6）。注意纵轴不从 0 开始。*
+*Figure 4（原文 p.9，红框标注版；[原图](images/fig4-model-pairs.png)）：跨 3 个模型家族 × 2 个尺寸（共 6 个执行模型）× 4 个基准（DSQA 100 题、其余 50 题），24 对全部高于 ReAct，平均 +7.6（DeepSeek V4 +10.2、Qwen3.6 +4.0、Mimo-V2.5 +8.6）。注意纵轴不从 0 开始，且存在三处口径异常：*
 
-- **`[1]` 基线和 Table 2 对不上**：JIT + V4-Flash 在 DeepSearchQA 都是 85.1，但 Table 2 的裸模型是 76.2（+8.9），这里的 ReAct 是 66.1（+19.0）。
-- **`[2]` 另一处**：V4-Pro 的 Shopping，Table 2 是 71.1，这里是 81.6。按这里的 ReAct 算，V4-Pro（81.6）离 JIT + V4-Flash（83.9）只差 2.3 分，而按 Table 2 差 12.8 分。
-- **`[3]` 样本口径**：图注说 OfficeBench 用 50 题子集，指标是成功率。单次 50 题的成功率只能是 2 的倍数，而图里有 61.0、63.4、73.0、75.0；其中 61.0 和 63.4 与 Table 2 完全相同。
+- **`[1]` 同模型基线与 Table 2 差 10 分**：JIT + V4-Flash 在 DeepSearchQA 同样是 85.1，但 Table 2 裸模型是 76.2（+8.9），这里 ReAct 只有 66.1（+19.0）。
+- **`[2]` V4-Pro Shopping 反向倒挂**：Table 2 裸 V4-Pro 是 71.1，这里 ReAct 是 81.6（高出 10.5 分）。若按这里的基线看，V4-Pro（81.6）与 JIT + V4-Flash（83.9）只差 2.3 分，而非 Table 2 呈现的 12.8 分。
+- **`[3]` 50 题子集成功率精度矛盾**：图注声称 OfficeBench 为 50 题子集且指标为成功率（单次评测理应为 2.0 的整数倍），图中却出现 61.0、63.4、73.0、75.0，且 V4-Flash 的 61.0 / 63.4 与 Table 2 全量结果逐位相同。
 
 ![Figure 6](images/fig6-streaming.png)
 
-*Figure 6（原文 p.18）：静态（虚线）对流式（实线），上排累计准确率、中排单题成本、下排工具调用数。从 PDF 矢量曲线读末端，静态 / 流式：Shopping 78.9 / 84.3，Travel 58.0 / 61.9，OfficeBench 60.5 / 64.8。原文没写这些数值，也没写用的哪个执行模型。*
+*Figure 6（原文 Appendix B，p.18）：Static JIT（虚线）vs Streaming JIT（实线）在 3 个任务流上的累计准确率、单题成本与工具调用数。从 PDF 矢量曲线读取末端累计准确率（Static / Streaming）：Shopping 78.9 / 84.3（+5.4）、Travel 58.0 / 61.9（+3.9）、OfficeBench 60.5 / 64.8（+4.3）。论文既未给出末端具体数值，也未说明所用执行模型；注意中排与下排的成本/工具调用波动曲线在静态与流式间高度重合。*
 
-## 5. 它写出来的 Harness 长什么样？
+---
+
+## 5. 生成的 Harness Atlas（全 10 个案例拆解）
+
+正文 Section 5.6（Fig. 5）与附录 C（Fig. C.1–C.9）共展示 10 套生成 Harness（Atlas 01–10）。逐图核验后，它们可归为 **4 类可迁移的运行时控制原语**：
+
+### A. 依赖图与有界递归分治（01 Palimpsest / 02 Trapdoor / 03 Origami）
 
 ![Figure 5](images/fig5-palimpsest.png)
 
-*Figure 5（原文 p.10）Palimpsest：把「找联系人 → 去掉 Tom → 排序 → 建表 → 发邮件」编成 DAG，最多 2 个线程、深度 3，记忆里存每步的产物。*
+*Figure 5（Atlas 01，原文 p.10）Palimpsest：把「找联系人 → 排除 Tom → 排序 → 建 Excel → 发邮件」编译成依赖 DAG，`GraphPlanAction` 限制并行度 $\le 2$、深度 $\le 3$，`GraphPlanMemory` 用 Artifact Store 缓存各节点产出供下游复用。*
+
+### B. 门控与单写者阶段状态机（04 Turnstile / 05 Gearbox）
 
 ![Figure C.3](images/figC3-turnstile.png)
 
-*Figure C.3（原文 p.19）Turnstile：先把旅行要求变成清单，每类证据一个桶，桶没填满就不给 `final_answer` 这个工具。这里的记忆不是为了压缩，而是当作「没收集齐不许交卷」的门。这道题（重庆 → 郑州，11 月 12–18 日，3 人 2 间）就是测试集的第 117 题。*
+*Figure C.3（Atlas 04，原文 p.19）Turnstile：旅行规划（重庆 → 郑州，11 月 12–18 日，3 人 2 间，即测试集第 117 题）。`TravelPlanning` 先输出 JSON 清单，`DataStoreMemory` 为车次/酒店/景点/餐饮/路线建独立证据桶，`DynamicToolPolicy` 在 `is_complete()` 为真之前**直接锁死并隐藏 `final_answer` 工具**——记忆在这里不是压缩器，而是可执行覆盖率契约。*
 
-其余 8 个案例（附录 C，p.18–23）：
+![Figure C.4](images/figC4-gearbox.png)
 
-| 名字 | 任务 | 做法 |
+*Figure C.4（Atlas 05，原文 p.20）Gearbox：先查 45 分钟车程内中餐馆再做单页交互 HTML 指南。`PhaseAction` 是共享 `search → collect → build` 阶段寄存器的**唯一写入者**，收集到足够结构化记录后切换阶段；`PhaseToolPolicy` 与 `PhaseAwareMemory` 只读该寄存器，同步切换可用工具集与按阶段定制的压缩 schema（达 85% 预算时按 schema 压缩并丢弃原始网页）。*
+
+### C. 证据显著性筛选与可信计算状态（06 Pegboard / 07 Appraiser / 08 Abacus）
+
+### D. 确定性逐文件校验与事务式步级修复（09 Player Piano / 10 Mulligan）
+
+![Figure C.8](images/figC8-player-piano.png)
+
+*Figure C.8（Atlas 09，原文 p.23）Player Piano：批量生产配置迁移（修改 DB host、DB name、log level、API endpoint——即 Figure 1 左下/右下被错贴的原始案例）。`StructuredPlanning` 产出类型化 JSON 步骤，由 Python 派发器按 `step["type"]` 分发；每改完一个文件由**非 LLM 确定性校验器**判定放行或原地重试（$\le 2$ 次），`ProgressiveTaskMemory` 将逐文件进度板渲染进系统提示并保留原件与改动记录。*
+
+全 10 套 Atlas 速查表：
+
+| 编号 & 名称 | 所属范式 | 任务类型 | 核心运行时机制 |
+|---|---|---|---|
+| 01 **Palimpsest**（Fig. 5） | 图与递归 | 联系人筛选建表发邮件 | 依赖 DAG + `ThreadPool <= 2, depth <= 3` + Artifact Store |
+| 02 **Trapdoor**（Fig. C.1） | 图与递归 | 多跳学术人物溯源 | 合成 `delegate` 工具被拦截为 5 步私密子 Agent + `FactGraphMemory` 键值事实提取 |
+| 03 **Origami**（Fig. C.2） | 图与递归 | 强约束跨季服装搭配 | ROMA 子任务隔离（并行 $\le 2$、深度 $\le 3$）+ `fold_thought` 仅折叠活跃工作上下文（每子任务 $\le 3$ 次） |
+| 04 **Turnstile**（Fig. C.3） | 门控与状态机 | 多约束长途旅行规划 | 分桶证据清单 + `is_complete()` 未过前禁止暴露 `final_answer` |
+| 05 **Gearbox**（Fig. C.4） | 门控与状态机 | 搜餐厅并做单页 HTML | 单写者 `search→collect→build` 寄存器联动切换工具表与记忆 schema |
+| 06 **Pegboard**（Fig. C.5） | 证据与计算 | 6 线索演员身份识别 | `candidate × clue × doc_id` 证据矩阵，空格与矛盾驱动重规划及溯源核验 |
+| 07 **Appraiser**（Fig. C.6） | 证据与计算 | 《本草纲目》草药鉴别 | 每步辅助 LLM 给观测打 1–5 分；完整轨迹落盘，上下文仅渲染首、尾 + Top-K |
+| 08 **Abacus**（Fig. C.7） | 证据与计算 | 区域与国家数值排名 | Shell/Python 算完输出 `RESULT_JSON` 经 `json_repair` 写进强类型状态并每步注入，避免口算 |
+| 09 **Player Piano**（Fig. C.8） | 校验与回滚 | 批量生产配置迁移 | Python 类型化步骤派发 + 非 LLM 确定性单文件校验（失败重试 $\le 2$）+ 逐文件进度板 |
+| 10 **Mulligan**（Fig. C.9） | 校验与回滚 | DOCX 提学号并重命名 | 按计划白名单隐藏无关工具；失败步原地重试 $\le 2$ 次，仅成功执行才提交进 `FullHistoryMemory` |
+
+注意：10 个案例均由作者精选；全文没有统计全量评测中生成 Harness 的结构多样性分布、修复触发率、平均修复轮数或最终不可执行比例。
+
+---
+
+## 6. 代码、权重与公开数据交叉核验
+
+| 核对项 | 论文表述 | 实际核验结果 |
 |---|---|---|
-| Trapdoor | 多跳找人 | 造一个 `delegate` 工具，调用时开一个最多 5 步的子 Agent |
-| Origami | 凑一套衣服 | 分层子任务，分支太长时只折叠当前上下文 |
-| Gearbox | 找餐厅并做网页 | 一个阶段变量同时切换工具和记忆格式 |
-| Pegboard | 六条线索认人 | 候选 × 线索矩阵，空格和矛盾决定下一步搜什么 |
-| Appraiser | 本草识别 | 给每步证据打分，只展示首、尾和分最高的 K 条 |
-| Abacus | 统计计算 | 数值由解释器算好，以结构化状态写进后续步骤 |
-| Player Piano | 批量改配置 | Python 派发器逐文件改，不用模型就能校验 |
-| Mulligan | 改名一个文件 | 只给相关工具，失败就原地重来，最多 2 次，成功才写入历史 |
+| 公开权重 `JIT-Agent/jit-27b` | 三阶段训练的 JIT-Agent-27B | 模型卡注明「在 Stage-I 模型上用最终研究版 checkpoint 蒸馏得到」，并非论文最终 Evo-GDPO checkpoint 本身 |
+| 参考先验注入方式 | 从库中检索少量高质量先验 $\mathcal{E}_\tau$ | 代码默认把 11 套种子的文字描述全部塞进 prompt（约 13k token），无检索；另一模式为随机抽 3 套源码 |
+| Streaming 演化实现 | Eq. (8) 与 Fig. 6 展示在线库更新 | 官方代码仓未包含库更新与检索逻辑 |
+| 种子库与基准覆盖 | 13 套种子、9 个基准 | 代码仅含 11 套种子（缺 ReAct、AOrchestra）与 7 个基准（缺 BrowseComp-Plus、PinchBench） |
+| 候选选择策略 | 论文未说明 N 选 1 规则 | `jit/selector.py`：先筛选 `n_sub == 5` 完整块，再 `auto` 优先按 `prompt_logprobs` 对数概率之和 argmax，不可用时退回 LLM judge |
+| 训练任务来源 | 「已有基准和环境」+ 合成任务（p.5 引 WebWalker、TaskCraft、ClawGym 等） | 公开训练子集 `jit-meta-harness` 含 DeepPlanning-Travel 117 题、Shopping 117 题、AgentIF 94 题格式数据 |
 
-这些案例是作者挑的，论文没有统计生成结果里有多少真的换了结构、修复用了几轮、多少次最后跑不通。
+**训练题与测试题一一对应（交叉核验发现，原文未披露）**：
+- **DeepPlanning-Travel**：公开训练子集中 117 题编号为 `travel_zh_0…119`（测试集 120 题仅缺 33、61、91）。同编号对照：出发地与目的地 **117/117** 相同，连出发日期也相同的达 **116/117**（错位随机配对三项全同率仅 1.5%）；人数、预算与约束做了改写。
+- **DeepPlanning-Shopping**：117 题编号 `levelX_caseY` 覆盖 120 个测试编号中的 117 个。测试集每个 case 有独立商品库，训练题中 41 处带引号商品名全部可在同编号测试商品库中找到（跨 case 匹配率仅 22%）。
+- **边界说明**：未查到逐字相同的原题（Travel 中英文、Shopping、AgentIF、DeepSearchQA、OfficeBench 经 60 字符片段比对均为 0），Travel 训练题也未出现测试集标准酒店名或车次，故不构成直接答案泄漏；但生成器在训练阶段见过同路线、同商品库、同工具集的改写题，削弱了这两个涨幅最大基准上「零样本按题泛化」的说服力。AgentIF 94 题与测试题不相似；xBench 加密、OdysseyBench 结构不同，未核查。
 
-## 6. 代码和数据里核对到的事
+---
 
-| 核对项 | 论文怎么写 | 实际看到的 |
-|---|---|---|
-| 公开权重是不是论文里的模型 | 三阶段训练的 JIT-Agent-27B | 模型卡写「在 Stage-I 模型上，用最终研究版 checkpoint 蒸馏得到」，不是最终版本身 |
-| 参考材料 | 检索少量高质量 Harness 作参考 | 默认把 11 套种子的文字说明全放进提示（约 13k token），没有检索；另一种模式是随机抽 3 套源码 |
-| 流式演化 | 有（Fig 6） | 代码里没有库的更新和检索 |
-| 基准 | 9 个 | 7 个，没有 BrowseComp-Plus 和 PinchBench |
-| 训练任务来源 | 「已有基准和环境」+ 合成任务（p.5 引的是 WebWalker、TaskCraft、ClawGym 和 Song et al. 2026） | 公开子集 1,427 道题里，除了 ClawGym 等，还有 DeepPlanning-Travel 117 道、Shopping 117 道、AgentIF 94 道格式的题 |
+## 7. 局限与读者批判
 
-**训练题和测试题一一对应（本条是我们自己核对的，论文没有提）**：
+- **作者表述的局限与版本变化**：v2 全文没有 Limitations 或 Future Work 节。v1 Section 7 的 `Future Work`（p.18）曾坦承生产系统不必像本文这样每次从零重写整个脚手架，可以保留稳定核心、仅按需生成或替换局部模块，且长期趋势是把 Harness 合成/修复能力内化进基座模型；v2 删去了整段并删除了首页项目网站链接。
+- **读者批判（独立分析，非原文主张）**：
+  1. **零消融导致核心主张缺乏归因**：缺少「未训练 Qwen3.6-27B 直写」「强闭源模型直写」「直接用 13 套种子里最佳单套」「去掉 Stage II / III」「$N=1$」等对照（而官方代码已内置切换任意 meta-model 与固定种子跑分入口）。仅凭 Table 2 无法区分增益来自「三阶段训练出来的 Harness Intelligence」还是「四模块模板 + 按题写脚本本身」。
+  2. **Streaming JIT 依赖测试时真值评测反馈**：Eq. (8) 在线更新 $\mathcal{B}_{n+1}$ 需在每道测试题后取得 $m_n = \text{Eval}(\xi_n)$（含任务 reward $r_n$）。论文未说明无标部署时如何替代真值判分器；且 Table 2 未写明采用 Static 还是 Streaming——对照 Fig. 6 末端读数（Streaming 84.3 / 61.9 / 64.8 vs Static 78.9 / 58.0 / 60.5），Table 2 的 V4-Flash 分数（83.9 / 61.3 / 63.4）明显更接近 Streaming（而 Static 在 OfficeBench 的 60.5 甚至略低于裸模型 61.0）。若 Table 2 实际启用了 Streaming，则相对静态基线多了测试流反馈红利。
+  3. **规划基准存在训练–测试同源改写对应**：Table 2 涨幅最大的两列（Shopping +24.8、Travel +20.2）恰好与公开训练子集存在 117/120 同编号同商品库/同路线对应。
+  4. **成本与 token 统计很可能遗漏生成器开销**：每套生成 Harness 中位约 3.1 万字符（约 7.7k token），默认 $N=3$ 套且每套输入仅参考材料就约 13k token。官方代码仅统计执行阶段 token；论文未说明 Table 3 是否计入 27B 生成器与修复开销。且 Table 3 中固定 Harness 单价几乎恒定（V4-Flash 约 $0.141/M token），而 JIT 行高达 $0.165–$0.204/M token，计费口径存疑。
+  5. **基线与实验口径多处不一致且无误差棒**：Table 2 裸模型框架未说明，与 Fig. 4 的 ReAct 在同模型上相差达 10 分（DSQA 76.2 vs 66.1；V4-Pro Shopping 71.1 vs 81.6）；Fig. 4 OfficeBench 50 题子集出现非偶数成功率；全篇所有主表均无多次运行方差；Table 4 列出的所有 AOT/在线优化对手（Meta-Harness、RHI、Harness-R1 等）均未参与实证对比。
+  6. **候选选择偏好短代码 & 跨模型迁移边界不清**：`selector.py` 用未做长度归一化的 summed log-probability 排序，天然偏向更短的 Harness；此外，训练阶段执行模型池 $\mathcal{M}$ 未披露，无法确认 Fig. 4 中的测试执行模型是否已在训练期见过。
+  7. **正文 Figure 1 图文错配**：左下角 `Auto Research` 任务文案与底下 4 个数据库/日志配置 tag 及右下角文件迁移流程图明显错位（实为 C.8 Player Piano）。
 
-- **Travel**：117 道训练题的编号是 `travel_zh_0…119`，测试集 120 道，只缺 33、61、91。把同编号的两道放在一起比，出发地和目的地 117/117 相同，连出发日期也相同的 116/117；换成不同编号来配，三项都对上的只有 1.5%。约束、人数、预算是重写的。
-- **Shopping**：117 道的编号是 `levelX_caseY`，120 个测试编号里占 117 个。测试集每个 case 有自己独立的商品库；训练题里 41 处带引号的商品名，41 处都能在同编号的测试商品库里找到，换别的 case 只有 22%。
-- **没有的**：没有查到原文相同的题（Travel 中英文、Shopping、AgentIF、DeepSearchQA、OfficeBench，去标点后按 60 字符片段比对都是 0），Travel 训练题里也没有出现测试题的标准酒店名或火车车次。AgentIF 的 94 道和测试题不相似。xBench 题目加密、OdysseyBench 目录结构不同，没有查。
+---
 
-这不是答案泄漏：模型学的是写 Harness，执行的是别的模型。但训练时见过同一条路线、同一个商品库、同一套工具的题，「换任务也能适应」在这两个基准上就说不清了，而它们正好是 Table 2 涨幅最大的两列。
-
-## 局限与读者批判
-
-- **作者写明的局限**：v2 没有局限一节。v1 的 Future Work（p.18）说不必像本文这样把整个框架都现写，生产环境可以保留稳定核心，只让模型改其中一部分；v2 删掉了这段。
-- **阅读分析（非原文主张）**：
-  1. **没有任何消融。** 没有「不训练的 Qwen3.6-27B 来写」「更强的闭源模型来写」「直接用 13 套种子里最好的一套」「去掉 Stage II / III」「N 取 1」这些对照。官方代码自带「用任意模型当生成器」和「固定种子跑分」两个入口，这些对照都能跑。没有它们，Table 2 只能说明「换成按题写的 Harness 比默认框架好」，说明不了「Harness intelligence 可以训练出来」。
-  2. **「默认框架」没说清，而且两处不一致。** Table 2 的 vanilla 没写用的什么框架，和 Figure 4 的 ReAct 在同一模型上差 10 分（DeepSearchQA 76.2 对 66.1）。在 Table 3 里，V4-Flash 光换成 Claude Code 就有 79.6，换成 NanoBot 有 80.4。
-  3. **Table 2 用的是静态还是流式没写。** 如果 Figure 6 的执行模型就是 V4-Flash（末端数值接近 Table 2 的 V4-Flash 行，不接近 GLM-5.2 行），Table 2 的 83.9 / 61.3 / 63.4 更接近流式（84.3 / 61.9 / 64.8）；静态的 OfficeBench 60.5 还略低于裸模型的 61.0。这一条是推断。
-  4. **生成 Harness 的开销很可能没算。** 一套 Harness 约 3.1 万字符（公开数据中位数，按 4 字符 1 token 约 7.7k token），每题写 3 套，每套的提示光参考材料就有约 13k token。代码里报告的 token 数只取执行那一步；论文没说 Table 3 包不包含生成。另外，Table 3 固定 Harness 的单价几乎恒定（V4-Flash 约 $0.141 / 百万 token），看不出缓存折扣；JIT 那几行是 $0.165–0.204，口径看起来不同。
-  5. **没有重复实验和误差。** 主表全是单个数字，很多差距在 2–5 分，OfficeBench 和 Odyssey 的提升不一定超过波动。
-  6. **和最近的对手没比。** Table 4 列的 Meta-Harness、AHE、RHI、Harness-R1 都没进实验；特别是 Harness-R1 也训练生成器。
-  7. **选择规则偏好短输出。** 对数概率之和会随长度变小，更长、更复杂的 Harness 天然吃亏；论文没有分析。
-  8. **「跨模型迁移」是换执行模型**，生成器训练时的执行模型集合 $\mathcal{M}$ 没写有哪些，不能排除测试的执行模型训练时就见过。
-
-## 与相关工作及 Agent 主线的关系
+## 8. 与相关工作及 Agent 主线的关系
 
 | 论文 | 关系 |
 |---|---|
-| [HyperHarness](../%5BArxiv%202611.29062%5D%20HyperHarness/) | 最像：也是训练一个共享生成器、部署时单遍写出 Harness，但按用户历史定制，不按题 |
-| [Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness/)、[AutoHarness](../%5BArxiv%202603.03329%5D%20AutoHarness/)、[RHI](../%5BArxiv%202607.15524%5D%20RHI/) | 本文归为 AOT，只在 Table 4 里比结构 |
-| [Rethinking Harness Evolution](../%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution/) | 这篇缺的等预算基线和留出集检验，可以照那篇的做法补 |
-| [BaseRSI](../%5BArxiv%202611.24578%5D%20BaseRSI/)、[MASS](../%5BArxiv%202610.12176%5D%20MASS/) | 都把 Harness 的作用放进权重；那两篇改执行模型，这篇改写 Harness 的模型，执行模型不动 |
-| [MemEvolve](../../Memory/%5BArxiv%202512.18746%5D%20MemEvolve/)、[G-Memory](../../Memory/%5BNeurIPS%202025%5D%20G-Memory/)、[MemGen](../../Memory/%5BICLR%202026%5D%20MemGen/) | 同一一作的前作；MemEvolve 只演化记忆模块，这里扩到四个模块 |
+| [HyperHarness](../%5BArxiv%202611.29062%5D%20HyperHarness/) | 最近似范式：同样训练共享生成器单遍输出定制 Harness，但按用户交互历史定制而非按单题即时生成 |
+| [Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness/)、[AutoHarness](../%5BArxiv%202603.03329%5D%20AutoHarness/)、[RHI](../%5BArxiv%202607.15524%5D%20RHI/) | 本文归为 AOT 范式，仅在 Table 4 做结构对照，未做同条件跑分 |
+| [Rethinking Harness Evolution](../%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution/) | 补齐本文缺失的等预算简单基线与严格留出集检验的方法论参照 |
+| [BaseRSI](../%5BArxiv%202611.24578%5D%20BaseRSI/)、[MASS](../%5BArxiv%202610.12176%5D%20MASS/) | 将 Harness 增益内化进执行模型权重；本文冻结执行模型，转而训练外部 Harness 生成器 |
+| [MemEvolve](../../Memory/%5BArxiv%202512.18746%5D%20MemEvolve/)、[G-Memory](../../Memory/%5BNeurIPS%202025%5D%20G-Memory/)、[MemGen](../../Memory/%5BICLR%202026%5D%20MemGen/) | 同一一作（Guibin Zhang）系列演进：从单模块记忆演化（MemEvolve）扩展到四模块整套 Harness 即时生成 |
 
 ## BibTeX
 
