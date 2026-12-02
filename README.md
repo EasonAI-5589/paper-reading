@@ -213,7 +213,7 @@ VLA 实时推理加速 - Action Chunking 的异步执行与校正
 ---
 
 ### 🌍 Economic World Model（经济世界模型与多智能体仿真）
-面向社会/人群、宏观政策、金融市场微观结构与制度共演化的多智能体经济世界模型；路线图与 L1–L6 能力阶梯见 [Economic-World-Model/README.md](./Economic-World-Model/README.md)（已建 20 篇重点卡片），56 篇实查全景时间线（含 ⭐ 20 篇代表作精选）见 [TIMELINE.md](./Economic-World-Model/TIMELINE.md)
+面向社会/人群、宏观政策、金融市场微观结构与制度共演化的多智能体经济世界模型；路线图与 L1–L6 能力阶梯见 [Economic-World-Model/README.md](./Economic-World-Model/README.md)（已建 21 篇重点卡片），57 篇实查全景时间线（含 ⭐ 21 篇代表作精选）见 [TIMELINE.md](./Economic-World-Model/TIMELINE.md)
 
 | 论文 | 发表 / ID | 脉络与核心特点 |
 |------|-----------|----------------|
@@ -222,6 +222,7 @@ VLA 实时推理加速 - Action Chunking 的异步执行与校正
 | ⭐ [Generative-Agent-1000](./Economic-World-Model/%5BArxiv%202411.10109%5D%20Generative-Agent-1000/) | arXiv 2411.10109 | 社会仿真校准（Simile 前身）：1,052 真人深访降 GSS 失真 53.5%，**但未消经济博弈超理性**（仅收录） |
 | ⭐ [OASIS](./Economic-World-Model/%5BArxiv%202411.11581%5D%20OASIS/) | arXiv 2411.11581 | 社会仿真（CAMEL-AI / Shanghai AI Lab）：百万级开源社交网络仿真器，复现极化与羊群效应（仅收录） |
 | ⭐ [AgentSociety](./Economic-World-Model/%5BArxiv%202502.08691%5D%20AgentSociety/) | arXiv 2502.08691 | 社会仿真（清华）：万级主体 × 500 万交互城市社会实验平台，覆盖 UBI 与灾害冲击（仅收录） |
+| ⭐ [MatrAIx](./Economic-World-Model/%5BArxiv%202608.04205%5D%20MatrAIx/) | arXiv 2608.04205 | 人口底座（Harvard / MIT / Stanford / Berkeley，收录 + 通读）：83 亿（开源 100 万）× 1,290 维 Persona 库 + 四环境 1,010 任务模拟用户评测；坦承跨模型结论剧烈漂移（极差高达 71.3 pp）且个体一致率 $\kappa \approx 0$ |
 | ⭐ [AI Economist](./Economic-World-Model/%5BScience%20Advances%202022%5D%20AI-Economist/) | Science Advances 2022 (`2108.02755`) | 宏观政策（L5 奠基）：双层深度 MARL 税制演化，面对避税套利仍优于 Saez 理论解（仅收录） |
 | ⭐ [Homo Silicus](./Economic-World-Model/%5BArxiv%202301.07543%5D%20Homo-Silicus/) | arXiv 2301.07543 | 宏观政策（MIT / NBER）：将 LLM 作为“硅基经济人”低成本复刻行为经济学实验（仅收录） |
 | ⭐ [EconAgent](./Economic-World-Model/%5BACL%202024%5D%20EconAgent/) | ACL 2024 (`2310.10436`) | 宏观政策（清华）：LLM 感知与记忆驱动劳动消费决策，涌现菲利普斯曲线等宏观规律（仅收录） |

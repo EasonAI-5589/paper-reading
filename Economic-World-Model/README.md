@@ -2,10 +2,10 @@
 
 本目录收录 **Economic World Models（EWM）、多智能体社会/宏观/金融市场仿真、机制共演化与 Sim-to-Real 经济数字孪生** 的核心论文与全景文献时间线。金融推理模型与单 Agent 交易决策分别见 [AI Finance](../AI%20Finance/) 与 [Agent/Finance-Agent](../Agent/Finance-Agent/)；具身物理世界模型见 [VLA-WM](../VLA-WM/)。
 
-- **全景文献时间线（56 篇，2019–2026-11-24，全部经 arXiv / ACL Anthology / DOI 核验，含 `⭐` 20 篇代表作精选）**：[TIMELINE.md](./TIMELINE.md)
+- **全景文献时间线（57 篇，2019–2026-11-24，全部经 arXiv / ACL Anthology / DOI 核验，含 `⭐` 21 篇代表作精选）**：[TIMELINE.md](./TIMELINE.md)
 - **外部权威文献表参考**：[FreedomIntelligence/Awesome-Economic-World-Models](https://github.com/FreedomIntelligence/Awesome-Economic-World-Models)（`arXiv:2608.06020` 配套维护的 737 篇 EWM 实证文献库）
 
-> Zotero 同步状态（2026-12-02）：本目录已收录 **20 篇**重点论文卡片（均完成基础收录）；由于本机 Zotero 桌面端当前未启动，待打开后按 [zotero/README.md](../zotero/README.md) 建 `Economic-World-Model` collection 并用 `zot.py add-arxiv` / `add-doi` 补建条目与对应标签。
+> Zotero 同步状态（2026-12-02）：本目录已收录 **21 篇**重点论文卡片（其中 `MatrAIx` 已完成通读与红框图解，其余 20 篇为基础收录）；由于本机 Zotero 桌面端当前未启动，待打开后按 [zotero/README.md](../zotero/README.md) 建 `Economic-World-Model` collection 并用 `zot.py add-arxiv` / `add-doi` 补建条目与对应标签。
 
 ## 🪜 EWM L1–L6 能力阶梯 × 研究空白速查
 
@@ -31,9 +31,9 @@
 | **5. 防历史泄漏与生态市场博弈评测** | [StockAgent](./%5BACM%20TIST%202026%5D%20StockAgent/) / [FinEvo](./%5BArxiv%202602.00948%5D%20FinEvo/) | 金融大模型容易背诵历史行情，且静态单策略回测测不出对手盘拥挤与反击 | 合成/去标识化资产 + 外生冲击注入堵死记忆泄漏；把规则、DL、RL 与 LLM 策略放进共享市场通过选择/创新/扰动生态演化 | 构建“会反击的经济世界”评测基准时，必须采用**去泄漏合成环境 + 混合异质对手盘生态**，暴露静态高分模型在真实对手盘下的失效 |
 | **6. 社会级解耦与 JAX 向量化扩展** | [S2-MAS](./%5BArxiv%202610.27746%5D%20S2-MAS/) / [JaxMARL-BC](./%5BArxiv%202610.28907%5D%20JaxMARL-BC/) / [OASIS](./%5BArxiv%202411.11581%5D%20OASIS/) | 大模型 API 跑百人以上即面临成本与吞吐爆炸，难以测大规模相变 | 用显式账本 + 专训小模型策略跑千万家庭（14 GPU 4 小时 2.88 亿账本状态），或用 JAX 向量化把 20 万 MARL 家庭加速 75×–724× 并校验 DSGE 极限 | 大规模混合 EWM 架构：背景长尾人群用向量化 RL/专训小模型承载，关键决策者或突发体制转折点才调大模型推理 |
 
-## 重点论文收录（20 篇）
+## 重点论文收录（21 篇）
 
-### 主线 A · 社会与人群仿真奠基（5 篇）
+### 主线 A · 社会与人群仿真奠基（6 篇）
 
 | 论文 | 发表 / ID | 机构 / 作者 | EWM 层级 | 核心机制 | 状态 |
 | --- | --- | --- | --- | --- | --- |
@@ -42,6 +42,7 @@
 | [Generative-Agent-1000](./%5BArxiv%202411.10109%5D%20Generative-Agent-1000/) | arXiv 2411.10109 | Stanford / DeepMind 等 | L3→校准 | 1,052 真人两小时深访分身（Simile 前身）：GSS 达 72.8%、失真降 53.5%，**但未消经济博弈超理性** | 仅基础收录 |
 | [OASIS](./%5BArxiv%202411.11581%5D%20OASIS/) | arXiv 2411.11581 | Shanghai AI Lab / CAMEL-AI 等 | L3 规模化 | 百万级开源在线社交网络仿真器（X/Reddit），支持推荐算法与规模相变研究 | 仅基础收录 |
 | [AgentSociety](./%5BArxiv%202502.08691%5D%20AgentSociety/) | arXiv 2502.08691 | 清华大学 | L3 城市/政策 | 万级主体 × 500 万交互的城市社会平台，支持问卷/访谈/干预与 UBI 等五大社科实验 | 仅基础收录 |
+| [MatrAIx](./%5BArxiv%202608.04205%5D%20MatrAIx/) | arXiv 2608.04205 | Harvard / MIT / Stanford / Berkeley 等 | 人口底座（非 MAS） | 83 亿（开源 100 万）× 1,290 维 Persona 人口库 + 四环境模拟用户评测；揭示跨模型结论剧烈漂移与 $\kappa \approx 0$ | 已通读（含红框图解） |
 
 ### 主线 B · 宏观经济与政策多智能体仿真（5 篇）
 
@@ -81,4 +82,4 @@
    - 宏观/机制设计线：`Homo Silicus` → `AI Economist` → `EconAgent` → `EconGym` → `LLM Economist`。
    - 金融市场微观结构线：`ABIDES` → `StockAgent` → `TwinMarket` → `FinEvo`。
 4. **最后解决工程规模化与实证对齐**：`AgentSociety` / `OASIS` → `S2-MAS` → `JaxMARL-BC`。
-5. **横向排查更多细分方向与防撞车**：检索 [TIMELINE.md](./TIMELINE.md)（56 篇全量实查时间线，覆盖拍卖定价、算法合谋、信息设计、政策评测基准、城市治理等最新 2026 预印本）。
+5. **横向排查更多细分方向与防撞车**：检索 [TIMELINE.md](./TIMELINE.md)（57 篇全量实查时间线，覆盖拍卖定价、算法合谋、信息设计、政策评测基准、城市治理等最新 2026 预印本）。
