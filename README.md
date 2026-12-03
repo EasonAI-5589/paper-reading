@@ -98,19 +98,19 @@ Latent 空间的隐式记忆/推理机制
 | [DGM](./Agent/Skill-Evolution/%5BArxiv%202505.22954%5D%20DGM/) | arXiv 2505.22954 | Darwin Gödel Machine：开放式踏脚石归档 + Agent 改写自身源码，代码级 RSI 代表作（仅收录） |
 | [GEPA](./Agent/Skill-Evolution/%5BICLR%202026%5D%20GEPA/) | ICLR 2026 Oral | 读完整执行轨迹做自然语言反思变异 + 逐题帕累托采样，几百次 rollout 胜过数万次 GRPO（仅收录） |
 | [ReasoningBank](./Agent/Skill-Evolution/%5BICLR%202026%5D%20ReasoningBank/) | ICLR 2026 | 测试题流自评成败并提炼通用策略记忆，固定检索框架对照四种经验载体（仅收录） |
-| [AutoHarness](./Agent/Skill-Evolution/%5BArxiv%202603.03329%5D%20AutoHarness/) | arXiv 2603.03329 | Google DeepMind：自动合成代码 Harness 消除非法动作乃至全代码策略，小模型反超 Pro（仅收录） |
+| [AutoHarness](./Agent/Skill-Evolution/%5BArxiv%202603.03329%5D%20AutoHarness/) | arXiv 2603.03329 | Google DeepMind（已通读）：汤普森采样树搜索合成代码护栏/纯代码策略，145 题自测 100% 合法，Flash+Harness 2P 反超 Pro（56.3% vs 38.2%），纯代码策略 1P 均分 0.870 胜 GPT-5.2-High（0.844）且零推理成本；实局验证器 7/16 仍有漏检，纯代码胜场集中于 3 道组合搜索题 |
 | [Hyperagents](./Agent/Skill-Evolution/%5BArxiv%202603.19461%5D%20Hyperagents/) | arXiv 2603.19461 | Meta / UBC：任务 Agent 与元修改器合一为可编辑程序，实现跨领域元认知自修改（仅收录） |
 | [Meta-Harness](./Agent/Skill-Evolution/%5BArxiv%202603.28052%5D%20Meta-Harness/) | arXiv 2603.28052 | Stanford：保留全量候选源码与原始轨迹，让编码 Agent 自主翻日志端到端改写 Harness（仅收录） |
 | [Self-Harness](./Agent/Skill-Evolution/%5BArxiv%202606.09498%5D%20Self-Harness/) | arXiv 2606.09498 | 做题模型自己聚类失败证据包，在显式可编辑面逐处改写 + 零退步回归门禁（仅收录） |
 | [Rethinking Harness Evolution](./Agent/Skill-Evolution/%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution/) | arXiv 2607.12227 | UW 等：等预算简单搜索基线 + 严格三切分检验，揭示无留出集评测下新题净收益归零风险（仅收录） |
 | [RHI](./Agent/Skill-Evolution/%5BArxiv%202607.15524%5D%20RHI/) | arXiv 2607.15524 | Sakana AI / UC Berkeley：历史成对反馈递归改 Harness，低推理设置反超满推理并省 60% 成本（仅收录） |
 | [JIT-Agent](./Agent/Skill-Evolution/%5BArxiv%202608.25593%5D%20JIT-Agent/) | arXiv 2608.25593 | NUS / EverMind AI / NTU（收录 + 通读）：训练 27B 模型按题现写四模块 Harness 给别的模型执行，9 基准均值 GLM-5.2 +7.7、DeepSeek-V4-Flash +8.8；全文无消融，公开训练数据与 DeepPlanning 两个测试集的题一一对应 |
-| [RRSI](./Agent/Skill-Evolution/%5BArxiv%202609.24972%5D%20RRSI/) | arXiv 2609.24972 | Google & Stanford：六项正则化治 Harness 自进化过拟合与 Token 膨胀，降 36.3% Token 且 OOD 正迁移（仅收录） |
+| [RRSI](./Agent/Skill-Evolution/%5BArxiv%202609.24972%5D%20RRSI/) | arXiv 2609.24972 | Google Cloud AI / UNC / Stanford / WUSTL（已通读）：提案侧 3 项（$L_0$ 退火、负证据账本、停滞探索）+ 筛选侧 4 项（diff 泄漏审查、噪声地板 $\delta$、$L_2$ Token 自证、$L_1$ 剪枝），三域八基准 OOD 全线正迁移（工作区均值 `39.7 → 43.6`）且降 `36.3%` 策略 Token |
 | [MASS](./Agent/Skill-Evolution/%5BArxiv%202610.12176%5D%20MASS/) | arXiv 2610.12176 | UC Berkeley / Sakana AI：多智能体工作流演化与高分轨迹 SFT 交替自举，27B 内化协作（仅收录） |
 | [HSAD](./Agent/Skill-Evolution/%5BArxiv%202610.13000%5D%20HSAD/) | arXiv 2610.13000 | Samaya AI（已通读）：多臂探索 + 见真值教师写指导蒸馏给 8B 顾问实时注入冻结执行器；FrontierFinance `52.9% → 56.6%`（降本 `37%`）、拿掉指令选择验证降 `-6.7 pp`，BIRD `+3.07 pp` 伴随 `72` 例过度套用回归 |
-| [Harness²](./Agent/Skill-Evolution/%5BArxiv%202610.14224%5D%20Harness2/) | arXiv 2610.14224 | Google Cloud AI：开放世界无判分器逐题双轨提议 + 行为对比合成 + 经验库（仅收录） |
+| [Harness²](./Agent/Skill-Evolution/%5BArxiv%202610.14224%5D%20Harness2/) | arXiv 2610.14224 | Northwestern / Google Cloud AI（已通读）：无外部判分器双层递归（任务级 INV/DOM 双域 Propose–Probe–Compose + Harnessing 级经验库），三基准四配置全线涨分（最高 `+11.5` / `+4.5` / `+11.8 pp`）并公开开源仓库与 9 例退分失败剖析 |
 | [Harmony Harness](./Agent/Skill-Evolution/%5BArxiv%202610.15150%5D%20Harmony-Harness/) | arXiv 2610.15150 | Google Cloud AI / DeepMind：多目标帕累托分解 + 通用机制与环境适配因子化演化（仅收录） |
-| [SIM](./Agent/Skill-Evolution/%5BArxiv%202611.18856%5D%20SIM/) | arXiv 2611.18856 | Google Cloud AI / DeepMind：按根因维护结构化自改进记忆，换模型/基准后延续进化全拿最高分（仅收录） |
+| [SIM](./Agent/Skill-Evolution/%5BArxiv%202611.18856%5D%20SIM/) | arXiv 2611.18856 | Google Cloud AI / DeepMind / PSU（已通读）：面向优化器的按根因结构化自改进记忆，6 组跨数据（超无记忆续跑 `2.43–4.35` 分）与 4 组跨模型（超 `3.60–11.33` 分）全胜，10 组配对编码 9/10 胜出（`+2.36`, $p=0.003$）；未拆解源记忆继承与目标期记账各自贡献 |
 | [GUARD](./Agent/Skill-Evolution/%5BArxiv%202611.23476%5D%20GUARD/) | arXiv 2611.23476 | Google Cloud AI：执行前自检项 + 方向性 Regret + Soft-HURT 门控防持续进化回归（仅收录） |
 | [BaseRSI](./Agent/Skill-Evolution/%5BArxiv%202611.24578%5D%20BaseRSI/) | arXiv 2611.24578 | CUHK-Shenzhen / NUS 等（收录 + 通读）：外层进化 Harness、内层免反传写进 VLM 权重，Qwen3.8-27B 在 ID / OOD 视觉推理均值 +11.7 / +6.1；约 2/3 来自提高看图分辨率，写进神经元的流程部分较小 |
 | [Demystifying Autoresearch Harness](./Agent/Skill-Evolution/%5BArxiv%202611.28244%5D%20Demystifying-Autoresearch-Harness/) | arXiv 2611.28244 | HKUST / UTokyo / NTU / NVIDIA：独立记录+Context Folding 胜摘要，Skill Deletion 胜合并（仅收录） |
