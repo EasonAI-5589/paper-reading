@@ -97,15 +97,36 @@ def main() -> int:
             "(export with --collection; add it to PUBLIC_EXPORT_COLLECTIONS only if it may be public)"
         )
 
-    section_parents = {path.parent.parent for path in files if path.parent.name == "sections"}
+    section_parents = {
+        path.parent.parent
+        for path in files
+        if path.parent.name == "sections" and path.suffix.lower() == ".md"
+    }
     for paper_dir in sorted(section_parents):
         if not (paper_dir / "README.md").is_file():
             errors.append(f"missing README.md: {paper_dir.relative_to(ROOT)}")
 
+    non_paper_roots = {".git", ".github", "docs", "scripts", "zotero", EXPORT_DIR}
+    tracked_paper_dirs: set[Path] = set()
     for path in files:
+        if "\ufe0f" in path.as_posix():
+            errors.append(f"variation selector U+FE0F in path: {path.relative_to(ROOT)}")
+        if path.relative_to(ROOT).parts[0] not in non_paper_roots:
+            for ancestor in path.parents:
+                if ROOT in ancestor.parents and ancestor.name.startswith("["):
+                    tracked_paper_dirs.add(ancestor)
         if path.is_file() and path.stat().st_size > LARGE_FILE_BYTES:
             size_mib = path.stat().st_size / (1024 * 1024)
             warnings.append(f"large tracked file ({size_mib:.1f} MiB): {path.relative_to(ROOT)}")
+
+    for paper_dir in sorted(tracked_paper_dirs):
+        if paper_dir in section_parents and "\u2705" not in paper_dir.name:
+            warnings.append(
+                f"deep-read directory missing ✅ suffix: {paper_dir.relative_to(ROOT)} "
+                "(run scripts/mark_paper.py --sync-read)"
+            )
+        elif "\u2705" in paper_dir.name and paper_dir not in section_parents:
+            warnings.append(f"directory has ✅ suffix without sections/: {paper_dir.relative_to(ROOT)}")
 
     for warning in warnings:
         print(f"WARN: {warning}")

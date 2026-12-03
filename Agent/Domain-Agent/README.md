@@ -28,8 +28,8 @@
 |---|---|---|---|---|
 | [FinMem](./%5BarXiv%202311.13743%5D%20FinMem/) | arXiv 2311.13743 | — | 分层记忆与角色设计的 LLM 交易 Agent | 基础收录 |
 | [FinAgent](./%5BarXiv%202402.18485%5D%20FinAgent/) | arXiv 2402.18485 | — | 多模态、工具增强的金融交易 Agent，双层反思 + 多样化记忆检索 | 基础收录 |
-| [Eliza](./%5BarXiv%202501.06781%5D%20Eliza/) | arXiv 2501.06781 | ai16z / ElizaOS | Web3 友好的 AI Agent 操作系统 | 已批读 |
-| [Web3Agent](./%5BACM%20TWEB%202026%5D%20Web3Agent/) | ACM TWEB 2026 | — | LLM Agent 端到端链上操作，六模块流水线 + 领域专用 RAG，94.1% Query SR / 80.3% Op SR | 已批读 |
+| [Eliza](./%5BarXiv%202501.06781%5D%20Eliza%20%E2%9C%85/) | arXiv 2501.06781 | ai16z / ElizaOS | Web3 友好的 AI Agent 操作系统 | 已批读 |
+| [Web3Agent](./%5BACM%20TWEB%202026%5D%20Web3Agent%20%E2%9C%85/) | ACM TWEB 2026 | — | LLM Agent 端到端链上操作，六模块流水线 + 领域专用 RAG，94.1% Query SR / 80.3% Op SR | 已批读 |
 
 ## 跨子方向关联
 

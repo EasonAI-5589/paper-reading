@@ -114,7 +114,7 @@
 
 ## 与 Agent 主线的关系
 
-- **定位**：属于「模型主动管理自己的上下文」这条线的横评报告。同一条线上，论文第 9 节点到的有 MemGPT、Recursive Language Models、MEMENTO、AgentFold、Context-Folding、SelfCompact、Context Language Models、SideQuest。本仓库里相关的是 Memory 子方向的 [AgeMem](../../Memory/%5BArxiv%202601.01885%5D%20AgeMem/)（把记忆操作做成工具并用 RL 训练）。
+- **定位**：属于「模型主动管理自己的上下文」这条线的横评报告。同一条线上，论文第 9 节点到的有 MemGPT、Recursive Language Models、MEMENTO、AgentFold、Context-Folding、SelfCompact、Context Language Models、SideQuest。本仓库里相关的是 Memory 子方向的 [AgeMem](../../Memory/%5BArxiv%202601.01885%5D%20AgeMem%20%E2%9C%85/)（把记忆操作做成工具并用 RL 训练）。
 - **差异**：这篇不训练模型，只在同一套 API 下横评现成模型，并把推理引擎的缓存复用一起量了。结论指向两个后续方向：训练模型学会何时压、压什么；让推理引擎支持便宜的上下文编辑。
 
 ## BibTeX

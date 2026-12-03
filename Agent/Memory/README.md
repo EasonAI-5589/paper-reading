@@ -12,34 +12,34 @@
 
 | 论文 | 发表 | 核心机制 |
 |---|---|---|
-| [Survey: Memory in the Age of AI Agents](./%5BArxiv%202512.13564%5D%20Memory%20in%20the%20Age%20of%20AI%20Agents/) | arXiv 2512.13564 | **综述** - Forms × Functions × Dynamics 三维分类框架，400+ 文献 |
-| [Coconut](./%5BICLR%202025%5D%20Coconut/) | ICLR 2025 | Chain of Continuous Thought，hidden state 直接反馈做 latent reasoning，涌现 BFS |
-| [MA-LMM](./%5BCVPR%202024%5D%20MA-LMM/) | CVPR 2024 | Dual memory bank (visual+query) + MBC 压缩，在线逐帧处理，plug-and-play |
-| [G-Memory](./%5BNeurIPS%202025%5D%20G-Memory/) | NeurIPS 2025 Spotlight | 三层图记忆（Query → Insight → Interaction），双向遍历 + agentic update |
-| [VisMem](./%5BArxiv%202511.11007%5D%20VisMem/) | arXiv 2511.11007 | 短期（视觉）+ 长期（语义）latent vision memory，特殊 token 按需调用，两阶段 GRPO |
-| [Mirage](./%5BArxiv%202506.17218%5D%20Mirage/) | arXiv 2506.17218 | Machine Mental Imagery，hidden state 重铸为 latent visual token，两阶段 SFT+RL |
-| [MemEvolve](./%5BArxiv%202512.18746%5D%20MemEvolve/) | ICML 2026 | EvolveLab 四组件统一记忆库（12 套系统）+ 双层元进化（Diagnose-and-Design），完整批读 |
-| [AgeMem](./%5BArxiv%202601.01885%5D%20AgeMem/) | arXiv 2601.01885 | 统一 LTM+STM 为 tool action，三阶段渐进 RL + step-wise GRPO |
+| [Survey: Memory in the Age of AI Agents](./%5BArxiv%202512.13564%5D%20Memory%20in%20the%20Age%20of%20AI%20Agents%20%E2%9C%85/) | arXiv 2512.13564 | **综述** - Forms × Functions × Dynamics 三维分类框架，400+ 文献 |
+| [Coconut](./%5BICLR%202025%5D%20Coconut%20%E2%9C%85/) | ICLR 2025 | Chain of Continuous Thought，hidden state 直接反馈做 latent reasoning，涌现 BFS |
+| [MA-LMM](./%5BCVPR%202024%5D%20MA-LMM%20%E2%9C%85/) | CVPR 2024 | Dual memory bank (visual+query) + MBC 压缩，在线逐帧处理，plug-and-play |
+| [G-Memory](./%5BNeurIPS%202025%5D%20G-Memory%20%E2%9C%85/) | NeurIPS 2025 Spotlight | 三层图记忆（Query → Insight → Interaction），双向遍历 + agentic update |
+| [VisMem](./%5BArxiv%202511.11007%5D%20VisMem%20%E2%9C%85/) | arXiv 2511.11007 | 短期（视觉）+ 长期（语义）latent vision memory，特殊 token 按需调用，两阶段 GRPO |
+| [Mirage](./%5BArxiv%202506.17218%5D%20Mirage%20%E2%9C%85/) | arXiv 2506.17218 | Machine Mental Imagery，hidden state 重铸为 latent visual token，两阶段 SFT+RL |
+| [MemEvolve](./%5BArxiv%202512.18746%5D%20MemEvolve%20%E2%9C%85/) | ICML 2026 | EvolveLab 四组件统一记忆库（12 套系统）+ 双层元进化（Diagnose-and-Design），完整批读 |
+| [AgeMem](./%5BArxiv%202601.01885%5D%20AgeMem%20%E2%9C%85/) | arXiv 2601.01885 | 统一 LTM+STM 为 tool action，三阶段渐进 RL + step-wise GRPO |
 | [Mem-T](./%5BArxiv%202601.23014%5D%20Mem-T/) | arXiv 2601.23014 | 层次化记忆数据库 + 密集化奖励训练 Memory Agent |
-| [MemSkill](./%5BArxiv%202602.02474%5D%20MemSkill/) | arXiv 2602.02474 | Memory 操作 → 可学习可进化 skill，Controller(RL)+Executor+Designer 闭环 |
-| [LatentMem](./%5BArxiv%202602.03036%5D%20LatentMem/) | arXiv 2602.03036 | 可学习多智能体 latent memory，Memory Composer + LMPO，角色感知 + token 高效 |
-| [MemGen](./%5BICLR%202026%5D%20MemGen/) | ICLR 2026 | 生成式隐式记忆，推理-记忆交织，超 ExpeL/AWM 38% |
+| [MemSkill](./%5BArxiv%202602.02474%5D%20MemSkill%20%E2%9C%85/) | arXiv 2602.02474 | Memory 操作 → 可学习可进化 skill，Controller(RL)+Executor+Designer 闭环 |
+| [LatentMem](./%5BArxiv%202602.03036%5D%20LatentMem%20%E2%9C%85/) | arXiv 2602.03036 | 可学习多智能体 latent memory，Memory Composer + LMPO，角色感知 + token 高效 |
+| [MemGen](./%5BICLR%202026%5D%20MemGen%20%E2%9C%85/) | ICLR 2026 | 生成式隐式记忆，推理-记忆交织，超 ExpeL/AWM 38% |
 
 ## 2. 参数化记忆与 TTT（8 篇）
 
 | 论文 | 发表 | 核心机制 |
 |---|---|---|
-| [MemoryLLM](./%5BICML%202024%5D%20MemoryLLM/) | ICML 2024 | Transformer 隐空间 memory pool（1B params），免反传自更新，百万次更新无退化 |
-| [M+](./%5BICML%202025%5D%20M-Plus/) | ICML 2025 | MemoryLLM + CPU 端 Long-Term Memory + 联合训练检索器，知识保留 20k → 160k+ |
-| [Titans](./%5BArxiv%202501.00663%5D%20Titans/) | arXiv 2501.00663 | Neural long-term memory（surprise metric + momentum + weight decay），MAC/MAG/MAL，2M+ context |
-| [Nested Learning](./%5BNeurIPS%202025%5D%20Nested-Learning/) | NeurIPS 2025 | 嵌套优化范式，优化器 = 联想记忆，Continuum Memory System + Hope 架构 |
-| [ParamMem](./%5BArxiv%202602.23320%5D%20ParamMem/) | arXiv 2602.23320 | 参数化 reflection 记忆，LoRA 编码跨样本反思模式，~500 样本即有效 |
-| [In-Place TTT](./%5BICLR%202026%5D%20In-Place%20TTT/) | ICLR 2026 | MLP $W_{\text{down}}$ 复用为 fast weights，NTP 对齐目标 + chunk-wise 更新 |
-| ⭐ [LaCT (TTT Done Right)](./%5BArxiv%202505.23884%5D%20TTT-Done-Right/) | arXiv 2505.23884 | **Large Chunk TTT** - chunk size 2K~1M，GPU 利用率 <5%→70%，SwiGLU+Muon，三模态 |
-| [TTT-E2E](./%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext/) | arXiv 2512.23675 | 标准 SWA Transformer + inner-loop NTP TTT + outer-loop meta-learning，128K prefill 2.7× 加速 |
+| [MemoryLLM](./%5BICML%202024%5D%20MemoryLLM%20%E2%9C%85/) | ICML 2024 | Transformer 隐空间 memory pool（1B params），免反传自更新，百万次更新无退化 |
+| [M+](./%5BICML%202025%5D%20M-Plus%20%E2%9C%85/) | ICML 2025 | MemoryLLM + CPU 端 Long-Term Memory + 联合训练检索器，知识保留 20k → 160k+ |
+| [Titans](./%5BArxiv%202501.00663%5D%20Titans%20%E2%9C%85/) | arXiv 2501.00663 | Neural long-term memory（surprise metric + momentum + weight decay），MAC/MAG/MAL，2M+ context |
+| [Nested Learning](./%5BNeurIPS%202025%5D%20Nested-Learning%20%E2%9C%85/) | NeurIPS 2025 | 嵌套优化范式，优化器 = 联想记忆，Continuum Memory System + Hope 架构 |
+| [ParamMem](./%5BArxiv%202602.23320%5D%20ParamMem%20%E2%9C%85/) | arXiv 2602.23320 | 参数化 reflection 记忆，LoRA 编码跨样本反思模式，~500 样本即有效 |
+| [In-Place TTT](./%5BICLR%202026%5D%20In-Place%20TTT%20%E2%9C%85/) | ICLR 2026 | MLP $W_{\text{down}}$ 复用为 fast weights，NTP 对齐目标 + chunk-wise 更新 |
+| ⭐ [LaCT (TTT Done Right)](./%5BArxiv%202505.23884%5D%20TTT-Done-Right%20%E2%9C%85/) | arXiv 2505.23884 | **Large Chunk TTT** - chunk size 2K~1M，GPU 利用率 <5%→70%，SwiGLU+Muon，三模态 |
+| [TTT-E2E](./%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext%20%E2%9C%85/) | arXiv 2512.23675 | 标准 SWA Transformer + inner-loop NTP TTT + outer-loop meta-learning，128K prefill 2.7× 加速 |
 
 ## 3. 隐式空间推理（1 篇）
 
 | 论文 | 发表 | 核心机制 |
 |---|---|---|
-| [DMLR](./%5BArxiv%202512.12623%5D%20DMLR/) | arXiv 2512.12623 | **Test-time + Training-free** 多模态 latent 推理，$L=4$ 可优化 latent think tokens + Dynamic Visual Injection |
+| [DMLR](./%5BArxiv%202512.12623%5D%20DMLR%20%E2%9C%85/) | arXiv 2512.12623 | **Test-time + Training-free** 多模态 latent 推理，$L=4$ 可优化 latent think tokens + Dynamic Visual Injection |

@@ -17,6 +17,7 @@ Eason 的论文阅读仓库（公开）。要读的论文都放进这里：在 Z
 
 ```sh
 python3 scripts/check_repository.py            # 提交前必跑：本地链接、论文目录 README、大文件、导出范围
+python3 scripts/mark_paper.py "<课题>/<论文目录>" --read   # 增删目录末尾 ✅ / ⭐ 并自动修全仓相对链接（支持 --star / --unstar / --sync-read）
 python3 scripts/repo_status.py                 # Eason 问「仓库现在怎么样 / 写得怎么样」时跑，照输出讲，不凭印象答
 scripts/verify_bibtex.sh "<课题>/<论文目录>"     # 核对单篇 BibTeX
 python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否连得上
@@ -29,7 +30,7 @@ python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否�
    - 「收录」「先放着」：只写卡片（`<课题>/<论文目录>/README.md`），标明仅基础收录。
    - 「批读」「继续读」：写 `<课题>/[会议 年份] 短名/`，含 `README.md`、`sections/`、`images/`，格式按 [docs/batch-reading-format.md](docs/batch-reading-format.md)（原文完整保留，批注插在段落之间）。
    - 卡片都带一节「对我们的用处」，1–3 行：哪个模块或做法，对哪个方向的哪件事有用；看不出就写「暂无」。本仓库公开，投稿中的匿名项目只写方向，不写项目名。
-3. **目录命名**：已确认发表用 `[CVPR 2025] 短名`，预印本用 `[Arxiv 2507.20198] 短名`。课题目录不够用时先问 Eason 再新建。
+3. **目录命名**：已确认发表用 `[CVPR 2025] 短名`，预印本用 `[Arxiv 2507.20198] 短名`。状态与重要度后缀放在目录末尾（纯单码点 `✅` `U+2705` / `⭐` `U+2B50`，禁用变体选择符 `U+FE0F`）：仅完成 `sections/` 逐节批读的目录末尾加 ` ✅`（如 `[ICLR 2026] MemGen ✅`），普通通读与仅卡片不加 `✅`；Eason 确认的重要论文加 ` ⭐`（同时具备时固定为 ` ✅⭐`）。统一用 `scripts/mark_paper.py` 增删，不要手动 `mv`。课题目录不够用时先问 Eason 再新建。
 4. **Agent 与 Robotic 是两大长期主线**：和 Agent 及大厂模型架构相关的论文都进 `Agent/<子方向>/`（7 个子方向：Foundation-Models、RSI、Harness、Memory、Evaluation-Benchmark、Domain-Agent、Economic-World-Model，按 [Agent/README.md](Agent/README.md) 判断）；具身机器人与世界模型相关的进 `Robotic/<子方向>/`（VLA-WM、VLA-RTC，见 [Robotic/README.md](Robotic/README.md)）。现有子方向都不合适时先问 Eason 再新建。
 5. **原文和图**来自 MinerU 解析（`full.md`、`images/`、`content_list.json`）。本机没有 `MINERU_TOKEN` 时停下告诉 Eason，不自己找替代来源冒充原文。
 
@@ -40,12 +41,13 @@ python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否�
 
 ## 读完一篇之后
 
-1. 更新课题 `README.md` 和根 `README.md` 的表格，篇数和实际目录一致。
-2. Zotero：标签改成 `read`，把仓库 README 用 `add-note` 写成一条笔记（带 `from-repo` 标签）。
-3. 刷新镜像：`zot.py export --collection "<课题>" --out zotero-export`。**必须带 `--collection`**，见禁区第 1 条。
-4. 往 [LESSONS.md](LESSONS.md) 记 0–3 条这篇论文教会我们的做法（读法、写法、画图、表格），没有就不记。
-5. 跑 `python3 scripts/check_repository.py`，报的错误修完（警告里新增的也看一眼）。
-6. **提交并直接推到 `main`**（Eason 2026-11-30 定的长期授权，不用再问）。提交信息：`feat: [短名] 批读完成` 或 `docs: [短名] 收录`。只提交这篇论文和它带来的索引改动。
+1. 若已完成 `sections/` 逐节批读，先跑 `python3 scripts/mark_paper.py "<课题>/<论文目录>" --read` 给目录末尾加上 ` ✅` 并同步全仓链接。
+2. 更新课题 `README.md` 和根 `README.md` 的表格，篇数和实际目录一致。
+3. Zotero：标签改成 `read`，把仓库 README 用 `add-note` 写成一条笔记（带 `from-repo` 标签）。
+4. 刷新镜像：`zot.py export --collection "<课题>" --out zotero-export`。**必须带 `--collection`**，见禁区第 1 条。
+5. 往 [LESSONS.md](LESSONS.md) 记 0–3 条这篇论文教会我们的做法（读法、写法、画图、表格），没有就不记。
+6. 跑 `python3 scripts/check_repository.py`，报的错误修完（警告里新增的也看一眼）。
+7. **提交并直接推到 `main`**（Eason 2026-11-30 定的长期授权，不用再问）。提交信息：`feat: [短名] 批读完成` 或 `docs: [短名] 收录`。只提交这篇论文和它带来的索引改动。
 
 ## 课题会话
 

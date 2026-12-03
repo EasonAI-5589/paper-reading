@@ -63,8 +63,9 @@ def main() -> int:
         topic_readme = "—" if topic == LOOSE else ("有" if (ROOT / topic / "README.md").is_file() else "无")
         rows.append((topic, len(items), len(deep), len(items) - len(deep), len(boxed), topic_readme))
 
+    starred = sum("\u2b50" in p.name for p in papers)
     print(f"# paper-reading 现状\n")
-    print(f"共 {len(papers)} 个论文目录：逐节批读 {read}，仅卡片 {cards}。\n")
+    print(f"共 {len(papers)} 个论文目录：逐节批读 {read}（✅），仅卡片 {cards}，重点标星 {starred}（⭐）。\n")
     print("| 课题目录 | 论文 | 批读 | 仅卡片 | 红框图 | 课题 README |")
     print("|---|---|---|---|---|---|")
     for row in rows:

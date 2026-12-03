@@ -1,0 +1,199 @@
+#!/usr/bin/env python3
+"""Toggle status/importance suffix badges on paper directories and update links.
+
+Suffix convention: `<BaseName> ✅` / `<BaseName> ⭐` / `<BaseName> ✅⭐`
+using single codepoints U+2705 (✅) and U+2B50 (⭐) without variation selectors.
+"""
+
+from __future__ import annotations
+
+import argparse
+import os
+import re
+import subprocess
+import sys
+from pathlib import Path
+from urllib.parse import quote, unquote, urlsplit, urlunsplit
+
+from check_repository import EXPORT_DIR, ROOT, tracked_files
+from repo_status import paper_dirs
+
+READ_BADGE = "\u2705"
+STAR_BADGE = "\u2b50"
+REWRITE_PATTERN = re.compile(r"(!?\[(?:[^\[\]]|\[[^\]]*\])*\])\(([^)]+)\)")
+
+
+def parse_badges(name: str) -> tuple[str, bool, bool]:
+    """Return `(base_name, has_read_badge, has_star_badge)` for a directory name."""
+    cleaned = name.replace("\ufe0f", "")
+    match = re.search(r"([\s\u2705\u2b50]+)$", cleaned)
+    tail = match.group(1) if match else ""
+    base = cleaned[: match.start()] if match else cleaned
+    return base, READ_BADGE in tail, STAR_BADGE in tail
+
+
+def format_dir_name(base: str, read: bool, star: bool) -> str:
+    """Build canonical directory name with ` ✅`, ` ⭐`, or ` ✅⭐` suffix."""
+    badges = (READ_BADGE if read else "") + (STAR_BADGE if star else "")
+    return f"{base} {badges}" if badges else base
+
+
+def has_deep_reading(paper_dir: Path) -> bool:
+    """Return True iff `paper_dir/sections/` contains at least one Markdown file."""
+    sections_dir = paper_dir / "sections"
+    return sections_dir.is_dir() and any(sections_dir.glob("*.md"))
+
+
+def resolve_input_dir(raw_path: str) -> Path:
+    """Resolve user-provided paper directory path inside ROOT and validate it."""
+    candidate = Path(raw_path)
+    resolved = candidate.resolve() if candidate.exists() else (ROOT / candidate).resolve()
+    if ROOT not in resolved.parents or not resolved.is_dir():
+        raise ValueError(f"not a paper directory inside repository: {raw_path}")
+    base, _, _ = parse_badges(resolved.name)
+    if not base.startswith("["):
+        raise ValueError(f"directory name does not start with '[': {resolved.relative_to(ROOT)}")
+    return resolved
+
+
+def rewrite_links(renames: dict[Path, Path]) -> int:
+    """Update Markdown links across tracked files (excluding zotero-export/)."""
+    updated_files = 0
+    for markdown in tracked_files():
+        rel = markdown.relative_to(ROOT)
+        if not markdown.is_file() or markdown.suffix.lower() != ".md" or rel.parts[0] == EXPORT_DIR:
+            continue
+
+        original = markdown.read_text(encoding="utf-8")
+        md_dir = markdown.parent.resolve()
+        in_fence = False
+        changed = False
+        new_lines: list[str] = []
+
+        def replace_match(match: re.Match[str]) -> str:
+            nonlocal changed
+            label_part = match.group(1)
+            raw_target = match.group(2)
+            stripped = raw_target.strip().strip("<>")
+            parts = stripped.split(maxsplit=1)
+            if not parts:
+                return match.group(0)
+            target = parts[0]
+            title_suffix = f" {parts[1]}" if len(parts) > 1 and "<" not in raw_target else ""
+            if "xxx." in target or target == "...":
+                return match.group(0)
+            parsed = urlsplit(target)
+            if parsed.scheme or parsed.netloc or target.startswith(("#", "mailto:")):
+                return match.group(0)
+            unquoted_path = unquote(parsed.path)
+            if not unquoted_path:
+                return match.group(0)
+
+            resolved = Path(os.path.normpath(md_dir / unquoted_path))
+            for candidate in (resolved, *resolved.parents):
+                if candidate in renames:
+                    old_dir = candidate
+                    new_dir = renames[old_dir]
+                    new_resolved = new_dir if resolved == old_dir else new_dir / resolved.relative_to(old_dir)
+                    rel_posix = Path(os.path.relpath(new_resolved, md_dir)).as_posix()
+                    if unquoted_path.startswith("./") and not rel_posix.startswith((".", "/")):
+                        rel_posix = "./" + rel_posix
+                    if unquoted_path.endswith("/") and not rel_posix.endswith("/"):
+                        rel_posix += "/"
+                    encoded_path = quote(rel_posix, safe="/.-_~")
+                    new_url = urlunsplit(("", "", encoded_path, parsed.query, parsed.fragment))
+                    if old_dir.name in label_part:
+                        label_part = label_part.replace(old_dir.name, new_dir.name)
+                    changed = True
+                    return f"{label_part}({new_url}{title_suffix})"
+            return match.group(0)
+
+        for line in original.splitlines(keepends=True):
+            if line.lstrip().startswith(("```", "~~~")):
+                in_fence = not in_fence
+                new_lines.append(line)
+                continue
+            if in_fence:
+                new_lines.append(line)
+                continue
+            new_lines.append(REWRITE_PATTERN.sub(replace_match, line))
+
+        if changed:
+            markdown.write_text("".join(new_lines), encoding="utf-8")
+            updated_files += 1
+
+    return updated_files
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(description="Manage ✅ / ⭐ suffixes on paper-reading directories.")
+    parser.add_argument("paths", nargs="*", help="Paper directory path(s) to update.")
+    read_group = parser.add_mutually_exclusive_group()
+    read_group.add_argument("--read", dest="read", action="store_const", const=True, help="Add ✅ suffix.")
+    read_group.add_argument("--unread", dest="read", action="store_const", const=False, help="Remove ✅ suffix.")
+    star_group = parser.add_mutually_exclusive_group()
+    star_group.add_argument("--star", dest="star", action="store_const", const=True, help="Add ⭐ suffix.")
+    star_group.add_argument("--unstar", dest="star", action="store_const", const=False, help="Remove ⭐ suffix.")
+    parser.add_argument(
+        "--sync-read",
+        action="store_true",
+        help="Sync ✅ suffix across all paper directories based on presence of sections/*.md.",
+    )
+    parser.add_argument("--dry-run", action="store_true", help="Show planned renames without modifying files.")
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = build_parser()
+    args = parser.parse_args(argv)
+
+    if args.sync_read:
+        if args.paths or args.read is not None:
+            parser.error("--sync-read cannot be combined with explicit paths or --read/--unread")
+        targets = [p.resolve() for p in paper_dirs()]
+    else:
+        if not args.paths or (args.read is None and args.star is None):
+            parser.error("provide paper path(s) with --read/--unread/--star/--unstar, or pass --sync-read")
+        try:
+            targets = [resolve_input_dir(p) for p in args.paths]
+        except ValueError as exc:
+            print(f"ERROR: {exc}", file=sys.stderr)
+            return 2
+
+    renames: dict[Path, Path] = {}
+    for old_dir in targets:
+        base, has_read, has_star = parse_badges(old_dir.name)
+        target_read = has_deep_reading(old_dir) if args.sync_read else (has_read if args.read is None else args.read)
+        target_star = has_star if args.star is None else args.star
+        new_name = format_dir_name(base, target_read, target_star)
+        if new_name != old_dir.name:
+            new_dir = old_dir.parent / new_name
+            if new_dir.exists() and new_dir.resolve() != old_dir:
+                print(f"ERROR: destination already exists: {new_dir.relative_to(ROOT)}", file=sys.stderr)
+                return 2
+            renames[old_dir] = new_dir
+
+    if not renames:
+        print("No directory renames needed.")
+        return 0
+
+    for old_dir, new_dir in sorted(renames.items()):
+        print(f"{old_dir.relative_to(ROOT)} -> {new_dir.relative_to(ROOT)}")
+
+    if args.dry_run:
+        return 0
+
+    for old_dir, new_dir in sorted(renames.items()):
+        subprocess.run(
+            ["git", "mv", str(old_dir.relative_to(ROOT)), str(new_dir.relative_to(ROOT))],
+            cwd=ROOT,
+            check=True,
+        )
+
+    updated_files = rewrite_links(renames)
+    print(f"Renamed {len(renames)} directory(ies); updated links in {updated_files} Markdown file(s).")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -370,7 +370,7 @@ curl -X POST "https://api.semanticscholar.org/recommendations/v1/papers/?fields=
 - Semantic Scholar 链接：从 paper detail 的 `paperId` 构造
 
 #### 参考示例
-见 [LatentMem 的 README](../Agent/Memory/%5BArxiv%202602.03036%5D%20LatentMem/README.md) 的 📊 Citation Landscape section。
+见 [LatentMem 的 README](../Agent/Memory/%5BArxiv%202602.03036%5D%20LatentMem%20%E2%9C%85/README.md) 的 📊 Citation Landscape section。
 
 ---
 
@@ -461,7 +461,7 @@ Step 3: Agent 补充详细解释，更新到对应 section 文件
 | 配置项 | 值 |
 |--------|-----|
 | 论文库位置 | 本仓库根目录，按课题分目录 |
-| 目录命名 | `[会议 年份] 论文名` |
+| 目录命名 | `[会议 年份] 论文名`（完成 `sections/` 逐节批读末尾加 ` ✅`，重点论文加 ` ⭐`） |
 | Section 文件命名 | `XX-section-name.md` |
 | 批注标记 | `> 💡 **标题**: 内容` |
 | GitHub 仓库 | `EasonAI-5589/paper-reading` |
@@ -472,8 +472,8 @@ Step 3: Agent 补充详细解释，更新到对应 section 文件
 
 | 论文 | 位置 |
 |------|------|
-| RoboBrain (CVPR 2025) | [Robotic/VLA-WM/[CVPR 2025] RoboBrain](../Robotic/VLA-WM/%5BCVPR%202025%5D%20RoboBrain/) |
-| RoboBrain 2.0 | [Robotic/VLA-WM/[Arxiv 2507.02029] RoboBrain-2.0](../Robotic/VLA-WM/%5BArxiv%202507.02029%5D%20RoboBrain-2.0/) |
+| RoboBrain (CVPR 2025) | [Robotic/VLA-WM/[CVPR 2025] RoboBrain ✅](../Robotic/VLA-WM/%5BCVPR%202025%5D%20RoboBrain%20%E2%9C%85/) |
+| RoboBrain 2.0 | [Robotic/VLA-WM/[Arxiv 2507.02029] RoboBrain-2.0 ✅](../Robotic/VLA-WM/%5BArxiv%202507.02029%5D%20RoboBrain-2.0%20%E2%9C%85/) |
 
 ---
 

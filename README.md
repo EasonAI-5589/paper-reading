@@ -76,27 +76,27 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 
 | 论文 | 会议 | 类型与方法特点 |
 |------|------|----------------|
-| [Survey: Memory in the Age of AI Agents](./Agent/Memory/%5BArxiv%202512.13564%5D%20Memory%20in%20the%20Age%20of%20AI%20Agents/) | arXiv 2512.13564 | **外置/综述** - Forms×Functions×Dynamics 三维分类框架，400+ 文献 |
-| [Coconut](./Agent/Memory/%5BICLR%202025%5D%20Coconut/) | ICLR 2025 | **隐式** - Chain of Continuous Thought，hidden state 直接反馈做 latent reasoning，涌现 BFS |
-| [MA-LMM](./Agent/Memory/%5BCVPR%202024%5D%20MA-LMM/) | CVPR 2024 | **外置** - Dual memory bank (visual+query) + MBC 压缩，在线逐帧处理，plug-and-play |
-| [G-Memory](./Agent/Memory/%5BNeurIPS%202025%5D%20G-Memory/) | NeurIPS 2025 Spotlight | **外置** - 三层图记忆 (Query→Insight→Interaction)，双向遍历 + agentic update |
-| [VisMem](./Agent/Memory/%5BArxiv%202511.11007%5D%20VisMem/) | arXiv 2511.11007 | **隐式** - 短期（视觉）+ 长期（语义）latent vision memory，特殊 token 按需调用，两阶段 GRPO |
-| [Mirage](./Agent/Memory/%5BArxiv%202506.17218%5D%20Mirage/) | arXiv 2506.17218 | **隐式** - Machine Mental Imagery，hidden state 重铸为 latent visual token，两阶段 SFT+RL |
-| [MemEvolve](./Agent/Memory/%5BArxiv%202512.18746%5D%20MemEvolve/) | ICML 2026 | **外置** - EvolveLab 四组件统一记忆库（12 套系统）+ 双层元进化，Flash-Searcher 最高 +17.06 pp（完整批读） |
-| [AgeMem](./Agent/Memory/%5BArxiv%202601.01885%5D%20AgeMem/) | arXiv 2601.01885 | **外置** - 统一 LTM+STM 为 tool action，三阶段渐进 RL + step-wise GRPO，5 benchmark SOTA |
+| [Survey: Memory in the Age of AI Agents](./Agent/Memory/%5BArxiv%202512.13564%5D%20Memory%20in%20the%20Age%20of%20AI%20Agents%20%E2%9C%85/) | arXiv 2512.13564 | **外置/综述** - Forms×Functions×Dynamics 三维分类框架，400+ 文献 |
+| [Coconut](./Agent/Memory/%5BICLR%202025%5D%20Coconut%20%E2%9C%85/) | ICLR 2025 | **隐式** - Chain of Continuous Thought，hidden state 直接反馈做 latent reasoning，涌现 BFS |
+| [MA-LMM](./Agent/Memory/%5BCVPR%202024%5D%20MA-LMM%20%E2%9C%85/) | CVPR 2024 | **外置** - Dual memory bank (visual+query) + MBC 压缩，在线逐帧处理，plug-and-play |
+| [G-Memory](./Agent/Memory/%5BNeurIPS%202025%5D%20G-Memory%20%E2%9C%85/) | NeurIPS 2025 Spotlight | **外置** - 三层图记忆 (Query→Insight→Interaction)，双向遍历 + agentic update |
+| [VisMem](./Agent/Memory/%5BArxiv%202511.11007%5D%20VisMem%20%E2%9C%85/) | arXiv 2511.11007 | **隐式** - 短期（视觉）+ 长期（语义）latent vision memory，特殊 token 按需调用，两阶段 GRPO |
+| [Mirage](./Agent/Memory/%5BArxiv%202506.17218%5D%20Mirage%20%E2%9C%85/) | arXiv 2506.17218 | **隐式** - Machine Mental Imagery，hidden state 重铸为 latent visual token，两阶段 SFT+RL |
+| [MemEvolve](./Agent/Memory/%5BArxiv%202512.18746%5D%20MemEvolve%20%E2%9C%85/) | ICML 2026 | **外置** - EvolveLab 四组件统一记忆库（12 套系统）+ 双层元进化，Flash-Searcher 最高 +17.06 pp（完整批读） |
+| [AgeMem](./Agent/Memory/%5BArxiv%202601.01885%5D%20AgeMem%20%E2%9C%85/) | arXiv 2601.01885 | **外置** - 统一 LTM+STM 为 tool action，三阶段渐进 RL + step-wise GRPO，5 benchmark SOTA |
 | [Mem-T](./Agent/Memory/%5BArxiv%202601.23014%5D%20Mem-T/) | arXiv 2601.23014 | **外置** - 层次化记忆数据库 + 密集化奖励训练 Memory Agent |
-| [MemSkill](./Agent/Memory/%5BArxiv%202602.02474%5D%20MemSkill/) | arXiv 2602.02474 | **外置** - Memory 操作 → 可学习可进化 skill，Controller(RL)+Executor+Designer 闭环 |
-| [LatentMem](./Agent/Memory/%5BArxiv%202602.03036%5D%20LatentMem/) | arXiv 2602.03036 | **隐式** - 可学习多智能体 latent memory，Memory Composer + LMPO，角色感知 + token 高效 |
-| [MemGen](./Agent/Memory/%5BICLR%202026%5D%20MemGen/) | ICLR 2026 | **隐式** - 生成式隐式记忆，推理-记忆交织，超 ExpeL/AWM 38% |
-| [MemoryLLM](./Agent/Memory/%5BICML%202024%5D%20MemoryLLM/) | ICML 2024 | **参数化** - Transformer 隐空间 memory pool (1B params)，免反传自更新，百万次更新无退化 |
-| [M+](./Agent/Memory/%5BICML%202025%5D%20M-Plus/) | ICML 2025 | **参数化** - MemoryLLM + CPU 端 Long-Term Memory + 联合训练检索器，知识保留 20k→160k+ |
-| [Titans](./Agent/Memory/%5BArxiv%202501.00663%5D%20Titans/) | arXiv 2501.00663 | **参数化** - Neural long-term memory (surprise + momentum + weight decay)，MAC/MAG/MAL，2M+ context |
-| [Nested Learning](./Agent/Memory/%5BNeurIPS%202025%5D%20Nested-Learning/) | NeurIPS 2025 | **参数化** - 嵌套优化范式，优化器 = 联想记忆，Continuum Memory System + Hope 架构 |
-| [ParamMem](./Agent/Memory/%5BArxiv%202602.23320%5D%20ParamMem/) | arXiv 2602.23320 | **参数化** - 参数化 reflection 记忆，LoRA 编码跨样本反思模式，~500 样本即有效 |
-| [In-Place TTT](./Agent/Memory/%5BICLR%202026%5D%20In-Place%20TTT/) | ICLR 2026 | **参数化** - MLP $W_{\text{down}}$ 复用为 fast weights，NTP 对齐目标 + chunk-wise 更新 |
-| ⭐ [LaCT (TTT Done Right)](./Agent/Memory/%5BArxiv%202505.23884%5D%20TTT-Done-Right/) | arXiv 2505.23884 | **参数化** - Large Chunk TTT (2K~1M)，GPU 利用率 <5%→70%，SwiGLU+Muon，三模态 |
-| [TTT-E2E](./Agent/Memory/%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext/) | arXiv 2512.23675 | **参数化** - SWA Transformer + inner-loop NTP TTT + outer-loop meta-learning，128K prefill 2.7× 加速 |
-| [DMLR](./Agent/Memory/%5BArxiv%202512.12623%5D%20DMLR/) | arXiv 2512.12623 | **隐式** - Test-time + Training-free 多模态 latent 推理，L=4 latent think tokens + Dynamic Visual Injection |
+| [MemSkill](./Agent/Memory/%5BArxiv%202602.02474%5D%20MemSkill%20%E2%9C%85/) | arXiv 2602.02474 | **外置** - Memory 操作 → 可学习可进化 skill，Controller(RL)+Executor+Designer 闭环 |
+| [LatentMem](./Agent/Memory/%5BArxiv%202602.03036%5D%20LatentMem%20%E2%9C%85/) | arXiv 2602.03036 | **隐式** - 可学习多智能体 latent memory，Memory Composer + LMPO，角色感知 + token 高效 |
+| [MemGen](./Agent/Memory/%5BICLR%202026%5D%20MemGen%20%E2%9C%85/) | ICLR 2026 | **隐式** - 生成式隐式记忆，推理-记忆交织，超 ExpeL/AWM 38% |
+| [MemoryLLM](./Agent/Memory/%5BICML%202024%5D%20MemoryLLM%20%E2%9C%85/) | ICML 2024 | **参数化** - Transformer 隐空间 memory pool (1B params)，免反传自更新，百万次更新无退化 |
+| [M+](./Agent/Memory/%5BICML%202025%5D%20M-Plus%20%E2%9C%85/) | ICML 2025 | **参数化** - MemoryLLM + CPU 端 Long-Term Memory + 联合训练检索器，知识保留 20k→160k+ |
+| [Titans](./Agent/Memory/%5BArxiv%202501.00663%5D%20Titans%20%E2%9C%85/) | arXiv 2501.00663 | **参数化** - Neural long-term memory (surprise + momentum + weight decay)，MAC/MAG/MAL，2M+ context |
+| [Nested Learning](./Agent/Memory/%5BNeurIPS%202025%5D%20Nested-Learning%20%E2%9C%85/) | NeurIPS 2025 | **参数化** - 嵌套优化范式，优化器 = 联想记忆，Continuum Memory System + Hope 架构 |
+| [ParamMem](./Agent/Memory/%5BArxiv%202602.23320%5D%20ParamMem%20%E2%9C%85/) | arXiv 2602.23320 | **参数化** - 参数化 reflection 记忆，LoRA 编码跨样本反思模式，~500 样本即有效 |
+| [In-Place TTT](./Agent/Memory/%5BICLR%202026%5D%20In-Place%20TTT%20%E2%9C%85/) | ICLR 2026 | **参数化** - MLP $W_{\text{down}}$ 复用为 fast weights，NTP 对齐目标 + chunk-wise 更新 |
+| ⭐ [LaCT (TTT Done Right)](./Agent/Memory/%5BArxiv%202505.23884%5D%20TTT-Done-Right%20%E2%9C%85/) | arXiv 2505.23884 | **参数化** - Large Chunk TTT (2K~1M)，GPU 利用率 <5%→70%，SwiGLU+Muon，三模态 |
+| [TTT-E2E](./Agent/Memory/%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext%20%E2%9C%85/) | arXiv 2512.23675 | **参数化** - SWA Transformer + inner-loop NTP TTT + outer-loop meta-learning，128K prefill 2.7× 加速 |
+| [DMLR](./Agent/Memory/%5BArxiv%202512.12623%5D%20DMLR%20%E2%9C%85/) | arXiv 2512.12623 | **隐式** - Test-time + Training-free 多模态 latent 推理，L=4 latent think tokens + Dynamic Visual Injection |
 
 #### 🧪 Evaluation & Benchmark（31 篇）
 Agent 任务与模拟环境基准（18 篇）、评测协议、失败归因与基准/榜单审计（13 篇）；全部 31 篇完整索引见 [Agent/Evaluation-Benchmark/README.md](./Agent/Evaluation-Benchmark/README.md)（下表列代表性通读与核心基准）：
@@ -126,8 +126,8 @@ Agent 任务与模拟环境基准（18 篇）、评测协议、失败归因与�
 | [CopilotJ](./Agent/Domain-Agent/%5BNature%20Methods%202026%5D%20CopilotJ/) | Nature Methods 2026 | **生物医学**（基础收录）- 对话式多智能体生物图像分析系统 |
 | [FinMem](./Agent/Domain-Agent/%5BarXiv%202311.13743%5D%20FinMem/) | arXiv 2311.13743 | **金融交易**（基础收录）- 分层记忆与角色设计的 LLM 交易 Agent |
 | [FinAgent](./Agent/Domain-Agent/%5BarXiv%202402.18485%5D%20FinAgent/) | arXiv 2402.18485 | **金融交易**（基础收录）- 多模态、工具增强的金融交易 Agent，双层反思 + 多样化记忆检索 |
-| [Eliza](./Agent/Domain-Agent/%5BarXiv%202501.06781%5D%20Eliza/) | arXiv 2501.06781 | **金融/Web3**（已批读）- Web3 友好的 AI Agent 操作系统 |
-| [Web3Agent](./Agent/Domain-Agent/%5BACM%20TWEB%202026%5D%20Web3Agent/) | ACM TWEB 2026 | **金融/Web3**（已批读）- LLM Agent 端到端链上操作，六模块流水线 + 领域专用 RAG，94.1% Query SR / 80.3% Op SR |
+| [Eliza](./Agent/Domain-Agent/%5BarXiv%202501.06781%5D%20Eliza%20%E2%9C%85/) | arXiv 2501.06781 | **金融/Web3**（已批读）- Web3 友好的 AI Agent 操作系统 |
+| [Web3Agent](./Agent/Domain-Agent/%5BACM%20TWEB%202026%5D%20Web3Agent%20%E2%9C%85/) | ACM TWEB 2026 | **金融/Web3**（已批读）- LLM Agent 端到端链上操作，六模块流水线 + 领域专用 RAG，94.1% Query SR / 80.3% Op SR |
 
 #### 🌍 Economic World Model（经济世界模型与多智能体仿真，21 篇）
 面向社会/人群、宏观政策、金融市场微观结构与制度共演化的多智能体经济世界模型；路线图与 L1–L6 能力阶梯见 [Agent/Economic-World-Model/README.md](./Agent/Economic-World-Model/README.md)，57 篇全景时间线见 [TIMELINE.md](./Agent/Economic-World-Model/TIMELINE.md)。
@@ -166,34 +166,34 @@ Agent 任务与模拟环境基准（18 篇）、评测协议、失败归因与�
 
 | 论文 | 会议 | 方法特点 |
 |------|------|----------|
-| [RoboBrain](./Robotic/VLA-WM/%5BCVPR%202025%5D%20RoboBrain/) | CVPR 2025 | LLaVA + A-LoRA/T-LoRA，ShareRobot 数据集 |
-| [RoboBrain 2.0](./Robotic/VLA-WM/%5BArxiv%202507.02029%5D%20RoboBrain-2.0/) | arXiv 2507.02029 | Qwen2.5-VL base，统一空间 + 时间推理 |
-| [RoboBrain 2.5](./Robotic/VLA-WM/%5BArxiv%202601.14352%5D%20RoboBrain-2.5/) | arXiv 2601.14352 | 精确 3D 空间推理 + 密集时间价值估计 |
-| [π0](./Robotic/VLA-WM/%5BCoRL%202025%5D%20pi0/) | CoRL 2025 | Flow matching policy |
-| [π0.5](./Robotic/VLA-WM/%5BCoRL%202025%5D%20pi0.5/) | CoRL 2025 Oral | VLM-based robot policy |
-| [π0.6-RECAP](./Robotic/VLA-WM/%5BICLR%202026%5D%20Pi0.6-RECAP/) | ICLR 2026 | CoT reasoning robot policy |
+| [RoboBrain](./Robotic/VLA-WM/%5BCVPR%202025%5D%20RoboBrain%20%E2%9C%85/) | CVPR 2025 | LLaVA + A-LoRA/T-LoRA，ShareRobot 数据集 |
+| [RoboBrain 2.0](./Robotic/VLA-WM/%5BArxiv%202507.02029%5D%20RoboBrain-2.0%20%E2%9C%85/) | arXiv 2507.02029 | Qwen2.5-VL base，统一空间 + 时间推理 |
+| [RoboBrain 2.5](./Robotic/VLA-WM/%5BArxiv%202601.14352%5D%20RoboBrain-2.5%20%E2%9C%85/) | arXiv 2601.14352 | 精确 3D 空间推理 + 密集时间价值估计 |
+| [π0](./Robotic/VLA-WM/%5BCoRL%202025%5D%20pi0%20%E2%9C%85/) | CoRL 2025 | Flow matching policy |
+| [π0.5](./Robotic/VLA-WM/%5BCoRL%202025%5D%20pi0.5%20%E2%9C%85/) | CoRL 2025 Oral | VLM-based robot policy |
+| [π0.6-RECAP](./Robotic/VLA-WM/%5BICLR%202026%5D%20Pi0.6-RECAP%20%E2%9C%85/) | ICLR 2026 | CoT reasoning robot policy |
 | ⭐ [π0.6-MEM](./Robotic/VLA-WM/%5BPI%202026%5D%20MEM/) | PI 2026-03 | **多尺度具身记忆** - 短时视频记忆（ViT 空时注意力）+ 长时语言记忆，支持 15 分钟长任务，in-context 自适应 |
-| [Cosmos Policy](./Robotic/VLA-WM/%5BArxiv%202601.16163%5D%20Cosmos-Policy/) | arXiv 2601.16163 | **Video Model → Policy**，Latent Frame Injection，零架构修改，LIBERO 98.5% / RoboCasa 67.1% / ALOHA 93.6% SOTA |
-| [Ctrl-World](./Robotic/VLA-WM/%5BICLR%202026%5D%20Ctrl-World/) | ICLR 2026 (`2510.10125`) | Stanford / 清华，面向机器人操作的可控生成式世界模型 |
-| [VLAW](./Robotic/VLA-WM/%5BarXiv%202602.12063%5D%20Iterative%20Co-Improvement%20of%20VLA%20Policy%20and%20World%20Model/) | arXiv 2602.12063 | 迭代修正世界模型过度乐观偏差 + 合成数据提升 VLA，DROID 5 任务 +39.2%（另见 [VLAW 精读副本](./Robotic/VLA-WM/%5BarXiv%202026%5D%20VLAW/)） |
-| [WoVR](./Robotic/VLA-WM/%5BarXiv%202602.13977%5D%20WoVR%20World%20Models%20as%20Reliable%20Simulators%20for%20VLA%20RL/) | arXiv 2602.13977 | Hallucination-aware RL 框架：KIR + PACE + Wan 5B World Model，LIBERO +29.3pp，真实机器人 +30pp |
-| ⭐ [Robo-Dopamine](./Robotic/VLA-WM/%5BCVPR%202026%5D%20Robo-Dopamine/) | CVPR 2026 | **通用过程奖励模型 GRM** - hop-based 相对进度 + 多视角融合 + PBRS policy-invariant shaping，150 rollouts → 95% SR |
-| [RLinf](./Robotic/VLA-WM/%5BarXiv%202509.15965%5D%20RLinf/) | arXiv 2509.15965 | **RL 训练系统** - M2Flow 宏微流变换，弹性流水线 + 上下文切换 + 自动调度，Embodied RL 2.43× 加速 |
-| ⭐ [Motus](./Robotic/VLA-WM/%5BArxiv%202512.13030%5D%20Motus/) | arXiv 2512.13030 | **统一 Latent Action World Model** - MoT（Wan5B+Qwen3-VL-2B+Action）三专家共享注意力，光流 latent action 跨本体 |
-| [Action-Sketcher](./Robotic/VLA-WM/%5BArxiv%202601.01618%5D%20Action-Sketcher/) | arXiv 2601.01618 | 北大 / BAAI，以视觉草图（Visual Sketches）衔接长程操作推理与动作执行 |
-| [LaST0](./Robotic/VLA-WM/%5BarXiv%202601.05248%5D%20LaST0/) | ICML 2026 (`2601.05248`) | 北大 / CUHK，面向机器人 VLA 的隐空间时空思维链（Latent Spatio-Temporal CoT） |
-| [Fast-WAM](./Robotic/VLA-WM/%5BArxiv%202603.16666%5D%20Fast-WAM/) | arXiv 2603.16666 | 清华 IIIS / 星海图，审视 World Action Models 推理时是否必须显式想象未来视频 |
-| [LeWorldModel](./Robotic/VLA-WM/%5BArxiv%202603.19312%5D%20LeWorldModel/) | arXiv 2603.19312 | Mila / NYU（Yann LeCun 等），从像素稳定端到端训练的 JEPA 世界模型 |
+| [Cosmos Policy](./Robotic/VLA-WM/%5BArxiv%202601.16163%5D%20Cosmos-Policy%20%E2%9C%85/) | arXiv 2601.16163 | **Video Model → Policy**，Latent Frame Injection，零架构修改，LIBERO 98.5% / RoboCasa 67.1% / ALOHA 93.6% SOTA |
+| [Ctrl-World](./Robotic/VLA-WM/%5BICLR%202026%5D%20Ctrl-World%20%E2%9C%85/) | ICLR 2026 (`2510.10125`) | Stanford / 清华，面向机器人操作的可控生成式世界模型 |
+| [VLAW](./Robotic/VLA-WM/%5BarXiv%202602.12063%5D%20Iterative%20Co-Improvement%20of%20VLA%20Policy%20and%20World%20Model%20%E2%9C%85/) | arXiv 2602.12063 | 迭代修正世界模型过度乐观偏差 + 合成数据提升 VLA，DROID 5 任务 +39.2%（另见 [VLAW 精读副本](./Robotic/VLA-WM/%5BarXiv%202026%5D%20VLAW%20%E2%9C%85/)） |
+| [WoVR](./Robotic/VLA-WM/%5BarXiv%202602.13977%5D%20WoVR%20World%20Models%20as%20Reliable%20Simulators%20for%20VLA%20RL%20%E2%9C%85/) | arXiv 2602.13977 | Hallucination-aware RL 框架：KIR + PACE + Wan 5B World Model，LIBERO +29.3pp，真实机器人 +30pp |
+| ⭐ [Robo-Dopamine](./Robotic/VLA-WM/%5BCVPR%202026%5D%20Robo-Dopamine%20%E2%9C%85/) | CVPR 2026 | **通用过程奖励模型 GRM** - hop-based 相对进度 + 多视角融合 + PBRS policy-invariant shaping，150 rollouts → 95% SR |
+| [RLinf](./Robotic/VLA-WM/%5BarXiv%202509.15965%5D%20RLinf%20%E2%9C%85/) | arXiv 2509.15965 | **RL 训练系统** - M2Flow 宏微流变换，弹性流水线 + 上下文切换 + 自动调度，Embodied RL 2.43× 加速 |
+| ⭐ [Motus](./Robotic/VLA-WM/%5BArxiv%202512.13030%5D%20Motus%20%E2%9C%85/) | arXiv 2512.13030 | **统一 Latent Action World Model** - MoT（Wan5B+Qwen3-VL-2B+Action）三专家共享注意力，光流 latent action 跨本体 |
+| [Action-Sketcher](./Robotic/VLA-WM/%5BArxiv%202601.01618%5D%20Action-Sketcher%20%E2%9C%85/) | arXiv 2601.01618 | 北大 / BAAI，以视觉草图（Visual Sketches）衔接长程操作推理与动作执行 |
+| [LaST0](./Robotic/VLA-WM/%5BarXiv%202601.05248%5D%20LaST0%20%E2%9C%85/) | ICML 2026 (`2601.05248`) | 北大 / CUHK，面向机器人 VLA 的隐空间时空思维链（Latent Spatio-Temporal CoT） |
+| [Fast-WAM](./Robotic/VLA-WM/%5BArxiv%202603.16666%5D%20Fast-WAM%20%E2%9C%85/) | arXiv 2603.16666 | 清华 IIIS / 星海图，审视 World Action Models 推理时是否必须显式想象未来视频 |
+| [LeWorldModel](./Robotic/VLA-WM/%5BArxiv%202603.19312%5D%20LeWorldModel%20%E2%9C%85/) | arXiv 2603.19312 | Mila / NYU（Yann LeCun 等），从像素稳定端到端训练的 JEPA 世界模型 |
 
 #### ⚡ VLA Real-Time Chunking（4 篇）
 VLA 实时推理加速 - Action Chunking 的异步执行与校正
 
 | 论文 | 会议 | 方法特点 |
 |------|------|----------|
-| [RTC](./Robotic/VLA-RTC/%5BNeurIPS%202025%5D%20RTC/) | NeurIPS 2025 | **Real-Time Chunking** - 推理时 inpainting 异步执行，无需重训练，高动态任务 |
+| [RTC](./Robotic/VLA-RTC/%5BNeurIPS%202025%5D%20RTC%20%E2%9C%85/) | NeurIPS 2025 | **Real-Time Chunking** - 推理时 inpainting 异步执行，无需重训练，高动态任务 |
 | [Training-time RTC](./Robotic/VLA-RTC/%5BArxiv%202512.05964%5D%20Training-time%20RTC/) | arXiv 2512.05964 | 训练时模拟延迟 + action prefix conditioning，RTC 的 drop-in 替代，更低开销 |
-| [VLASH](./Robotic/VLA-RTC/%5BArxiv%202512.01031%5D%20VLASH/) | arXiv 2512.01031 | MIT Han Lab，Future-State-Aware 异步推理，2.03× 加速 / 17.4× 反应延迟降低 |
-| [A2C2](./Robotic/VLA-RTC/%5BArxiv%202509.23224%5D%20A2C2%20Leave-No-Observation-Behind/) | arXiv 2509.23224 | 轻量校正头，per-step correction，+23% over RTC on Kinetix，plug-in |
+| [VLASH](./Robotic/VLA-RTC/%5BArxiv%202512.01031%5D%20VLASH%20%E2%9C%85/) | arXiv 2512.01031 | MIT Han Lab，Future-State-Aware 异步推理，2.03× 加速 / 17.4× 反应延迟降低 |
+| [A2C2](./Robotic/VLA-RTC/%5BArxiv%202509.23224%5D%20A2C2%20Leave-No-Observation-Behind%20%E2%9C%85/) | arXiv 2509.23224 | 轻量校正头，per-step correction，+23% over RTC on Kinetix，plug-in |
 
 ---
 
@@ -202,20 +202,20 @@ VLA 实时推理加速 - Action Chunking 的异步执行与校正
 
 | 论文 | 会议 | 方法特点 |
 |------|------|----------|
-| ⭐ [Survey](./MLLM-Token-Compression/%5BArxiv%202507.20198%5D%20Survey-Token-Compression/) | arXiv 2507.20198 | **综述** - 50+ 方法全景，4 位置 × 5 决策维度分类 |
-| [Survey (TechRxiv)](./MLLM-Token-Compression/%5BTechRxiv%202025%5D%20Survey-Token-Compression/) | TechRxiv 2025 | **综述** - Token 压缩全景综述 |
-| [FastV](./MLLM-Token-Compression/%5BECCV%202024%5D%20FastV/) | ECCV 2024 | 第 2 层后固定剪枝，简单高效 |
-| [SparseVLM](./MLLM-Token-Compression/%5BICML%202025%5D%20SparseVLM/) | ICML 2025 | 文本引导 + Token 回收 |
-| [PyramidDrop](./MLLM-Token-Compression/%5BCVPR%202025%5D%20PyramidDrop/) | CVPR 2025 | 金字塔式渐进剪枝 |
-| [SwiftVLM](./MLLM-Token-Compression/%5BArxiv%202602.03134%5D%20SwiftVLM/) | arXiv 2602.03134 | Bypass 范式 + DP 选层 |
-| [IDPruner](./MLLM-Token-Compression/%5BArxiv%202602.13315%5D%20IDPruner/) | arXiv 2602.13315 | Tencent AngelSlim，调和重要性与多样性的多模态视觉 Token 剪枝 |
-| [DivPrune](./MLLM-Token-Compression/%5BCVPR%202025%5D%20DivPrune/) | CVPR 2025 | MMDP 最大化 token 多样性 |
-| [VisionZip](./MLLM-Token-Compression/%5BCVPR%202025%5D%20VisionZip/) | CVPR 2025 | Text-agnostic，[CLS] attention + similarity merging |
-| [CDPruner](./MLLM-Token-Compression/%5BNeurIPS%202025%5D%20CDPruner/) | NeurIPS 2025 | DPP 条件多样性剪枝 |
-| [SCOPE](./MLLM-Token-Compression/%5BNeurIPS%202025%5D%20SCOPE/) | NeurIPS 2025 | Saliency + Coverage 联合优化 |
-| [VScan](./MLLM-Token-Compression/%5BTMLR%202026%5D%20VScan/) | TMLR 2026 | 两阶段 Global+Local Scan + Middle Layer Pruning |
-| [VisionTrim](./MLLM-Token-Compression/%5BICLR%202026%5D%20VisionTrim/) | ICLR 2026 | Training-free，DVTS (global-local 选) + TGVC (text-guided 补)，两阶段统一压缩 |
-| [HoloV](./MLLM-Token-Compression/%5BNeurIPS%202025%5D%20HoloV/) | NeurIPS 2025 | Crop-wise 自适应分配 + Diversity Variance，88.9% 剪枝保留 95.8% 性能 |
+| ⭐ [Survey](./MLLM-Token-Compression/%5BArxiv%202507.20198%5D%20Survey-Token-Compression%20%E2%9C%85/) | arXiv 2507.20198 | **综述** - 50+ 方法全景，4 位置 × 5 决策维度分类 |
+| [Survey (TechRxiv)](./MLLM-Token-Compression/%5BTechRxiv%202025%5D%20Survey-Token-Compression%20%E2%9C%85/) | TechRxiv 2025 | **综述** - Token 压缩全景综述 |
+| [FastV](./MLLM-Token-Compression/%5BECCV%202024%5D%20FastV%20%E2%9C%85/) | ECCV 2024 | 第 2 层后固定剪枝，简单高效 |
+| [SparseVLM](./MLLM-Token-Compression/%5BICML%202025%5D%20SparseVLM%20%E2%9C%85/) | ICML 2025 | 文本引导 + Token 回收 |
+| [PyramidDrop](./MLLM-Token-Compression/%5BCVPR%202025%5D%20PyramidDrop%20%E2%9C%85/) | CVPR 2025 | 金字塔式渐进剪枝 |
+| [SwiftVLM](./MLLM-Token-Compression/%5BArxiv%202602.03134%5D%20SwiftVLM%20%E2%9C%85/) | arXiv 2602.03134 | Bypass 范式 + DP 选层 |
+| [IDPruner](./MLLM-Token-Compression/%5BArxiv%202602.13315%5D%20IDPruner%20%E2%9C%85/) | arXiv 2602.13315 | Tencent AngelSlim，调和重要性与多样性的多模态视觉 Token 剪枝 |
+| [DivPrune](./MLLM-Token-Compression/%5BCVPR%202025%5D%20DivPrune%20%E2%9C%85/) | CVPR 2025 | MMDP 最大化 token 多样性 |
+| [VisionZip](./MLLM-Token-Compression/%5BCVPR%202025%5D%20VisionZip%20%E2%9C%85/) | CVPR 2025 | Text-agnostic，[CLS] attention + similarity merging |
+| [CDPruner](./MLLM-Token-Compression/%5BNeurIPS%202025%5D%20CDPruner%20%E2%9C%85/) | NeurIPS 2025 | DPP 条件多样性剪枝 |
+| [SCOPE](./MLLM-Token-Compression/%5BNeurIPS%202025%5D%20SCOPE%20%E2%9C%85/) | NeurIPS 2025 | Saliency + Coverage 联合优化 |
+| [VScan](./MLLM-Token-Compression/%5BTMLR%202026%5D%20VScan%20%E2%9C%85/) | TMLR 2026 | 两阶段 Global+Local Scan + Middle Layer Pruning |
+| [VisionTrim](./MLLM-Token-Compression/%5BICLR%202026%5D%20VisionTrim%20%E2%9C%85/) | ICLR 2026 | Training-free，DVTS (global-local 选) + TGVC (text-guided 补)，两阶段统一压缩 |
+| [HoloV](./MLLM-Token-Compression/%5BNeurIPS%202025%5D%20HoloV%20%E2%9C%85/) | NeurIPS 2025 | Crop-wise 自适应分配 + Diversity Variance，88.9% 剪枝保留 95.8% 性能 |
 
 📖 [方法对比总结](./MLLM-Token-Compression/methods-list.md)
 
@@ -245,7 +245,7 @@ paper-reading/
 ├── zotero/                          # 和 Zotero 的分工、插件清单、目录↔条目对照
 ├── zotero-export/                   # Zotero 笔记和批注的 Markdown 镜像（zot.py export 生成，不手改）
 ├── docs/batch-reading-format.md     # 批读格式与 MinerU 解析参考
-├── scripts/                         # check_repository.py、repo_status.py、verify_bibtex.sh
+├── scripts/                         # check_repository.py、mark_paper.py、repo_status.py、verify_bibtex.sh
 ├── AGENTS.md                        # agent 在本仓库的工作约定（CLAUDE.md 导入它）
 ├── LESSONS.md                       # 读论文学到的做法，待回流到 agent-skills
 ├── FIGURES.md                       # 读到的好图，figure-skills 参考图库候选
@@ -260,7 +260,7 @@ paper-reading/
 
 每篇论文包含：
 ```
-[会议 年份] 论文名/
+[会议 年份] 论文名 ✅/   # 只有完成 sections/ 逐节批读才加 ✅；Eason 确认重点加 ⭐（→ ✅⭐）
 ├── README.md           # 论文概览 + Section 导航
 ├── sections/           # 批读笔记（原文 + 内嵌批注）
 │   ├── 00-abstract.md
@@ -279,8 +279,12 @@ paper-reading/
 
 文件夹命名: `[会议 年份] 论文名`
 - 例: `[CVPR 2025] Chapter-Llama`
-- 例: `[NeurIPS 2025] CDPruner`
-- 例: `[Arxiv 2507.20198] Survey-Token-Compression`
+- 例: `[NeurIPS 2025] CDPruner ✅`
+- 例: `[Arxiv 2507.20198] Survey-Token-Compression ✅`
+
+状态与重要度后缀（放目录末尾，使用纯单码点字符）：
+- ` ✅`（`U+2705`）：已完成 `sections/` 逐节精读的论文目录（普通通读和仅收录卡片不加）
+- ` ⭐`（`U+2B50`）：Eason 指定的重点代表作；同时具备两者时固定为 ` ✅⭐`（统一通过 `scripts/mark_paper.py` 增删并自动更新全仓相对链接）
 
 ## 仓库维护
 
@@ -290,10 +294,17 @@ paper-reading/
 python3 scripts/check_repository.py
 ```
 
+批量同步已批读后缀 `✅`，或为指定论文增删 `✅` / `⭐`（自动 `git mv` 并同步相对链接）：
+
+```bash
+python3 scripts/mark_paper.py "<课题>/<论文目录>" --star
+python3 scripts/mark_paper.py --sync-read
+```
+
 验证单篇论文的 BibTeX 元数据：
 
 ```bash
-scripts/verify_bibtex.sh "Agent/Memory/[ICLR 2026] MemGen"
+scripts/verify_bibtex.sh "Agent/Memory/[ICLR 2026] MemGen ✅"
 ```
 
 不传目录时会检查仓库内所有包含 `README.md` 的目录。可通过

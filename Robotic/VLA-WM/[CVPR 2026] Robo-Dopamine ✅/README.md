@@ -44,6 +44,6 @@
 
 | 论文 | 关系 |
 |------|------|
-| [RoboBrain](../[CVPR%202025]%20RoboBrain/) | GRM 的 base model 来源 (RoboBrain 2.0) |
-| [RoboBrain 2.0](../[Arxiv%202507.02029]%20RoboBrain-2.0/) | 直接前作，提供预训练 VLM |
-| [pi0](../[CoRL%202025]%20pi0/) | Dopamine-RL 兼容的 policy 架构之一 |
+| [RoboBrain](../%5BCVPR%202025%5D%20RoboBrain%20%E2%9C%85/) | GRM 的 base model 来源 (RoboBrain 2.0) |
+| [RoboBrain 2.0](../%5BArxiv%202507.02029%5D%20RoboBrain-2.0%20%E2%9C%85/) | 直接前作，提供预训练 VLM |
+| [pi0](../%5BCoRL%202025%5D%20pi0%20%E2%9C%85/) | Dopamine-RL 兼容的 policy 架构之一 |
