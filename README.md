@@ -47,49 +47,28 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 |------|------|------|----------------------|
 | *待收录* | — | — | 准备收录 Kimi / DeepSeek / Qwen 等大厂架构级论文 |
 
-#### 🧬 Skill Evolution
-技能库演化、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化；路线图见 [Agent/Skill-Evolution/README.md](./Agent/Skill-Evolution/README.md)（已建 31 篇重点卡片），222 篇全景时间线（含 ⭐ 38 篇顶级机构与大佬精选，更新至 2026-12-02）见 [TIMELINE.md](./Agent/Skill-Evolution/TIMELINE.md)。
+#### 🧬 RSI（递归自我改进与自演化，45 篇）
+涵盖 RSI 综述与元审计（4 篇）及五大方向：代码/算法演化（3）、自指元改进（5）、冻结权重 Harness/Skill 自改进（20）、Harness×权重协同演化（7）、验证器共演化与祛魅门控（6）；完整分节地图、六大可复用机制与推荐阅读顺序见 [Agent/RSI/README.md](./Agent/RSI/README.md)，226 篇全景时间线见 [TIMELINE.md](./Agent/RSI/TIMELINE.md)。
 
-| 论文 | 会议 | 方法特点 |
-|------|------|----------|
-| [FunSearch](./Agent/Skill-Evolution/%5BNature%202024%5D%20FunSearch/) | Nature 2024 | 奠基作：LLM + 沙盒自动评估器 + 岛屿种群，在函数空间搜索发现数学与装箱新算法（仅收录） |
-| [AlphaEvolve](./Agent/Skill-Evolution/%5BArxiv%202506.13131%5D%20AlphaEvolve/) | arXiv 2506.13131 | DeepMind 工业级代码演化（收录 + 通读）：整文件 `SEARCH/REPLACE` diff 变异 + Gemini 2.0 Flash/Pro 混编 + 级联异步评估 + MAP-Elites/岛屿程序库；54 个矩阵乘目标刷新 14 项 SOTA，并落地 Borg/Pallas/XLA/TPU RTL |
-| [ShinkaEvolve](./Agent/Skill-Evolution/%5BICLR%202026%5D%20ShinkaEvolve/) | ICLR 2026 | Sakana AI 高样本效率开源演化框架：新颖度拒绝采样 + 岛屿交叉 + Bandit 选模型（仅收录） |
-| [DGM](./Agent/Skill-Evolution/%5BArxiv%202505.22954%5D%20DGM/) | arXiv 2505.22954 | Darwin Gödel Machine：开放式踏脚石归档 + Agent 改写自身源码，代码级 RSI 代表作（仅收录） |
-| [GEPA](./Agent/Skill-Evolution/%5BICLR%202026%5D%20GEPA/) | ICLR 2026 Oral | 读完整执行轨迹做自然语言反思变异 + 逐题帕累托采样，几百次 rollout 胜过数万次 GRPO（仅收录） |
-| [ReasoningBank](./Agent/Skill-Evolution/%5BICLR%202026%5D%20ReasoningBank/) | ICLR 2026 | 测试题流自评成败并提炼通用策略记忆，固定检索框架对照四种经验载体（仅收录） |
-| [AutoHarness](./Agent/Skill-Evolution/%5BArxiv%202603.03329%5D%20AutoHarness/) | arXiv 2603.03329 | Google DeepMind（已通读）：汤普森采样树搜索合成代码护栏/纯代码策略，145 题自测 100% 合法，Flash+Harness 2P 反超 Pro（56.3% vs 38.2%） |
-| [Hyperagents](./Agent/Skill-Evolution/%5BArxiv%202603.19461%5D%20Hyperagents/) | arXiv 2603.19461 | Meta / UBC：任务 Agent 与元修改器合一为可编辑程序，实现跨领域元认知自修改（仅收录） |
-| [Meta-Harness](./Agent/Skill-Evolution/%5BArxiv%202603.28052%5D%20Meta-Harness/) | arXiv 2603.28052 | Stanford：保留全量候选源码与原始轨迹，让编码 Agent 自主翻日志端到端改写 Harness（仅收录） |
-| [Self-Harness](./Agent/Skill-Evolution/%5BArxiv%202606.09498%5D%20Self-Harness/) | arXiv 2606.09498 | 做题模型自己聚类失败证据包，在显式可编辑面逐处改写 + 零退步回归门禁（仅收录） |
-| [Rethinking Harness Evolution](./Agent/Skill-Evolution/%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution/) | arXiv 2607.12227 | UW 等：等预算简单搜索基线 + 严格三切分检验，揭示无留出集评测下新题净收益归零风险（仅收录） |
-| [RHI](./Agent/Skill-Evolution/%5BArxiv%202607.15524%5D%20RHI/) | arXiv 2607.15524 | Sakana AI / UC Berkeley：历史成对反馈递归改 Harness，低推理设置反超满推理并省 60% 成本（仅收录） |
-| [JIT-Agent](./Agent/Skill-Evolution/%5BArxiv%202608.25593%5D%20JIT-Agent/) | arXiv 2608.25593 | NUS / EverMind AI / NTU（收录 + 通读）：训练 27B 模型按题现写四模块 Harness，9 基准均值 GLM-5.2 +7.7、DeepSeek-V4-Flash +8.8；全文无消融，公开训练数据与 DeepPlanning 测试集一一对应 |
-| [RRSI](./Agent/Skill-Evolution/%5BArxiv%202609.24972%5D%20RRSI/) | arXiv 2609.24972 | Google Cloud AI / UNC / Stanford / WUSTL（已通读）：提案侧 3 项 + 筛选侧 4 项正则化，三域八基准 OOD 全线正迁移且降 `36.3%` 策略 Token |
-| [MASS](./Agent/Skill-Evolution/%5BArxiv%202610.12176%5D%20MASS/) | arXiv 2610.12176 | UC Berkeley / Sakana AI：多智能体工作流演化与高分轨迹 SFT 交替自举，27B 内化协作（仅收录） |
-| [HSAD](./Agent/Skill-Evolution/%5BArxiv%202610.13000%5D%20HSAD/) | arXiv 2610.13000 | Samaya AI（已通读）：多臂探索 + 见真值教师写指导蒸馏给 8B 顾问实时注入；FrontierFinance `52.9% → 56.6%`（降本 `37%`） |
-| [Harness²](./Agent/Skill-Evolution/%5BArxiv%202610.14224%5D%20Harness2/) | arXiv 2610.14224 | Northwestern / Google Cloud AI（已通读）：无外部判分器双层递归（INV/DOM 双域 Propose–Probe–Compose + 经验库），三基准四配置全线涨分 |
-| [Harmony Harness](./Agent/Skill-Evolution/%5BArxiv%202610.15150%5D%20Harmony-Harness/) | arXiv 2610.15150 | Google Cloud AI / DeepMind：多目标帕累托分解 + 通用机制与环境适配因子化演化（仅收录） |
-| [SIM](./Agent/Skill-Evolution/%5BArxiv%202611.18856%5D%20SIM/) | arXiv 2611.18856 | Google Cloud AI / DeepMind / PSU（已通读）：面向优化器的按根因结构化自改进记忆，跨数据与跨模型续跑全胜 |
-| [GUARD](./Agent/Skill-Evolution/%5BArxiv%202611.23476%5D%20GUARD/) | arXiv 2611.23476 | Google Cloud AI：执行前自检项 + 方向性 Regret + Soft-HURT 门控防持续进化回归（仅收录） |
-| [BaseRSI](./Agent/Skill-Evolution/%5BArxiv%202611.24578%5D%20BaseRSI/) | arXiv 2611.24578 | CUHK-Shenzhen / NUS 等（收录 + 通读）：外层进化 Harness、内层免反传写进 VLM 权重，Qwen3.8-27B ID / OOD +11.7 / +6.1；约 2/3 来自提高看图分辨率 |
-| [Demystifying Autoresearch Harness](./Agent/Skill-Evolution/%5BArxiv%202611.28244%5D%20Demystifying-Autoresearch-Harness/) | arXiv 2611.28244 | HKUST / UTokyo / NTU / NVIDIA：独立记录+Context Folding 胜摘要，Skill Deletion 胜合并（仅收录） |
-| [HyperHarness](./Agent/Skill-Evolution/%5BArxiv%202611.29062%5D%20HyperHarness/) | arXiv 2611.29062 | Notre Dame / UCSB / Microsoft：训练共享生成器单遍按历史合成个性化 Harness，省 90% Token（仅收录） |
-| [Which Failure Does an Intervention Repair?](./Agent/Skill-Evolution/%5BArxiv%202611.29290%5D%20Which-Failure-Intervention-Repairs/) | arXiv 2611.29290 | 90 万条轨迹控制变量审计：揭示干预非加性、自进化 Skill 天花板与 20 题模型路由（仅收录） |
-| [AGL-SKILL](./Agent/Skill-Evolution/%5BArxiv%202611.31794%5D%20AGL-SKILL/) | arXiv 2611.31794 | Microsoft Research Asia：直接用 Coding Harness 当 Skill 优化器，5 基准全面领先专门方法（仅收录） |
-| [Failure Broadens, Success Sharpens](./Agent/Skill-Evolution/%5BArxiv%202611.33612%5D%20Failure-Broadens-Success-Sharpens/) | arXiv 2611.33612 | UW / Microsoft：双极性程序记忆（失败拓宽探索、成功锐化执行）+ 周期容量整理（仅收录） |
-| [TransHarness](./Agent/Skill-Evolution/%5BArxiv%202611.33757%5D%20TransHarness/) | arXiv 2611.33757 | 同题成败对比演化「触发条件-诊断指导」+ 跨任务回放筛选，DeepSWE 76.4% / TB2.1 95.5%（仅收录） |
-| [When Skills Fail to Compose](./Agent/Skill-Evolution/%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/) | arXiv 2611.34398 | 揭示单测 90%+ 技能直接组合跌至 7.6%，验证显式多步中间接口与兼容性评测必要性（仅收录） |
-| [Self-Regression-Test](./Agent/Skill-Evolution/%5BArxiv%202611.36802%5D%20Self-Regression-Test/) | arXiv 2611.36802 | 为每个 Skill 建正负向行为契约持久回归套件，留存率 +8.3~11.4 分（仅收录） |
-| [MASH](./Agent/Skill-Evolution/%5BArxiv%202611.38998%5D%20MASH/) | arXiv 2611.38998 | NUS / USTC / CMU / PolyU：沿 Node/Edge/Graph 三层做信息缺口去重诊断与渐进筛查（仅收录） |
-| [Where Self-Evolving Memory Loses Gains](./Agent/Skill-Evolution/%5BArxiv%202611.39847%5D%20Where-Self-Evolving-Memory-Loses-Gains/) | arXiv 2611.39847 | 剖析自进化记忆循环平台化三失效（重测噪声、共享组件串扰、修复不累积）（仅收录） |
+| 论文 | 会议 / ID | 方向与核心机制 |
+|------|-----------|----------------|
+| ⭐ [Survey: Two Perspectives on RSI](./Agent/RSI/%5BArxiv%202610.14625%5D%20Survey-RSI-Two-Perspectives/) | arXiv 2610.14625 | **综述** - 4 组 9 维统一 RSI 设计空间 + 深度学习/演化计算机制映射（附 `awesome-rsi`） |
+| ⭐ [Survey: What Improves, Who Drives It](./Agent/RSI/%5BArxiv%202611.37168%5D%20Survey-RSI-Roadmap/) | arXiv 2611.37168 | **综述** - 「What Improves × Who Drives Improve」双轴分类 + 7 阶段可靠 RSI 路线图 |
+| [Survey: Trustworthy RSI](./Agent/RSI/%5BArxiv%202610.35193%5D%20Survey-Trustworthy-RSI/) | arXiv 2610.35193 | **综述** - 可信 RSI 四主题 × 三视角 × S1–S4+RI 分阶段风险、退化与可控性框架 |
+| ⭐ [Auditing the Product, Not the Recursion](./Agent/RSI/%5BArxiv%202610.27610%5D%20Auditing-Product-Not-Recursion/) | arXiv 2610.27610 | **元审计** - 114 篇全文编码：90 篇自称 RSI 仅 22% 重跑 ≥2 轮，26 篇宣称改进器变强仅 **4 篇**同起点等预算对比 |
+| [AlphaEvolve](./Agent/RSI/%5BArxiv%202506.13131%5D%20AlphaEvolve/) | arXiv 2506.13131 | **代码演化**（已通读）- 整文件 diff 变异 + 级联评估 + MAP-Elites/岛屿程序库，54 矩阵乘破 14 SOTA 并落地 Borg/TPU |
+| [DGM](./Agent/RSI/%5BArxiv%202505.22954%5D%20DGM/) / [Hyperagents](./Agent/RSI/%5BArxiv%202603.19461%5D%20Hyperagents/) / [Skill^∞](./Agent/RSI/%5BArxiv%202610.35434%5D%20Skill-Infinity/) | 2505 / 2603 / 2610 | **自指元改进** - Agent 改写自身源码 / 跨领域元修改器 / Meta-Skill 递归优化自身（另含 [RSI-Opt](./Agent/RSI/%5BArxiv%202610.32026%5D%20RSI-Opt/)、[SIM](./Agent/RSI/%5BArxiv%202611.18856%5D%20SIM/)） |
+| [AutoHarness](./Agent/RSI/%5BArxiv%202603.03329%5D%20AutoHarness/) / [RRSI](./Agent/RSI/%5BArxiv%202609.24972%5D%20RRSI/) / [Harness²](./Agent/RSI/%5BArxiv%202610.14224%5D%20Harness2/) | arXiv 2603 / 2609 / 2610 | **冻结权重自改进**（已通读）- 代码护栏合成 / 七项正则化 OOD 提分降 36.3% Token / 无判分器双层递归（另含 [JIT-Agent](./Agent/RSI/%5BArxiv%202608.25593%5D%20JIT-Agent/)、[HSAD](./Agent/RSI/%5BArxiv%202610.13000%5D%20HSAD/)、[RSIAgent](./Agent/RSI/%5BArxiv%202609.15364%5D%20RSIAgent/)、[MaD-RSI](./Agent/RSI/%5BArxiv%202610.28201%5D%20MaD-RSI/)、[MESH](./Agent/RSI/%5BArxiv%202612.00733%5D%20MESH/) 等 20 篇） |
+| [Self-HPO](./Agent/RSI/%5BArxiv%202610.22791%5D%20Self-HPO/) / [CoEvo-RSI](./Agent/RSI/%5BArxiv%202610.25078%5D%20CoEvo-RSI/) / [Evo²](./Agent/RSI/%5BArxiv%202610.13025%5D%20Evo2/) | arXiv 2610 | **权重×Harness 共演化** - 交替 H/P 步联合超加性 / 双向历史继承治脑-身错配 / EvoTIDE 双角色交错 GRPO（另含 [Harness-Evolution-Ceiling](./Agent/RSI/%5BArxiv%202610.11655%5D%20Harness-Evolution-Ceiling/)、[HarnessRL](./Agent/RSI/%5BArxiv%202610.26426%5D%20HarnessRL/)、[MASS](./Agent/RSI/%5BArxiv%202610.12176%5D%20MASS/)、[BaseRSI](./Agent/RSI/%5BArxiv%202611.24578%5D%20BaseRSI/)） |
+| [UCoE](./Agent/RSI/%5BArxiv%202610.17609%5D%20UCoE/) / [Self-Regression-Test](./Agent/RSI/%5BArxiv%202611.36802%5D%20Self-Regression-Test/) | arXiv 2610 / 2611 | **验证器与组合门控** - 可执行验证器与 Harness 免训练共演化 / Skill 正负行为契约回归套件（全量 45 篇列表见 [Agent/RSI/README.md](./Agent/RSI/README.md)） |
 
-#### 🛠 Harness
-上下文工程、运行时防静默错误校验与 Agent 运行框架；目录说明见 [Agent/Harness/README.md](./Agent/Harness/README.md)。
+#### 🛠 Harness（静态/运行时框架与上下文工程，3 篇）
+上下文工程、组件受控解剖、运行时防静默错误校验与 Agent 运行框架（动态自改进演化统一在 [Agent/RSI](./Agent/RSI/)）；目录说明见 [Agent/Harness/README.md](./Agent/Harness/README.md)。
 
 | 论文 | 会议 | 方法特点 |
 |------|------|----------|
 | [RADAR](./Agent/Harness/%5BArxiv%202609.32528%5D%20RADAR/) | arXiv 2609.32528 | Independent / Purdue（已通读）：揭露 `DS-STAR` 580 条零分中 `69.8%` 为“代码跑通却交错”的静默错误；以证据保真探索 + 类型化算子运行时校验使总静默错误降 `-28.6%`（转换错降 `-70.2%`），但 `Scope/selection` 仍占残余 `55.7%` |
+| [Demystifying Autoresearch Harness](./Agent/Harness/%5BArxiv%202611.28244%5D%20Demystifying-Autoresearch-Harness/) | arXiv 2611.28244 | HKUST / UTokyo / NTU / NVIDIA（基础收录）：量化科研 Agent Harness 组件独立作用，证明独立实验记录 + Context Folding 胜摘要，选择性 Skill Deletion 胜合并 |
 | [Letting Models Manage Their Own Context](./Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/) | arXiv 2611.34147 | NVIDIA 实证报告（收录 + 通读）：同一框架 NOOA 里对比「框架管」和「模型自己管」上下文压缩，GPT-6.1 Sol 在 32K 预算下 21%→56%，但 Opus 5.5 几乎不用 API；后缀 KV 复用每次请求再省 4–15% prefill |
 
 #### 🧠 Memory（外置记忆 + 参数化记忆/TTT + 隐式记忆，21 篇）
@@ -248,8 +227,8 @@ paper-reading/
 ├── Agent/                           # 主线 1：Agent 与大厂底层模型架构（7 个子方向）
 │   ├── README.md                    # Agent 主线地图：子方向怎么分、新论文放哪
 │   ├── Foundation-Models/           # 大厂旗舰模型架构与技术报告（Kimi / DeepSeek / Qwen 等）
-│   ├── Skill-Evolution/             # 技能库演化与 Agent/Harness 递归自改进
-│   ├── Harness/                     # 上下文工程、运行时防静默校验与运行框架
+│   ├── RSI/                         # 递归自我改进（RSI）全谱系：综述/代码演化/自指/Harness×权重共演化
+│   ├── Harness/                     # 静态/运行时框架、上下文工程、组件解剖与防静默错误校验
 │   ├── Memory/                      # 外置记忆 + 参数化记忆/TTT + 隐式记忆（三合一）
 │   ├── Evaluation-Benchmark/        # Agent 任务基准（Benchmark）与评测/归因审计（Evaluation）
 │   ├── Domain-Agent/                # 垂直领域 Agent（科研 / 生物医学 / 金融与链上）

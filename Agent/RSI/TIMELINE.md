@@ -1,8 +1,8 @@
-# Agent 自进化与 Harness 演化文献时间线（222 篇）
+# Agent RSI 与自进化文献时间线（226 篇）
 
-整理日期：2026-11-25 基础版 + 2026-12-02 补录至 2026-11-30（脱敏归档，共 222 篇，其中 `⭐` 标注顶级机构与代表大佬工作 38 篇）。
+整理日期：2026-11-25 基础版 + 2026-12-02 补录至 2026-11-30 + 2026-12-03 补录 4 篇核心 RSI（脱敏归档，共 226 篇，其中 `⭐` 标注顶级机构与代表大佬工作 38 篇）。
 
-- 路线图与首批 12 篇重点论文卡片见 [README.md](./README.md)。
+- 路线图与 45 篇重点论文卡片见 [README.md](./README.md)。
 
 
 ## ⭐ 顶级机构与代表大佬精选索引（共 38 篇）
@@ -72,7 +72,7 @@
 | 综述 | 9 | 综述文章 |
 | 其他 | 1 | 不属于以上几类 |
 
-## 全部文献时间线（共 222 篇）
+## 全部文献时间线（共 226 篇）
 
 
 ### 2023 年及以前（5 篇）
@@ -358,3 +358,12 @@
 | 2026-11-30 | [Pushing the Error Frontier (RSI Self-Distillation)](https://arxiv.org/abs/2611.40408) | Renmin University of China | 同时改权重 | 面向长程 Agent 的前沿对齐自蒸馏，攻克前期顺利、后期卡死的误差前沿 |
 | 2026-11-30 | [Local-First RSI](https://arxiv.org/abs/2611.40944) | Huawei | 改 Harness | 完全跑在消费级 Apple Silicon 上的确定性验证器本地自改进闭环（LDV-RSI） |
 | 2026-11-30 | [EnvOpt](https://arxiv.org/abs/2611.41901) | Zisu Huang 等（Chong Luo / Dongdong Chen 等） | 同时改权重 | 闭环环境优化的数据驱动 RSI：把工具 Agent 演化出的可执行环境持续反哺后训练 |
+
+### 2026 年 12 月初补录（4 篇）
+
+| 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 |
+|---|---|---|---|---|
+| 2026-09-14 | [RSIAgent](https://arxiv.org/abs/2609.15364) | Sibo Zhu / Biwei Huang 等 | 改 Harness | 免训练 Curriculum-Actor-Verifier + broad-then-deep 自主探索因果记忆，Kimi-K3/GLM-5.3 在 OSWorld-v2 反超 GPT-6 |
+| 2026-10-23 | [RSI-Opt](https://arxiv.org/abs/2610.32026) | Binghang Lu / Guang Lin 等 | 改 Harness | 面向神经网络训练的 RSI 优化器 Agent，演化 Prompt/手册/代码库/决策节拍，PDE 误差降 `2.7×–8.8×` |
+| 2026-10-26 | [Trustworthy RSI Survey](https://arxiv.org/abs/2610.35193) | Jiayue Pu / Jun Xu 等 | 综述 | 可信 RSI 综述：四主题 × 三视角 × S1–S4+RI 分阶段风险、约束保持与可控性框架 |
+| 2026-12-01 | [MESH](https://arxiv.org/abs/2612.00733) | Sizhe Tang / Tian Lan | 改 Harness | 显式全局假设信念（Beliefs）与候选解双层共演化，MLGym & MLE-bench 19 题拿 17 项第一 |

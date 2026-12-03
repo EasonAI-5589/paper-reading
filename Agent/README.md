@@ -7,8 +7,8 @@ Agent 是本仓库与 [Robotic](../Robotic/) 并列的两大长期主线之一�
 | 子方向 | 收什么 | 不收什么 |
 |---|---|---|
 | [Foundation-Models](./Foundation-Models/) | 大厂旗舰底座模型的架构级论文与系统技术报告（如 Kimi、DeepSeek、Qwen、Claude、Gemini 的注意力/MoE/长上下文/Agentic 后训练） | 纯外置记忆或测试时权重记忆进 Memory；纯运行时框架进 Harness |
-| [Skill-Evolution](./Skill-Evolution/) | 技能库、经验沉淀、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化（AlphaEvolve 谱系） | 纯上下文压缩进 Harness；纯记忆读写进 Memory |
-| [Harness](./Harness/) | Agent 运行框架、运行时防静默错误校验与上下文工程（压缩、KV 复用、框架与模型分工） | 单讲记忆存储检索的进 Memory；自进化搜 Harness 的进 Skill-Evolution |
+| [RSI](./RSI/) | 递归自我改进（RSI）全谱系：综述与元审计、代码/算法演化（AlphaEvolve 系）、自指元改进、冻结权重 Harness/Skill 自改进、Harness×权重协同演化、验证器共演化与防退化门控 | 静态/运行时 Harness 设计与上下文工程进 Harness；纯记忆存取进 Memory |
+| [Harness](./Harness/) | Agent 静态/运行时框架、上下文工程（压缩、KV 复用）、组件解剖与执行期防静默错误校验 | 动态闭环改写 Harness/Skill/权重的递归自改进进 RSI；纯记忆存储检索进 Memory |
 | [Memory](./Memory/) | Agent 记忆系统全谱系：外置/架构记忆、参数化记忆与 TTT（Fast Weights）、隐式空间（Latent）记忆与推理 | 大厂通用底座架构技术报告进 Foundation-Models |
 | [Evaluation-Benchmark](./Evaluation-Benchmark/) | Agent 任务与模拟环境基准（Benchmark）、评测协议、失败归因与技能转化审计（Evaluation） | 纯上下文与运行时框架进 Harness；纯技能自改进进 Skill-Evolution |
 | [Domain-Agent](./Domain-Agent/) | 垂直专业领域 Agent 系统：自主科研（Research）、生物医学（Bio）、金融决策与链上操作（Finance & Web3） | 通用/金融评测基准进 Evaluation-Benchmark；多智能体市场仿真进 Economic-World-Model |
@@ -34,6 +34,7 @@ Agent 是本仓库与 [Robotic](../Robotic/) 并列的两大长期主线之一�
 | `Agent/Parametric-Memory/*`、`Agent/Latent-Memory/*` | 合并入 `Agent/Memory/` |
 | `Agent/Research-Agent/*`、`Agent/Bio-Agent/*`、`Agent/Finance-Agent/*` | 合并入 `Agent/Domain-Agent/` |
 | `Economic-World-Model/` | `Agent/Economic-World-Model/` |
+| `Agent/Skill-Evolution/`（拆分重整） | 升级为 `Agent/RSI/`（45 篇，含 4 篇综述/元审计 + 5 大 RSI 方向）；静态组件解剖 `Demystifying-Autoresearch-Harness` 迁入 `Agent/Harness/` |
 | *(新建)* | `Agent/Foundation-Models/`（大厂架构级论文与技术报告） |
 | `VLA-WM/`、`VLA-RTC/` | 迁入顶层 `Robotic/`（`Robotic/VLA-WM/`、`Robotic/VLA-RTC/`） |
 

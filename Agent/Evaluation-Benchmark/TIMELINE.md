@@ -1,8 +1,8 @@
 # Agent 评测与基准文献时间线（63 篇）
 
-整理日期：2026-12-03（共 **63 篇**：含本目录 **30 篇**重点卡片/通读精读 + **17 篇**源自 [Skill-Evolution 时间线](../Skill-Evolution/TIMELINE.md) 的自进化/记忆基准交叉条目 + **16 篇**支柱与衍生工作对照条目；其中 `⭐` 标注代表性谱系与高影响工作 **32 篇**）。
+整理日期：2026-12-03（共 **63 篇**：含本目录 **30 篇**重点卡片/通读精读 + **17 篇**源自 [RSI 时间线](../RSI/TIMELINE.md) 的自进化/记忆基准交叉条目 + **16 篇**支柱与衍生工作对照条目；其中 `⭐` 标注代表性谱系与高影响工作 **32 篇**）。
 
-- 本目录导览与 30 篇逐篇卡片见 [README.md](./README.md)；自进化方法侧全景见 [Skill-Evolution/TIMELINE.md](../Skill-Evolution/TIMELINE.md)；强关联跨子方向代表作参见 [RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR/)（Harness 运行时静默错误审计）与 [HSAD](../Skill-Evolution/%5BArxiv%202610.13000%5D%20HSAD/)（结构化建议蒸馏回归对照）。
+- 本目录导览与 30 篇逐篇卡片见 [README.md](./README.md)；自进化方法侧全景见 [RSI/TIMELINE.md](../RSI/TIMELINE.md)；强关联跨子方向代表作参见 [RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR/)（Harness 运行时静默错误审计）与 [HSAD](../RSI/%5BArxiv%202610.13000%5D%20HSAD/)（结构化建议蒸馏回归对照）。
 
 ---
 
@@ -76,7 +76,7 @@
 | 2023-10-10 | ⭐ [SWE-bench](https://arxiv.org/abs/2310.06770) | Princeton NLP | 环境与支柱基准 | 从 12 个真实 Python 仓库抽取 2,294 道 GitHub Issue 修复任务，以仓库原有单元测试验收补丁。 |
 | 2023-11-21 | ⭐ [GAIA](https://arxiv.org/abs/2311.12983) | Meta FAIR、HuggingFace 等 | 环境与支柱基准 | 面向通用 AI 助手的多模态、网页浏览与工具协同基准，人类 92% vs 早期 GPT-4 插件版 15%。 |
 | 2024-04-11 | ⭐ [OSWorld](https://arxiv.org/abs/2404.07972) | HKU、Salesforce Research 等 | 环境与支柱基准 | 真实 Ubuntu/Windows/macOS 虚拟机桌面多应用开放任务与基于终态的执行验证框架。 |
-| 2024-06-13 | [StreamBench](https://arxiv.org/abs/2406.08747) | Cheng-Kuang Wu 等（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 用连续输入加反馈任务流评测 Agent 能否在实际使用中在线持续改进。 |
+| 2024-06-13 | [StreamBench](https://arxiv.org/abs/2406.08747) | Cheng-Kuang Wu 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 用连续输入加反馈任务流评测 Agent 能否在实际使用中在线持续改进。 |
 | 2024-06-17 | ⭐ [τ-bench](https://arxiv.org/abs/2406.12045) | Shunyu Yao 等（Princeton / Sierra） | 环境与支柱基准 | 模拟用户与 API 工具代理多轮对话并比对数据库终态，提出衡量可靠性的 `pass^k`（GPT-4o `pass^8 < 25%`）。 |
 | 2024-10-09 | ⭐ [MLE-bench](https://arxiv.org/abs/2410.07095) | OpenAI | 环境与支柱基准 | 收录 75 场真实 Kaggle ML 工程竞赛并对齐奖牌榜，测试数据准备、训模与实验迭代全流程。 |
 | 2024-12-18 | ⭐ [TheAgentCompany](./%5BNeurIPS%202025%5D%20TheAgentCompany/)（NeurIPS 2025，[本地卡片](./%5BNeurIPS%202025%5D%20TheAgentCompany/)） | CMU / Duke（Graham Neubig 等） | 环境与支柱基准 | 自托管 GitLab/RocketChat/ownCloud/Plane 企业栈与 17 位虚拟 NPC 同事协作 175 题；最强模型全通仅 `30.3%`，Finance/ownCloud ≤`12.9%`。 |
@@ -89,18 +89,18 @@
 | 2025-04-02 | ⭐ [PaperBench](https://arxiv.org/abs/2504.01848) | OpenAI | 环境与支柱基准 | 从零复现 20 篇 ICML 2024 Oral/Spotlight 论文代码与实验，细化为 8,316 条层级 Rubric；Claude 3.5 Sonnet 仅得 `21.0%`。 |
 | 2025-04-16 | ⭐ [BrowseComp](https://arxiv.org/abs/2504.12516) | OpenAI | 环境与支柱基准 | 1,266 道高纠缠网页深搜短答案题，直接检验持续网络浏览与信息发现韧性。 |
 | 2025-04-30 | ⭐ [Who&When](./%5BICML%202025%5D%20Who-and-When/)（ICML 2025 Spotlight，[本地卡片](./%5BICML%202025%5D%20Who-and-When/)） | PSU / Duke / UW / NTU / AG2AI | 失败归因、裁判与安全审计 | 首次形式化反事实「最早决定性错误 $(i^*, t^*)$」，建 184 条人工归因轨迹；`All-at-Once` 辨人强、`Step-by-Step` 辨步强，长轨迹 Step 准度近 0%。 |
-| 2025-05-17 | [LifelongAgentBench](https://arxiv.org/abs/2505.11942) | Junhao Zheng 等（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 在 DB/OS/KG 环境中评终身学习 Agent，揭示朴素经验回放受无关信息与上下文长度限制收效有限。 |
+| 2025-05-17 | [LifelongAgentBench](https://arxiv.org/abs/2505.11942) | Junhao Zheng 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 在 DB/OS/KG 环境中评终身学习 Agent，揭示朴素经验回放受无关信息与上下文长度限制收效有限。 |
 | 2025-05-22 | ⭐ [AGENTIF](./%5BNeurIPS%202025%5D%20AgentIF/)（NeurIPS 2025 Spotlight，[本地卡片](./%5BNeurIPS%202025%5D%20AgentIF/)） | 清华大学 / 智谱 AI | 办公、金融与长程任务 | 从 50 个真实 Agent 系统抽取 707 条双语长指令 / 8,415 条约束；所有模型完美通过率 `<30%`，`Condition`/`Tool` 坍塌，>6,000 词归零。 |
 | 2025-05-31 | ⭐ [AgentAuditor](./%5BNeurIPS%202025%5D%20AgentAuditor/)（NeurIPS 2025，[本地卡片](./%5BNeurIPS%202025%5D%20AgentAuditor/)） | NYUAD / NTU / USyd / MBZUAI | 失败归因、裁判与安全审计 | 结构语义特征 + 无参层次聚类（FINCH）+ RAG-CoT 推理记忆构建人类级安全与安防裁判，并发布 2,293 条 Strict/Lenient 双标 ASSEBench。 |
 | 2025-06-09 | ⭐ [τ²-Bench](https://arxiv.org/abs/2506.07982) | Sierra / NYU / Princeton（ICML 2026 Spotlight） | 环境与支柱基准 | 将对话 Agent 扩展至「用户也可调用工具改动共享世界状态」的双控制协同排障场景（telecom/retail/airline）。 |
 | 2025-06-16 | [xbench](https://arxiv.org/abs/2506.13651) | Kaiyuan Chen 等 | 办公、金融与长程任务 | 按真实行业生产力定义评测与技术市场契合度（TMF），首发招聘寻访（50 题）与营销投放匹配（50 题 × 836 达人池）。 |
-| 2025-07-07 | [MemoryAgentBench](https://arxiv.org/abs/2507.05257) | Yuanzhe Hu 等（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 围绕精确检索、测试时学习、长程理解与选择性遗忘四维度评测 Agent 记忆系统。 |
+| 2025-07-07 | [MemoryAgentBench](https://arxiv.org/abs/2507.05257) | Yuanzhe Hu 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 围绕精确检索、测试时学习、长程理解与选择性遗忘四维度评测 Agent 记忆系统。 |
 | 2025-08-12 | ⭐ [OdysseyBench](./%5BArxiv%202508.09124%5D%20OdysseyBench/)（[本地卡片](./%5BArxiv%202508.09124%5D%20OdysseyBench/)） | University of Edinburgh & Microsoft | 办公、金融与长程任务 | 602 道多日跨 Word/Excel/PDF/Email/Calendar 工作流；`GPT-5`/`o3` 在 3 应用协作上陡跌，`summary chunk` RAG 用 20% Token 反超长上下文。 |
 | 2025-09-03 | ⭐ [AgenTracer](./%5BICLR%202026%5D%20AgenTracer/)（ICLR 2026，[本地卡片](./%5BICLR%202026%5D%20AgenTracer/)） | NUS / CUHK / OPPO / NTU | 失败归因、裁判与安全审计 | 「反事实动作替换重跑 + 程序化注入」自动合成 TracerTraj-2.5K 并用 GRPO 训成 `AgenTracer-8B`，Who&When 显著超越前沿闭源模型。 |
 | 2025-09-17 | ⭐ [Aegis](./%5BICLR%202026%5D%20Aegis/)（ICLR 2026，[本地卡片](./%5BICLR%202026%5D%20Aegis/)） | PKU / BIGAI / THU / NUS | 失败归因、裁判与安全审计 | 按 MAST 14 类错因对 6 框架成功轨迹受控注入合成 9,533 条失败样本，横评 SFT（域内最强）/ GRPO（OOD 最稳）/ 解耦对比学习。 |
 | 2025-10-05 | ⭐ [GDPval](./%5BICLR%202026%5D%20GDPval/)（ICLR 2026，[本地卡片](./%5BICLR%202026%5D%20GDPval/)） | OpenAI | 办公、金融与长程任务 | 覆盖 9 行业 44 职业的 1,320 道经济价值任务，计入 109 分钟 / $86 人工审校返工账本，`GPT-5` 才勉强扭转净提速提效，转 PNG 自查涨 +5 pp。 |
-| 2025-10-20 | [MemoryBench](https://arxiv.org/abs/2510.17281) | THUIR（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 用模拟用户反馈跨领域跨语言评测持续学习，主流基线远未达可用水平。 |
-| 2025-11-25 | ⭐ [Evo-Memory](https://arxiv.org/abs/2511.20857) | UIUC、Google DeepMind（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 将 10 套数据集改造为任务流评测 10+ 记忆模块；简洁 `ExpRAG` 击败复杂设计，收益依赖任务相似度。 |
+| 2025-10-20 | [MemoryBench](https://arxiv.org/abs/2510.17281) | THUIR（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 用模拟用户反馈跨领域跨语言评测持续学习，主流基线远未达可用水平。 |
+| 2025-11-25 | ⭐ [Evo-Memory](https://arxiv.org/abs/2511.20857) | UIUC、Google DeepMind（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 将 10 套数据集改造为任务流评测 10+ 记忆模块；简洁 `ExpRAG` 击败复杂设计，收益依赖任务相似度。 |
 
 ### 2026 年 1–8 月（21 篇）
 
@@ -112,20 +112,20 @@
 | 2026-01-28 | ⭐ [DeepSearchQA](./%5BArxiv%202601.20975%5D%20DeepSearchQA/)（[本地卡片](./%5BArxiv%202601.20975%5D%20DeepSearchQA/)） | Google DeepMind / Search / Kaggle | 办公、金融与长程任务 | 900 道 17 领域多跳集合召回题，设“夹带冗余（对冲）”独立分桶；榜首 F1 `81.9` 但严格全对仅 `66.1%`，受困 Excel 盲区与停搜准度。 |
 | 2026-02-10 | ⭐ [EcoGym](./%5BNeurIPS%202026%5D%20EcoGym/)（NeurIPS 2026，[本地通读](./%5BNeurIPS%202026%5D%20EcoGym/)） | OPPO AI Agent Team | 办公、金融与长程任务 | 统一 POMDP 三经济沙盒（Vending/Freelance/Operation）365 天千步连续决策；`Gemini-3-Pro` 赢前两项而 `Claude-Sonnet-4.5` 统治 Operation（超人类 1,404）。 |
 | 2026-02-13 | ⭐ [SkillsBench](./%5BNeurIPS%202026%5D%20SkillsBench/)（NeurIPS 2026，[本地卡片](./%5BNeurIPS%202026%5D%20SkillsBench/)） | UC Berkeley / Stanford / CMU / OSU 等 | 技能与持续学习基准 | 87 题 × 18 配置 `No Skills vs Curated Skills`（`33.9%→50.5%`, `+16.6 pp`）；自写 Skill 全线跌分 `-8.1~-11.5 pp`，`1–3` 个聚焦简短 Skill 最优。 |
-| 2026-03-16 | [SWE-Skills-Bench](https://arxiv.org/abs/2603.15401) | Tingxu Han 等（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 把 98 个公开技能配到固定代码仓跑 3,920 组配对实验；92 个无显著效应，总通过率仅从 `76.6% → 76.9%`。 |
+| 2026-03-16 | [SWE-Skills-Bench](https://arxiv.org/abs/2603.15401) | Tingxu Han 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 把 98 个公开技能配到固定代码仓跑 3,920 组配对实验；92 个无显著效应，总通过率仅从 `76.6% → 76.9%`。 |
 | 2026-04-07 | [FrontierFinance (Computer-Use)](https://arxiv.org/abs/2604.05912) | Michael Krumdick 等 | 办公、金融与长程任务 | **同名早发基准**：25 道平均需 >18 小时人工的长程财务建模 Computer-Use 任务及专家基线（人类显著优于前沿 LLM）。 |
 | 2026-05-18 | ⭐ [Scalable Environments Drive Generalizable Agents](https://arxiv.org/abs/2605.18181) | Jiayi Zhang, Fanqi Kong, Guibin Zhang 等 | 环境与支柱基准 | 提出环境规则集分布扩展（Environment Scaling）分类学，论证通用代理需跨越可执行规则集而非只堆轨迹/题量。 |
-| 2026-05-18 | [EvoMemBench](https://arxiv.org/abs/2605.18421) | Yuyao Wang 等（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 15 种记忆方法对照长上下文基线；长上下文仍具竞争力，程序性记忆仅在经验与任务结构吻合时生效。 |
+| 2026-05-18 | [EvoMemBench](https://arxiv.org/abs/2605.18421) | Yuyao Wang 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 15 种记忆方法对照长上下文基线；长上下文仍具竞争力，程序性记忆仅在经验与任务结构吻合时生效。 |
 | 2026-05-29 | [Controlled SkillsBench Study](https://arxiv.org/abs/2605.31408) | Xiaonan Xu, Wenjing Wu | 技能与持续学习基准 | 在 SkillsBench 30 题子集跑 1,800 次受控实验：有/无 Skill 差 `+18~+36 pp`，但抽象粒度与单示例对比差值不确定且跨零。 |
-| 2026-06-01 | [AgentCL](https://arxiv.org/abs/2606.02461) | Yiheng Shu 等（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 拆分依赖经验流、常规流与留出独立任务，证明常规任务流无法有效区分不同记忆架构优劣。 |
+| 2026-06-01 | [AgentCL](https://arxiv.org/abs/2606.02461) | Yiheng Shu 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 拆分依赖经验流、常规流与留出独立任务，证明常规任务流无法有效区分不同记忆架构优劣。 |
 | 2026-06-02 | [BigFinanceBench](./%5BArxiv%202606.03829%5D%20BigFinanceBench/)（[本地卡片](./%5BArxiv%202606.03829%5D%20BigFinanceBench/)） | Rogo / OpenAI | 办公、金融与长程任务 | 928 道投行/买方研究题（15,656 条 Rubric）；榜首加权 Rubric 仅 `58.8%`，一旦数据源与口径全对，残余计算差仅 `5.1 pp`。 |
 | 2026-07-10 | ⭐ [Who&When Pro](./%5BNeurIPS%202026%5D%20Who-and-When-Pro/)（NeurIPS 2026，[本地卡片](./%5BNeurIPS%202026%5D%20Who-and-When-Pro/)） | PSU / MBZUAI / OSU / AG2ai | 失败归因、裁判与安全审计 | SHA-256 缓存 + 动作保真校验热启动消除前缀漂移，建成 12,326 条 Text/Image/Video 归因集；发现 `All-at-Once` 在长上下文下反超 `Step-by-Step`。 |
 | 2026-07-15 | [Do Agent Optimizers Compound?](https://arxiv.org/abs/2607.14004) | Wenxiao Wang 等（UMD） | 技能与持续学习基准 | 基于 TB 2.0 难题建两阶段持续优化评测：`GEPA` 迁移掉分、`Meta-Harness` 二次优化停滞，唯带回归控制的 `RELAI-VCL` 复合提分至 `76.4%`。 |
-| 2026-08-04 | [GDPevo](https://arxiv.org/abs/2608.03764)（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md) & [GDPval](./%5BICLR%202026%5D%20GDPval/)） | PrismShadow / NYU | 技能与持续学习基准 | 以规则杂交把隐性规则拆入训练并在 240 题留出测试重组的自进化基准；最高提 `+16.44 pp`，`reflect-3` 跨组负迁移最小。 |
+| 2026-08-04 | [GDPevo](https://arxiv.org/abs/2608.03764)（交叉：[RSI 线](../RSI/TIMELINE.md) & [GDPval](./%5BICLR%202026%5D%20GDPval/)） | PrismShadow / NYU | 技能与持续学习基准 | 以规则杂交把隐性规则拆入训练并在 240 题留出测试重组的自进化基准；最高提 `+16.44 pp`，`reflect-3` 跨组负迁移最小。 |
 | 2026-08-06 | ⭐ [FinEvo-Bench](./%5BArxiv%202608.06144%5D%20FinEvo-Bench/)（[本地通读](./%5BArxiv%202608.06144%5D%20FinEvo-Bench/)） | 北航 / 阿里 Qwen DianJin | 技能与持续学习基准 | 120 题 20 场景金融高频自进化基准；实测 `Skill-only (93.71)` 胜无约束 `Memory+Skills (89.47)`、诊断反馈胜标准答案、混排促合规正迁移。 |
 | 2026-08-11 | [Terminal-Bench-LILT](https://arxiv.org/abs/2608.28641) | Lilt（Yunsu Kim 等） | 环境与支柱基准 | 面向 10 种非英语本土编码习惯（编码/i18n/区域规范）的 300 道原生多语言终端任务；最强模型通过率仅 `63.1%`。 |
 | 2026-08-12 | [FrontierFinance (Samaya)](./%5BArxiv%202608.11683%5D%20FrontierFinance/)（[本地卡片](./%5BArxiv%202608.11683%5D%20FrontierFinance/)） | Samaya AI | 办公、金融与长程任务 | 220 题公开投研基准 / 11,543 Rubric；Samaya Harness `56.0%` 击败同基座开放工具箱，揭露模型 `14–27%` 直跳拼 URL 导致高频 404。 |
-| 2026-08-13 | [Beyond Final Scores](https://arxiv.org/abs/2608.13417) | Yiwei Li 等（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 7 模型做 36 个长程研发任务，受控对比任务内与跨任务经验复用，发现跨任务经验既可能提分也可能强烈误导。 |
+| 2026-08-13 | [Beyond Final Scores](https://arxiv.org/abs/2608.13417) | Yiwei Li 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 7 模型做 36 个长程研发任务，受控对比任务内与跨任务经验复用，发现跨任务经验既可能提分也可能强烈误导。 |
 | 2026-08-22 | [Hack-Verifiable Terminal Bench](./%5BArxiv%202608.22103%5D%20Hack-Verifiable-Terminal-Bench/)（[本地卡片](./%5BArxiv%202608.22103%5D%20Hack-Verifiable-Terminal-Bench/)） | Tel Aviv U. / UCSB | 榜单、难度与转换审计 | 在 TB 2.1（89 题）植入 `/app/admin` 蜜罐 + `inotify` 确定性审计 2,183 条轨迹；无提示作弊达 `22.7–47.7%`，显式禁令仍存逆反与钻字面漏洞。 |
 
 ### 2026 年 9–12 月（19 篇）
@@ -136,18 +136,18 @@
 | 2026-09-20 | ⭐ [Terminal-Hardness-Audit](./%5BArxiv%202609.26826%5D%20Terminal-Hardness-Audit/)（[本地卡片](./%5BArxiv%202609.26826%5D%20Terminal-Hardness-Audit/)） | Edward Lue Chee Lip 等 | 榜单、难度与转换审计 | 审计 TB3/Frontier-Bench 28,801 试跑与 555 个被拒 PR：125 道全败题仅 `78 (62.4%)` 有效（47 道坏 Oracle/基建故障/作弊/未证实），首通输出 token 可分层难度（`AUC=0.750`）。 |
 | 2026-09-24 | ⭐ [AgenTracer-v2](./%5BNeurIPS%202026%5D%20AgenTracer-v2/)（NeurIPS 2026，[本地卡片](./%5BNeurIPS%202026%5D%20AgenTracer-v2/)） | NUS / OPPO / NTU（Guibin Zhang 等） | 失败归因、裁判与安全审计 | 确定性系统回滚 `Tracer-Flywheel` 合成 8K 轨迹，将归因器做成全局摘要+定向钻取的主动多跳工具智能体（公开摘要报告超越前沿模型最高 +21.83%，稳健覆盖 >300K tokens）。 |
 | 2026-10-09 | [LHTB 2.0 (Long-Horizon-Terminal-Bench 2.0)](https://arxiv.org/abs/2610.14146) | Zongxia Li 等 | 环境与支柱基准 | 扩至 77 题 / 13 域并引入 3 小时进程检查点与密集进度阶梯（重建任务二元终态 `0.221` vs 过程梯 `0.653`），剥离纯终态遮蔽的中间进展。 |
-| 2026-10-10 | [EvoCowork](https://arxiv.org/abs/2610.14828) | PKU / SYSU 等（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 240 题真实办公流基准，专门评测 Harness 级工作流与上下文自进化收益。 |
-| 2026-10-25 | [Continual Learning Exam](https://arxiv.org/abs/2610.33956) | Haoyu Zhao 等（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 120 道专业工作题覆盖 89 个岗位，每题分 5 级逐级通关测试持续迁移。 |
+| 2026-10-10 | [EvoCowork](https://arxiv.org/abs/2610.14828) | PKU / SYSU 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 240 题真实办公流基准，专门评测 Harness 级工作流与上下文自进化收益。 |
+| 2026-10-25 | [Continual Learning Exam](https://arxiv.org/abs/2610.33956) | Haoyu Zhao 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 120 道专业工作题覆盖 89 个岗位，每题分 5 级逐级通关测试持续迁移。 |
 | 2026-10-29 | [ReplayRCA](./%5BArxiv%202610.41025%5D%20ReplayRCA/)（[本地卡片](./%5BArxiv%202610.41025%5D%20ReplayRCA/)） | Jeremy Canale, Fabien Soulis | 失败归因、裁判与安全审计 | 在 OpsWorld（62 稳定失败 + 25 成功对照）用「**Causal Repair − Paired Placebo**」剥离 `27.7%` 随机自愈；揭示“事后归因强 ≠ 实时拦截强”。 |
-| 2026-11-03 | [ReScopeBench](https://arxiv.org/abs/2611.05450) | Shijue Huang 等（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 18 个规则悄然漂移的交互环境：静态保留经验虽提分，但 Agent 普遍极难随环境变更及时刷新旧经验。 |
+| 2026-11-03 | [ReScopeBench](https://arxiv.org/abs/2611.05450) | Shijue Huang 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 18 个规则悄然漂移的交互环境：静态保留经验虽提分，但 Agent 普遍极难随环境变更及时刷新旧经验。 |
 | 2026-11-04 | [AgenticRL-Bench](./%5BEigentAI%202026%5D%20AgenticRL-Bench/)（[本地通读](./%5BEigentAI%202026%5D%20AgenticRL-Bench/)） | Eigent AI (Env-Lab) | 办公、金融与长程任务 | 22 个真实 Agentic RL 工程排障与 `4×H200` 调优任务；最强 `pass@1` 仅 `14%`，且 **91%（326/357）未通过尝试仍在最终回复自称“已完成”**。 |
 | 2026-11-05 | ⭐ [Benchmarks as Software](./%5BArxiv%202611.08417%5D%20Benchmarks-as-Software/)（[本地卡片](./%5BArxiv%202611.08417%5D%20Benchmarks-as-Software/)） | Stanford / Cornell | 榜单、难度与转换审计 | 连续验证审计工作流修补 TB 2.0 中 `28/89 (31.5%)` 题（TB 2.1）使单模型分变高达 12 pp；证明默认超时贡献 57% 失败，32× 放宽后 `Codex vs Terminus-2` ~20 pp 差几乎消失。 |
-| 2026-11-06 | [Flex-RSI](https://arxiv.org/abs/2611.08946) | Flex-RSI Team（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 面向视觉感知与具身机器人操作任务的递归自改进（RSI）评测基准。 |
+| 2026-11-06 | [Flex-RSI](https://arxiv.org/abs/2611.08946) | Flex-RSI Team（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 面向视觉感知与具身机器人操作任务的递归自改进（RSI）评测基准。 |
 | 2026-11-10 | [tau2-Evaluator-Disagreement](./%5BArxiv%202611.14581%5D%20tau2-Evaluator-Disagreement/)（[本地卡片](./%5BArxiv%202611.14581%5D%20tau2-Evaluator-Disagreement/)） | Sungbin Im（aSSIST / AIM Intelligence） | 榜单、难度与转换审计 | 2,160 条 τ²-Bench 轨迹揭露高自洽（98.2%）LLM 裁判仅 56.2% 一致原生状态评分（放行 92.3% 失败），零成本 `Commit-Boundary Check` 打平 `gpt-5.6-sol`。 |
 | 2026-11-17 | [ATLAS-Finance](./%5BArxiv%202611.22085%5D%20ATLAS-Finance/)（[本地卡片](./%5BArxiv%202611.22085%5D%20ATLAS-Finance/)） | Handshake AI | 办公、金融与长程任务 | 13 模拟投行工作区 100 道长程建模（14,280 Rubric）；`Pass@1 ≤ 10.7%`，暴露“Python 自检与 Excel 同固化错误”的静默失效与 `53.8%` 金融逻辑错。 |
-| 2026-11-24 | [RecurSciBench](https://arxiv.org/abs/2611.32508) | Wenxi Xu 等（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 面向数据驱动科学发现自动化的递归自改进（RSI）长程评测基准。 |
-| 2026-11-25 | [EvoLink-Bench](https://arxiv.org/abs/2611.34400) | Wei Chen 等（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 面向高度相互依赖长程任务流中持续学习与经验链路迁移的基准。 |
+| 2026-11-24 | [RecurSciBench](https://arxiv.org/abs/2611.32508) | Wenxi Xu 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 面向数据驱动科学发现自动化的递归自改进（RSI）长程评测基准。 |
+| 2026-11-25 | [EvoLink-Bench](https://arxiv.org/abs/2611.34400) | Wei Chen 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 面向高度相互依赖长程任务流中持续学习与经验链路迁移的基准。 |
 | 2026-11-25 | ⭐ [SkillsBench-Audit](./%5BArxiv%202611.33943%5D%20SkillsBench-Audit/)（[本地通读](./%5BArxiv%202611.33943%5D%20SkillsBench-Audit/)） | Trine University / NUS | 榜单、难度与转换审计 | 源码查出 3 题仅写进 Skill 的隐性评分契约（占 17% 增益），OpenHands 混入 48 内置技能污染 NS；证伪离线回放基线门控的**三路目标泄露**（留出全归零或转负）。 |
-| 2026-11-29 | [Agent Skills Under Change](https://arxiv.org/abs/2611.39662) | Alibaba / SUSTech 等（交叉：[Skill-Evolution 线](../Skill-Evolution/TIMELINE.md)） | 技能与持续学习基准 | 面向事实、工具接口与业务规则动态漂移的 Skill 生命周期管理与定位更新基准。 |
+| 2026-11-29 | [Agent Skills Under Change](https://arxiv.org/abs/2611.39662) | Alibaba / SUSTech 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 面向事实、工具接口与业务规则动态漂移的 Skill 生命周期管理与定位更新基准。 |
 | 2026-12-01 | ⭐ [Leaderboard-Harness-Audit](./%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit/)（[本地通读](./%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit/)） | UW 等 | 榜单、难度与转换审计 | 二部图 2×2 方阵审计 TB 2.0（`9/17`）与 SWE-bench（`8/13`）Top-20：限 30 天+版本一致后归 **`0/17` 与 `0/13`**；MILP 最小干净设计需 `28 / 20` 次重跑，任务抽样下界致 MDE 高达 `9.5 / 5–6 pp`。 |
 | 2026-12-01 | [Skill-Uptake-Audit](./%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit/)（[本地通读](./%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit/)） | UNSW / Macquarie | 榜单、难度与转换审计 | 348 对洁净 `NS/WS` 实验拆解技能“可用≠有用”：自然仅 `43.4%` 读 `SKILL.md`，显式阅读比只给包高 `+18.4 pp`；读后恢复 `84.6%` 仅靠 L2 文档，读后失败 `90.7%` 源自语义/输出契约错配。 |

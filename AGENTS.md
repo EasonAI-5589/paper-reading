@@ -30,7 +30,7 @@ python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否�
    - 「批读」「继续读」：写 `<课题>/[会议 年份] 短名/`，含 `README.md`、`sections/`、`images/`，格式按 [docs/batch-reading-format.md](docs/batch-reading-format.md)（原文完整保留，批注插在段落之间）。
    - 卡片都带一节「对我们的用处」，1–3 行：哪个模块或做法，对哪个方向的哪件事有用；看不出就写「暂无」。本仓库公开，投稿中的匿名项目只写方向，不写项目名。
 3. **目录命名**：已确认发表用 `[CVPR 2025] 短名`，预印本用 `[Arxiv 2507.20198] 短名`。课题目录不够用时先问 Eason 再新建。
-4. **Agent 与 Robotic 是两大长期主线**：和 Agent 及大厂模型架构相关的论文都进 `Agent/<子方向>/`（7 个子方向：Foundation-Models、Skill-Evolution、Harness、Memory、Evaluation-Benchmark、Domain-Agent、Economic-World-Model，按 [Agent/README.md](Agent/README.md) 判断）；具身机器人与世界模型相关的进 `Robotic/<子方向>/`（VLA-WM、VLA-RTC，见 [Robotic/README.md](Robotic/README.md)）。现有子方向都不合适时先问 Eason 再新建。
+4. **Agent 与 Robotic 是两大长期主线**：和 Agent 及大厂模型架构相关的论文都进 `Agent/<子方向>/`（7 个子方向：Foundation-Models、RSI、Harness、Memory、Evaluation-Benchmark、Domain-Agent、Economic-World-Model，按 [Agent/README.md](Agent/README.md) 判断）；具身机器人与世界模型相关的进 `Robotic/<子方向>/`（VLA-WM、VLA-RTC，见 [Robotic/README.md](Robotic/README.md)）。现有子方向都不合适时先问 Eason 再新建。
 5. **原文和图**来自 MinerU 解析（`full.md`、`images/`、`content_list.json`）。本机没有 `MINERU_TOKEN` 时停下告诉 Eason，不自己找替代来源冒充原文。
 
 ## 读图

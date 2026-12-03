@@ -1,6 +1,6 @@
 # Agent 评测与基准（Evaluation & Benchmark）
 
-本目录收录两类紧耦合的核心工作（共 30 篇；纯运行时控制/上下文工程归入 [Harness](../Harness/)，纯动态指令/技能生成与自进化方法归入 [Skill-Evolution](../Skill-Evolution/)）：
+本目录收录两类紧耦合的核心工作（共 30 篇；纯运行时控制/上下文工程归入 [Harness](../Harness/)，纯动态指令/技能生成与自进化方法归入 [RSI](../RSI/)）：
 1. **Agent Benchmarks（任务、工作流与统一环境基准，17 篇）**：真实金融/研发/办公/经济/终端环境下的多文件交付、长程规划与技能评测基准；
 2. **Agent Evaluation & Audit（评测协议、失败归因与基准/排行榜审计，13 篇）**：反事实轨迹归因、基准假难/作弊/裁判分歧审计、以及技能发现率与排行榜交互效度审计。
 
@@ -51,4 +51,4 @@
 ## 跨子方向关联
 
 - 与 [Harness](../Harness/) 强相关：[RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR/) 审计 `DS-STAR` 580 条零分运行发现 `69.8%` 为静默错误；`AgenticRL-Bench` 与 `Harbor-Index` 定量拆解了模型效应与 Harness 效应。
-- 与 [Skill-Evolution](../Skill-Evolution/) 强相关：[HSAD](../Skill-Evolution/%5BArxiv%202610.13000%5D%20HSAD/)、`Skill-Uptake-Audit` 与 `SkillsBench-Audit` 从正反两面揭示了经验/技能注入的真实增益边界（对照 [RRSI](../Skill-Evolution/%5BArxiv%202609.24972%5D%20RRSI/)、[GUARD](../Skill-Evolution/%5BArxiv%202611.23476%5D%20GUARD/)、[When Skills Fail to Compose](../Skill-Evolution/%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/)）。
+- 与 [RSI](../RSI/) 强相关：[HSAD](../RSI/%5BArxiv%202610.13000%5D%20HSAD/)、`Skill-Uptake-Audit` 与 `SkillsBench-Audit` 从正反两面揭示了经验/技能注入的真实增益边界（对照 [RRSI](../RSI/%5BArxiv%202609.24972%5D%20RRSI/)、[GUARD](../RSI/%5BArxiv%202611.23476%5D%20GUARD/)、[When Skills Fail to Compose](../RSI/%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/)）。

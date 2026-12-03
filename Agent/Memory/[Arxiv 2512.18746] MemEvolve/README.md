@@ -24,7 +24,7 @@
 ## 对我们的用处
 
 - **Agent 记忆与防污染设计（Agent/Memory 方向）**：自动演化出的优胜架构（Riva / Cerebra）不约而同收敛到「只摄入成功轨迹 + 检索侧阈值/LLM Guardrail 门控 + 周期性图剪枝整合」，证实长程 Agent 记忆应优先控噪音、宁缺毋滥，再谈增量写入。
-- **代码级自进化与 Harness 搜索（Agent/Skill-Evolution 与 Harness 方向）**：「窄抽象基类契约（`BaseMemoryProvider`）+ 三维 Pareto 筛选 + 失败轨迹回放诊断 → 契约内定向代码改写」的 Diagnose-and-Design 范式，可直接用于模块化 Harness 与技能演化，兼顾可执行性与跨框架可插拔性。
+- **代码级自进化与 Harness 搜索（Agent/RSI 与 Harness 方向）**：「窄抽象基类契约（`BaseMemoryProvider`）+ 三维 Pareto 筛选 + 失败轨迹回放诊断 → 契约内定向代码改写」的 Diagnose-and-Design 范式，可直接用于模块化 Harness 与技能演化，兼顾可执行性与跨框架可插拔性。
 
 ## 核心架构与接口（Figure 3、Table 1、Listing 1）
 
@@ -81,8 +81,8 @@
 | **[G-Memory](../%5BNeurIPS%202025%5D%20G-Memory/)**（同作者） | EvolveLab 中 12 套基线之一；三层图记忆 |
 | **[MemGen](../%5BICLR%202026%5D%20MemGen/)**（同作者） | 生成式隐式记忆；MemEvolve 面向显式记忆系统的上层架构搜索 |
 | **[MemSkill](../%5BArxiv%202602.02474%5D%20MemSkill/)** | 将记忆操作本身变成可学习可进化 skill，与 MemEvolve 在「元层改写记忆机制」上高度互补 |
-| **[AlphaEvolve](../../Skill-Evolution/%5BArxiv%202506.13131%5D%20AlphaEvolve/) / [Meta-Harness](../../Skill-Evolution/%5BArxiv%202603.28052%5D%20Meta-Harness/)** | 同属 `Agent/Skill-Evolution` 代码级演化谱系，MemEvolve 将演化对象约束在 Memory 四组件接口内 |
-| **[JIT-Agent](../../Skill-Evolution/%5BArxiv%202608.25593%5D%20JIT-Agent/)**（同一作） | 后续工作：从演化记忆一个模块，扩到训练模型按题现写整套 Harness |
+| **[AlphaEvolve](../../RSI/%5BArxiv%202506.13131%5D%20AlphaEvolve/) / [Meta-Harness](../../RSI/%5BArxiv%202603.28052%5D%20Meta-Harness/)** | 同属 `Agent/RSI` 代码级演化谱系，MemEvolve 将演化对象约束在 Memory 四组件接口内 |
+| **[JIT-Agent](../../RSI/%5BArxiv%202608.25593%5D%20JIT-Agent/)**（同一作） | 后续工作：从演化记忆一个模块，扩到训练模型按题现写整套 Harness |
 
 ## BibTeX
 

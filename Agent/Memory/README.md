@@ -6,7 +6,7 @@
 2. **参数化记忆与测试时训练（Parametric Memory & TTT）**：把知识、反思或长上下文写进模型权重 / Fast Weights / 记忆池；
 3. **隐式空间记忆与推理（Latent Memory & Reasoning）**：在连续 latent 空间中维护记忆或思考状态，不落成自然语言。
 
-> 纯上下文压缩与运行框架见 [Harness](../Harness/)；大厂旗舰模型底层架构与注意力机制见 [Foundation-Models](../Foundation-Models/)；Skill/Harness 递归自改进见 [Skill-Evolution](../Skill-Evolution/)。
+> 纯上下文压缩与运行框架见 [Harness](../Harness/)；大厂旗舰模型底层架构与注意力机制见 [Foundation-Models](../Foundation-Models/)；Skill/Harness 递归自改进见 [RSI](../RSI/)。
 
 ## 1. 外置与架构记忆（12 篇）
 
