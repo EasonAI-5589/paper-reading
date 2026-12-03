@@ -11,6 +11,7 @@ Agent 是这个仓库的长期主线：凡是和 Agent 相关的论文都收在�
 | [Latent-Memory](./Latent-Memory/) | 在 latent 空间里做隐式记忆或推理，不落成文本 | — |
 | [Harness](./Harness/) | Agent 的运行框架和上下文工程：上下文怎么压缩和管理、框架和模型怎么分工、推理引擎怎么配合 | 单讲记忆内容和检索的进 Memory |
 | [Skill-Evolution](./Skill-Evolution/) | 技能库、经验沉淀、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化（AlphaEvolve 谱系） | 纯上下文压缩进 Harness；纯记忆读写进 Memory |
+| [Research-Agent](./Research-Agent/) | 自主科研与科学发现 Agent：科研构想、领域文献知识压缩、假说生成与端到端科研闭环 | 纯科研/RL 栈评测基准进 Evaluation；纯自进化 Harness 进 Skill-Evolution |
 | [Evaluation](./Evaluation/) | Agent 工程能力、RL 训练栈故障定位与自主研发闭环评测基准 | 只测单一金融决策任务的在 AI Finance；只演进 Harness 本身的进 Skill-Evolution |
 | [Finance-Agent](./Finance-Agent/) | 做金融决策和交易的 Agent，包括链上操作 | 金融评测集和金融模型在 [AI Finance](../AI%20Finance/) |
 

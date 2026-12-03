@@ -122,6 +122,13 @@ Latent 空间的隐式记忆/推理机制
 | [MASH](./Agent/Skill-Evolution/%5BArxiv%202611.38998%5D%20MASH/) | arXiv 2611.38998 | NUS / USTC / CMU / PolyU：沿 Node/Edge/Graph 三层做信息缺口去重诊断与渐进筛查（仅收录） |
 | [Where Self-Evolving Memory Loses Gains](./Agent/Skill-Evolution/%5BArxiv%202611.39847%5D%20Where-Self-Evolving-Memory-Loses-Gains/) | arXiv 2611.39847 | 剖析自进化记忆循环平台化三失效（重测噪声、共享组件串扰、修复不累积）（仅收录） |
 
+#### 🔬 Research Agent
+自主科研、科研构想与科学发现智能体；目录说明见 [Agent/Research-Agent/README.md](./Agent/Research-Agent/README.md)
+
+| 论文 | 发表 | 方法特点 |
+|------|------|----------|
+| [InsightPro](./Agent/Research-Agent/%5BArxiv%202611.40962%5D%20InsightPro/) | arXiv 2611.40962 | Einsia.AI / 清华（收录 + 通读）：离线将 256,227 篇十年 AI 论文压缩为 856 域的 `insights`（53,301）与 `problems`（51,858），单域 ~116k tokens（约 137× 体积压缩，1M 窗口容 ~8 域）；38 域×5 模型领先 9 基线（Importance +10.7%、Novelty +9.0%），37 域历史重建机制命中率近翻倍，并以 Card vs. Blueprint 消融证明 Soundness/Quality 主要反映篇幅详略 |
+
 #### 🧪 Evaluation
 Agent 工程能力、RL 研发栈与自主改进闭环评测基准；目录说明见 [Agent/Evaluation/README.md](./Agent/Evaluation/README.md)
 
