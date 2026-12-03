@@ -20,7 +20,7 @@
 | [Mirage](./%5BArxiv%202506.17218%5D%20Mirage%20%E2%9C%85/) | arXiv 2506.17218 | Machine Mental Imagery，hidden state 重铸为 latent visual token，两阶段 SFT+RL |
 | [MemEvolve](./%5BArxiv%202512.18746%5D%20MemEvolve%20%E2%9C%85/) | ICML 2026 | EvolveLab 四组件统一记忆库（12 套系统）+ 双层元进化（Diagnose-and-Design），完整批读 |
 | [AgeMem](./%5BArxiv%202601.01885%5D%20AgeMem%20%E2%9C%85/) | arXiv 2601.01885 | 统一 LTM+STM 为 tool action，三阶段渐进 RL + step-wise GRPO |
-| [Mem-T](./%5BArxiv%202601.23014%5D%20Mem-T/) | arXiv 2601.23014 | 层次化记忆数据库 + 密集化奖励训练 Memory Agent |
+| [Mem-T](./%5BArxiv%202601.23014%5D%20Mem-T%20%E2%9C%85/) | arXiv 2601.23014 | 层次化记忆数据库 + 密集化奖励训练 Memory Agent |
 | [MemSkill](./%5BArxiv%202602.02474%5D%20MemSkill%20%E2%9C%85/) | arXiv 2602.02474 | Memory 操作 → 可学习可进化 skill，Controller(RL)+Executor+Designer 闭环 |
 | [LatentMem](./%5BArxiv%202602.03036%5D%20LatentMem%20%E2%9C%85/) | arXiv 2602.03036 | 可学习多智能体 latent memory，Memory Composer + LMPO，角色感知 + token 高效 |
 | [MemGen](./%5BICLR%202026%5D%20MemGen%20%E2%9C%85/) | ICLR 2026 | 生成式隐式记忆，推理-记忆交织，超 ExpeL/AWM 38% |
@@ -46,4 +46,4 @@
 
 ## 跨子方向关联
 
-- **测试时强化学习极值搜索 vs 序列自监督 TTT**：本目录第 2 节（[LaCT](./%5BArxiv%202505.23884%5D%20TTT-Done-Right%20%E2%9C%85/)、[TTT-E2E](./%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext%20%E2%9C%85/)、[In-Place TTT](./%5BICLR%202026%5D%20In-Place%20TTT%20%E2%9C%85/)）通过自监督 Next-Token Prediction / KV 绑定损失在推理期更新 fast weights 以处理长上下文记忆；而 [RSI/TTT-Discover](../RSI/%5BArxiv%202601.16175%5D%20TTT-Discover/)（Yu Sun 等同门团队新作）则不改架构与预训练，直接在测试时以**外部可验证连续奖励**和自适应熵效用目标 $J_\beta$ 对单题做在线 `LoRA` 强化学习 + `max`-`PUCT` 状态复用，专门冲刺单次最优解而非平均泛化。
+- **测试时强化学习极值搜索 vs 序列自监督 TTT**：本目录第 2 节（[LaCT](./%5BArxiv%202505.23884%5D%20TTT-Done-Right%20%E2%9C%85/)、[TTT-E2E](./%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext%20%E2%9C%85/)、[In-Place TTT](./%5BICLR%202026%5D%20In-Place%20TTT%20%E2%9C%85/)）通过自监督 Next-Token Prediction / KV 绑定损失在推理期更新 fast weights 以处理长上下文记忆；而 [RSI/TTT-Discover](../RSI/%5BArxiv%202601.16175%5D%20TTT-Discover%20%E2%9C%85/)（Yu Sun 等同门团队新作）则不改架构与预训练，直接在测试时以**外部可验证连续奖励**和自适应熵效用目标 $J_\beta$ 对单题做在线 `LoRA` 强化学习 + `max`-`PUCT` 状态复用，专门冲刺单次最优解而非平均泛化。

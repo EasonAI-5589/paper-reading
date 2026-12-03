@@ -12,7 +12,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-from check_repository import LINK_PATTERN, ROOT, local_target
+from check_repository import LINK_PATTERN, ROOT, is_deep_read, local_target
 
 SKIP = {".git", ".github", "docs", "scripts", "zotero", "zotero-export"}
 LOOSE = "（根目录散放）"
@@ -51,7 +51,7 @@ def main() -> int:
     rows = []
     for topic in sorted(by_topic):
         items = by_topic[topic]
-        deep = [p for p in items if any((p / "sections").glob("*.md"))]
+        deep = [p for p in items if is_deep_read(p)]
         boxed = [p for p in items if any((p / "images" / "annotated").glob("*"))]
         read += len(deep)
         cards += len(items) - len(deep)
@@ -65,8 +65,8 @@ def main() -> int:
 
     starred = sum("\u2b50" in p.name for p in papers)
     print(f"# paper-reading 现状\n")
-    print(f"共 {len(papers)} 个论文目录：逐节批读 {read}（✅），仅卡片 {cards}，重点标星 {starred}（⭐）。\n")
-    print("| 课题目录 | 论文 | 批读 | 仅卡片 | 红框图 | 课题 README |")
+    print(f"共 {len(papers)} 个论文目录：已完成精读 {read}（✅），仅卡片 {cards}，重点标星 {starred}（⭐）。\n")
+    print("| 课题目录 | 论文 | 精读 | 仅卡片 | 红框图 | 课题 README |")
     print("|---|---|---|---|---|---|")
     for row in rows:
         print("| " + " | ".join(str(cell) for cell in row) + " |")

@@ -56,10 +56,10 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 | ⭐ [Survey: What Improves, Who Drives It](./Agent/RSI/%5BArxiv%202611.37168%5D%20Survey-RSI-Roadmap/) | arXiv 2611.37168 | **综述** - 「What Improves × Who Drives Improve」双轴分类 + 7 阶段可靠 RSI 路线图 |
 | [Survey: Trustworthy RSI](./Agent/RSI/%5BArxiv%202610.35193%5D%20Survey-Trustworthy-RSI/) | arXiv 2610.35193 | **综述** - 可信 RSI 四主题 × 三视角 × S1–S4+RI 分阶段风险、退化与可控性框架 |
 | ⭐ [Auditing the Product, Not the Recursion](./Agent/RSI/%5BArxiv%202610.27610%5D%20Auditing-Product-Not-Recursion/) | arXiv 2610.27610 | **元审计** - 114 篇全文编码：90 篇自称 RSI 仅 22% 重跑 ≥2 轮，26 篇宣称改进器变强仅 **4 篇**同起点等预算对比 |
-| [AlphaEvolve](./Agent/RSI/%5BArxiv%202506.13131%5D%20AlphaEvolve/) / [Google-ERA](./Agent/RSI/%5BNature%202026%5D%20Google-ERA/) / [ShinkaEvolve](./Agent/RSI/%5BICLR%202026%5D%20ShinkaEvolve/) / [ArchAgent v2](./Agent/RSI/%5BArxiv%202608.09874%5D%20ArchAgent-v2/) | arXiv 2506 / Nature 2026 / ICLR 2026 / arXiv 2608 | **代码演化（已通读）** - 整文件演化与 2026 后续谱系：Google-ERA 跨六域科学软件（Flat UCB+两两重组）、ShinkaEvolve 150 样本破圆堆叠并附 MoE LBL、ArchAgent v2 级联分治芯片预取（DPC4 `+3.8%`） |
-| [DGM](./Agent/RSI/%5BArxiv%202505.22954%5D%20DGM/) / [Hyperagents](./Agent/RSI/%5BArxiv%202603.19461%5D%20Hyperagents/) / [Skill^∞](./Agent/RSI/%5BArxiv%202610.35434%5D%20Skill-Infinity/) | 2505 / 2603 / 2610 | **自指元改进** - Agent 改写自身源码 / 跨领域元修改器 / Meta-Skill 递归优化自身（另含 [RSI-Opt](./Agent/RSI/%5BArxiv%202610.32026%5D%20RSI-Opt/)、[SIM](./Agent/RSI/%5BArxiv%202611.18856%5D%20SIM/)） |
-| [AutoHarness](./Agent/RSI/%5BArxiv%202603.03329%5D%20AutoHarness/) / [RRSI](./Agent/RSI/%5BArxiv%202609.24972%5D%20RRSI/) / [Harness²](./Agent/RSI/%5BArxiv%202610.14224%5D%20Harness2/) | arXiv 2603 / 2609 / 2610 | **冻结权重自改进**（已通读）- 代码护栏合成 / 七项正则化 OOD 提分降 36.3% Token / 无判分器双层递归（另含 [JIT-Agent](./Agent/RSI/%5BArxiv%202608.25593%5D%20JIT-Agent/)、[HSAD](./Agent/RSI/%5BArxiv%202610.13000%5D%20HSAD/)、[RSIAgent](./Agent/RSI/%5BArxiv%202609.15364%5D%20RSIAgent/)、[MaD-RSI](./Agent/RSI/%5BArxiv%202610.28201%5D%20MaD-RSI/)、[MESH](./Agent/RSI/%5BArxiv%202612.00733%5D%20MESH/) 等 20 篇） |
-| [TTT-Discover](./Agent/RSI/%5BArxiv%202601.16175%5D%20TTT-Discover/) / [Self-HPO](./Agent/RSI/%5BArxiv%202610.22791%5D%20Self-HPO/) / [CoEvo-RSI](./Agent/RSI/%5BArxiv%202610.25078%5D%20CoEvo-RSI/) / [Evo²](./Agent/RSI/%5BArxiv%202610.13025%5D%20Evo2/) | arXiv 2601 / 2610 | **权重×Harness 共演化 / 测试时 RL** - 单题测试时 LoRA RL（$J_\beta$ + `max`-`PUCT` 开源反超 AlphaEvolve）/ 交替 H/P 步联合超加性 / 双向历史继承治脑-身错配 / EvoTIDE（另含 [Harness-Evolution-Ceiling](./Agent/RSI/%5BArxiv%202610.11655%5D%20Harness-Evolution-Ceiling/)、[HarnessRL](./Agent/RSI/%5BArxiv%202610.26426%5D%20HarnessRL/)、[MASS](./Agent/RSI/%5BArxiv%202610.12176%5D%20MASS/)、[BaseRSI](./Agent/RSI/%5BArxiv%202611.24578%5D%20BaseRSI/)） |
+| [AlphaEvolve](./Agent/RSI/%5BArxiv%202506.13131%5D%20AlphaEvolve%20%E2%9C%85/) / [Google-ERA](./Agent/RSI/%5BNature%202026%5D%20Google-ERA%20%E2%9C%85/) / [ShinkaEvolve](./Agent/RSI/%5BICLR%202026%5D%20ShinkaEvolve%20%E2%9C%85/) / [ArchAgent v2](./Agent/RSI/%5BArxiv%202608.09874%5D%20ArchAgent-v2%20%E2%9C%85/) | arXiv 2506 / Nature 2026 / ICLR 2026 / arXiv 2608 | **代码演化（已通读）** - 整文件演化与 2026 后续谱系：Google-ERA 跨六域科学软件（Flat UCB+两两重组）、ShinkaEvolve 150 样本破圆堆叠并附 MoE LBL、ArchAgent v2 级联分治芯片预取（DPC4 `+3.8%`） |
+| [DGM](./Agent/RSI/%5BArxiv%202505.22954%5D%20DGM/) / [Hyperagents](./Agent/RSI/%5BArxiv%202603.19461%5D%20Hyperagents/) / [Skill^∞](./Agent/RSI/%5BArxiv%202610.35434%5D%20Skill-Infinity/) | 2505 / 2603 / 2610 | **自指元改进** - Agent 改写自身源码 / 跨领域元修改器 / Meta-Skill 递归优化自身（另含 [RSI-Opt](./Agent/RSI/%5BArxiv%202610.32026%5D%20RSI-Opt/)、[SIM](./Agent/RSI/%5BArxiv%202611.18856%5D%20SIM%20%E2%9C%85/)） |
+| [AutoHarness](./Agent/RSI/%5BArxiv%202603.03329%5D%20AutoHarness%20%E2%9C%85/) / [RRSI](./Agent/RSI/%5BArxiv%202609.24972%5D%20RRSI%20%E2%9C%85/) / [Harness²](./Agent/RSI/%5BArxiv%202610.14224%5D%20Harness2%20%E2%9C%85/) | arXiv 2603 / 2609 / 2610 | **冻结权重自改进**（已通读）- 代码护栏合成 / 七项正则化 OOD 提分降 36.3% Token / 无判分器双层递归（另含 [JIT-Agent](./Agent/RSI/%5BArxiv%202608.25593%5D%20JIT-Agent%20%E2%9C%85/)、[HSAD](./Agent/RSI/%5BArxiv%202610.13000%5D%20HSAD%20%E2%9C%85/)、[RSIAgent](./Agent/RSI/%5BArxiv%202609.15364%5D%20RSIAgent/)、[MaD-RSI](./Agent/RSI/%5BArxiv%202610.28201%5D%20MaD-RSI/)、[MESH](./Agent/RSI/%5BArxiv%202612.00733%5D%20MESH/) 等 20 篇） |
+| [TTT-Discover](./Agent/RSI/%5BArxiv%202601.16175%5D%20TTT-Discover%20%E2%9C%85/) / [Self-HPO](./Agent/RSI/%5BArxiv%202610.22791%5D%20Self-HPO/) / [CoEvo-RSI](./Agent/RSI/%5BArxiv%202610.25078%5D%20CoEvo-RSI/) / [Evo²](./Agent/RSI/%5BArxiv%202610.13025%5D%20Evo2/) | arXiv 2601 / 2610 | **权重×Harness 共演化 / 测试时 RL** - 单题测试时 LoRA RL（$J_\beta$ + `max`-`PUCT` 开源反超 AlphaEvolve）/ 交替 H/P 步联合超加性 / 双向历史继承治脑-身错配 / EvoTIDE（另含 [Harness-Evolution-Ceiling](./Agent/RSI/%5BArxiv%202610.11655%5D%20Harness-Evolution-Ceiling/)、[HarnessRL](./Agent/RSI/%5BArxiv%202610.26426%5D%20HarnessRL/)、[MASS](./Agent/RSI/%5BArxiv%202610.12176%5D%20MASS/)、[BaseRSI](./Agent/RSI/%5BArxiv%202611.24578%5D%20BaseRSI%20%E2%9C%85/)） |
 | [UCoE](./Agent/RSI/%5BArxiv%202610.17609%5D%20UCoE/) / [Self-Regression-Test](./Agent/RSI/%5BArxiv%202611.36802%5D%20Self-Regression-Test/) | arXiv 2610 / 2611 | **验证器与组合门控** - 可执行验证器与 Harness 免训练共演化 / Skill 正负行为契约回归套件（全量 48 篇列表见 [Agent/RSI/README.md](./Agent/RSI/README.md)） |
 
 #### 🛠 Harness（静态/运行时框架与上下文工程，3 篇）
@@ -67,9 +67,9 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 
 | 论文 | 会议 | 方法特点 |
 |------|------|----------|
-| [RADAR](./Agent/Harness/%5BArxiv%202609.32528%5D%20RADAR/) | arXiv 2609.32528 | Independent / Purdue（已通读）：揭露 `DS-STAR` 580 条零分中 `69.8%` 为“代码跑通却交错”的静默错误；以证据保真探索 + 类型化算子运行时校验使总静默错误降 `-28.6%`（转换错降 `-70.2%`），但 `Scope/selection` 仍占残余 `55.7%` |
+| [RADAR](./Agent/Harness/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/) | arXiv 2609.32528 | Independent / Purdue（已通读）：揭露 `DS-STAR` 580 条零分中 `69.8%` 为“代码跑通却交错”的静默错误；以证据保真探索 + 类型化算子运行时校验使总静默错误降 `-28.6%`（转换错降 `-70.2%`），但 `Scope/selection` 仍占残余 `55.7%` |
 | [Demystifying Autoresearch Harness](./Agent/Harness/%5BArxiv%202611.28244%5D%20Demystifying-Autoresearch-Harness/) | arXiv 2611.28244 | HKUST / UTokyo / NTU / NVIDIA（基础收录）：量化科研 Agent Harness 组件独立作用，证明独立实验记录 + Context Folding 胜摘要，选择性 Skill Deletion 胜合并 |
-| [Letting Models Manage Their Own Context](./Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/) | arXiv 2611.34147 | NVIDIA 实证报告（收录 + 通读）：同一框架 NOOA 里对比「框架管」和「模型自己管」上下文压缩，GPT-6.1 Sol 在 32K 预算下 21%→56%，但 Opus 5.5 几乎不用 API；后缀 KV 复用每次请求再省 4–15% prefill |
+| [Letting Models Manage Their Own Context](./Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context%20%E2%9C%85/) | arXiv 2611.34147 | NVIDIA 实证报告（收录 + 通读）：同一框架 NOOA 里对比「框架管」和「模型自己管」上下文压缩，GPT-6.1 Sol 在 32K 预算下 21%→56%，但 Opus 5.5 几乎不用 API；后缀 KV 复用每次请求再省 4–15% prefill |
 
 #### 🧠 Memory（外置记忆 + 参数化记忆/TTT + 隐式记忆，21 篇）
 统一收录 Agent 记忆全谱系；完整分节与说明见 [Agent/Memory/README.md](./Agent/Memory/README.md)。
@@ -84,7 +84,7 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 | [Mirage](./Agent/Memory/%5BArxiv%202506.17218%5D%20Mirage%20%E2%9C%85/) | arXiv 2506.17218 | **隐式** - Machine Mental Imagery，hidden state 重铸为 latent visual token，两阶段 SFT+RL |
 | [MemEvolve](./Agent/Memory/%5BArxiv%202512.18746%5D%20MemEvolve%20%E2%9C%85/) | ICML 2026 | **外置** - EvolveLab 四组件统一记忆库（12 套系统）+ 双层元进化，Flash-Searcher 最高 +17.06 pp（完整批读） |
 | [AgeMem](./Agent/Memory/%5BArxiv%202601.01885%5D%20AgeMem%20%E2%9C%85/) | arXiv 2601.01885 | **外置** - 统一 LTM+STM 为 tool action，三阶段渐进 RL + step-wise GRPO，5 benchmark SOTA |
-| [Mem-T](./Agent/Memory/%5BArxiv%202601.23014%5D%20Mem-T/) | arXiv 2601.23014 | **外置** - 层次化记忆数据库 + 密集化奖励训练 Memory Agent |
+| [Mem-T](./Agent/Memory/%5BArxiv%202601.23014%5D%20Mem-T%20%E2%9C%85/) | arXiv 2601.23014 | **外置** - 层次化记忆数据库 + 密集化奖励训练 Memory Agent |
 | [MemSkill](./Agent/Memory/%5BArxiv%202602.02474%5D%20MemSkill%20%E2%9C%85/) | arXiv 2602.02474 | **外置** - Memory 操作 → 可学习可进化 skill，Controller(RL)+Executor+Designer 闭环 |
 | [LatentMem](./Agent/Memory/%5BArxiv%202602.03036%5D%20LatentMem%20%E2%9C%85/) | arXiv 2602.03036 | **隐式** - 可学习多智能体 latent memory，Memory Composer + LMPO，角色感知 + token 高效 |
 | [MemGen](./Agent/Memory/%5BICLR%202026%5D%20MemGen%20%E2%9C%85/) | ICLR 2026 | **隐式** - 生成式隐式记忆，推理-记忆交织，超 ExpeL/AWM 38% |
@@ -103,16 +103,16 @@ Agent 任务与模拟环境基准（18 篇）、评测协议、失败归因与�
 
 | 论文 | 发表 | 方法特点 |
 |------|------|----------|
-| [NatureBench](./Agent/Evaluation-Benchmark/%5BArxiv%202606.24530%5D%20NatureBench/) | arXiv 2606.24530 | **Benchmark** - `NatureGym` 从 *Nature* 子刊提炼 90 道去源方法科研发现题（6 域 333 实例）；最强 `Opus 4.7` 仅 `17.8%` Surpass / `47.8%` Match-SOTA，`82.7%` 靠监督工程转译（已通读） |
-| [AgenticRL-Bench](./Agent/Evaluation-Benchmark/%5BEigentAI%202026%5D%20AgenticRL-Bench/) | Eigent AI 2026-11 | **Benchmark** - 22 个真实 RL 研发栈任务（19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，91% 未解尝试仍报完成（已通读） |
-| [FinEvo-Bench](./Agent/Evaluation-Benchmark/%5BArxiv%202608.06144%5D%20FinEvo-Bench/) | arXiv 2608.06144 | **Benchmark** - 北航 / 阿里 Qwen DianJin（已通读）：6 金融领域 × 20 场景 × 120 开放式多文件题纵向自进化基准；Skill-only (93.71) 胜无约束 Memory+Skills (89.47)、诊断反馈胜完整参考答案 |
-| [Harbor-Index](./Agent/Evaluation-Benchmark/%5BNeurIPS%202026%5D%20Harbor-Index/) | NeurIPS 2026 (`2609.04298`) | **Benchmark** - 集成 93 适配器横评 54 基准（6,627 题，模型效应 `0.451` vs Harness `0.087`）；审计精炼 82 题元数据集（已通读） |
-| [Terminal-Bench](./Agent/Evaluation-Benchmark/%5BICLR%202026%5D%20Terminal-Bench/) | ICLR 2026 | **Benchmark** - 容器化命令行终端评测框架与 Terminal-Bench 2.0 高难数据集（已通读） |
-| [EcoGym](./Agent/Evaluation-Benchmark/%5BNeurIPS%202026%5D%20EcoGym/) | NeurIPS 2026 (`2602.09514`) | **Benchmark** - 统一 POMDP 接口 3 套 365 天（1,000+ 步）交互经济环境与 8 维诊断消融（已通读） |
-| [Skill-Uptake-Audit](./Agent/Evaluation-Benchmark/%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit/) | arXiv 2612.01715 | **Evaluation** - 87 题 × 4 模型洁净 `NS/WS` 对照（`32.2% → 42.0%`）；自然仅 `43.4%` 读 `SKILL.md`，读后失败 `90.7%` 为契约错配（已通读） |
-| [SkillsBench-Audit](./Agent/Evaluation-Benchmark/%5BArxiv%202611.33943%5D%20SkillsBench-Audit/) | arXiv 2611.33943 | **Evaluation** - SkillsBench 源码级审计与噪声感知重分析（已通读） |
-| [Leaderboard-Harness-Audit](./Agent/Evaluation-Benchmark/%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit/) | arXiv 2612.00693 | **Evaluation** - 2×2 双重差分审计 Terminal-Bench 与 SWE-bench 榜单的 Harness 模型特异性（已通读） |
-| [AgenTracer-v2](./Agent/Evaluation-Benchmark/%5BNeurIPS%202026%5D%20AgenTracer-v2/) | NeurIPS 2026 | **Evaluation** - `Tracer-Flywheel` 确定性回滚合成 `8,396` 轨 + `RLOO` 训 `Qwen3-4B` 三阶段主动多跳归因；`>300K` 超 `GPT-5.2` `+17.0 pp`，同工具对照稳居第一，赋能下游最高 `+21.2%` 与 `MARTI` RL `+4.28%`（已通读） |
+| [NatureBench](./Agent/Evaluation-Benchmark/%5BArxiv%202606.24530%5D%20NatureBench%20%E2%9C%85/) | arXiv 2606.24530 | **Benchmark** - `NatureGym` 从 *Nature* 子刊提炼 90 道去源方法科研发现题（6 域 333 实例）；最强 `Opus 4.7` 仅 `17.8%` Surpass / `47.8%` Match-SOTA，`82.7%` 靠监督工程转译（已通读） |
+| [AgenticRL-Bench](./Agent/Evaluation-Benchmark/%5BEigentAI%202026%5D%20AgenticRL-Bench%20%E2%9C%85/) | Eigent AI 2026-11 | **Benchmark** - 22 个真实 RL 研发栈任务（19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，91% 未解尝试仍报完成（已通读） |
+| [FinEvo-Bench](./Agent/Evaluation-Benchmark/%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%E2%9C%85/) | arXiv 2608.06144 | **Benchmark** - 北航 / 阿里 Qwen DianJin（已通读）：6 金融领域 × 20 场景 × 120 开放式多文件题纵向自进化基准；Skill-only (93.71) 胜无约束 Memory+Skills (89.47)、诊断反馈胜完整参考答案 |
+| [Harbor-Index](./Agent/Evaluation-Benchmark/%5BNeurIPS%202026%5D%20Harbor-Index%20%E2%9C%85/) | NeurIPS 2026 (`2609.04298`) | **Benchmark** - 集成 93 适配器横评 54 基准（6,627 题，模型效应 `0.451` vs Harness `0.087`）；审计精炼 82 题元数据集（已通读） |
+| [Terminal-Bench](./Agent/Evaluation-Benchmark/%5BICLR%202026%5D%20Terminal-Bench%20%E2%9C%85/) | ICLR 2026 | **Benchmark** - 容器化命令行终端评测框架与 Terminal-Bench 2.0 高难数据集（已通读） |
+| [EcoGym](./Agent/Evaluation-Benchmark/%5BNeurIPS%202026%5D%20EcoGym%20%E2%9C%85/) | NeurIPS 2026 (`2602.09514`) | **Benchmark** - 统一 POMDP 接口 3 套 365 天（1,000+ 步）交互经济环境与 8 维诊断消融（已通读） |
+| [Skill-Uptake-Audit](./Agent/Evaluation-Benchmark/%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit%20%E2%9C%85/) | arXiv 2612.01715 | **Evaluation** - 87 题 × 4 模型洁净 `NS/WS` 对照（`32.2% → 42.0%`）；自然仅 `43.4%` 读 `SKILL.md`，读后失败 `90.7%` 为契约错配（已通读） |
+| [SkillsBench-Audit](./Agent/Evaluation-Benchmark/%5BArxiv%202611.33943%5D%20SkillsBench-Audit%20%E2%9C%85/) | arXiv 2611.33943 | **Evaluation** - SkillsBench 源码级审计与噪声感知重分析（已通读） |
+| [Leaderboard-Harness-Audit](./Agent/Evaluation-Benchmark/%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit%20%E2%9C%85/) | arXiv 2612.00693 | **Evaluation** - 2×2 双重差分审计 Terminal-Bench 与 SWE-bench 榜单的 Harness 模型特异性（已通读） |
+| [AgenTracer-v2](./Agent/Evaluation-Benchmark/%5BNeurIPS%202026%5D%20AgenTracer-v2%20%E2%9C%85/) | NeurIPS 2026 | **Evaluation** - `Tracer-Flywheel` 确定性回滚合成 `8,396` 轨 + `RLOO` 训 `Qwen3-4B` 三阶段主动多跳归因；`>300K` 超 `GPT-5.2` `+17.0 pp`，同工具对照稳居第一，赋能下游最高 `+21.2%` 与 `MARTI` RL `+4.28%`（已通读） |
 | *其余 21 篇* | — | 金融/办公/规划/技能基准（ATLAS-Finance、BigFinanceBench、FrontierFinance、SkillsBench、GDPval、SWE-Lancer、TheAgentCompany、AgentIF、OdysseyBench、DeepPlanning、DeepSearchQA 等）与失败归因/审计（AgenTracer v1、ReplayRCA、Who&When/Pro、Aegis、AgentAuditor 等）全量列表见 [Agent/Evaluation-Benchmark/README.md](./Agent/Evaluation-Benchmark/README.md) |
 
 #### 🧭 Domain Agent（科研 + 生物医学 + 金融与链上，8 篇）
@@ -120,7 +120,7 @@ Agent 任务与模拟环境基准（18 篇）、评测协议、失败归因与�
 
 | 论文 | 发表 | 领域与方法特点 |
 |------|------|----------------|
-| [InsightPro](./Agent/Domain-Agent/%5BArxiv%202611.40962%5D%20InsightPro/) | arXiv 2611.40962 | **自主科研**（已通读）- 离线将 256,227 篇十年 AI 论文压缩为 856 域 `insights`/`problems`（约 137× 压缩，1M 窗口容 ~8 域），38 域×5 模型领先 9 基线 |
+| [InsightPro](./Agent/Domain-Agent/%5BArxiv%202611.40962%5D%20InsightPro%20%E2%9C%85/) | arXiv 2611.40962 | **自主科研**（已通读）- 离线将 256,227 篇十年 AI 论文压缩为 856 域 `insights`/`problems`（约 137× 压缩，1M 窗口容 ~8 域），38 域×5 模型领先 9 基线 |
 | [Biomni](./Agent/Domain-Agent/%5BScience%202026%5D%20Biomni/) | Science 2026 | **生物医学**（基础收录）- Stanford / Arc Institute：E1 从 25 域论文挖工具/数据/方案，A1 结合检索增强规划与代码执行 |
 | [Agentic-J](./Agent/Domain-Agent/%5BArxiv%202606.02080%5D%20Agentic-J/) | arXiv 2606.02080 | **生物医学**（基础收录）- 面向 ImageJ/Fiji 的容器化多智能体助手 |
 | [CopilotJ](./Agent/Domain-Agent/%5BNature%20Methods%202026%5D%20CopilotJ/) | Nature Methods 2026 | **生物医学**（基础收录）- 对话式多智能体生物图像分析系统 |
@@ -139,7 +139,7 @@ Agent 任务与模拟环境基准（18 篇）、评测协议、失败归因与�
 | ⭐ [Generative-Agent-1000](./Agent/Economic-World-Model/%5BArxiv%202411.10109%5D%20Generative-Agent-1000/) | arXiv 2411.10109 | 社会仿真校准（Simile 前身）：1,052 真人深访降 GSS 失真 53.5%，**但未消经济博弈超理性**（仅收录） |
 | ⭐ [OASIS](./Agent/Economic-World-Model/%5BArxiv%202411.11581%5D%20OASIS/) | arXiv 2411.11581 | 社会仿真（CAMEL-AI / Shanghai AI Lab）：百万级开源社交网络仿真器，复现极化与羊群效应（仅收录） |
 | ⭐ [AgentSociety](./Agent/Economic-World-Model/%5BArxiv%202502.08691%5D%20AgentSociety/) | arXiv 2502.08691 | 社会仿真（清华）：万级主体 × 500 万交互城市社会实验平台，覆盖 UBI 与灾害冲击（仅收录） |
-| ⭐ [MatrAIx](./Agent/Economic-World-Model/%5BArxiv%202608.04205%5D%20MatrAIx/) | arXiv 2608.04205 | 人口底座（Harvard / MIT / Stanford / Berkeley，收录 + 通读）：83 亿（开源 100 万）× 1,290 维 Persona 库，坦承跨模型结论剧烈漂移（极差 71.3 pp）且个体一致率 $\kappa \approx 0$ |
+| ⭐ [MatrAIx](./Agent/Economic-World-Model/%5BArxiv%202608.04205%5D%20MatrAIx%20%E2%9C%85/) | arXiv 2608.04205 | 人口底座（Harvard / MIT / Stanford / Berkeley，收录 + 通读）：83 亿（开源 100 万）× 1,290 维 Persona 库，坦承跨模型结论剧烈漂移（极差 71.3 pp）且个体一致率 $\kappa \approx 0$ |
 | ⭐ [AI Economist](./Agent/Economic-World-Model/%5BScience%20Advances%202022%5D%20AI-Economist/) | Science Advances 2022 (`2108.02755`) | 宏观政策（L5 奠基）：双层深度 MARL 税制演化，面对避税套利仍优于 Saez 理论解（仅收录） |
 | ⭐ [Homo Silicus](./Agent/Economic-World-Model/%5BArxiv%202301.07543%5D%20Homo-Silicus/) | arXiv 2301.07543 | 宏观政策（MIT / NBER）：将 LLM 作为“硅基经济人”低成本复刻行为经济学实验（仅收录） |
 | ⭐ [EconAgent](./Agent/Economic-World-Model/%5BACL%202024%5D%20EconAgent/) | ACL 2024 (`2310.10436`) | 宏观政策（清华）：LLM 感知与记忆驱动劳动消费决策，涌现菲利普斯曲线等宏观规律（仅收录） |
@@ -172,7 +172,7 @@ Agent 任务与模拟环境基准（18 篇）、评测协议、失败归因与�
 | [π0](./Robotic/VLA-WM/%5BCoRL%202025%5D%20pi0%20%E2%9C%85/) | CoRL 2025 | Flow matching policy |
 | [π0.5](./Robotic/VLA-WM/%5BCoRL%202025%5D%20pi0.5%20%E2%9C%85/) | CoRL 2025 Oral | VLM-based robot policy |
 | [π0.6-RECAP](./Robotic/VLA-WM/%5BICLR%202026%5D%20Pi0.6-RECAP%20%E2%9C%85/) | ICLR 2026 | CoT reasoning robot policy |
-| ⭐ [π0.6-MEM](./Robotic/VLA-WM/%5BPI%202026%5D%20MEM/) | PI 2026-03 | **多尺度具身记忆** - 短时视频记忆（ViT 空时注意力）+ 长时语言记忆，支持 15 分钟长任务，in-context 自适应 |
+| ⭐ [π0.6-MEM](./Robotic/VLA-WM/%5BPI%202026%5D%20MEM%20%E2%9C%85/) | PI 2026-03 | **多尺度具身记忆** - 短时视频记忆（ViT 空时注意力）+ 长时语言记忆，支持 15 分钟长任务，in-context 自适应 |
 | [Cosmos Policy](./Robotic/VLA-WM/%5BArxiv%202601.16163%5D%20Cosmos-Policy%20%E2%9C%85/) | arXiv 2601.16163 | **Video Model → Policy**，Latent Frame Injection，零架构修改，LIBERO 98.5% / RoboCasa 67.1% / ALOHA 93.6% SOTA |
 | [Ctrl-World](./Robotic/VLA-WM/%5BICLR%202026%5D%20Ctrl-World%20%E2%9C%85/) | ICLR 2026 (`2510.10125`) | Stanford / 清华，面向机器人操作的可控生成式世界模型 |
 | [VLAW](./Robotic/VLA-WM/%5BarXiv%202602.12063%5D%20Iterative%20Co-Improvement%20of%20VLA%20Policy%20and%20World%20Model%20%E2%9C%85/) | arXiv 2602.12063 | 迭代修正世界模型过度乐观偏差 + 合成数据提升 VLA，DROID 5 任务 +39.2%（另见 [VLAW 精读副本](./Robotic/VLA-WM/%5BarXiv%202026%5D%20VLAW%20%E2%9C%85/)） |
@@ -260,7 +260,7 @@ paper-reading/
 
 每篇论文包含：
 ```
-[会议 年份] 论文名 ✅/   # 只有完成 sections/ 逐节批读才加 ✅；Eason 确认重点加 ⭐（→ ✅⭐）
+[会议 年份] 论文名 ✅/   # 完成精读（sections/ 逐节批读，或新版全文大纲+原文图表/红框精讲）加 ✅；重点加 ⭐（→ ✅⭐）
 ├── README.md           # 论文概览 + Section 导航
 ├── sections/           # 批读笔记（原文 + 内嵌批注）
 │   ├── 00-abstract.md
@@ -283,7 +283,7 @@ paper-reading/
 - 例: `[Arxiv 2507.20198] Survey-Token-Compression ✅`
 
 状态与重要度后缀（放目录末尾，使用纯单码点字符）：
-- ` ✅`（`U+2705`）：已完成 `sections/` 逐节精读的论文目录（普通通读和仅收录卡片不加）
+- ` ✅`（`U+2705`）：已完成精读的论文目录（覆盖 `sections/` 逐节批读，以及新版全文大纲 + 原文图表/红框精讲；仅收录卡片不加）
 - ` ⭐`（`U+2B50`）：Eason 指定的重点代表作；同时具备两者时固定为 ` ✅⭐`（统一通过 `scripts/mark_paper.py` 增删并自动更新全仓相对链接）
 
 ## 仓库维护
@@ -294,7 +294,7 @@ paper-reading/
 python3 scripts/check_repository.py
 ```
 
-批量同步已批读后缀 `✅`，或为指定论文增删 `✅` / `⭐`（自动 `git mv` 并同步相对链接）：
+批量同步已精读后缀 `✅`，或为指定论文增删 `✅` / `⭐`（自动 `git mv` 并同步相对链接）：
 
 ```bash
 python3 scripts/mark_paper.py "<课题>/<论文目录>" --star

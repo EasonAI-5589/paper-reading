@@ -10,12 +10,12 @@
 
 | 标题 | 发布 | 核心关注 | 状态 |
 |---|---|---|---|
-| [NatureBench](./%5BArxiv%202606.24530%5D%20NatureBench/) | arXiv 2606.24530 | 清华 / Frontis.AI / 北大 / Harvard：`NatureGym` 从 ~5,500 篇 *Nature* 子刊提炼 90 道容器化科学发现题（6 领域 333 实例，去源方法防火墙 + `Reproduce` 双模校准）；12 前沿 Agent 最强 `Claude Opus 4.7` 仅 `17.8%` Surpass-SOTA、`47.8%` Match-SOTA，`82.7%` 靠工程转译而非科学发明 | 已通读（含全图与红框图解） |
-| [AgenticRL-Bench](./%5BEigentAI%202026%5D%20AgenticRL-Bench/) | Tech Report 2026-11 | 跨越 Agentic RL 全栈 8 领域（22 任务：19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，揭露 `91%` 未解尝试仍报完成 | 已通读（含全栈图解） |
-| [FinEvo-Bench](./%5BArxiv%202608.06144%5D%20FinEvo-Bench/) | arXiv 2608.06144 | 北航 / 阿里 Qwen DianJin：6 金融领域 × 20 场景 × 120 开放式多文件题纵向自进化基准；Skill-only 胜无约束 Memory+Skills，诊断反馈胜完整参考答案 | 已通读（含红框图解） |
-| [Harbor-Index](./%5BNeurIPS%202026%5D%20Harbor-Index/) | NeurIPS 2026 (`2609.04298`) | 统一 93 套适配器横评 54 基准（6,627 题）；模型效应（`0.451`）是 Harness（`0.087`）的 `5.2×`；精炼 82 题 Harbor-Index 1.0 | 已通读（含双红框图解） |
-| [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench/) | ICLR 2026 | 容器化命令行终端评测框架与精审高难数据集 Terminal-Bench 2.0 | 已通读（含红框图解） |
-| [EcoGym](./%5BNeurIPS%202026%5D%20EcoGym/) | NeurIPS 2026 (`2602.09514`) | OPPO AI Agent Team：统一 POMDP 接口下 3 套可连续运行 365 天（1,000+ 步）长程交互经济环境 + 8 维诊断消融 | 已通读（含红框图解） |
+| [NatureBench](./%5BArxiv%202606.24530%5D%20NatureBench%20%E2%9C%85/) | arXiv 2606.24530 | 清华 / Frontis.AI / 北大 / Harvard：`NatureGym` 从 ~5,500 篇 *Nature* 子刊提炼 90 道容器化科学发现题（6 领域 333 实例，去源方法防火墙 + `Reproduce` 双模校准）；12 前沿 Agent 最强 `Claude Opus 4.7` 仅 `17.8%` Surpass-SOTA、`47.8%` Match-SOTA，`82.7%` 靠工程转译而非科学发明 | 已通读（含全图与红框图解） |
+| [AgenticRL-Bench](./%5BEigentAI%202026%5D%20AgenticRL-Bench%20%E2%9C%85/) | Tech Report 2026-11 | 跨越 Agentic RL 全栈 8 领域（22 任务：19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，揭露 `91%` 未解尝试仍报完成 | 已通读（含全栈图解） |
+| [FinEvo-Bench](./%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%E2%9C%85/) | arXiv 2608.06144 | 北航 / 阿里 Qwen DianJin：6 金融领域 × 20 场景 × 120 开放式多文件题纵向自进化基准；Skill-only 胜无约束 Memory+Skills，诊断反馈胜完整参考答案 | 已通读（含红框图解） |
+| [Harbor-Index](./%5BNeurIPS%202026%5D%20Harbor-Index%20%E2%9C%85/) | NeurIPS 2026 (`2609.04298`) | 统一 93 套适配器横评 54 基准（6,627 题）；模型效应（`0.451`）是 Harness（`0.087`）的 `5.2×`；精炼 82 题 Harbor-Index 1.0 | 已通读（含双红框图解） |
+| [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench%20%E2%9C%85/) | ICLR 2026 | 容器化命令行终端评测框架与精审高难数据集 Terminal-Bench 2.0 | 已通读（含红框图解） |
+| [EcoGym](./%5BNeurIPS%202026%5D%20EcoGym%20%E2%9C%85/) | NeurIPS 2026 (`2602.09514`) | OPPO AI Agent Team：统一 POMDP 接口下 3 套可连续运行 365 天（1,000+ 步）长程交互经济环境 + 8 维诊断消融 | 已通读（含红框图解） |
 | [ATLAS-Finance](./%5BArxiv%202611.22085%5D%20ATLAS-Finance/) | arXiv 2611.22085 | Handshake AI：13 模拟投行工作区 100 道长程建模题 + 14,280 条 Rubric；最强 `Pass@1` 仅 `10.7%`，`53.8%` 为金融逻辑错误 | 基础收录 |
 | [BigFinanceBench](./%5BArxiv%202606.03829%5D%20BigFinanceBench/) | arXiv 2606.03829 | Rogo / OpenAI：928 道从业者金融研究题（15,656 条 Rubric）；榜首仅 `58.8%`，差距主要在检索与口径定义 | 基础收录 |
 | [FrontierFinance](./%5BArxiv%202608.11683%5D%20FrontierFinance/) | arXiv 2608.11683 | 220 题 / 11,543 条溯源 Rubric 的全公开开放域投研工作流基准 | 基础收录 |
@@ -33,10 +33,10 @@
 
 | 标题 | 发布 | 核心关注 | 状态 |
 |---|---|---|---|
-| [Skill-Uptake-Audit](./%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit/) | arXiv 2612.01715 | UNSW / Macquarie：87 题 × 4 模型洁净 `NS/WS` 对照（`32.2% → 42.0%`）；自然仅 `43.4%` 读 `SKILL.md`，读后失败 `90.7%` 为契约错配 | 已通读（含红框图解） |
-| [SkillsBench-Audit](./%5BArxiv%202611.33943%5D%20SkillsBench-Audit/) | arXiv 2611.33943 | 对 SkillsBench 做源码级审计与噪声感知重分析，拆解技能增益的真实构成 | 已通读（含红框图解） |
-| [Leaderboard-Harness-Audit](./%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit/) | arXiv 2612.00693 | 从 2×2 双重差分交互对比审计 Terminal-Bench 与 SWE-bench 榜单能否区分模型特异性 Harness 优势 | 已通读（含红框图解） |
-| [AgenTracer-v2](./%5BNeurIPS%202026%5D%20AgenTracer-v2/) | NeurIPS 2026 | NUS / NJU / CUHK / OPPO / NTU / ByteDance：`Tracer-Flywheel` 确定性状态回滚+17类注入合成 `8,396` 轨 + `RLOO` 训练 `Qwen3-4B` 三阶段主动多跳归因；`Who&When` 达 `70.19%/28.17%` 与 `74.17%/52.80%`、`>300K` 超 `GPT-5.2` `+17.0 pp`，同工具 16 步对照证伪“仅靠特权工具”，赋能自修复最高 `+21.2%` 与 `MARTI` RL `+4.28%` | 已通读（含红框图解） |
+| [Skill-Uptake-Audit](./%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit%20%E2%9C%85/) | arXiv 2612.01715 | UNSW / Macquarie：87 题 × 4 模型洁净 `NS/WS` 对照（`32.2% → 42.0%`）；自然仅 `43.4%` 读 `SKILL.md`，读后失败 `90.7%` 为契约错配 | 已通读（含红框图解） |
+| [SkillsBench-Audit](./%5BArxiv%202611.33943%5D%20SkillsBench-Audit%20%E2%9C%85/) | arXiv 2611.33943 | 对 SkillsBench 做源码级审计与噪声感知重分析，拆解技能增益的真实构成 | 已通读（含红框图解） |
+| [Leaderboard-Harness-Audit](./%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit%20%E2%9C%85/) | arXiv 2612.00693 | 从 2×2 双重差分交互对比审计 Terminal-Bench 与 SWE-bench 榜单能否区分模型特异性 Harness 优势 | 已通读（含红框图解） |
+| [AgenTracer-v2](./%5BNeurIPS%202026%5D%20AgenTracer-v2%20%E2%9C%85/) | NeurIPS 2026 | NUS / NJU / CUHK / OPPO / NTU / ByteDance：`Tracer-Flywheel` 确定性状态回滚+17类注入合成 `8,396` 轨 + `RLOO` 训练 `Qwen3-4B` 三阶段主动多跳归因；`Who&When` 达 `70.19%/28.17%` 与 `74.17%/52.80%`、`>300K` 超 `GPT-5.2` `+17.0 pp`，同工具 16 步对照证伪“仅靠特权工具”，赋能自修复最高 `+21.2%` 与 `MARTI` RL `+4.28%` | 已通读（含红框图解） |
 | [AgenTracer](./%5BICLR%202026%5D%20AgenTracer/) | ICLR 2026 (`2509.03312`) | NUS / CUHK / OPPO / NTU：「反事实动作替换重跑 + 故障注入」构建 `TracerTraj-2.5K` 与多粒度 GRPO 训练 `AgenTracer-8B` | 基础收录 |
 | [ReplayRCA](./%5BArxiv%202610.41025%5D%20ReplayRCA/) | arXiv 2610.41025 | OpsWorld 提出扣除 Paired Placebo 的 Causal Repair 协议；事后归因强不等于实时拦截强 | 基础收录 |
 | [Who-and-When](./%5BICML%202025%5D%20Who-and-When/) | ICML 2025 | 奠定「最早决定性错误 $(i^*, t^*)$」形式化定义与多智能体失败归因基准 | 基础收录 |
@@ -51,5 +51,5 @@
 
 ## 跨子方向关联
 
-- 与 [Harness](../Harness/) 强相关：[RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR/) 审计 `DS-STAR` 580 条零分运行发现 `69.8%` 为静默错误；`AgenticRL-Bench` 与 `Harbor-Index` 定量拆解了模型效应与 Harness 效应。
-- 与 [RSI](../RSI/) 强相关：[HSAD](../RSI/%5BArxiv%202610.13000%5D%20HSAD/)、`Skill-Uptake-Audit` 与 `SkillsBench-Audit` 从正反两面揭示了经验/技能注入的真实增益边界（对照 [RRSI](../RSI/%5BArxiv%202609.24972%5D%20RRSI/)、[GUARD](../RSI/%5BArxiv%202611.23476%5D%20GUARD/)、[When Skills Fail to Compose](../RSI/%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/)）。
+- 与 [Harness](../Harness/) 强相关：[RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/) 审计 `DS-STAR` 580 条零分运行发现 `69.8%` 为静默错误；`AgenticRL-Bench` 与 `Harbor-Index` 定量拆解了模型效应与 Harness 效应。
+- 与 [RSI](../RSI/) 强相关：[HSAD](../RSI/%5BArxiv%202610.13000%5D%20HSAD%20%E2%9C%85/)、`Skill-Uptake-Audit` 与 `SkillsBench-Audit` 从正反两面揭示了经验/技能注入的真实增益边界（对照 [RRSI](../RSI/%5BArxiv%202609.24972%5D%20RRSI%20%E2%9C%85/)、[GUARD](../RSI/%5BArxiv%202611.23476%5D%20GUARD/)、[When Skills Fail to Compose](../RSI/%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/)）。

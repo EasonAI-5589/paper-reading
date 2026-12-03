@@ -151,7 +151,7 @@
 
 | 论文 | 关系 |
 |---|---|
-| [RRSI](../%5BArxiv%202609.24972%5D%20RRSI/)、[Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness/)、[GEPA](../%5BICLR%202026%5D%20GEPA/) | 本文的基线，都只改 Harness 或提示，不动权重 |
+| [RRSI](../%5BArxiv%202609.24972%5D%20RRSI%20%E2%9C%85/)、[Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness/)、[GEPA](../%5BICLR%202026%5D%20GEPA/) | 本文的基线，都只改 Harness 或提示，不动权重 |
 | [RHI](../%5BArxiv%202607.15524%5D%20RHI/) | 本文引用的「只改 Harness」代表 |
 | [MASS](../%5BArxiv%202610.12176%5D%20MASS/) | 同样把 Harness 的作用收进权重，但用 LoRA SFT；本文不反传 |
 | [In-Place TTT](../../Memory/%5BICLR%202026%5D%20In-Place%20TTT%20%E2%9C%85/) | 都改 MLP 权重；它在推理时更新，本文离线写好后固定 |

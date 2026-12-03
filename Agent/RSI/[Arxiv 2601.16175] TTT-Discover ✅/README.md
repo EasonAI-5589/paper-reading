@@ -32,7 +32,7 @@
 ## 对我们的用处
 
 - **“只求单题一次突破”的优化场景必须把目标从 `mean` 换成带 KL 控温的 `entropic / max` 加权**：做内核调优、组合数学构造或特定难题代码搜索时，标准 PPO/GRPO/均值优势会把大量梯度浪费在“把 30% 差解拉到 60%”上，而真正破 SOTA 的往往是 1% 的高风险探索。Appendix A.1 给出的**按每个起始状态求解 $\mathrm{KL}(q_\beta \| u) = \ln 2$** 的无尺度偏移不变公式，可直接移植进任何连续奖励 GRPO/RL 循环中，免去跨任务调 $\beta$ 的痛点。
-- **状态复用 + 谱系屏蔽（Lineage Blocking）是解决长程代码搜索“上下文有限但需要多代演进”的低成本替代方案**：相比 [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve/) 与 [ShinkaEvolve](../%5BICLR%202026%5D%20ShinkaEvolve/) 依赖复杂启发式变异、交叉和多岛迁移，TTT-Discover 只保留最近似树搜索的 Top-1000 状态缓冲 + `PUCT(max)` + 同 batch 屏蔽同一祖先/后代谱系，就让单步生成等效获得了多步演进地平线，极适合作为轻量自进化基线。
+- **状态复用 + 谱系屏蔽（Lineage Blocking）是解决长程代码搜索“上下文有限但需要多代演进”的低成本替代方案**：相比 [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve%20%E2%9C%85/) 与 [ShinkaEvolve](../%5BICLR%202026%5D%20ShinkaEvolve%20%E2%9C%85/) 依赖复杂启发式变异、交叉和多岛迁移，TTT-Discover 只保留最近似树搜索的 Top-1000 状态缓冲 + `PUCT(max)` + 同 batch 屏蔽同一祖先/后代谱系，就让单步生成等效获得了多步演进地平线，极适合作为轻量自进化基线。
 - **审视自进化/Test-Time RL 论文时必查“Prompt 先验注入”与“硬件/评估器代理偏差”**：本文附录 F（p.51–72）完整公开了所有 Prompt，是极佳的对照教材——在比对任何演化或 TTT 系统时，必须核对 Prompt 中是否已写入前人算法提示、目标分数或验证器已知瓶颈，以及奖励测量环境与最终打分环境是否一致（如 H200 训、MI300X 测导致依赖 `torch.compile`）。
 
 ---
@@ -253,11 +253,11 @@ $$\mathrm{score}(s) = Q(s) + c \cdot \mathrm{scale} \cdot P(s) \cdot \frac{\sqrt
 | 论文 | 与 TTT-Discover 的关系与定位对比 |
 |---|---|
 | [FunSearch](../%5BNature%202024%5D%20FunSearch/) | 奠定“LLM + 自动验证器 + 岛屿演化在代码空间做科学发现”；TTT-Discover 将其外环的纯搜索替换成“PUCT 复用 + 在线 Test-Time RL 权重更新” |
-| [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve/) | 本文最核心的冻结权重演化对手与环境定义来源（Table 2 & 3 直接对标其 Erdős、AC1/AC2 与 Circle Packing 成绩）；TTT-Discover 用单个开源模型在线学权重，在 Erdős 与 AC1 上超越了依赖 Gemini-2.0 混编的 AlphaEvolve V1/V2 |
-| [ShinkaEvolve](../%5BICLR%202026%5D%20ShinkaEvolve/) | 高样本效率开源演化代理（Bandit 选多模型 + 新颖度拒绝采样），在 Circle Packing（`n=26`）与 AtCoder `ahc039` 作为核心基线被直接对比并超越 |
-| [Google-ERA](../%5BNature%202026%5D%20Google-ERA/)、[ArchAgent-v2](../%5BArxiv%202608.09874%5D%20ArchAgent-v2/) | 同属 `Agent/RSI` 谱系中面向复杂发现/演化任务的前沿系统条目（参见对应目录卡片） |
+| [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve%20%E2%9C%85/) | 本文最核心的冻结权重演化对手与环境定义来源（Table 2 & 3 直接对标其 Erdős、AC1/AC2 与 Circle Packing 成绩）；TTT-Discover 用单个开源模型在线学权重，在 Erdős 与 AC1 上超越了依赖 Gemini-2.0 混编的 AlphaEvolve V1/V2 |
+| [ShinkaEvolve](../%5BICLR%202026%5D%20ShinkaEvolve%20%E2%9C%85/) | 高样本效率开源演化代理（Bandit 选多模型 + 新颖度拒绝采样），在 Circle Packing（`n=26`）与 AtCoder `ahc039` 作为核心基线被直接对比并超越 |
+| [Google-ERA](../%5BNature%202026%5D%20Google-ERA%20%E2%9C%85/)、[ArchAgent-v2](../%5BArxiv%202608.09874%5D%20ArchAgent-v2%20%E2%9C%85/) | 同属 `Agent/RSI` 谱系中面向复杂发现/演化任务的前沿系统条目（参见对应目录卡片） |
 | [Evo²](../%5BArxiv%202610.13025%5D%20Evo2/)、[Self-HPO](../%5BArxiv%202610.22791%5D%20Self-HPO/)、[HarnessRL](../%5BArxiv%202610.26426%5D%20HarnessRL/) | 与本文共同构成“把权重 RL 更新引入自改进/演化闭环”的路线；不同之处在于 `Self-HPO`/`Evo²`/`HarnessRL` 在**多任务训练集**上协同演化外层 Harness 与策略权重以追求泛化，而 **TTT-Discover 针对单一测试题在线训一次性 LoRA 权重只为冲刺单点极值 `max`** |
-| [SIM](../%5BArxiv%202611.18856%5D%20SIM/) | 互补视角：SIM 保持底层策略完全冻结、在跨任务/跨模型迁移时依靠外层结构化因果账本持续演化 Harness；TTT-Discover 不改外层 Harness，直接靠单题测试时梯度把问题特定模式压缩进策略权重与 PUCT 缓冲区 |
+| [SIM](../%5BArxiv%202611.18856%5D%20SIM%20%E2%9C%85/) | 互补视角：SIM 保持底层策略完全冻结、在跨任务/跨模型迁移时依靠外层结构化因果账本持续演化 Harness；TTT-Discover 不改外层 Harness，直接靠单题测试时梯度把问题特定模式压缩进策略权重与 PUCT 缓冲区 |
 | [TTT-Done-Right (LaCT)](../../Memory/%5BArxiv%202505.23884%5D%20TTT-Done-Right%20%E2%9C%85/)、[TTT-E2E](../../Memory/%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext%20%E2%9C%85/)、[In-Place TTT](../../Memory/%5BICLR%202026%5D%20In-Place%20TTT%20%E2%9C%85/) | 同属 **Test-Time Training** 家族（`TTT-E2E` 与本文共享多位核心作者如 Yu Sun、Xinhao Li、Daniel Koceja 等）：前者在序列预测中用**自监督 NTP / KV 绑定损失**更新 fast weights 解决长上下文记忆，本文则在可验证科学问题上用**自适应熵效用 RL 目标**更新 LoRA 权重解决极值发现 |
 
 ---

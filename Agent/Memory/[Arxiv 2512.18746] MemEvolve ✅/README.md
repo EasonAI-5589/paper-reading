@@ -81,8 +81,8 @@
 | **[G-Memory](../%5BNeurIPS%202025%5D%20G-Memory%20%E2%9C%85/)**（同作者） | EvolveLab 中 12 套基线之一；三层图记忆 |
 | **[MemGen](../%5BICLR%202026%5D%20MemGen%20%E2%9C%85/)**（同作者） | 生成式隐式记忆；MemEvolve 面向显式记忆系统的上层架构搜索 |
 | **[MemSkill](../%5BArxiv%202602.02474%5D%20MemSkill%20%E2%9C%85/)** | 将记忆操作本身变成可学习可进化 skill，与 MemEvolve 在「元层改写记忆机制」上高度互补 |
-| **[AlphaEvolve](../../RSI/%5BArxiv%202506.13131%5D%20AlphaEvolve/) / [Meta-Harness](../../RSI/%5BArxiv%202603.28052%5D%20Meta-Harness/)** | 同属 `Agent/RSI` 代码级演化谱系，MemEvolve 将演化对象约束在 Memory 四组件接口内 |
-| **[JIT-Agent](../../RSI/%5BArxiv%202608.25593%5D%20JIT-Agent/)**（同一作） | 后续工作：从演化记忆一个模块，扩到训练模型按题现写整套 Harness |
+| **[AlphaEvolve](../../RSI/%5BArxiv%202506.13131%5D%20AlphaEvolve%20%E2%9C%85/) / [Meta-Harness](../../RSI/%5BArxiv%202603.28052%5D%20Meta-Harness/)** | 同属 `Agent/RSI` 代码级演化谱系，MemEvolve 将演化对象约束在 Memory 四组件接口内 |
+| **[JIT-Agent](../../RSI/%5BArxiv%202608.25593%5D%20JIT-Agent%20%E2%9C%85/)**（同一作） | 后续工作：从演化记忆一个模块，扩到训练模型按题现写整套 Harness |
 
 ## BibTeX
 

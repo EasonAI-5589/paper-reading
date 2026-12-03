@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit, urlunsplit
 
-from check_repository import EXPORT_DIR, ROOT, tracked_files
+from check_repository import EXPORT_DIR, ROOT, is_deep_read, tracked_files
 from repo_status import paper_dirs
 
 READ_BADGE = "\u2705"
@@ -38,10 +38,31 @@ def format_dir_name(base: str, read: bool, star: bool) -> str:
     return f"{base} {badges}" if badges else base
 
 
-def has_deep_reading(paper_dir: Path) -> bool:
-    """Return True iff `paper_dir/sections/` contains at least one Markdown file."""
-    sections_dir = paper_dir / "sections"
-    return sections_dir.is_dir() and any(sections_dir.glob("*.md"))
+def dirty_paper_dirs() -> set[Path]:
+    """Return resolved paper directories containing uncommitted or untracked changes."""
+    result = subprocess.run(
+        ["git", "status", "--porcelain=v1", "-z"],
+        cwd=ROOT,
+        check=True,
+        capture_output=True,
+    )
+    dirty: set[Path] = set()
+    entries = [item for item in result.stdout.split(b"\0") if item]
+    idx = 0
+    while idx < len(entries):
+        entry = entries[idx].decode()
+        status = entry[:2]
+        paths_to_check = [ROOT / entry[3:]]
+        if status[0] in ("R", "C") and idx + 1 < len(entries):
+            idx += 1
+            paths_to_check.append(ROOT / entries[idx].decode())
+        for path in paths_to_check:
+            resolved = path.resolve()
+            for candidate in (resolved, *resolved.parents):
+                if ROOT in candidate.parents and candidate.name.startswith("["):
+                    dirty.add(candidate)
+        idx += 1
+    return dirty
 
 
 def resolve_input_dir(raw_path: str) -> Path:
@@ -137,7 +158,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--sync-read",
         action="store_true",
-        help="Sync ✅ suffix across all paper directories based on presence of sections/*.md.",
+        help="Sync ✅ suffix across all paper directories based on deep-reading artifacts.",
     )
     parser.add_argument("--dry-run", action="store_true", help="Show planned renames without modifying files.")
     return parser
@@ -160,10 +181,14 @@ def main(argv: list[str] | None = None) -> int:
             print(f"ERROR: {exc}", file=sys.stderr)
             return 2
 
+    dirty = dirty_paper_dirs() if args.sync_read else set()
     renames: dict[Path, Path] = {}
     for old_dir in targets:
+        if args.sync_read and old_dir in dirty:
+            print(f"SKIP (uncommitted changes): {old_dir.relative_to(ROOT)}")
+            continue
         base, has_read, has_star = parse_badges(old_dir.name)
-        target_read = has_deep_reading(old_dir) if args.sync_read else (has_read if args.read is None else args.read)
+        target_read = is_deep_read(old_dir) if args.sync_read else (has_read if args.read is None else args.read)
         target_star = has_star if args.star is None else args.star
         new_name = format_dir_name(base, target_read, target_star)
         if new_name != old_dir.name:

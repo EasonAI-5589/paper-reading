@@ -13,7 +13,7 @@
 | [Agent/Memory/[Arxiv 2512.13564] Memory in the Age of AI Agents ✅](../Agent/Memory/%5BArxiv%202512.13564%5D%20Memory%20in%20the%20Age%20of%20AI%20Agents%20%E2%9C%85) | Agent-Memory | `GMUF72YP` | arXiv 2512.13564 | 有 |
 | [Agent/Memory/[Arxiv 2512.18746] MemEvolve ✅](../Agent/Memory/%5BArxiv%202512.18746%5D%20MemEvolve%20%E2%9C%85) | Agent-Memory | `W6I2YGK5` | arXiv 2512.18746 | 有 |
 | [Agent/Memory/[Arxiv 2601.01885] AgeMem ✅](../Agent/Memory/%5BArxiv%202601.01885%5D%20AgeMem%20%E2%9C%85) | Agent-Memory | `QZLM24Z8` | arXiv 2601.01885 | 有 |
-| [Agent/Memory/[Arxiv 2601.23014] Mem-T](../Agent/Memory/%5BArxiv%202601.23014%5D%20Mem-T) | Agent-Memory | `Y2K66HQZ` | arXiv 2601.23014 | 有 |
+| [Agent/Memory/[Arxiv 2601.23014] Mem-T ✅](../Agent/Memory/%5BArxiv%202601.23014%5D%20Mem-T%20%E2%9C%85) | Agent-Memory | `Y2K66HQZ` | arXiv 2601.23014 | 有 |
 | [Agent/Memory/[Arxiv 2602.02474] MemSkill ✅](../Agent/Memory/%5BArxiv%202602.02474%5D%20MemSkill%20%E2%9C%85) | Agent-Memory | `4AHTRNKI` | arXiv 2602.02474 | 有 |
 | [Agent/Memory/[Arxiv 2602.03036] LatentMem ✅](../Agent/Memory/%5BArxiv%202602.03036%5D%20LatentMem%20%E2%9C%85) | Agent-Memory | `X7QYABYZ` | arXiv 2602.03036 | 有 |
 | [Agent/Memory/[CVPR 2024] MA-LMM ✅](../Agent/Memory/%5BCVPR%202024%5D%20MA-LMM%20%E2%9C%85) | Agent-Memory | `EZYUBAUC` | arXiv 2404.05726 | 有 |
@@ -66,7 +66,7 @@
 | [VLA-WM/[CoRL 2025] pi0.5 ✅](../Robotic/VLA-WM/%5BCoRL%202025%5D%20pi0.5%20%E2%9C%85) | VLA-WM | `FMSS72BF` | arXiv 2504.16054 | 有 |
 | [VLA-WM/[ICLR 2026] Ctrl-World ✅](../Robotic/VLA-WM/%5BICLR%202026%5D%20Ctrl-World%20%E2%9C%85) | VLA-WM | `INQBD5X9` | arXiv 2510.10125 | 有 |
 | [VLA-WM/[ICLR 2026] Pi0.6-RECAP ✅](../Robotic/VLA-WM/%5BICLR%202026%5D%20Pi0.6-RECAP%20%E2%9C%85) | VLA-WM | `ZJQU4NYL` | arXiv 2511.14759 | 有 |
-| [VLA-WM/[PI 2026] MEM](../Robotic/VLA-WM/%5BPI%202026%5D%20MEM) | VLA-WM | `XBNWDBGX` | arXiv 2603.03596 | 有 |
+| [VLA-WM/[PI 2026] MEM ✅](../Robotic/VLA-WM/%5BPI%202026%5D%20MEM%20%E2%9C%85) | VLA-WM | `XBNWDBGX` | arXiv 2603.03596 | 有 |
 | [VLA-WM/[arXiv 2026] VLAW ✅](../Robotic/VLA-WM/%5BarXiv%202026%5D%20VLAW%20%E2%9C%85) | VLA-WM | `8KMCSUWT` | arXiv 2602.12063 | 有 |
 | [VLA-WM/[arXiv 2509.15965] RLinf ✅](../Robotic/VLA-WM/%5BarXiv%202509.15965%5D%20RLinf%20%E2%9C%85) | VLA-WM | `U44GF6NC` | arXiv 2509.15965 | 有 |
 | [VLA-WM/[arXiv 2601.05248] LaST0 ✅](../Robotic/VLA-WM/%5BarXiv%202601.05248%5D%20LaST0%20%E2%9C%85) | VLA-WM | `U8N7H9US` | arXiv 2601.05248 | 无 |

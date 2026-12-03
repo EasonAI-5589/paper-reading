@@ -254,11 +254,11 @@ $$\mathcal{H}_t \sim P_{\text{reg}}(\cdot \mid H_t, \mathcal{F}_t, \mathcal{L}_t
 | 论文 | 关系 |
 |---|---|
 | [Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness/) | 本文头号实证对照基线；Meta-Harness 在开发集得分最高（`93.0`），但因累积 730 词评分器覆盖矩阵在 OOD 几乎停滞（`+0.9`），直观凸显 RRSI 正则化的必要性 |
-| [BaseRSI](../%5BArxiv%202611.24578%5D%20BaseRSI/) | 后续工作，将 RRSI 列为核心基线并把 Harness 规则进一步内化进权重；二者共享“严格跨基准验收防过拟合”的思想，但 RRSI 面向闭源 API 冻结权重与多工具长链路 Agent |
+| [BaseRSI](../%5BArxiv%202611.24578%5D%20BaseRSI%20%E2%9C%85/) | 后续工作，将 RRSI 列为核心基线并把 Harness 规则进一步内化进权重；二者共享“严格跨基准验收防过拟合”的思想，但 RRSI 面向闭源 API 冻结权重与多工具长链路 Agent |
 | [RHI](../%5BArxiv%202607.15524%5D%20RHI/) | 同期递归 Harness 自改进工作（原文引用为 Lee et al., 2026a），侧重外循环自改 Harness，未系统建立双侧正则化与成本自证门禁 |
 | [Rethinking-Harness-Evolution](../%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution/) | 专门反思 Harness 演化评测与泛化陷阱的诊断工作，与 RRSI 的问题出发点（evolve-to-transfer gap）高度呼应 |
-| [HSAD](../%5BArxiv%202610.13000%5D%20HSAD/) | 同样保持主执行器权重冻结；HSAD 离线将后见失败蒸馏进外置小顾问模型做逐输入建议，RRSI 则直接演化精简、无领域词汇的静态可执行 Harness 代码与控制流 |
-| [AutoHarness](../%5BArxiv%202603.03329%5D%20AutoHarness/)、[Self-Harness](../%5BArxiv%202606.09498%5D%20Self-Harness/)、[DGM](../%5BArxiv%202505.22954%5D%20DGM/)、[Hyperagents](../%5BArxiv%202603.19461%5D%20Hyperagents/) | 同一自进化代码/Harness 谱系的前期代表（原文 Related Work 均引用），主要以演化集经验分数驱动搜索，缺乏对自适应过拟合与上下文膨胀的系统约束 |
+| [HSAD](../%5BArxiv%202610.13000%5D%20HSAD%20%E2%9C%85/) | 同样保持主执行器权重冻结；HSAD 离线将后见失败蒸馏进外置小顾问模型做逐输入建议，RRSI 则直接演化精简、无领域词汇的静态可执行 Harness 代码与控制流 |
+| [AutoHarness](../%5BArxiv%202603.03329%5D%20AutoHarness%20%E2%9C%85/)、[Self-Harness](../%5BArxiv%202606.09498%5D%20Self-Harness/)、[DGM](../%5BArxiv%202505.22954%5D%20DGM/)、[Hyperagents](../%5BArxiv%202603.19461%5D%20Hyperagents/) | 同一自进化代码/Harness 谱系的前期代表（原文 Related Work 均引用），主要以演化集经验分数驱动搜索，缺乏对自适应过拟合与上下文膨胀的系统约束 |
 
 ---
 

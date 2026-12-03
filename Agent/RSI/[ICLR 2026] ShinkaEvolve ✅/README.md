@@ -28,7 +28,7 @@
 
 ## 对我们的用处
 
-- **有限 API 预算下的自进化首选开源基座**：相比闭源的 [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve/)，ShinkaEvolve 用 `150` 次以内样本（约 `$6–$13` 级 API 费用）就能跑出有效收敛，且内置 Hydra 配置、WebUI 演化树监控、`SEARCH/REPLACE` 与整块重写双算子，可直接拿来做科研算子、奖励/损失函数或评估脚本的自动化搜索。
+- **有限 API 预算下的自进化首选开源基座**：相比闭源的 [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve%20%E2%9C%85/)，ShinkaEvolve 用 `150` 次以内样本（约 `$6–$13` 级 API 费用）就能跑出有效收敛，且内置 Hydra 配置、WebUI 演化树监控、`SEARCH/REPLACE` 与整块重写双算子，可直接拿来做科研算子、奖励/损失函数或评估脚本的自动化搜索。
 - **可直接抄进自有演化环的两条通用组件**：
   1. **防过早压榨单枝的父代权重 $w_i = \sigma(\lambda(F(P_i)-\alpha_0))/(1+N(P_i))$**：只看排名很容易让某个早熟中游解把所有采样机会吃干，乘上 $1/(1+N(P_i))$ 后后代越多衰减越快，天然逼迫系统去试没被展开的潜力分支。
   2. **去噪相对回报的 Bandit 模型路由**：多模型混编时不要直接拿绝对分数喂 Bandit（因为底座基线每代都在涨），改用 $\exp(\max(r_i - \max(r_{\text{parent}}, r_{\text{init}}), 0)) - 1$ 才适合非平稳程序搜索，让擅长"大步跃迁"的强推理模型和"便宜微调"的快模型各司其职。
@@ -40,7 +40,7 @@
 
 ### 1.1 为什么既有 LLM 演化框架"烧不起"？
 
-以 [FunSearch](../%5BNature%202024%5D%20FunSearch/) 和 [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve/) 为代表的演化型 Coding Agent 虽能通过推理期算力缩放做出数学与系统突破，但在实际研究中面临两大障碍（Sec 1, p.2）：
+以 [FunSearch](../%5BNature%202024%5D%20FunSearch/) 和 [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve%20%E2%9C%85/) 为代表的演化型 Coding Agent 虽能通过推理期算力缩放做出数学与系统突破，但在实际研究中面临两大障碍（Sec 1, p.2）：
 1. **样本效率极低**：往往需要数千甚至百万次程序评估，主因是父代选择与模型调度缺乏对历史演化状态的自适应利用，同时大量变异生成的是语义几乎重复的冗余代码；
 2. **主力框架闭源**：AlphaEvolve 系统本体未开源，外部研究者难做消融与二次开发。
 
@@ -70,7 +70,7 @@ Appendix A（p.19）披露了一个非常实在的系统工程细节：
 
 ### 2.1 机制一：多岛归档池与探索-利用平衡的父代采样权重 $w_i$（Sec 3.1）
 
-ShinkaEvolve 维护一个受精英容量约束的定长归档池，沿用 [FunSearch](../%5BNature%202024%5D%20FunSearch/) 与 [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve/) 的**岛屿种群模型（Island Model）**（Sec 3.1, p.3）：
+ShinkaEvolve 维护一个受精英容量约束的定长归档池，沿用 [FunSearch](../%5BNature%202024%5D%20FunSearch/) 与 [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve%20%E2%9C%85/) 的**岛屿种群模型（Island Model）**（Sec 3.1, p.3）：
 - 多个独立子种群从同一个 `initial.py` 起步并行演化；
 - 每隔一定代数（`Migration interval`，通常 `10`）按迁移率 `Migration rate` 在岛间迁移个体以扩散"发现支流"，同时开启 `Island elitism = true` **严禁各岛排名第 1 的最优解迁出**，守住不同岛的技术路线独立性；
 - **分层构造变异上下文**：先从归档池**均匀抽取一个岛 ID**，随后在该岛上抽取 1 个主父代程序 $P_i$，再搭配若干 `Archive inspirations`（随机归档样本）与 `Top-k inspirations`（高分代表）共同填入 Prompt。
@@ -293,7 +293,7 @@ ShinkaEvolve 维护一个受精英容量约束的定长归档池，沿用 [FunSe
 1. **"150 次样本打破 AlphaEvolve"的对比口径与公平性边界**：
    - **松弛校验器红利**：拿到 `150` 次亮眼数字的主实验用的是 OpenEvolve 允许 $10^{-6}$ 误差的松弛校验脚本；当切回 AlphaEvolve 零松弛精确校验脚本 + 异步管线时，样本数立刻升至 **~`500` 次**、成本升至 **~`$42–$43`**（超过 3 倍）。虽然作者证明了"先用松弛代理演化、最后将半径统一缩减 $10^{-8}$ 转成精确可行解"在圆堆叠上是成立的（`2.6359828`），但这属于特定几何问题的可平滑修补性，并非所有任务都能无损迁移（例如精确离散组合或硬件验证）。
    - **被评估次数 ≠ LLM 总调用次数**：`150` 是指通过了补丁校验和两级新颖度过滤、真正进入 `evaluate()` 的提案数；被 Reflexion 重采样和 Novelty Judge 拒掉的 LLM 请求不计入这 `150` 次横轴，真正省的是**昂贵评估器执行次数**而非零开销。
-   - **缺少非演化对照与多种子统计**：图 1 将不知具体采样数的 `AlphaEvolve` 画成了一条横线；单任务（如圆堆叠）的收敛曲线未报告多随机种子均值与方差区间，也未对比专精的数值全局优化器或测试时强化学习（如后续 [TTT-Discover](../%5BArxiv%202601.16175%5D%20TTT-Discover/) 针对单题直接用 LoRA 做 Test-Time RL）基线。
+   - **缺少非演化对照与多种子统计**：图 1 将不知具体采样数的 `AlphaEvolve` 画成了一条横线；单任务（如圆堆叠）的收敛曲线未报告多随机种子均值与方差区间，也未对比专精的数值全局优化器或测试时强化学习（如后续 [TTT-Discover](../%5BArxiv%202601.16175%5D%20TTT-Discover%20%E2%9C%85/) 针对单题直接用 LoRA 做 Test-Time RL）基线。
 2. **三大机制在四个主任务上其实"各有开关"，并非统一默认配置**：
    细读 Appendix B 的 Tables 1–3 & 5 会发现：
    - **Circle Packing（Table 1）** 设了 `Migration rate = 0.0`（实际关闭岛间迁移）与 `Max novelty attempts = None`；
@@ -319,14 +319,14 @@ ShinkaEvolve 维护一个受精英容量约束的定长归档池，沿用 [FunSe
 | 关联论文 | 与 ShinkaEvolve 的关系与差异 |
 |---|---|
 | [FunSearch](../%5BNature%202024%5D%20FunSearch/)（Nature 2024） | 奠定"LLM 搜程序 + 多岛隔离 + 保护岛内最优不迁移"范式；ShinkaEvolve 直接继承其岛屿精英保护机制，并从单函数扩展至多模块演化 |
-| [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve/)（arXiv 2506.13131） | 本文最直接对标的前作：沿用 `# EVOLVE-BLOCK` 边界与 `SEARCH/REPLACE` diff 变异，但在闭源且需大量采样的基础上，开源并引入 Sigmoid-Offspring 父代采样、两级新颖度拒绝采样与非平稳 UCB1 多模型 Bandit，将 $n=26$ 圆堆叠压缩到 150 次评估级 |
+| [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve%20%E2%9C%85/)（arXiv 2506.13131） | 本文最直接对标的前作：沿用 `# EVOLVE-BLOCK` 边界与 `SEARCH/REPLACE` diff 变异，但在闭源且需大量采样的基础上，开源并引入 Sigmoid-Offspring 父代采样、两级新颖度拒绝采样与非平稳 UCB1 多模型 Bandit，将 $n=26$ 圆堆叠压缩到 150 次评估级 |
 | [DGM](../%5BArxiv%202505.22954%5D%20DGM/)（arXiv 2505.22954） | 同一团队成员参与；ShinkaEvolve 的加权父代采样公式（Sigmoid 性能项 × $1/(1+N(P_i))$ 后代衰减）直接受 DGM 启发；区别在于 DGM 演化 Agent 自身源码实现递归自修改，ShinkaEvolve 聚焦高效优化外部目标程序 |
-| [TTT-Discover](../%5BArxiv%202601.16175%5D%20TTT-Discover/)（arXiv 2601.16175） | “免改权重开源程序演化” vs “测试时改权重强化学习”的直接对照：ShinkaEvolve 用冻结闭源前沿模型集合 + UCB1/拒绝采样追求少次评估突破；TTT-Discover 用开源权重 `gpt-oss-120b` + `LoRA` 在单题可验证环境里做熵效用 $J_\beta$ 与 `max`-`PUCT` 状态复用搜索，同样打到 AtCoder `ahc039` 等科学/算法难题 |
-| [Google-ERA](../%5BNature%202026%5D%20Google-ERA/)（*Nature* 2026） | 同样探索高性价比开源科学代码搜索：Google-ERA 舍弃多岛复杂超参，用极简 RankScore Flat UCB（`futs.py`）+ 文献脱名摘要与概念空间两两重组，把演化从闭式数学拓展到单细胞、流行病学与时序等实证科学软件 |
-| [ArchAgent v2](../%5BArxiv%202608.09874%5D%20ArchAgent-v2/)（arXiv 2608.09874） | AlphaEvolve 谱系向重型硬件微架构仿真（三级片上数据预取器）的延伸：当单次评估长达半天且有硬物理容量墙时，靠前置尺寸拦截门禁 + 级联分治协同与跨岛谱系摘要解决高代价耦合搜索 |
+| [TTT-Discover](../%5BArxiv%202601.16175%5D%20TTT-Discover%20%E2%9C%85/)（arXiv 2601.16175） | “免改权重开源程序演化” vs “测试时改权重强化学习”的直接对照：ShinkaEvolve 用冻结闭源前沿模型集合 + UCB1/拒绝采样追求少次评估突破；TTT-Discover 用开源权重 `gpt-oss-120b` + `LoRA` 在单题可验证环境里做熵效用 $J_\beta$ 与 `max`-`PUCT` 状态复用搜索，同样打到 AtCoder `ahc039` 等科学/算法难题 |
+| [Google-ERA](../%5BNature%202026%5D%20Google-ERA%20%E2%9C%85/)（*Nature* 2026） | 同样探索高性价比开源科学代码搜索：Google-ERA 舍弃多岛复杂超参，用极简 RankScore Flat UCB（`futs.py`）+ 文献脱名摘要与概念空间两两重组，把演化从闭式数学拓展到单细胞、流行病学与时序等实证科学软件 |
+| [ArchAgent v2](../%5BArxiv%202608.09874%5D%20ArchAgent-v2%20%E2%9C%85/)（arXiv 2608.09874） | AlphaEvolve 谱系向重型硬件微架构仿真（三级片上数据预取器）的延伸：当单次评估长达半天且有硬物理容量墙时，靠前置尺寸拦截门禁 + 级联分治协同与跨岛谱系摘要解决高代价耦合搜索 |
 | [Hyperagents (DGM-H)](../%5BArxiv%202603.19461%5D%20Hyperagents/)（arXiv 2603.19461） | 把任务 Agent 与元修改器一起纳入可编辑代码循环，正对应 ShinkaEvolve Sec 6 "Future Directions" 展望的自我指涉元学习方向 |
 | [GEPA](../%5BICLR%202026%5D%20GEPA/)（ICLR 2026 Oral） | 同届 ICLR 2026 高样本效率代表：GEPA 侧重在无数值目标或复杂多模块系统里靠完整执行轨迹自然语言反思 + 逐题帕累托合并改写 Prompt/指令；ShinkaEvolve 侧重有硬验证器的可执行代码搜索 |
-| [Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness/) / [RRSI](../%5BArxiv%202609.24972%5D%20RRSI/) / [SIM](../%5BArxiv%202611.18856%5D%20SIM/) | Agent Harness 自进化后继谱系：ShinkaEvolve 4.2 节用代码演化框架搜索出 AIME 脚手架是一次成功示范；后续 `Meta-Harness`、`RRSI` 与 `SIM` 则针对"长程轨迹全量检索、Harness 膨胀与过拟合正则化、跨模型/跨数据迁移记忆"做了系统深化 |
+| [Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness/) / [RRSI](../%5BArxiv%202609.24972%5D%20RRSI%20%E2%9C%85/) / [SIM](../%5BArxiv%202611.18856%5D%20SIM%20%E2%9C%85/) | Agent Harness 自进化后继谱系：ShinkaEvolve 4.2 节用代码演化框架搜索出 AIME 脚手架是一次成功示范；后续 `Meta-Harness`、`RRSI` 与 `SIM` 则针对"长程轨迹全量检索、Harness 膨胀与过拟合正则化、跨模型/跨数据迁移记忆"做了系统深化 |
 
 ---
 

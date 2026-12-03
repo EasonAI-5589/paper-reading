@@ -42,7 +42,7 @@
 | [Generative-Agent-1000](./%5BArxiv%202411.10109%5D%20Generative-Agent-1000/) | arXiv 2411.10109 | Stanford / DeepMind 等 | L3→校准 | 1,052 真人两小时深访分身（Simile 前身）：GSS 达 72.8%、失真降 53.5%，**但未消经济博弈超理性** | 仅基础收录 |
 | [OASIS](./%5BArxiv%202411.11581%5D%20OASIS/) | arXiv 2411.11581 | Shanghai AI Lab / CAMEL-AI 等 | L3 规模化 | 百万级开源在线社交网络仿真器（X/Reddit），支持推荐算法与规模相变研究 | 仅基础收录 |
 | [AgentSociety](./%5BArxiv%202502.08691%5D%20AgentSociety/) | arXiv 2502.08691 | 清华大学 | L3 城市/政策 | 万级主体 × 500 万交互的城市社会平台，支持问卷/访谈/干预与 UBI 等五大社科实验 | 仅基础收录 |
-| [MatrAIx](./%5BArxiv%202608.04205%5D%20MatrAIx/) | arXiv 2608.04205 | Harvard / MIT / Stanford / Berkeley 等 | 人口底座（非 MAS） | 83 亿（开源 100 万）× 1,290 维 Persona 人口库 + 四环境模拟用户评测；揭示跨模型结论剧烈漂移与 $\kappa \approx 0$ | 已通读（含红框图解） |
+| [MatrAIx](./%5BArxiv%202608.04205%5D%20MatrAIx%20%E2%9C%85/) | arXiv 2608.04205 | Harvard / MIT / Stanford / Berkeley 等 | 人口底座（非 MAS） | 83 亿（开源 100 万）× 1,290 维 Persona 人口库 + 四环境模拟用户评测；揭示跨模型结论剧烈漂移与 $\kappa \approx 0$ | 已通读（含红框图解） |
 
 ### 主线 B · 宏观经济与政策多智能体仿真（5 篇）
 

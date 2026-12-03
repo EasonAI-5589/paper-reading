@@ -185,12 +185,12 @@ Figure 7 暴露了正文未正面展开的关键事实：
 
 | 论文 | 关系 |
 |---|---|
-| [FunSearch](../%5BNature%202024%5D%20FunSearch/)、[AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve/) | 同属 Google DeepMind 代码演化谱系；前两者在岛屿/MAP-Elites 中演化独立算法函数或工程源码，本文用汤普森采样树搜索在线演化包在 LLM Agent 外围的动作验证/策略 Harness（Sec 2 直接引用 AlphaEvolve） |
+| [FunSearch](../%5BNature%202024%5D%20FunSearch/)、[AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve%20%E2%9C%85/) | 同属 Google DeepMind 代码演化谱系；前两者在岛屿/MAP-Elites 中演化独立算法函数或工程源码，本文用汤普森采样树搜索在线演化包在 LLM Agent 外围的动作验证/策略 Harness（Sec 2 直接引用 AlphaEvolve） |
 | [Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness/) | 同样自动优化代码级 Harness 且不动底座权重；本文聚焦游戏动作空间合法性与固定双函数签名，Meta-Harness 面向开放任务端到端改写整套 Harness 代码并保留全量轨迹供编码 Agent 检索 |
-| [JIT-Agent](../%5BArxiv%202608.25593%5D%20JIT-Agent/) | 按题动态生成 Harness；AutoHarness 为每个环境离线演化专用验证/策略代码，JIT-Agent 训练 27B 生成器在测试期按单题即时编写 Harness |
-| [HSAD](../%5BArxiv%202610.13000%5D%20HSAD/) | 同样用轻量辅助组件抬升冻结执行器；HSAD 蒸馏 8B 结构化自然语言建议顾问做软性前置引导，AutoHarness 合成硬性 Python 代码护栏做确定性拦截或直接取代 LLM |
-| [BaseRSI](../%5BArxiv%202611.24578%5D%20BaseRSI/) | 探索将验证通过的 Harness 规则免反传写回基座权重，正对应 AutoHarness Sec 5 展望的“将领域专家蒸馏回基座形成递归自改进”下一步方向 |
-| [RRSI](../%5BArxiv%202609.24972%5D%20RRSI/)、[Rethinking Harness Evolution](../%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution/) | 后续对 Harness 自进化过拟合、等预算简单搜索基线与成本归因的系统审计，可用来补齐本文缺失的消融与防过拟合维度 |
+| [JIT-Agent](../%5BArxiv%202608.25593%5D%20JIT-Agent%20%E2%9C%85/) | 按题动态生成 Harness；AutoHarness 为每个环境离线演化专用验证/策略代码，JIT-Agent 训练 27B 生成器在测试期按单题即时编写 Harness |
+| [HSAD](../%5BArxiv%202610.13000%5D%20HSAD%20%E2%9C%85/) | 同样用轻量辅助组件抬升冻结执行器；HSAD 蒸馏 8B 结构化自然语言建议顾问做软性前置引导，AutoHarness 合成硬性 Python 代码护栏做确定性拦截或直接取代 LLM |
+| [BaseRSI](../%5BArxiv%202611.24578%5D%20BaseRSI%20%E2%9C%85/) | 探索将验证通过的 Harness 规则免反传写回基座权重，正对应 AutoHarness Sec 5 展望的“将领域专家蒸馏回基座形成递归自改进”下一步方向 |
+| [RRSI](../%5BArxiv%202609.24972%5D%20RRSI%20%E2%9C%85/)、[Rethinking Harness Evolution](../%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution/) | 后续对 Harness 自进化过拟合、等预算简单搜索基线与成本归因的系统审计，可用来补齐本文缺失的消融与防过拟合维度 |
 
 ---
 

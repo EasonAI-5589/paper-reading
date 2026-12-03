@@ -54,6 +54,22 @@ def local_target(source: Path, raw_target: str) -> Path | None:
     return (source.parent / path).resolve()
 
 
+def is_deep_read(paper_dir: Path) -> bool:
+    """Return True when a paper directory has completed deep reading."""
+    sections = paper_dir / "sections"
+    if sections.is_dir() and any(sections.glob("*.md")):
+        return True
+    annotated = paper_dir / "images" / "annotated"
+    if annotated.is_dir() and any(f.is_file() for f in annotated.iterdir()):
+        return True
+    images = paper_dir / "images"
+    readme = paper_dir / "README.md"
+    if images.is_dir() and any(f.is_file() for f in images.iterdir()) and readme.is_file():
+        if len(readme.read_text(encoding="utf-8").splitlines()) >= 60:
+            return True
+    return False
+
+
 def main() -> int:
     files = tracked_files()
     errors: list[str] = []
@@ -120,13 +136,13 @@ def main() -> int:
             warnings.append(f"large tracked file ({size_mib:.1f} MiB): {path.relative_to(ROOT)}")
 
     for paper_dir in sorted(tracked_paper_dirs):
-        if paper_dir in section_parents and "\u2705" not in paper_dir.name:
+        if is_deep_read(paper_dir) and "\u2705" not in paper_dir.name:
             warnings.append(
                 f"deep-read directory missing ✅ suffix: {paper_dir.relative_to(ROOT)} "
                 "(run scripts/mark_paper.py --sync-read)"
             )
-        elif "\u2705" in paper_dir.name and paper_dir not in section_parents:
-            warnings.append(f"directory has ✅ suffix without sections/: {paper_dir.relative_to(ROOT)}")
+        elif "\u2705" in paper_dir.name and not is_deep_read(paper_dir):
+            warnings.append(f"directory has ✅ suffix without deep-reading artifacts: {paper_dir.relative_to(ROOT)}")
 
     for warning in warnings:
         print(f"WARN: {warning}")

@@ -19,7 +19,7 @@ Robotic 是本仓库与 [Agent](../Agent/) 并列的第二条长期主线，集�
 | [π0](./VLA-WM/%5BCoRL%202025%5D%20pi0%20%E2%9C%85/) | CoRL 2025 | Flow matching policy |
 | [π0.5](./VLA-WM/%5BCoRL%202025%5D%20pi0.5%20%E2%9C%85/) | CoRL 2025 Oral | VLM-based robot policy |
 | [π0.6-RECAP](./VLA-WM/%5BICLR%202026%5D%20Pi0.6-RECAP%20%E2%9C%85/) | ICLR 2026 | CoT reasoning robot policy |
-| ⭐ [π0.6-MEM](./VLA-WM/%5BPI%202026%5D%20MEM/) | PI 2026-03 | **多尺度具身记忆** - 短时视频记忆（ViT 空时注意力）+ 长时语言记忆，支持 15 分钟长任务 |
+| ⭐ [π0.6-MEM](./VLA-WM/%5BPI%202026%5D%20MEM%20%E2%9C%85/) | PI 2026-03 | **多尺度具身记忆** - 短时视频记忆（ViT 空时注意力）+ 长时语言记忆，支持 15 分钟长任务 |
 | [Cosmos Policy](./VLA-WM/%5BArxiv%202601.16163%5D%20Cosmos-Policy%20%E2%9C%85/) | arXiv 2601.16163 | **Video Model → Policy**，Latent Frame Injection，零架构修改，LIBERO 98.5% / ALOHA 93.6% |
 | [Ctrl-World](./VLA-WM/%5BICLR%202026%5D%20Ctrl-World%20%E2%9C%85/) | ICLR 2026 (`2510.10125`) | Stanford / 清华，面向机器人操作的可控生成式世界模型 |
 | [VLAW（联合提升）](./VLA-WM/%5BarXiv%202602.12063%5D%20Iterative%20Co-Improvement%20of%20VLA%20Policy%20and%20World%20Model%20%E2%9C%85/) | arXiv 2602.12063 | 迭代修正世界模型过度乐观偏差 + 合成数据提升 VLA，DROID 5 任务 +39.2% |
