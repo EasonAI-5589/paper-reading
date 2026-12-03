@@ -472,8 +472,8 @@ Step 3: Agent 补充详细解释，更新到对应 section 文件
 
 | 论文 | 位置 |
 |------|------|
-| RoboBrain (CVPR 2025) | [VLA-WM/[CVPR 2025] RoboBrain](../VLA-WM/%5BCVPR%202025%5D%20RoboBrain/) |
-| RoboBrain 2.0 | [VLA-WM/[Arxiv 2507.02029] RoboBrain-2.0](../VLA-WM/%5BArxiv%202507.02029%5D%20RoboBrain-2.0/) |
+| RoboBrain (CVPR 2025) | [Robotic/VLA-WM/[CVPR 2025] RoboBrain](../Robotic/VLA-WM/%5BCVPR%202025%5D%20RoboBrain/) |
+| RoboBrain 2.0 | [Robotic/VLA-WM/[Arxiv 2507.02029] RoboBrain-2.0](../Robotic/VLA-WM/%5BArxiv%202507.02029%5D%20RoboBrain-2.0/) |
 
 ---
 

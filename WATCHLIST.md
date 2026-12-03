@@ -25,13 +25,13 @@
 
 | 学者 / 团队 | 机构与实验室 | 代表方向与生态 | 与本仓库对应目录 |
 |---|---|---|---|
-| **Fei-Fei Li（李飞飞）& Jiajun Wu（吴佳俊）** *(含 Guibas / Wetzstein 等)* | Stanford · **SVL** *(& World Labs)* | 空间智能、3D 物理推理、场景生成与具身仿真 | [VLA-WM](./VLA-WM/)、[VLA-RTC](./VLA-RTC/) |
-| **Sergey Levine & Pieter Abbeel** | UC Berkeley · **BAIR / RAIL** *(& Physical Intelligence)* | 具身基础模型、深度强化学习与真机控制 | [VLA-WM](./VLA-WM/)、[RLHF](./RLHF/) |
-| **Angjoo Kanazawa & Alexei Efros & Trevor Darrell** | UC Berkeley · **BAIR** | 4D 动态重建、视觉自监督与 Test-Time Training 源头 | [VLA-WM](./VLA-WM/)、[Agent/Parametric-Memory](./Agent/Parametric-Memory/) |
-| **Chelsea Finn & Shuran Song（宋舒然）** | Stanford · **IRIS Lab** *(PI)* / **REALab** | 真机多模态 VLA、`Diffusion Policy` 与操作泛化 | [VLA-WM](./VLA-WM/)、[VLA-RTC](./VLA-RTC/) |
-| **Yilun Du（杜一伦）** | Harvard · **Embodied Minds Lab / Kempner** | 可组合生成、`UniPi` 视频世界模型与规划决策 | [VLA-WM](./VLA-WM/) |
-| **Kaiming He（何恺明）& Saining Xie（谢赛宁）** | MIT **CSAIL** *(GDM)* & NYU *(**AMI Labs**)* | 基础视觉表征、扩散/自监督架构风向标 | [VLA-WM](./VLA-WM/) |
-| **Qianqian Wang（王倩倩）** *(新锐 PI)* | Harvard · **SEAS / Kempner** *(出自 BAIR)* | 动态 **4D 场景重建**（*Shape of Motion* 一系） | [VLA-WM](./VLA-WM/) |
+| **Fei-Fei Li（李飞飞）& Jiajun Wu（吴佳俊）** *(含 Guibas / Wetzstein 等)* | Stanford · **SVL** *(& World Labs)* | 空间智能、3D 物理推理、场景生成与具身仿真 | [Robotic/VLA-WM](./Robotic/VLA-WM/)、[Robotic/VLA-RTC](./Robotic/VLA-RTC/) |
+| **Sergey Levine & Pieter Abbeel** | UC Berkeley · **BAIR / RAIL** *(& Physical Intelligence)* | 具身基础模型、深度强化学习与真机控制 | [Robotic/VLA-WM](./Robotic/VLA-WM/)、[RLHF](./RLHF/) |
+| **Angjoo Kanazawa & Alexei Efros & Trevor Darrell** | UC Berkeley · **BAIR** | 4D 动态重建、视觉自监督与 Test-Time Training 源头 | [Robotic/VLA-WM](./Robotic/VLA-WM/)、[Agent/Memory](./Agent/Memory/) |
+| **Chelsea Finn & Shuran Song（宋舒然）** | Stanford · **IRIS Lab** *(PI)* / **REALab** | 真机多模态 VLA、`Diffusion Policy` 与操作泛化 | [Robotic/VLA-WM](./Robotic/VLA-WM/)、[Robotic/VLA-RTC](./Robotic/VLA-RTC/) |
+| **Yilun Du（杜一伦）** | Harvard · **Embodied Minds Lab / Kempner** | 可组合生成、`UniPi` 视频世界模型与规划决策 | [Robotic/VLA-WM](./Robotic/VLA-WM/) |
+| **Kaiming He（何恺明）& Saining Xie（谢赛宁）** | MIT **CSAIL** *(GDM)* & NYU *(**AMI Labs**)* | 基础视觉表征、扩散/自监督架构风向标 | [Robotic/VLA-WM](./Robotic/VLA-WM/) |
+| **Qianqian Wang（王倩倩）** *(新锐 PI)* | Harvard · **SEAS / Kempner** *(出自 BAIR)* | 动态 **4D 场景重建**（*Shape of Motion* 一系） | [Robotic/VLA-WM](./Robotic/VLA-WM/) |
 | **Paul Pu Liang（梁朴）** *(新锐 PI)* | MIT · **Media Lab / EECS** *(Multisensory Intelligence)* | 多感官与多模态融合理论 | [MLLM-Token-Compression](./MLLM-Token-Compression/) |
 
 ## 4. Post-Training / RL 配方补盲

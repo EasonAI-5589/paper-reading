@@ -68,7 +68,7 @@
 | 评分与验证 | 6 | 让评分细则、验证器跟着一起进化 |
 | 检验 | 21 | 检验这些方法是不是真有效，包括负面结果和安全问题 |
 | 领域应用 | 17 | 金融、法律、医疗等具体领域里的自进化系统 |
-| 评测基准 | 15 | 评自进化的基准，主列在 Bench 时间线 |
+| 评测基准 | 15 | 评自进化的基准，主列在 [Bench 时间线](../Evaluation-Benchmark/README.md) |
 | 综述 | 9 | 综述文章 |
 | 其他 | 1 | 不属于以上几类 |
 
@@ -93,7 +93,7 @@
 | 2024-02-27 | [DS-Agent](https://arxiv.org/abs/2402.17453) | Siyuan Guo 等 | 记忆与技能 | 在 Kaggle 专家方案上做案例推理的数据科学 Agent；开发阶段 GPT-4 成功率 100%，部署阶段一次通过率平均高 36%。 |
 | 2024-04-04 | [CBR-RAG](https://arxiv.org/abs/2404.04302) | Nirmalie Wiratunga 等 | 记忆与技能 | 把案例推理的索引词汇和相似度知识用于法律问答检索，比较通用和领域嵌入及多种相似度，报告答案质量显著提升。 |
 | 2024-06-06 | [Buffer of Thoughts](https://arxiv.org/abs/2406.04271) | Ling Yang 等 | 记忆与技能 | 从解题过程中提炼思维模板供检索复用；Game of 24 提高 11%，Checkmate-in-One 提高 51%。 |
-| 2024-06-13 | [StreamBench](https://arxiv.org/abs/2406.08747) | Cheng-Kuang Wu 等 | 评测基准 （主列在 Bench 时间线） | 用输入加反馈的序列，评测 LLM Agent 能否在使用中持续改进。 |
+| 2024-06-13 | [StreamBench](https://arxiv.org/abs/2406.08747) | Cheng-Kuang Wu 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 用输入加反馈的序列，评测 LLM Agent 能否在使用中持续改进。 |
 | 2024-07-17 | [AgentPoison](https://arxiv.org/abs/2407.12784) | Zhaorun Chen 等 | 检验 | 通过投毒 Agent 的记忆或 RAG 知识库来植入后门的攻击方法。 |
 | 2024-08-15 | ⭐ [ADAS](https://arxiv.org/abs/2408.08435) | UBC、Vector Institute（Jeff Clune 等） | 谱系起点 | 把 Agent 写成代码，由元 Agent（Meta Agent Search）根据不断增长的历史档案编写新 Agent。 |
 | 2024-09-11 | ⭐ [Agent Workflow Memory](https://arxiv.org/abs/2409.07429) | CMU（Graham Neubig 等） | 记忆与技能 | 从过往任务中归纳可复用的工作流存成记忆；在 Mind2Web 和 WebArena 上成功率相对提高 24.6% 和 51.1%。 |
@@ -112,7 +112,7 @@
 | 2025-04-21 | [SICA](https://arxiv.org/abs/2504.15228) | Maxime Robeyns 等 | 谱系起点 | 带基础编程工具的 Agent 直接改自己的代码。 |
 | 2025-04-28 | [Mem0](https://arxiv.org/abs/2504.19413) | Prateek Chhikara 等 | 记忆与技能 | 面向对话和个人信息的记忆系统，在 LoCoMo 上评测；LLM 裁判得分比 OpenAI 记忆相对高 26%，p95 延迟低 91%。 |
 | 2025-05-15 | [OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve) | Asankhaya Sharma 等 | 谱系起点 | AlphaEvolve 的开源实现，仓库 2025-05-15 建立，引用格式取自仓库 README。 |
-| 2025-05-17 | [LifelongAgentBench](https://arxiv.org/abs/2505.11942) | Junhao Zheng 等 | 评测基准 （主列在 Bench 时间线） | 在数据库、操作系统、知识图谱环境里评终身学习 Agent；发现常规经验回放受无关信息和上下文长度所限，效果有限。 |
+| 2025-05-17 | [LifelongAgentBench](https://arxiv.org/abs/2505.11942) | Junhao Zheng 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 在数据库、操作系统、知识图谱环境里评终身学习 Agent；发现常规经验回放受无关信息和上下文长度所限，效果有限。 |
 | 2025-05-21 | [Experience-following and error propagation (Xiong et al.)](https://arxiv.org/abs/2505.16067) | Zidi Xiong 等 | 检验 | 研究记忆对 Agent 的影响：检索到的记录与当前输入越相似，输出越雷同，还分析了错误传播和错配回放。 |
 | 2025-05-29 | ⭐ [DGM](https://arxiv.org/abs/2505.22954) | Sakana AI、UBC（Jeff Clune / Robert Lange 等） | 谱系起点 | 维护一个编程 Agent 档案，每次从中抽一个，让基础模型改它的代码得到新版本，在编程基准上实测后放回档案，形成一棵开放式的树。 |
 | 2025-06-16 | ⭐ [AlphaEvolve](https://arxiv.org/abs/2506.13131) | Google DeepMind | 谱系起点 | 多个 LLM 组成流水线直接改算法代码，按一个或多个评测器的反馈做演化。 |
@@ -122,7 +122,7 @@
 | 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 |
 |---|---|---|---|---|
 | 2025-09-17 | ⭐ [ShinkaEvolve](https://arxiv.org/abs/2509.19349) | Sakana AI（Robert Tjarko Lange 等） | 谱系起点 | 新颖度拒绝采样 + 归档池选择 + Bandit 选模型，大幅提升代码演化样本效率（ICLR 2026） |
-| 2025-07-07 | [MemoryAgentBench](https://arxiv.org/abs/2507.05257) | Yuanzhe Hu 等 | 评测基准 （主列在 Bench 时间线） | 从准确检索、测试时学习、长程理解、选择性遗忘四种能力评测 Agent 的记忆。 |
+| 2025-07-07 | [MemoryAgentBench](https://arxiv.org/abs/2507.05257) | Yuanzhe Hu 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 从准确检索、测试时学习、长程理解、选择性遗忘四种能力评测 Agent 的记忆。 |
 | 2025-07-08 | ⭐ [Agent KB](https://arxiv.org/abs/2507.06229) | Yale、Stanford、Nanjing U. 等 | 记忆与技能 | 跨框架的经验知识库，经验由少量人工样例引导自动抽象；GAIA 从 55.2% 升到 73.9%，自动经验和手写经验得分接近。 |
 | 2025-07-25 | ⭐ [GEPA](https://arxiv.org/abs/2507.19457) | UC Berkeley、Stanford（Omar Khattab / Matei Zaharia / Ion Stoica 等） | 改 Harness | 根据轨迹做反思来进化提示词；平均比 GRPO 高 6%，rollout 最多少 35 倍，比 MIPROv2 高 10% 以上。 |
 | 2025-07-28 | [Self-evolving agents survey (Gao et al.)](https://arxiv.org/abs/2507.21046) | Huan-ang Gao 等 | 综述 | 关于自进化 Agent 和记忆的综述。 |
@@ -131,10 +131,10 @@
 | 2025-08-22 | [Memento](https://arxiv.org/abs/2508.16153) | UCL AI Centre、Huawei Noah's Ark Lab UK、Jilin U.、CASIA 等 | 记忆与技能 | 把状态、动作、奖励存成案例库并学习检索策略；GAIA 验证集 Pass@3 为 87.88%，分布外任务加 4.7 到 9.6 分。 |
 | 2025-09-29 | ⭐ [ReasoningBank](https://arxiv.org/abs/2509.25140) | Google Cloud AI Research（Tomas Pfister / Chen-Yu Lee 等） | 记忆与技能 | 从自己评出的成功和失败经验里提炼推理策略，存成记忆供以后的任务检索；不改 Harness。 |
 | 2025-10-06 | [ACE（Agentic Context Engineering）](https://arxiv.org/abs/2510.04618) | SambaNova Systems 等 | 记忆与技能 | 把上下文拆成带有益和有害计数的条目，由三个角色增量更新；AppWorld 提高 10.6%，金融 XBRL 任务提高 8.6%。 |
-| 2025-10-20 | [MemoryBench](https://arxiv.org/abs/2510.17281) | THUIR | 评测基准 （主列在 Bench 时间线） | 用模拟用户反馈跨领域、跨语言评测模型从反馈中持续学习的能力，基线表现离满意还很远。 |
+| 2025-10-20 | [MemoryBench](https://arxiv.org/abs/2510.17281) | THUIR | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 用模拟用户反馈跨领域、跨语言评测模型从反馈中持续学习的能力，基线表现离满意还很远。 |
 | 2025-10-24 | [HGM](https://arxiv.org/abs/2510.21614) | Wenyi Wang 等 | 谱系起点 | 指出 Agent 当前的基准分数和它继续自我改进的潜力并不一致（Metaproductivity-Performance Mismatch），提出按后代的总体表现估计潜力（CMP），用它指导自修改树的扩展。 |
 | 2025-10 | ⭐ [Agent Skills format](https://agentskills.io/) | Anthropic | 记忆与技能 | Anthropic 推出的技能格式，一个技能就是含 SKILL.md 的文件夹；2025 年 12 月 18 日作为开放标准发布。 |
-| 2025-11-25 | ⭐ [Evo-Memory](https://arxiv.org/abs/2511.20857) | UIUC、Google DeepMind | 评测基准 （主列在 Bench 时间线） | 把 10 个数据集改成任务流，复现 10 多种记忆模块；简单的 ExpRAG 胜过多个复杂设计，收益随任务间相似度升高，小模型受益最多。 |
+| 2025-11-25 | ⭐ [Evo-Memory](https://arxiv.org/abs/2511.20857) | UIUC、Google DeepMind | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 把 10 个数据集改成任务流，复现 10 多种记忆模块；简单的 ExpRAG 胜过多个复杂设计，收益随任务间相似度升高，小模型受益最多。 |
 | 2025-11-28 | [ThetaEvolve](https://arxiv.org/abs/2511.23473) | Yiping Wang 等 | 同时改权重 | 简化并扩展 AlphaEvolve，在测试时同时做上下文学习和强化学习，用单个 LLM、大程序库、批量采样和停滞惩罚。 |
 
 ### 2026 年 1–3 月（12 篇）
@@ -147,7 +147,7 @@
 | 2026-02-10 | ⭐ [AutoHarness](https://arxiv.org/abs/2603.03329) | Google DeepMind | 改 Harness | 让模型根据游戏环境的合法性反馈反复改写动作校验代码，145 个 TextArena 游戏的合法动作率都到 100%。 |
 | 2026-02-25 | [Structurally Aligned Subtask-Level Memory](https://arxiv.org/abs/2602.21611) | Kuaishou Technology | 记忆与技能 | 按子任务存经验，先按阶段类别过滤再按相似度检索；SWE-bench Verified 上平均高 4.7 个点，胜过整题级记忆。 |
 | 2026-03-08 | [Agent memory survey (Du Pengfei)](https://arxiv.org/abs/2603.07670) | Pengfei Du 等 | 综述 | Agent 记忆综述，按写入、管理、读取的循环来组织。 |
-| 2026-03-16 | [SWE-Skills-Bench](https://arxiv.org/abs/2603.15401) | Tingxu Han 等 | 评测基准 （主列在 Bench 时间线） | 把 98 个公开技能配到固定代码仓，跑 3,920 组配对实验；92 个技能没有显著效果，平均通过率只从 76.6% 变到 76.9%。 |
+| 2026-03-16 | [SWE-Skills-Bench](https://arxiv.org/abs/2603.15401) | Tingxu Han 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 把 98 个公开技能配到固定代码仓，跑 3,920 组配对实验；92 个技能没有显著效果，平均通过率只从 76.6% 变到 76.9%。 |
 | 2026-03-19 | ⭐ [Hyperagents](https://arxiv.org/abs/2603.19461) | Meta、UBC（Jeff Clune 等） | 谱系起点 | DGM 的前提是「解题和改自己都是写代码」，编程以外不成立。 |
 | 2026-03-22 | [DomAgent](https://arxiv.org/abs/2603.21430) | Shuai Wang 等 | 记忆与技能 | 结合知识图谱和案例推理检索来写领域代码，在 DS-1000 和卡车软件上测试。 |
 | 2026-03-24 | [MemCollab](https://arxiv.org/abs/2603.23234) | Yurui Chang 等 | 记忆与技能 | 发现直接把一个模型的记忆搬给另一个模型会降低表现，提出多模型对比蒸馏来解决。 |
@@ -167,12 +167,12 @@
 | 2026-05-11 | [Remember the Decision, Not the Description（DeMem）](https://arxiv.org/abs/2605.10870) | Mingxi Zou 等 | 记忆与技能 | 主张记忆应该保存对决策有影响的区分，而不是描述本身，并从率失真角度提出 DeMem。 |
 | 2026-05-11 | [RubricEM](https://arxiv.org/abs/2605.10899) | Gaotang Li 等 | 同时改权重 | 在没有标准答案的深度研究任务上，用评分细则当分阶段的强化学习信号，并把轨迹蒸馏成可复用的指导。 |
 | 2026-05-14 | [CAST](https://arxiv.org/abs/2605.15041) | Renning Pang 等 | 记忆与技能 | 把历史工具调用轨迹当结构化案例，用于强化学习奖励设计；BFCLv2 和 ToolBench 上执行准确率最多高 5.85 个点。 |
-| 2026-05-18 | [EvoMemBench](https://arxiv.org/abs/2605.18421) | Yuyao Wang 等 | 评测基准 （主列在 Bench 时间线） | 拿 15 种记忆方法和长上下文基线对比；长上下文基线仍很有竞争力，程序性记忆只在经验和任务结构吻合时有帮助。 |
+| 2026-05-18 | [EvoMemBench](https://arxiv.org/abs/2605.18421) | Yuyao Wang 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 拿 15 种记忆方法和长上下文基线对比；长上下文基线仍很有竞争力，程序性记忆只在经验和任务结构吻合时有帮助。 |
 | 2026-05-18 | [EXG](https://arxiv.org/abs/2605.17721) | Yuxin Jin 等 | 记忆与技能 | 把成功和失败经验组织成经验图。 |
 | 2026-05-20 | [Mem-π](https://arxiv.org/abs/2605.21463) | Xiaoqiang Wang 等 | 记忆与技能 | 不检索经验，而是用单独强化学习训练的模型按需生成指导；在网页导航上相对提升超过 30%。 |
 | 2026-05-26 | [SIA](https://arxiv.org/abs/2605.27276) | Prannay Hebbar 等 | 同时改权重 | 由一个 Feedback-Agent 同时改任务 Agent 的 Harness 和权重。 |
 | 2026-05-28 | [Harness Updating Is Not Harness Benefit](https://arxiv.org/abs/2605.30621) | The Pennsylvania State University、UC Santa Cruz 等 | 检验 | 把 Harness 自进化拆成“产出有用改动的能力”和“从改动中受益的能力”两项。 |
-| 2026-06-01 | [AgentCL](https://arxiv.org/abs/2606.02461) | Yiheng Shu 等 | 评测基准 （主列在 Bench 时间线） | 把任务流分成可复用经验的依赖流、常规流和独立留出任务，指出常规任务流难以区分不同的记忆设计。 |
+| 2026-06-01 | [AgentCL](https://arxiv.org/abs/2606.02461) | Yiheng Shu 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 把任务流分成可复用经验的依赖流、常规流和独立留出任务，指出常规任务流难以区分不同的记忆设计。 |
 | 2026-06-03 | [CBR-augmented R&D-Agent](https://arxiv.org/abs/2606.05250) | Felix Stocker 等 | 记忆与技能 | 给 R&D-Agent 加带代码和质量元数据的结构化案例库；108 次检索中嵌入相似度平均 0.882，代码指纹相似度只有 0.305。 |
 | 2026-06-03 | [Parthenon Law](https://arxiv.org/abs/2606.04602) | Hejia Geng 等 | 领域应用 | 六层法律 Harness 加自进化循环，在 Harvey LAB 上跑了 12,510 条轨迹。 |
 | 2026-06-08 | [Self-Harness](https://arxiv.org/abs/2606.09498) | Shanghai Artificial Intelligence Laboratory | 改 Harness | 被评测的模型自己提修改：按失败轨迹的聚类结果对 Harness 配置提小改动，两个题目划分都不退步才保留。 |
@@ -200,9 +200,9 @@
 | 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 |
 |---|---|---|---|---|
 | 2026-08-03 | [HarnessCompass](https://arxiv.org/abs/2608.01918) | Beijing Institute of Technology、City University of Hong Kong 等 | 改 Harness | 带全局约束、主动反馈和逐部件优化的 Harness 进化框架。 |
-| 2026-08-04 | [GDPevo](https://arxiv.org/abs/2608.03764) | PrismShadow、New York University | 评测基准 （主列在 Bench 时间线） | 评测自进化的企业任务基准，240 题、6 个领域，用规则混合保证测试增益来自训练经验。 |
-| 2026-08-06 | [FinEvo-Bench](https://arxiv.org/abs/2608.06144)（[本地通读](../Evaluation-Benchmark/%5BArxiv%202608.06144%5D%20FinEvo-Bench/)） | Beihang University、Qwen DianJin Team, Alibaba Cloud Computing | 评测基准 （主列在 Bench 时间线） | DianJin 团队参与的金融纵向自进化基准（120 题、20 场景、配对 state-reset 对照，仅用 Qwen3.7-Max 单底座），实测 Skill-only 胜无约束 Memory+Skills、诊断反馈胜参考答案、隔离提分但混排促合规迁移。 |
-| 2026-08-13 | [Beyond Final Scores](https://arxiv.org/abs/2608.13417) | Yiwei Li 等 | 评测基准 （主列在 Bench 时间线） | 7 个前沿模型做 36 个长程研发任务，受控比较任务内和跨任务的经验复用，发现经验既可能帮忙也可能误导。 |
+| 2026-08-04 | [GDPevo](https://arxiv.org/abs/2608.03764) | PrismShadow、New York University | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 评测自进化的企业任务基准，240 题、6 个领域，用规则混合保证测试增益来自训练经验。 |
+| 2026-08-06 | [FinEvo-Bench](https://arxiv.org/abs/2608.06144)（[本地通读](../Evaluation-Benchmark/%5BArxiv%202608.06144%5D%20FinEvo-Bench/)） | Beihang University、Qwen DianJin Team, Alibaba Cloud Computing | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | DianJin 团队参与的金融纵向自进化基准（120 题、20 场景、配对 state-reset 对照，仅用 Qwen3.7-Max 单底座），实测 Skill-only 胜无约束 Memory+Skills、诊断反馈胜参考答案、隔离提分但混排促合规迁移。 |
+| 2026-08-13 | [Beyond Final Scores](https://arxiv.org/abs/2608.13417) | Yiwei Li 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 7 个前沿模型做 36 个长程研发任务，受控比较任务内和跨任务的经验复用，发现经验既可能帮忙也可能误导。 |
 | 2026-08-13 | [训练 AI 科学家复现论文](https://arxiv.org/abs/2608.13331) | Damon Falck 等 | 同时改权重 | 训练模型权重去复现机器学习论文。 |
 | 2026-08-14 | [HELIX](https://arxiv.org/abs/2608.13951) | The University of Hong Kong | 同时改权重 | 一个可追溯的 Harness 进化底座，设想模型和 Harness 共同进化；实际只在代码修复上跑了一轮。 |
 | 2026-08-17 | [ClawGym II](https://arxiv.org/abs/2608.16798) | IQuest Research、Renmin University of China | 同时改权重 | 把 Harness 当黑盒做强化学习，ClawGym-Bench 的 Pass@1 提高 9.98 和 14.81 分。 |
@@ -255,7 +255,7 @@
 | 2026-10-09 | [ClawLoop](https://arxiv.org/abs/2610.14118) | Hansi Yang 等 | 同时改权重 | 不依赖教师模型的任务合成、训练、诊断闭环；训练的是权重，Harness 不变。 |
 | 2026-10-09 | [Evo²](https://arxiv.org/abs/2610.13025) | University of Illinois Urbana-Champaign 等 | 同时改权重 | 同时训练两个模型：一个写 Harness 改动，一个诊断改动的效果；Polyglot 上 82.1%。 |
 | 2026-10-09 | ⭐ [Harness²](https://arxiv.org/abs/2610.14224) | Northwestern University、Google Cloud AI Research（Tomas Pfister 等） | 改 Harness | 在没有标准答案和判分器的任务流里边做边改 Harness：每题先跑参照，再提通用和领域两份修改并试跑，做完把经过写进经验库。 |
-| 2026-10-10 | [EvoCowork](https://arxiv.org/abs/2610.14828) | Peking University、Sun Yat-sen University 等 | 评测基准 （主列在 Bench 时间线） | 240 题办公任务基准，专门测 Harness 级自进化。 |
+| 2026-10-10 | [EvoCowork](https://arxiv.org/abs/2610.14828) | Peking University、Sun Yat-sen University 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 240 题办公任务基准，专门测 Harness 级自进化。 |
 | 2026-10-10 | ⭐ [Harmony Harness](https://arxiv.org/abs/2610.15150) | Google Cloud AI Research、Google DeepMind 等 | 改 Harness | 多目标进化，通用机制和基准专用适配分开进化。 |
 | 2026-10-10 | [RSI 综述：两个视角](https://arxiv.org/abs/2610.14625) | PrismShadow、Peking University 等 | 综述 | 递归自我改进方法的综述，按九个维度分类。 |
 | 2026-10-10 | [按模型能力改写技能](https://arxiv.org/abs/2610.33024) | University of Chinese Academy of Sciences、UC Santa Cruz 等 | 记忆与技能 | 技能对强模型有用、对弱模型有害（+31.1 分对 −8.8 分）；按模型改写技能后各模型提高 2.0 到 5.1 分。 |
@@ -284,7 +284,7 @@
 | 2026-10-21 | [ARC-AGI-3 上的自改 Harness 对照](https://arxiv.org/abs/2610.30499) | Amazon、TU Dresden 等 | 检验 | ARC-AGI-3 上 27 条谱系的对照研究：两次自我修订在留出游戏上平均只提高 2.80 分，区间包含 0。 |
 | 2026-10-21 | [Harness Scaling](https://arxiv.org/abs/2610.29458) | Fei Bai 等 | 同时改权重 | 把 Harness 多样性当作 agentic RL 的扩展维度。 |
 | 2026-10-22 | [HERD](https://arxiv.org/abs/2610.31401) | Xun Sun 等 | 同时改权重 | Harness 侧提炼技能，参数侧做带漂移约束的蒸馏。 |
-| 2026-10-25 | [Continual Learning Exam](https://arxiv.org/abs/2610.33956) | Haoyu Zhao 等 | 评测基准 （主列在 Bench 时间线） | 120 道专业工作题，每题五级逐级通关，覆盖 89 个岗位。 |
+| 2026-10-25 | [Continual Learning Exam](https://arxiv.org/abs/2610.33956) | Haoyu Zhao 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 120 道专业工作题，每题五级逐级通关，覆盖 89 个岗位。 |
 | 2026-10-26 | [HaMo](https://arxiv.org/abs/2610.34724) | Zhen Bi 等 | 同时改权重 | 经验卡片检索加参数训练，用于 Web Agent 持续学习。 |
 | 2026-10-26 | [编程 Agent 的 Harness 怎么自进化](https://arxiv.org/abs/2610.34938) | Singapore Management University、Heidelberg University | 检验 | Claude Code 回顾会话后提出的 Harness 改动里，评测的 7 次中只有 2 条消除了目标问题。 |
 | 2026-10-27 | [CoHARL](https://arxiv.org/abs/2610.36469) | University of North Carolina at Chapel Hill 等 | 同时改权重 | 一个共享策略配一群 Harness，强化学习训练中持续改 Harness 代码；SWE-rebench 27.6%。 |
@@ -304,12 +304,12 @@
 | 2026-11-03 | [EvoML](https://arxiv.org/abs/2611.04180) | University of Auckland 等 | 领域应用 | 以专家流程为底的技能库在运行间进化，每阶段过验证门。 |
 | 2026-11-03 | [Harness-S](https://arxiv.org/abs/2611.04277) | Shanghai Jiao Tong University、Xiaohongshu Inc. 等 | 同时改权重 | 用一池兄弟 Harness 救回失败题，把引出的行为训进一个策略。 |
 | 2026-11-03 | [Meta²](https://arxiv.org/abs/2611.05139) | Lingzhi Yuan 等 | 改 Harness | 离线学一份何时该改 Harness 的指引，在线时每题内决定 KEEP 或 EVOLVE，改动只对当前题生效。 |
-| 2026-11-03 | [ReScopeBench](https://arxiv.org/abs/2611.05450) | Shijue Huang 等 | 评测基准 （主列在 Bench 时间线） | 18 个交互环境、20 个模型，环境会悄悄变化；保留的经验能提高表现，但 Agent 很难让经验保持最新。 |
+| 2026-11-03 | [ReScopeBench](https://arxiv.org/abs/2611.05450) | Shijue Huang 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 18 个交互环境、20 个模型，环境会悄悄变化；保留的经验能提高表现，但 Agent 很难让经验保持最新。 |
 | 2026-11-04 | [HarnessFlow](https://arxiv.org/abs/2611.06254) | South China University of Technology、Fudan University 等 | 改 Harness | 用 MCTS 在细化树上搜索完整 Harness，六个基准平均 69.48%，比 Meta-Harness 高 3.95 个百分点。 |
 | 2026-11-04 | [LegalEvolver](https://arxiv.org/abs/2611.06381) | Renmin University of China | 领域应用 | 法律判决预测：交替优化评分细则和细则引导的强化学习，训练的是权重。 |
 | 2026-11-05 | [DeCAF](https://arxiv.org/abs/2611.08723) | Arizona State University、Adobe | 改 Harness | 把提示、拓扑、选模型、工具策略分维度优化再合成，用按角色生成评分细则的轨迹评估器定位薄弱组件。 |
 | 2026-11-05 | [FinEvolveKG](https://arxiv.org/abs/2611.08643) | Domyn | 领域应用 | SEC 10-K 知识图谱构建，只允许 GEPA 改角色策略块，通用块不变。 |
-| 2026-11-06 | [Flex-RSI](https://arxiv.org/abs/2611.08946) | Flex-RSI Team | 评测基准 （主列在 Bench 时间线） | 视觉和机器人任务上的 RSI 基准。 |
+| 2026-11-06 | [Flex-RSI](https://arxiv.org/abs/2611.08946) | Flex-RSI Team | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 视觉和机器人任务上的 RSI 基准。 |
 | 2026-11-08 | [JoMoHa](https://arxiv.org/abs/2611.11499) | The University of Hong Kong、Salesforce AI Research | 同时改权重 | 用 RL 同时训练生成 Harness 的 Engineer 和执行任务的 Solver。 |
 | 2026-11-08 | [冻结权重下的 Agent 自改进](https://arxiv.org/abs/2611.11342) | Hopit AI、Overlayy | 检验 | 检验"看失败轨迹"比同预算搜索多带来多少：客服决策题上多 4.0 个百分点，完整对话上没有显示出提升。 |
 | 2026-11-10 | [Coding Agent Memory Post-Training II](https://arxiv.org/abs/2611.14009) | Lirui Luo 等 | 记忆与技能 | 把什么时候写笔记、什么时候读回当作策略的一部分来训练。 |
@@ -339,12 +339,12 @@
 | 2026-11-24 | ⭐ [AGL-SKILL: Coding Harnesses as Agentic Optimizers](https://arxiv.org/abs/2611.31794) | Microsoft Research Asia（Ryan Tsui / Yuge Zhang / Yuqing Yang） | 改 Harness | 把编码 Harness 本身当作 Agentic 优化器来自动迭代可复用 Skill（工作流、代码与提示词） |
 | 2026-11-24 | [Evolve to Learn](https://arxiv.org/abs/2611.32390) | USTC、Alibaba、NUS | 同时改权重 | 梯度对齐的经验演化，通过 On-Policy 自蒸馏把测试时演化经验稳定写回模型权重 |
 | 2026-11-24 | [VISE](https://arxiv.org/abs/2611.32480) | HKUST、HIT 等 | 记忆与技能 | 无任务判分器下的 Skill 自进化，直接利用工具实现本身返回的反馈修正技能工作流 |
-| 2026-11-24 | [RecurSciBench](https://arxiv.org/abs/2611.32508) | Wenxi Xu 等 | 评测基准 | 面向数据驱动科研自动化的递归自改进（RSI）评测基准 |
+| 2026-11-24 | [RecurSciBench](https://arxiv.org/abs/2611.32508) | Wenxi Xu 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 面向数据驱动科研自动化的递归自改进（RSI）评测基准 |
 | 2026-11-25 | ⭐ [Failure Broadens, Success Sharpens](https://arxiv.org/abs/2611.33612) | University of Washington、Microsoft | 记忆与技能 | 双极性程序记忆用于工具 Agent 持续适应：失败轨迹拓宽探索边界，成功轨迹收敛执行精度 |
 | 2026-11-25 | [RegHarness](https://arxiv.org/abs/2611.33739) | Xiamen University Malaysia 等 | 改 Harness | 为 Code-as-Policy Agent 规范「步级动作 → 跨轮技能」的持久化留存门控 |
 | 2026-11-25 | [TransHarness](https://arxiv.org/abs/2611.33757) | HUST、China Unicom 等 | 改 Harness | 直面基准过拟合问题，探索可跨任务迁移的 Harness 演化机制 |
 | 2026-11-25 | [When Skills Fail to Compose](https://arxiv.org/abs/2611.34398) | Yan Lin 等 | 检验 | 研究独立学到的多个技能在组合时的兼容性冲突与遗忘问题 |
-| 2026-11-25 | [EvoLink-Bench](https://arxiv.org/abs/2611.34400) | Wei Chen 等 | 评测基准 | 评估自进化 Agent 在长程相互依赖任务流中持续学习能力的评测基准 |
+| 2026-11-25 | [EvoLink-Bench](https://arxiv.org/abs/2611.34400) | Wei Chen 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 评估自进化 Agent 在长程相互依赖任务流中持续学习能力的评测基准 |
 | 2026-11-26 | [EvoMoSkill](https://arxiv.org/abs/2611.35621) | Zhejiang University（Huajun Chen 等） | 记忆与技能 | 把 Agent Skill 视为可训练外部参数，演化混合技能库（Mixture-of-Skills） |
 | 2026-11-26 | [MemRSI](https://arxiv.org/abs/2611.36706) | Litong Liu 等 | 同时改权重 | 通过策略—Harness 递归协同演化训练自改进记忆 Agent |
 | 2026-11-27 | [Self-Regression-Test](https://arxiv.org/abs/2611.36802) | Xinjian Yi 等 | 评分与验证 | 为 Skill 自进化 Agent 引入持久行为契约与自回归测试，防单次改写悄悄破坏其他任务 |
@@ -353,7 +353,7 @@
 | 2026-11-27 | [SkillACE](https://arxiv.org/abs/2611.37670) | Peking University（Yansong Feng 等） | 记忆与技能 | 基于自适应错误分类体系的细粒度 Agent 技能自进化 |
 | 2026-11-28 | ⭐ [Multi-Agent Harness Optimization](https://arxiv.org/abs/2611.38998) | NUS、USTC、CMU、PolyU | 改 Harness | 在节点、边与图三个层级联合优化多智能体系统的执行与协作 Harness |
 | 2026-11-28 | [Causality-Driven RSI Agents](https://arxiv.org/abs/2611.39123) | UIC 等（Philip S. Yu 等） | 改 Harness | 针对奖励查询本身有代价/副作用的场景，用因果驱动探索做递归自改进 |
-| 2026-11-29 | [Agent Skills Under Change](https://arxiv.org/abs/2611.39662) | Alibaba Group、SUSTech 等 | 评测基准 | 针对事实/工具/策略动态变化场景的 Skill 生命周期基准与坐标引导更新 |
+| 2026-11-29 | [Agent Skills Under Change](https://arxiv.org/abs/2611.39662) | Alibaba Group、SUSTech 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 针对事实/工具/策略动态变化场景的 Skill 生命周期基准与坐标引导更新 |
 | 2026-11-29 | [Where Self-Evolving Memory Systems Lose Their Gains](https://arxiv.org/abs/2611.39847) | Bowen Fang 等 | 检验 | 剖析自进化记忆循环为何前期涨分、随后平台化停滞甚至掉分的失败模式 |
 | 2026-11-30 | [Pushing the Error Frontier (RSI Self-Distillation)](https://arxiv.org/abs/2611.40408) | Renmin University of China | 同时改权重 | 面向长程 Agent 的前沿对齐自蒸馏，攻克前期顺利、后期卡死的误差前沿 |
 | 2026-11-30 | [Local-First RSI](https://arxiv.org/abs/2611.40944) | Huawei | 改 Harness | 完全跑在消费级 Apple Silicon 上的确定性验证器本地自改进闭环（LDV-RSI） |

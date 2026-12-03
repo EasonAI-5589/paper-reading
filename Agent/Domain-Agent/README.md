@@ -1,0 +1,37 @@
+# 垂直领域智能体（Domain Agent）
+
+本目录统一收录 **面向特定专业垂直领域的 Agent 系统**（2026-12-03 由原 `Research-Agent`、`Bio-Agent`、`Finance-Agent` 合并归拢，论文目录名保持不变）：
+
+- **自主科研与科学发现（Research）**：科研构想、领域文献知识压缩与端到端科研闭环；
+- **生物医学（Bio）**：通用生物医学 Agent、工具/数据库/软件环境与生物图像分析助手；
+- **金融决策与链上操作（Finance & Web3）**：金融交易决策 Agent 与链上端到端操作框架。
+
+> 跨领域评测基准见 [Evaluation-Benchmark](../Evaluation-Benchmark/)；多智能体社会/宏观/金融市场仿真见 [Economic-World-Model](../Economic-World-Model/)；通用运行框架与上下文工程见 [Harness](../Harness/)。
+
+## 1. 自主科研与科学发现（1 篇）
+
+| 标题 | 发布 | 机构 | 核心关注 | 状态 |
+|---|---|---|---|---|
+| [InsightPro](./%5BArxiv%202611.40962%5D%20InsightPro/) | arXiv 2611.40962 (2026-11) | Navers Lab, Einsia.AI / Tsinghua | 将 256,227 篇十年 AI 论文离线压缩为 856 域的 `insights`（53,301）与 `problems`（51,858），单域 ~116k tokens（约 137× 体积压缩），使 1M 窗口容 ~8 完整域；38 域×5 模型领先 9 基线，37 域历史重建机制命中率近翻倍 | 已通读（含红框图解） |
+
+## 2. 生物医学（3 篇）
+
+| 标题 | 发布 | 机构 | 核心关注 | 状态 |
+|---|---|---|---|---|
+| [Biomni](./%5BScience%202026%5D%20Biomni/) | Science 2026（bioRxiv 2025-06） | Stanford / Arc Institute 等 | 通用生物医学 Agent：E1 从 25 个领域的论文挖工具、数据库和实验方案，A1 结合推理、检索增强规划和代码执行；附开源代码 `7748868` 与官网数字的对照 | 基础收录（读过前 7 页 + 开源代码） |
+| [Agentic-J](./%5BArxiv%202606.02080%5D%20Agentic-J/) | arXiv 2606.02080 (2026-06) | — | 面向 ImageJ/Fiji 的容器化多智能体助手，子智能体分管插件、代码、调试、质检和统计，产出可复现的项目结构 | 基础收录（只读摘要） |
+| [CopilotJ](./%5BNature%20Methods%202026%5D%20CopilotJ/) | Nature Methods 2026 | — | 对话式多智能体生物图像分析系统，代码 `neurogeom/CopilotJ` | 基础收录（只有元数据） |
+
+## 3. 金融与链上操作（4 篇）
+
+| 标题 | 发布 | 机构 | 核心关注 | 状态 |
+|---|---|---|---|---|
+| [FinMem](./%5BarXiv%202311.13743%5D%20FinMem/) | arXiv 2311.13743 | — | 分层记忆与角色设计的 LLM 交易 Agent | 基础收录 |
+| [FinAgent](./%5BarXiv%202402.18485%5D%20FinAgent/) | arXiv 2402.18485 | — | 多模态、工具增强的金融交易 Agent，双层反思 + 多样化记忆检索 | 基础收录 |
+| [Eliza](./%5BarXiv%202501.06781%5D%20Eliza/) | arXiv 2501.06781 | ai16z / ElizaOS | Web3 友好的 AI Agent 操作系统 | 已批读 |
+| [Web3Agent](./%5BACM%20TWEB%202026%5D%20Web3Agent/) | ACM TWEB 2026 | — | LLM Agent 端到端链上操作，六模块流水线 + 领域专用 RAG，94.1% Query SR / 80.3% Op SR | 已批读 |
+
+## 跨子方向关联
+
+- 与 [Memory](../Memory/) 相关：InsightPro 的「按研究对象跨论文归并、保留适用/失败边界与冲突双方、源论文降级为溯源指针」本质是面向科研推理的离线结构化外部记忆。
+- 与 [Harness](../Harness/) 相关：Biomni 的资源清单、大模型检索与代码执行是一套典型领域 Harness；InsightPro 聚焦 1M 窗口下的知识密度优化。
