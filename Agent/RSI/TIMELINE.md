@@ -1,20 +1,22 @@
-# Agent RSI 与自进化文献时间线（226 篇）
+# Agent RSI 与自进化文献时间线（230 篇）
 
-整理日期：2026-11-25 基础版 + 2026-12-02 补录至 2026-11-30 + 2026-12-03 补录 4 篇核心 RSI（脱敏归档，共 226 篇，其中 `⭐` 标注顶级机构与代表大佬工作 38 篇）。
+整理日期：2026-11-25 基础版 + 2026-12-02 补录至 2026-11-30 + 2026-12-03 补录 4 篇核心 RSI + AlphaEvolve 二代谱系 3 篇（脱敏归档，共 230 篇，其中 `⭐` 标注顶级机构与代表大佬工作 40 篇）。
 
-- 路线图与 45 篇重点论文卡片见 [README.md](./README.md)。
+- 路线图与 48 篇重点论文卡片见 [README.md](./README.md)。
 
 
-## ⭐ 顶级机构与代表大佬精选索引（共 38 篇）
+## ⭐ 顶级机构与代表大佬精选索引（共 40 篇）
 
 按阵营快速定位 **Google / DeepMind、MIT、Stanford、UC Berkeley、Sakana AI / Meta、Microsoft / NVIDIA / CMU / UW / Princeton / Anthropic** 的核心工作（下方全量时间线对应行均以 `⭐` 标出）：
 
-### 1. Google DeepMind & Google Cloud AI Research（10 篇）
+### 1. Google DeepMind & Google Cloud AI Research（12 篇）
 - **2024-01** [FunSearch](https://doi.org/10.1038/s41586-023-06924-6)（Google DeepMind，Nature 2024）— 奠基作：LLM + 自动评估器 + 岛屿演化在函数空间发现新算法
 - **2025-06** [AlphaEvolve](https://arxiv.org/abs/2506.13131)（Google DeepMind）— 完整源码 diff 变异 + 大小模型混编 + 级联评估，破 56 年矩阵乘纪录并落地 TPU/集群
+- **2025-09** [Google-ERA](https://doi.org/10.1038/s41586-026-10658-6)（Google DeepMind & Research，*Nature* 2026 / `arXiv:2509.06503`）— Flat UCB 树搜索 + 文献脱名摘要与概念空间两两重组，跨六大科学领域超越 SOTA
 - **2025-09** [ReasoningBank](https://arxiv.org/abs/2509.25140)（Google Cloud AI Research，ICLR 2026）— 测试题流自评成败提炼通用策略记忆
 - **2025-11** [Evo-Memory](https://arxiv.org/abs/2511.20857)（UIUC & Google DeepMind）— 测试时持续演化记忆基准与评测
 - **2026-02** [AutoHarness](https://arxiv.org/abs/2603.03329)（Google DeepMind）— 自动生成并演化约束 Agent 动作空间的代码 Harness
+- **2026-08** [ArchAgent v2](https://arxiv.org/abs/2608.09874)（Google、UC Berkeley、Google DeepMind）— 编译前存储门禁 + 级联分治演化三级硬件数据预取器，DPC4 超越人工冠军
 - **2026-09** [RRSI](https://arxiv.org/abs/2609.24972)（Google Cloud AI Research、UNC、Stanford 等）— 六项正则化治 Harness 自进化过拟合与 Token 膨胀
 - **2026-10** [Harness²](https://arxiv.org/abs/2610.14224)（Northwestern & Google Cloud AI Research）— 无判分器开放世界逐题双轨 Harness 自进化
 - **2026-10** [Harmony Harness](https://arxiv.org/abs/2610.15150)（Google Cloud AI Research & Google DeepMind）— 统一多组件协同的 Harness 演化框架
@@ -26,11 +28,12 @@
 - **2026-10** [VERSE](https://arxiv.org/abs/2610.02616)（MIT & Amazon）— 验证驱动的 Harness 演化机制
 - **2026-10** [从生产轨迹挖技能](https://arxiv.org/abs/2610.05777)（MIT & Microsoft）— 从真实生产运行轨迹中自动挖掘并验证可复用 Agent Skill
 
-### 3. Stanford & UC Berkeley（7 篇）
+### 3. Stanford & UC Berkeley（8 篇）
 - **2023-05** [Voyager](https://arxiv.org/abs/2305.16291)（NVIDIA、Caltech、Stanford，Jim Fan / Anima Anandkumar 等）— 开放世界自动累积可执行技能库的早期经典
 - **2025-04** [Dynamic Cheatsheet](https://arxiv.org/abs/2504.07952)（Stanford，James Zou 等）— 测试时持续更新可复用“小抄”记忆库
 - **2025-07** [Agent KB](https://arxiv.org/abs/2507.06229)（Yale、Stanford 等）— 跨任务共享的分层经验知识库
 - **2025-07** [GEPA](https://arxiv.org/abs/2507.19457)（UC Berkeley & Stanford，Omar Khattab / Matei Zaharia / Ion Stoica 等，ICLR 2026 Oral）— 轨迹反思 + 帕累托采样演化，样本效率远超 GRPO
+- **2026-01** [TTT-Discover](https://arxiv.org/abs/2601.16175)（Stanford、NVIDIA、UCSD、Together AI，Yu Sun / Carlos Guestrin / James Zou 等）— 测试时在线 `LoRA` RL + 自适应熵效用 $J_\beta$ + `max`-`PUCT` 复用冲单题极值，开源模型反超 AlphaEvolve
 - **2026-03** [Meta-Harness](https://arxiv.org/abs/2603.28052)（Stanford，Omar Khattab / Chelsea Finn 等）— 保留全量源码与原始轨迹，让编码 Agent 端到端改写 Harness
 - **2026-10** [Harness 进化到顶之后](https://arxiv.org/abs/2610.11655)（UC Berkeley 等）— 剖析 Harness 演化触顶后何时必须协同改权重
 - **2026-10** [MASS](https://arxiv.org/abs/2610.12176)（UC Berkeley & Sakana AI）— 多智能体工作流演化与 27B LoRA SFT 交替自举内化
@@ -72,7 +75,7 @@
 | 综述 | 9 | 综述文章 |
 | 其他 | 1 | 不属于以上几类 |
 
-## 全部文献时间线（共 226 篇）
+## 全部文献时间线（共 230 篇）
 
 
 ### 2023 年及以前（5 篇）
@@ -117,10 +120,11 @@
 | 2025-05-29 | ⭐ [DGM](https://arxiv.org/abs/2505.22954) | Sakana AI、UBC（Jeff Clune / Robert Lange 等） | 谱系起点 | 维护一个编程 Agent 档案，每次从中抽一个，让基础模型改它的代码得到新版本，在编程基准上实测后放回档案，形成一棵开放式的树。 |
 | 2025-06-16 | ⭐ [AlphaEvolve](https://arxiv.org/abs/2506.13131) | Google DeepMind | 谱系起点 | 多个 LLM 组成流水线直接改算法代码，按一个或多个评测器的反馈做演化。 |
 
-### 2025 年下半年（15 篇）
+### 2025 年下半年（16 篇）
 
 | 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 |
 |---|---|---|---|---|
+| 2025-09-08 | ⭐ [Google-ERA](https://doi.org/10.1038/s41586-026-10658-6) | Google DeepMind & Research（Eser Aygün / Michael P. Brenner 等） | 改 Harness | Flat UCB（PUCT）全局树 + 脱名论文摘要与概念空间两两重组，在单细胞、疫情、时序等 6 大科学领域超越 SOTA（Nature 2026，`arXiv:2509.06503`）。 |
 | 2025-09-17 | ⭐ [ShinkaEvolve](https://arxiv.org/abs/2509.19349) | Sakana AI（Robert Tjarko Lange 等） | 谱系起点 | 新颖度拒绝采样 + 归档池选择 + Bandit 选模型，大幅提升代码演化样本效率（ICLR 2026） |
 | 2025-07-07 | [MemoryAgentBench](https://arxiv.org/abs/2507.05257) | Yuanzhe Hu 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 从准确检索、测试时学习、长程理解、选择性遗忘四种能力评测 Agent 的记忆。 |
 | 2025-07-08 | ⭐ [Agent KB](https://arxiv.org/abs/2507.06229) | Yale、Stanford、Nanjing U. 等 | 记忆与技能 | 跨框架的经验知识库，经验由少量人工样例引导自动抽象；GAIA 从 55.2% 升到 73.9%，自动经验和手写经验得分接近。 |
@@ -137,11 +141,12 @@
 | 2025-11-25 | ⭐ [Evo-Memory](https://arxiv.org/abs/2511.20857) | UIUC、Google DeepMind | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 把 10 个数据集改成任务流，复现 10 多种记忆模块；简单的 ExpRAG 胜过多个复杂设计，收益随任务间相似度升高，小模型受益最多。 |
 | 2025-11-28 | [ThetaEvolve](https://arxiv.org/abs/2511.23473) | Yiping Wang 等 | 同时改权重 | 简化并扩展 AlphaEvolve，在测试时同时做上下文学习和强化学习，用单个 LLM、大程序库、批量采样和停滞惩罚。 |
 
-### 2026 年 1–3 月（12 篇）
+### 2026 年 1–3 月（13 篇）
 
 | 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 |
 |---|---|---|---|---|
 | 2026-01-14 | [Agent Memory in the Second Half](https://arxiv.org/abs/2602.06052) | Wei-Chieh Huang 等 | 综述 | Agent 记忆方向的综述。 |
+| 2026-01-22 | ⭐ [TTT-Discover](https://arxiv.org/abs/2601.16175) | Stanford、NVIDIA、UCSD、Together AI（Yu Sun / Carlos Guestrin / James Zou 等） | 同时改权重 | 面向单题极值发现的测试时强化学习：自适应熵效用 $J_\beta$ + `max`-`PUCT` 谱系屏蔽复用 + `LoRA` 在线更新，开源模型反超 AlphaEvolve。 |
 | 2026-01-20 | [TextBFGS](https://arxiv.org/abs/2602.00059) | Zizheng Zhang 等 | 记忆与技能 | 建一个从错误到修正操作的轨迹案例库，按检索、复用、修订、保留的循环运行，在 HumanEval 和 MBPP 上测试。 |
 | 2026-02-02 | [Skill-Pro](https://arxiv.org/abs/2602.01869) | Qirui Mi 等 | 记忆与技能 | 用激活、执行、终止三类条件定义技能，并用非参数 PPO 把关技能更新，在同域、跨任务、跨 Agent 设置下测试。 |
 | 2026-02-10 | ⭐ [AutoHarness](https://arxiv.org/abs/2603.03329) | Google DeepMind | 改 Harness | 让模型根据游戏环境的合法性反馈反复改写动作校验代码，145 个 TextArena 游戏的合法动作率都到 100%。 |
@@ -195,11 +200,12 @@
 | 2026-07-28 | [SigLeak](https://arxiv.org/abs/2607.25560) | Jianing Geng 等 | 检验 | 表明能从正常轨迹重建出专有技能，重建的技能让成功率比不用技能高 6.88 个点。 |
 | 2026-07-30 | [MemHarness](https://arxiv.org/abs/2607.28272) | Rong Wu 等 | 检验 | 原样回放检索到的经验常造成负迁移，改用 GRPO 训练的策略按状态重构记忆，在 ALFWorld 和 WebShop 上测试。 |
 
-### 2026 年 8 月（12 篇）
+### 2026 年 8 月（13 篇）
 
 | 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 |
 |---|---|---|---|---|
 | 2026-08-03 | [HarnessCompass](https://arxiv.org/abs/2608.01918) | Beijing Institute of Technology、City University of Hong Kong 等 | 改 Harness | 带全局约束、主动反馈和逐部件优化的 Harness 进化框架。 |
+| 2026-08-10 | [ArchAgent v2](https://arxiv.org/abs/2608.09874) | Google、UC Berkeley、Google DeepMind（AlphaEvolve 原班作者） | 领域应用 | 编译前存储硬门禁 + 级联分治演化 L1D/L2/LLC 三级硬件数据预取器，DPC4 整体提速 `3.8%` 胜过人工冠军 BertiGO。 |
 | 2026-08-04 | [GDPevo](https://arxiv.org/abs/2608.03764) | PrismShadow、New York University | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 评测自进化的企业任务基准，240 题、6 个领域，用规则混合保证测试增益来自训练经验。 |
 | 2026-08-06 | [FinEvo-Bench](https://arxiv.org/abs/2608.06144)（[本地通读](../Evaluation-Benchmark/%5BArxiv%202608.06144%5D%20FinEvo-Bench/)） | Beihang University、Qwen DianJin Team, Alibaba Cloud Computing | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | DianJin 团队参与的金融纵向自进化基准（120 题、20 场景、配对 state-reset 对照，仅用 Qwen3.7-Max 单底座），实测 Skill-only 胜无约束 Memory+Skills、诊断反馈胜参考答案、隔离提分但混排促合规迁移。 |
 | 2026-08-13 | [Beyond Final Scores](https://arxiv.org/abs/2608.13417) | Yiwei Li 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 7 个前沿模型做 36 个长程研发任务，受控比较任务内和跨任务的经验复用，发现经验既可能帮忙也可能误导。 |

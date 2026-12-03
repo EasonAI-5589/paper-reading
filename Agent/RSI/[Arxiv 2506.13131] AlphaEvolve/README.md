@@ -120,6 +120,24 @@ AlphaEvolve 是一套由**外部程序验证器驱动的演化型 Coding Agent �
   - 在 `Memory` 子方向里，[MemSkill](../../Memory/%5BArxiv%202602.02474%5D%20MemSkill%20%E2%9C%85/)（arXiv 2602.02474）直接将 AlphaEvolve 与 ADAS 归为「自动发现与演化改进 Agent 设计」代表工作；[MemEvolve](../../Memory/%5BArxiv%202512.18746%5D%20MemEvolve%20%E2%9C%85/)（arXiv 2512.18746）把类似演化思路迁移到 Agent 记忆架构搜索。
   - 与 `Harness` 子方向的 [Letting Models Manage Their Own Context](../../Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/)（arXiv 2611.34147）形成互补：前者关注**单条轨迹内**模型与框架的上下文分工，AlphaEvolve 关注**跨多代轨迹**如何靠外部演化 Harness 与验证器持续放大 test-time compute。
 
+## 2026 官方演进与二代谱系导航
+
+1. **DeepMind 一周年进展报告（2026-05-07）**：见官方博客 [AlphaEvolve: How our Gemini-powered coding agent is scaling impact across fields](https://deepmind.google/blog/alphaevolve-impact/)。过去一年落地与科研进展包括：
+   - **科研与基础算力**：在 Google **Willow** 量子处理器分子模拟中给出纠错/模拟错误率降 **`10×`** 的量子电路；**Spanner** LSM-tree compaction 启发式将写放大降低 **`20%`**；新编译器优化策略降低软件存储占用近 **`9%`**；常规化用于设计下一代 **TPU**（提出反直觉高效电路并**直接流片集成进下一代 TPU 硅片**），并支撑了两天内超越 SOTA 的缓存替换策略发现（即 ArchAgent 系列）。
+   - **科学与社会系统**：**DeepConsensus** 测序纠错实现变异检测错误降 **`30%`**；**AC OPF** 电网最优潮流问题中 GNN 求得可行解比例从 **`14%` 升至 `>88%`**；**Earth AI** 跨 20 类自然灾害风险预测总准确率提升 **`+5%`**。
+   - **商业伙伴落地**：**Schrödinger** 机器学习力场（MLFF）训练与推理均提速约 **`4×`**；**FM Logistic** 仓库路由效率提升 **`+10.4%`**（年省逾 15,000 km 行走里程）；**WPP** 模型组件预测准确率提升 **`+10%`**（同期还披露了 Klarna 训练提速翻倍及 Substrate 计算光刻多倍提速等案例）。
+2. **Google Cloud GA 与开源客户端 SDK（2026-07-09 / 页面显示 July 10 UTC+8）**：
+   - 官方发布博客 [AlphaEvolve is available for everyone](https://cloud.google.com/blog/products/ai-machine-learning/alphaevolve-is-available-for-everyone) 宣布 AlphaEvolve 在 Google Cloud **Gemini Enterprise** 正式全面开放（GA），按 `Define → Measure → Optimize → Apply` 四步接入生产（早期客户亦包括 BASF、Coolblue、Infineon、JetBrains、Kinaxis、Kuro Games 与 ORNL Frontier 超算）。
+   - 官方开源客户端 SDK 仓库 [Google-Cloud-AI/alphaevolve-on-googlecloud](https://github.com/Google-Cloud-AI/alphaevolve-on-googlecloud)（Apache-2.0，Python 3.9+）采用**「云端托管生成 + 客户端自控评估」解耦架构**：云端（`discoveryengine.googleapis.com`）托管 `Prompt sampler`、`LLM ensemble`（如 `gemini-3.5-flash` 与 `gemini-3.1-pro-preview` 按权重混编）与 `Program database`；客户端通过 `src/alpha_evolve/`（`AlphaEvolveClient`、`AlphaEvolveExperiment`、`run_controller_loop()`）在本地 `exec()`、Cloud Run（Rust/C++ 编译评测）或 GKE + Ray GPU 集群上运行用户自定义确定性 `evaluator`，并将评分与结构化 `insights` 回传云端数据库，另附 6 个面向编码助手（如 Antigravity）的 AlphaEvolve Skills。
+3. **原班核心作者 2026 后续论文**：
+   - [ArchAgent v2](../%5BArxiv%202608.09874%5D%20ArchAgent-v2/)（`arXiv:2608.09874`，2026-08-10；Abraham Gonzalez、Raghav Gupta、Akanksha Jain 与 Alexander Novikov、Po-Sen Huang、Matej Balog、Marvin Eisenberger、Sergey Shirobokov、Ngân Vũ 等）：针对受严格 32/128/256 KB 存储限制与慢速 ChampSim 仿真的 DPC4 三级数据预取器，引入编译前存储反馈环与级联分治演化，整体 IPC 提速 `3.8%` 击败人工冠军 `BertiGO`（前置单级缓存替换工作为 [ArchAgent v1](https://arxiv.org/abs/2602.22425)，`arXiv:2602.22425`）。
+   - [Improving the matrix multiplication exponent with modern optimization and AlphaEvolve](https://arxiv.org/abs/2608.16884)（`arXiv:2608.16884`，2026-08-17；Emilien Dupont、Marvin Eisenberger、Borislav Kozlovskii、Abbas Mehrabian、Francisco J. R. Ruiz、Abigail See、Renfei Zhou、Josh Alman、Virginia Vassilevska Williams、Matej Balog）：用 JAX 重构激光法（combination loss analysis）非凸优化问题并借 AlphaEvolve 精炼优化算法，将矩阵乘法指数上界从 $\omega < 2.371339$ 刷新至 **$\omega < 2.371177$**。
+   - [Mathematical discovery and exploration can be done at scale](https://doi.org/10.1073/pnas.2536158123)（*PNAS* 2026, Vol. 123, No. 40, `e2536158123`，2026-09-30；预印本 [arXiv:2511.02864](https://arxiv.org/abs/2511.02864)；Bogdan Georgiev、Javier Gómez-Serrano、Terence Tao、Adam Zsolt Wagner）：在 67 个跨分析、组合、几何、数论的开放数学问题上系统评测 AlphaEvolve，并展示其与 Deep Think / AlphaProof 的自动化证明联动（注：该 67 题与 Deep Think / AlphaProof 联动篇在后续文献如 `TTT-Discover` 表 2/3 中常被称为 `AlphaEvolve V2`）。
+4. **同库“二代 / 范式接力”条目**：
+   - [TTT-Discover](../%5BArxiv%202601.16175%5D%20TTT-Discover/)（`arXiv:2601.16175`）：在测试时用自适应熵效用目标 $J_\beta$ 与 `max`-`PUCT` 状态复用对单题做 LoRA RL 在线更新，用开源权重突破多项科学/代码优化纪录。
+   - [Google-ERA](../%5BNature%202026%5D%20Google-ERA/)（*Nature* 2026）：Google 演化/自进化范式接力条目。
+   - [ShinkaEvolve](../%5BICLR%202026%5D%20ShinkaEvolve/)（ICLR 2026，`arXiv:2509.19349`）：以新颖度拒绝采样、岛屿交叉与多模型 Bandit 调度提升程序演化的样本效率。
+
 ## BibTeX
 
 来自 arXiv 官方导出（2026-12-02 核对）：

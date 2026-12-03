@@ -43,3 +43,7 @@
 | 论文 | 发表 | 核心机制 |
 |---|---|---|
 | [DMLR](./%5BArxiv%202512.12623%5D%20DMLR%20%E2%9C%85/) | arXiv 2512.12623 | **Test-time + Training-free** 多模态 latent 推理，$L=4$ 可优化 latent think tokens + Dynamic Visual Injection |
+
+## 跨子方向关联
+
+- **测试时强化学习极值搜索 vs 序列自监督 TTT**：本目录第 2 节（[LaCT](./%5BArxiv%202505.23884%5D%20TTT-Done-Right%20%E2%9C%85/)、[TTT-E2E](./%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext%20%E2%9C%85/)、[In-Place TTT](./%5BICLR%202026%5D%20In-Place%20TTT%20%E2%9C%85/)）通过自监督 Next-Token Prediction / KV 绑定损失在推理期更新 fast weights 以处理长上下文记忆；而 [RSI/TTT-Discover](../RSI/%5BArxiv%202601.16175%5D%20TTT-Discover/)（Yu Sun 等同门团队新作）则不改架构与预训练，直接在测试时以**外部可验证连续奖励**和自适应熵效用目标 $J_\beta$ 对单题做在线 `LoRA` 强化学习 + `max`-`PUCT` 状态复用，专门冲刺单次最优解而非平均泛化。

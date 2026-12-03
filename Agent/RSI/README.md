@@ -2,8 +2,8 @@
 
 本目录系统收录 **Agent 递归自我改进（RSI）、代码/算法演化、Harness/Skill 自进化、权重×Harness 共演化、验证器共演化与 RSI 综述/元审计** 的核心论文与全景文献时间线（2026-12-03 由原 `Skill-Evolution/` 升级重构，彻底理清边界：**静态运行时框架与上下文/组件工程进 [Harness](../Harness/)，所有动态递归自改进与演化闭环进本目录 `RSI/`**）。
 
-- **全景文献时间线（226 篇，2023–2026-12-03，含 `⭐` 顶级机构精选）**：[TIMELINE.md](./TIMELINE.md)
-- **已收录重点卡片（45 篇）**：4 篇综述与元审计 + 5 大 RSI 方向共 41 篇重点论文（其中 `AlphaEvolve`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`BaseRSI` 已完成通读与红框图解）。
+- **全景文献时间线（230 篇，2023–2026-12-03，含 `⭐` 顶级机构精选）**：[TIMELINE.md](./TIMELINE.md)
+- **已收录重点卡片（48 篇）**：4 篇综述与元审计 + 5 大 RSI 方向共 44 篇重点论文（其中 `AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、 `HSAD`、`Harness²`、`SIM`、`BaseRSI` 已完成通读与红框图解）。
 
 > Zotero 同步状态（2026-12-03）：待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 统一补建 `Agent/RSI` collection 与条目。
 
@@ -30,15 +30,16 @@
 | 可借算法 / 机制 | 来源论文 | 解决什么问题 | 核心做法 | 对我们的直接用法 |
 | --- | --- | --- | --- | --- |
 | **1. 三级级联评估（Cascade Evaluation）** | [AlphaEvolve](./%5BArxiv%202506.13131%5D%20AlphaEvolve/) (`2506.13131`) | 每次变异全量重测烧不起 | **L0 语法/单测（<1s）→ L1 小样本快筛 → L2 全量精评**，低分候选提前淘汰 | 省 ~80% 算力与 Token；L0 查非法操作/泄漏，过门槛再跑全量 |
-| **2. MAP-Elites + 岛屿种群 + 新颖度过滤** | [FunSearch](./%5BNature%202024%5D%20FunSearch/) / [AlphaEvolve](./%5BArxiv%202506.13131%5D%20AlphaEvolve/) / [ShinkaEvolve](./%5BICLR%202026%5D%20ShinkaEvolve/) | 只留全局第 1 名导致早熟收敛与同质化 | 按「效果 × 复杂度/成本」分格留赛道冠军 + 分岛隔离定期迁移 + 新颖度拒绝采样 + Bandit 选模型 | 防单线塌缩；并行养「低成本稳健型」与「高上限激进型」多岛 |
+| **2. MAP-Elites + 岛屿种群 + 新颖度过滤** | [FunSearch](./%5BNature%202024%5D%20FunSearch/) / [AlphaEvolve](./%5BArxiv%202506.13131%5D%20AlphaEvolve/) / [ShinkaEvolve](./%5BICLR%202026%5D%20ShinkaEvolve/) / [Google-ERA](./%5BNature%202026%5D%20Google-ERA/) / [ArchAgent v2](./%5BArxiv%202608.09874%5D%20ArchAgent-v2/) | 只留全局第 1 名导致早熟收敛与同质化 | 按「效果 × 复杂度/成本」分格留赛道冠军 + 分岛交叉迁移 + 新颖度拒绝采样 + Bandit 选模型 + `Flat UCB` 两两重组 / 存储感知级联分治 | 防单线塌缩；并行养「低成本稳健型」与「高上限激进型」多岛 |
 | **3. 失败轨迹诊断反思 + 帕累托采样** | [GEPA](./%5BICLR%202026%5D%20GEPA/) (`2507.19457`) | 只喂标量总分信息太稀薄 | 把具体翻车轨迹与明细证据喂给反思器定向改写，按逐题帕累托前沿留种 | 样本效率远超纯标量 RL，最贴合 Skill/Prompt 与工作流迭代 |
 | **4. 六项防过拟合正则化（RRSI）** | [RRSI](./%5BArxiv%202609.24972%5D%20RRSI/) (`2609.24972`) | 自进化越改越肿、测试集反退化 | $L_0$ 退火限改动、历史失败负账本、噪声地板 $\delta$、Token 自证、泄漏预审、定期剪枝 | 做自进化与基准实验的底线纪律，严防背训练集 |
 | **5. 脑-身协同与双角色共训** | [Self-HPO](./%5BArxiv%202610.22791%5D%20Self-HPO/) / [CoEvo-RSI](./%5BArxiv%202610.25078%5D%20CoEvo-RSI/) / [Evo²](./%5BArxiv%202610.13025%5D%20Evo2/) | 冻结权重 Harness 触顶；单改一侧产生脑-身错配 | H-step（自提 Harness）与 P-step（RL/SFT 训权重）交替，或同步检索/合并历史 checkpoint | 先按 `2610.11655` 拆清流程错 vs 内容错，再决定先改 Harness 还是协同训权重 |
 | **6. 主张索引审计 + 验证器门控** | [Auditing-Product-Not-Recursion](./%5BArxiv%202610.27610%5D%20Auditing-Product-Not-Recursion/) / [UCoE](./%5BArxiv%202610.17609%5D%20UCoE/) | 虚假 RSI 宣称与验证器腐化 | 宣称“改进器变强”必做同起点等预算对比 + 多轮重跑；开放任务用对比集最弱项分辨力门控验证器 | 写论文前自检防审稿人狙击，跑无真值闭环防脏经验污染 |
+| **7. 单题最大值测试时 RL（TTT-Discover）** | [TTT-Discover](./%5BArxiv%202601.16175%5D%20TTT-Discover/) (`2601.16175`) | 标准期望奖励 RL 追平均分、抓不到超人极值解；冻结权重搜索不改模型分布 | KL 约束熵目标 $J_\beta(\theta)$ 放大尖峰采样 + 谱系防重算 `max`-`PUCT` 状态复用 + 单题 `LoRA` 在线更新 | 把“搜程序”与“改权重”合二为一：用开源权重在单一高价值难题上继续冲击 SOTA 新解 |
 
 ---
 
-## 重点论文收录（45 篇）
+## 重点论文收录（48 篇）
 
 ### 0. 综述与元审计（4 篇）
 
@@ -49,13 +50,15 @@
 | [Survey: Trustworthy RSI](./%5BArxiv%202610.35193%5D%20Survey-Trustworthy-RSI/) | arXiv 2610.35193 | 可信 RSI 四大主题 × 三视角 × S1–S4+RI 分阶段风险、退化与可控性框架 | 基础收录 |
 | ⭐ [Auditing the Product, Not the Recursion](./%5BArxiv%202610.27610%5D%20Auditing-Product-Not-Recursion/) | arXiv 2610.27610 | **114 篇全文编码元审计**：90 篇自称 RSI 仅 22% 重跑 ≥2 轮，26 篇宣称改进器变强仅 **4 篇**同起点等预算对比 | 基础收录 |
 
-### 1. 代码 / 算法演化（AlphaEvolve 谱系，3 篇）
+### 1. 代码 / 算法演化（AlphaEvolve 谱系，5 篇）
 
 | 论文 | 发表 / ID | 演化对象 | 核心机制 | 状态 |
 | --- | --- | --- | --- | --- |
 | [FunSearch](./%5BNature%202024%5D%20FunSearch/) | Nature 2024 | 单个函数程序 | LLM 变异 + 沙盒自动评估器 + 岛屿种群，奠基“搜程序而非搜答案” | 基础收录 |
 | [AlphaEvolve](./%5BArxiv%202506.13131%5D%20AlphaEvolve/) | arXiv 2506.13131 | 完整工程源码文件 | 大小模型混编 + diff 变异 + MAP-Elites 演化库 + 级联评估 | 已通读（含红框图解） |
-| [ShinkaEvolve](./%5BICLR%202026%5D%20ShinkaEvolve/) | ICLR 2026 (`2509.19349`) | 完整程序与算法 | 新颖度拒绝采样 + 归档池选择 + 岛屿交叉 + Bandit 选模型 | 基础收录 |
+| ⭐ [Google-ERA](./%5BNature%202026%5D%20Google-ERA/) | Nature 2026 (`2509.06503`) | 科学模拟与实证软件源码 | `Flat UCB (PUCT)` 树搜索 + 动态局部排序 `RankScore` + 四来源想法库（文献蒸馏+两两重组），横扫 6 大科学域 | 已通读（含红框图解） |
+| [ShinkaEvolve](./%5BICLR%202026%5D%20ShinkaEvolve/) | ICLR 2026 (`2509.19349`) | 完整程序与算法 | 新颖度拒绝采样 + 归档池选择 + 岛屿交叉 + UCB1 Bandit 选模型（150 次圆堆叠与 2.7B MoE LBL） | 已通读（含红框图解） |
+| [ArchAgent v2](./%5BArxiv%202608.09874%5D%20ArchAgent-v2/) | arXiv 2608.09874 | 硬件微架构 C++ 预取器源码 | 五阶段单核→双核→多核级联分治 + 存储预算感知提示与硬约束校验 + 跨分支摘要注入，DPC4 综合 `1.0382` | 已通读（含红框图解） |
 
 ### 2. 自指元改进（Meta-Level RSI，5 篇）
 
@@ -92,10 +95,11 @@
 | [MASH](./%5BArxiv%202611.38998%5D%20MASH/) | arXiv 2611.38998 | NUS / USTC / CMU / PolyU | 沿 Node/Edge/Graph 三层做信息缺口根因去重诊断与渐进筛查 | 基础收录 |
 | [MESH](./%5BArxiv%202612.00733%5D%20MESH/) | arXiv 2612.00733 | GWU 等 | 显式全局假设信念（Beliefs）与候选解双层共演化，MLGym & MLE-bench 19 题拿 17 项第一 | 基础收录 |
 
-### 4. Harness × 模型权重协同演化（7 篇）
+### 4. Harness × 模型权重协同演化（8 篇）
 
 | 论文 | 发表 / ID | 机构 / 作者 | 核心机制 | 状态 |
 | --- | --- | --- | --- | --- |
+| ⭐ [TTT-Discover](./%5BArxiv%202601.16175%5D%20TTT-Discover/) | arXiv 2601.16175 | Stanford / Together AI / UC Berkeley 等 | 单题测试时 RL：KL 约束熵目标 $J_\beta(\theta)$ 专冲最大值 + `max`-`PUCT` 复用高分代码状态 + 在线 LoRA 更新，开源权重反超 AlphaEvolve | 已通读（含红框图解） |
 | [Harness Evolution Hits a Ceiling](./%5BArxiv%202610.11655%5D%20Harness-Evolution-Ceiling/) | arXiv 2610.11655 | UC Berkeley 等 | 按首触发信号拆分 Process（Harness 修）vs Content（LoRA 修），确立何时从改 Harness 切入训权重 | 基础收录 |
 | [MASS](./%5BArxiv%202610.12176%5D%20MASS/) | arXiv 2610.12176 | UC Berkeley / Sakana AI | 多智能体工作流演化与高分轨迹 SFT 交替自举（27B 内化协作） | 基础收录 |
 | [Evo²](./%5BArxiv%202610.13025%5D%20Evo2/) | arXiv 2610.13025 | UIUC / Google 等 | 单策略双角色（Proposer+Reflector）+ EvoTIDE 交错 GRPO 权重-Harness 共演化，Polyglot `82.1%` | 基础收录 |
@@ -120,7 +124,7 @@
 ## 推荐阅读顺序
 
 1. **先立全景与评测底线**：`Two Perspectives (2610.14625)` → `What Improves, Who Drives It (2611.37168)` → `Auditing the Product, Not the Recursion (2610.27610)` → `Rethinking Harness Evolution`。
-2. **代码演化与自指元改进**：`FunSearch` → `AlphaEvolve` → `DGM` → `Hyperagents` → `Skill∞` → `SIM`。
+2. **代码演化与自指元改进**：`FunSearch` → `AlphaEvolve` → `Google-ERA` → `ShinkaEvolve` → `ArchAgent v2` → `DGM` → `Hyperagents` → `Skill∞` → `SIM`。
 3. **冻结权重 Harness / Skill 自改进**：`GEPA` → `Meta-Harness` → `RRSI` → `Harness²` → `MaD-RSI` → `RSIAgent` → `MESH`。
-4. **Harness × 权重协同演化（2026 Q4 主线）**：`Harness Evolution Hits a Ceiling` → `Self-HPO` → `CoEvo-RSI` → `Evo²` → `HarnessRL` → `BaseRSI`。
+4. **Harness × 权重协同演化与测试时 RL**：`TTT-Discover` → `Harness Evolution Hits a Ceiling` → `Self-HPO` → `CoEvo-RSI` → `Evo²` → `HarnessRL` → `BaseRSI`。
 5. **验证器与组合防退化**：`UCoE` → `GUARD` → `Self-Regression-Test` → `When Skills Fail to Compose`。

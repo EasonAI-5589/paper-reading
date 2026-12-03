@@ -35,3 +35,4 @@
 
 - 与 [Memory](../Memory/) 相关：InsightPro 的「按研究对象跨论文归并、保留适用/失败边界与冲突双方、源论文降级为溯源指针」本质是面向科研推理的离线结构化外部记忆。
 - 与 [Harness](../Harness/) 相关：Biomni 的资源清单、大模型检索与代码执行是一套典型领域 Harness；InsightPro 聚焦 1M 窗口下的知识密度优化。
+- 与 [RSI](../RSI/) 相关：[Google-ERA](../RSI/%5BNature%202026%5D%20Google-ERA/)（*Nature* 2026）与 [TTT-Discover](../RSI/%5BArxiv%202601.16175%5D%20TTT-Discover/)（`arXiv:2601.16175`）将“自动写科研代码 + 文献思路重组 / 单题测试时强化学习”落地到单细胞批整合/去噪、流行病学预测、全脑神经建模、GPU 算子等垂直科学问题，和本目录偏重“文献梳理/工作流编排”的 `InsightPro` / `Biomni` 形成互补。

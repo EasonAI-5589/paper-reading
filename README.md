@@ -47,8 +47,8 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 |------|------|------|----------------------|
 | *待收录* | — | — | 准备收录 Kimi / DeepSeek / Qwen 等大厂架构级论文 |
 
-#### 🧬 RSI（递归自我改进与自演化，45 篇）
-涵盖 RSI 综述与元审计（4 篇）及五大方向：代码/算法演化（3）、自指元改进（5）、冻结权重 Harness/Skill 自改进（20）、Harness×权重协同演化（7）、验证器共演化与祛魅门控（6）；完整分节地图、六大可复用机制与推荐阅读顺序见 [Agent/RSI/README.md](./Agent/RSI/README.md)，226 篇全景时间线见 [TIMELINE.md](./Agent/RSI/TIMELINE.md)。
+#### 🧬 RSI（递归自我改进与自演化，48 篇）
+涵盖 RSI 综述与元审计（4 篇）及五大方向：代码/算法演化（5）、自指元改进（5）、冻结权重 Harness/Skill 自改进（20）、Harness×权重协同演化（8）、验证器共演化与祛魅门控（6）；完整分节地图、七大可复用机制与推荐阅读顺序见 [Agent/RSI/README.md](./Agent/RSI/README.md)，230 篇全景时间线见 [TIMELINE.md](./Agent/RSI/TIMELINE.md)。
 
 | 论文 | 会议 / ID | 方向与核心机制 |
 |------|-----------|----------------|
@@ -56,11 +56,11 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 | ⭐ [Survey: What Improves, Who Drives It](./Agent/RSI/%5BArxiv%202611.37168%5D%20Survey-RSI-Roadmap/) | arXiv 2611.37168 | **综述** - 「What Improves × Who Drives Improve」双轴分类 + 7 阶段可靠 RSI 路线图 |
 | [Survey: Trustworthy RSI](./Agent/RSI/%5BArxiv%202610.35193%5D%20Survey-Trustworthy-RSI/) | arXiv 2610.35193 | **综述** - 可信 RSI 四主题 × 三视角 × S1–S4+RI 分阶段风险、退化与可控性框架 |
 | ⭐ [Auditing the Product, Not the Recursion](./Agent/RSI/%5BArxiv%202610.27610%5D%20Auditing-Product-Not-Recursion/) | arXiv 2610.27610 | **元审计** - 114 篇全文编码：90 篇自称 RSI 仅 22% 重跑 ≥2 轮，26 篇宣称改进器变强仅 **4 篇**同起点等预算对比 |
-| [AlphaEvolve](./Agent/RSI/%5BArxiv%202506.13131%5D%20AlphaEvolve/) | arXiv 2506.13131 | **代码演化**（已通读）- 整文件 diff 变异 + 级联评估 + MAP-Elites/岛屿程序库，54 矩阵乘破 14 SOTA 并落地 Borg/TPU |
+| [AlphaEvolve](./Agent/RSI/%5BArxiv%202506.13131%5D%20AlphaEvolve/) / [Google-ERA](./Agent/RSI/%5BNature%202026%5D%20Google-ERA/) / [ShinkaEvolve](./Agent/RSI/%5BICLR%202026%5D%20ShinkaEvolve/) / [ArchAgent v2](./Agent/RSI/%5BArxiv%202608.09874%5D%20ArchAgent-v2/) | arXiv 2506 / Nature 2026 / ICLR 2026 / arXiv 2608 | **代码演化（已通读）** - 整文件演化与 2026 后续谱系：Google-ERA 跨六域科学软件（Flat UCB+两两重组）、ShinkaEvolve 150 样本破圆堆叠并附 MoE LBL、ArchAgent v2 级联分治芯片预取（DPC4 `+3.8%`） |
 | [DGM](./Agent/RSI/%5BArxiv%202505.22954%5D%20DGM/) / [Hyperagents](./Agent/RSI/%5BArxiv%202603.19461%5D%20Hyperagents/) / [Skill^∞](./Agent/RSI/%5BArxiv%202610.35434%5D%20Skill-Infinity/) | 2505 / 2603 / 2610 | **自指元改进** - Agent 改写自身源码 / 跨领域元修改器 / Meta-Skill 递归优化自身（另含 [RSI-Opt](./Agent/RSI/%5BArxiv%202610.32026%5D%20RSI-Opt/)、[SIM](./Agent/RSI/%5BArxiv%202611.18856%5D%20SIM/)） |
 | [AutoHarness](./Agent/RSI/%5BArxiv%202603.03329%5D%20AutoHarness/) / [RRSI](./Agent/RSI/%5BArxiv%202609.24972%5D%20RRSI/) / [Harness²](./Agent/RSI/%5BArxiv%202610.14224%5D%20Harness2/) | arXiv 2603 / 2609 / 2610 | **冻结权重自改进**（已通读）- 代码护栏合成 / 七项正则化 OOD 提分降 36.3% Token / 无判分器双层递归（另含 [JIT-Agent](./Agent/RSI/%5BArxiv%202608.25593%5D%20JIT-Agent/)、[HSAD](./Agent/RSI/%5BArxiv%202610.13000%5D%20HSAD/)、[RSIAgent](./Agent/RSI/%5BArxiv%202609.15364%5D%20RSIAgent/)、[MaD-RSI](./Agent/RSI/%5BArxiv%202610.28201%5D%20MaD-RSI/)、[MESH](./Agent/RSI/%5BArxiv%202612.00733%5D%20MESH/) 等 20 篇） |
-| [Self-HPO](./Agent/RSI/%5BArxiv%202610.22791%5D%20Self-HPO/) / [CoEvo-RSI](./Agent/RSI/%5BArxiv%202610.25078%5D%20CoEvo-RSI/) / [Evo²](./Agent/RSI/%5BArxiv%202610.13025%5D%20Evo2/) | arXiv 2610 | **权重×Harness 共演化** - 交替 H/P 步联合超加性 / 双向历史继承治脑-身错配 / EvoTIDE 双角色交错 GRPO（另含 [Harness-Evolution-Ceiling](./Agent/RSI/%5BArxiv%202610.11655%5D%20Harness-Evolution-Ceiling/)、[HarnessRL](./Agent/RSI/%5BArxiv%202610.26426%5D%20HarnessRL/)、[MASS](./Agent/RSI/%5BArxiv%202610.12176%5D%20MASS/)、[BaseRSI](./Agent/RSI/%5BArxiv%202611.24578%5D%20BaseRSI/)） |
-| [UCoE](./Agent/RSI/%5BArxiv%202610.17609%5D%20UCoE/) / [Self-Regression-Test](./Agent/RSI/%5BArxiv%202611.36802%5D%20Self-Regression-Test/) | arXiv 2610 / 2611 | **验证器与组合门控** - 可执行验证器与 Harness 免训练共演化 / Skill 正负行为契约回归套件（全量 45 篇列表见 [Agent/RSI/README.md](./Agent/RSI/README.md)） |
+| [TTT-Discover](./Agent/RSI/%5BArxiv%202601.16175%5D%20TTT-Discover/) / [Self-HPO](./Agent/RSI/%5BArxiv%202610.22791%5D%20Self-HPO/) / [CoEvo-RSI](./Agent/RSI/%5BArxiv%202610.25078%5D%20CoEvo-RSI/) / [Evo²](./Agent/RSI/%5BArxiv%202610.13025%5D%20Evo2/) | arXiv 2601 / 2610 | **权重×Harness 共演化 / 测试时 RL** - 单题测试时 LoRA RL（$J_\beta$ + `max`-`PUCT` 开源反超 AlphaEvolve）/ 交替 H/P 步联合超加性 / 双向历史继承治脑-身错配 / EvoTIDE（另含 [Harness-Evolution-Ceiling](./Agent/RSI/%5BArxiv%202610.11655%5D%20Harness-Evolution-Ceiling/)、[HarnessRL](./Agent/RSI/%5BArxiv%202610.26426%5D%20HarnessRL/)、[MASS](./Agent/RSI/%5BArxiv%202610.12176%5D%20MASS/)、[BaseRSI](./Agent/RSI/%5BArxiv%202611.24578%5D%20BaseRSI/)） |
+| [UCoE](./Agent/RSI/%5BArxiv%202610.17609%5D%20UCoE/) / [Self-Regression-Test](./Agent/RSI/%5BArxiv%202611.36802%5D%20Self-Regression-Test/) | arXiv 2610 / 2611 | **验证器与组合门控** - 可执行验证器与 Harness 免训练共演化 / Skill 正负行为契约回归套件（全量 48 篇列表见 [Agent/RSI/README.md](./Agent/RSI/README.md)） |
 
 #### 🛠 Harness（静态/运行时框架与上下文工程，3 篇）
 上下文工程、组件受控解剖、运行时防静默错误校验与 Agent 运行框架（动态自改进演化统一在 [Agent/RSI](./Agent/RSI/)）；目录说明见 [Agent/Harness/README.md](./Agent/Harness/README.md)。
