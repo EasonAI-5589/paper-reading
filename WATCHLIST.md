@@ -26,7 +26,7 @@
 | 学者 / 团队 | 机构与实验室 | 代表方向与生态 | 与本仓库对应目录 |
 |---|---|---|---|
 | **Fei-Fei Li（李飞飞）& Jiajun Wu（吴佳俊）** *(含 Guibas / Wetzstein 等)* | Stanford · **SVL** *(& World Labs)* | 空间智能、3D 物理推理、场景生成与具身仿真 | [Robotic/VLA-WM](./Robotic/VLA-WM/)、[Robotic/VLA-RTC](./Robotic/VLA-RTC/) |
-| **Sergey Levine & Pieter Abbeel** | UC Berkeley · **BAIR / RAIL** *(& Physical Intelligence)* | 具身基础模型、深度强化学习与真机控制 | [Robotic/VLA-WM](./Robotic/VLA-WM/)、[RLHF](./RLHF/) |
+| **Sergey Levine & Pieter Abbeel** | UC Berkeley · **BAIR / RAIL** *(& Physical Intelligence)* | 具身基础模型、深度强化学习与真机控制 | [Robotic/VLA-WM](./Robotic/VLA-WM/)、[Agent/Foundation-Models](./Agent/Foundation-Models/) |
 | **Angjoo Kanazawa & Alexei Efros & Trevor Darrell** | UC Berkeley · **BAIR** | 4D 动态重建、视觉自监督与 Test-Time Training 源头 | [Robotic/VLA-WM](./Robotic/VLA-WM/)、[Agent/Memory](./Agent/Memory/) |
 | **Chelsea Finn & Shuran Song（宋舒然）** | Stanford · **IRIS Lab** *(PI)* / **REALab** | 真机多模态 VLA、`Diffusion Policy` 与操作泛化 | [Robotic/VLA-WM](./Robotic/VLA-WM/)、[Robotic/VLA-RTC](./Robotic/VLA-RTC/) |
 | **Yilun Du（杜一伦）** | Harvard · **Embodied Minds Lab / Kempner** | 可组合生成、`UniPi` 视频世界模型与规划决策 | [Robotic/VLA-WM](./Robotic/VLA-WM/) |
@@ -38,5 +38,5 @@
 
 | 学者 / 团队 | 机构与实验室 | 代表方向与生态 | 与本仓库对应目录 |
 |---|---|---|---|
-| **Aviral Kumar** | CMU | 离线/在线 RL 理论、测试时自我纠错（`SCoRe` 一系） | [RLHF](./RLHF/)、[Agent/Evaluation](./Agent/Evaluation-Benchmark/) |
+| **Aviral Kumar** | CMU | 离线/在线 RL 理论、测试时自我纠错（`SCoRe` 一系） | [Agent/Foundation-Models](./Agent/Foundation-Models/)、[Agent/Evaluation](./Agent/Evaluation-Benchmark/) |
 | **Danqi Chen（陈丹琪）** | Princeton · **Princeton NLP** *(Thinking Machines Lab)* | 长上下文检索、推理数据配比 | [Agent/Memory](./Agent/Memory/) |

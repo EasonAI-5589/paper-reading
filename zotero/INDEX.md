@@ -41,9 +41,6 @@
 | [MLLM-Token-Compression/[TMLR 2026] VScan](../MLLM-Token-Compression/%5BTMLR%202026%5D%20VScan) | MLLM-Token-Compression | `PWLQRGS3` | arXiv 2505.22654 | 有 |
 | [MLLM-Token-Compression/[TechRxiv 2025] Survey-Token-Compression](../MLLM-Token-Compression/%5BTechRxiv%202025%5D%20Survey-Token-Compression) | MLLM-Token-Compression | `WB2ZF9KG` | arXiv 2507.20198 | 无 |
 | [MLLM-Token-Compression/survey-token-compression](../MLLM-Token-Compression/survey-token-compression) | MLLM-Token-Compression | `4BI3J8D9` | 手填 | 无 |
-| [[ICLR 2026 Rejected] MedFrameQA](../%5BICLR%202026%20Rejected%5D%20MedFrameQA) | Medical AI | `66H77QLW` | arXiv 2505.16964 | 有 |
-| [[ICLR 2026] Context-Clues](../%5BICLR%202026%5D%20Context-Clues) | Medical AI | `Q7CXLCRT` | arXiv 2412.16178 | 有 |
-| [[NeurIPS 2023] EHRSHOT](../%5BNeurIPS%202023%5D%20EHRSHOT) | Medical AI | `GD2XYZB8` | arXiv 2307.02028 | 有 |
 | [Agent/Parametric-Memory/[Arxiv 2501.00663] Titans](../Agent/Memory/%5BArxiv%202501.00663%5D%20Titans) | Parametric Memory | `MSBLVHEY` | arXiv 2501.00663 | 有 |
 | [Agent/Parametric-Memory/[Arxiv 2505.23884] TTT-Done-Right](../Agent/Memory/%5BArxiv%202505.23884%5D%20TTT-Done-Right) | Parametric Memory | `EQT7ZRX7` | arXiv 2505.23884 | 有 |
 | [Agent/Parametric-Memory/[Arxiv 2512.23675] E2E-TTT-LongContext](../Agent/Memory/%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext) | Parametric Memory | `ZSG3DPGT` | arXiv 2512.23675 | 有 |
@@ -52,7 +49,6 @@
 | [Agent/Parametric-Memory/[ICML 2024] MemoryLLM](../Agent/Memory/%5BICML%202024%5D%20MemoryLLM) | Parametric Memory | `J852H96B` | arXiv 2402.04624 | 有 |
 | [Agent/Parametric-Memory/[ICML 2025] M-Plus](../Agent/Memory/%5BICML%202025%5D%20M-Plus) | Parametric Memory | `FAD9NEZY` | arXiv 2502.00592 | 有 |
 | [Agent/Parametric-Memory/[NeurIPS 2025] Nested-Learning](../Agent/Memory/%5BNeurIPS%202025%5D%20Nested-Learning) | Parametric Memory | `MHIUSMPC` | arXiv 2512.24695 | 有 |
-| [RLHF/[ICML 2025] MM-RLHF](../RLHF/%5BICML%202025%5D%20MM-RLHF) | RLHF | `3GXDT39K` | arXiv 2502.10391 | 有 |
 | [VLA-RTC/[Arxiv 2509.23224] A2C2 Leave-No-Observation-Behind](../Robotic/VLA-RTC/%5BArxiv%202509.23224%5D%20A2C2%20Leave-No-Observation-Behind) | VLA-RTC | `JKY88MVC` | arXiv 2509.23224 | 有 |
 | [VLA-RTC/[Arxiv 2512.01031] VLASH](../Robotic/VLA-RTC/%5BArxiv%202512.01031%5D%20VLASH) | VLA-RTC | `845BWC3K` | arXiv 2512.01031 | 有 |
 | [VLA-RTC/[Arxiv 2512.05964] Training-time RTC](../Robotic/VLA-RTC/%5BArxiv%202512.05964%5D%20Training-time%20RTC) | VLA-RTC | `L9C43JF6` | arXiv 2512.05964 | 有 |
@@ -76,9 +72,5 @@
 | [VLA-WM/[arXiv 2601.05248] LaST0](../Robotic/VLA-WM/%5BarXiv%202601.05248%5D%20LaST0) | VLA-WM | `U8N7H9US` | arXiv 2601.05248 | 无 |
 | [VLA-WM/[arXiv 2602.12063] Iterative Co-Improvement of VLA Policy and World Model](../Robotic/VLA-WM/%5BarXiv%202602.12063%5D%20Iterative%20Co-Improvement%20of%20VLA%20Policy%20and%20World%20Model) | VLA-WM | `8KMCSUWT` | arXiv 2602.12063 | 有 |
 | [VLA-WM/[arXiv 2602.13977] WoVR World Models as Reliable Simulators for VLA RL](../Robotic/VLA-WM/%5BarXiv%202602.13977%5D%20WoVR%20World%20Models%20as%20Reliable%20Simulators%20for%20VLA%20RL) | VLA-WM | `5IXDI97M` | arXiv 2602.13977 | 有 |
-| [Video-Chaptering/[CVPR 2025] Chapter-Llama](../Video-Chaptering/%5BCVPR%202025%5D%20Chapter-Llama) | Video-Chaptering | `3IJ6R46T` | arXiv 2504.00072 | 有 |
-| [Video-Chaptering/[ECCV 2020] SODA](../Video-Chaptering/%5BECCV%202020%5D%20SODA) | Video-Chaptering | `I5MBCCUH` | DOI 10.1007/978-3-030-58539-6_31 | 有 |
-| [Video-Chaptering/[NeurIPS 2023] VidChapters-7M](../Video-Chaptering/%5BNeurIPS%202023%5D%20VidChapters-7M) | Video-Chaptering | `CIZLFREA` | arXiv 2309.13952 | 有 |
-| [Video-Chaptering/[arXiv 2025] ARC-Chapter](../Video-Chaptering/%5BarXiv%202025%5D%20ARC-Chapter) | Video-Chaptering | `NILQD2B5` | arXiv 2511.14349 | 有 |
 
-共 74 个目录，72 个 Zotero 条目。
+共 66 个目录，64 个 Zotero 条目（2026-12-03 已从仓库移除 Video-Chaptering、RLHF 及根目录 3 篇医疗论文）。

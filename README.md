@@ -19,7 +19,7 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 
 三个定位：
 
-1. **Agent 与 Robotic 是两大长期主线。** 所有 Agent 及大厂模型架构相关论文统一收在 [`Agent/`](./Agent/)（7 个子方向）；具身智能 VLA、物理世界模型与实时推理加速统一收在 [`Robotic/`](./Robotic/)（2 个子方向）；历史多模态/视频/医疗专题暂保留在顶层原位。
+1. **Agent 与 Robotic 是两大长期主线。** 所有 Agent 及大厂模型架构相关论文统一收在 [`Agent/`](./Agent/)（7 个子方向）；具身智能 VLA、物理世界模型与实时推理加速统一收在 [`Robotic/`](./Robotic/)（2 个子方向）；另有 `MLLM-Token-Compression/` 保留在顶层。
 2. **一个课题读到啃透为止。** 同一课题的论文在同一个会话里接着读，上下文一直攒着，不读一篇收一篇。
 3. **这是后续工作的语料库。** 全文、批读和图解都按固定结构留痕，写论文、做实验、让 agent 检索时直接拿来用。
 
@@ -241,48 +241,6 @@ VLA 实时推理加速 - Action Chunking 的异步执行与校正
 
 ---
 
-### 🎬 Video Chaptering
-视频章节生成 - 自动将长视频分割成语义连贯的章节
-
-| 论文 | 会议 | 方法特点 | 性能 (F1) |
-|------|------|----------|-----------|
-| [SODA](./Video-Chaptering/%5BECCV%202020%5D%20SODA/) | ECCV 2020 | **评估指标** - 考虑故事性的评估框架 | - |
-| [VidChapters-7M](./Video-Chaptering/%5BNeurIPS%202023%5D%20VidChapters-7M/) | NeurIPS 2023 | **THE Benchmark** - 817K 视频，7M 章节 | 25.0 |
-| [Chapter-Llama](./Video-Chaptering/%5BCVPR%202025%5D%20Chapter-Llama/) | CVPR 2025 | LLM 文本域方法，Speech-guided 采样 | 45.3 |
-| [ARC-Chapter](./Video-Chaptering/%5BarXiv%202025%5D%20ARC-Chapter/) | arXiv 2025 | **SOTA** - Qwen2.5-VL + GRPO，GRACE 指标 | **59.3** |
-
-📖 [Video Chaptering 详细总结](./Video-Chaptering/README.md)
-
----
-
-### 🏥 Medical VQA Benchmark
-医学视觉问答基准
-
-| 论文 | 会议 | 方法特点 |
-|------|------|----------|
-| *待添加* | | |
-
----
-
-### 🏥 Medical AI (未分组)
-
-| 论文 | 会议 | 方法特点 |
-|------|------|----------|
-| [MedFrameQA](./%5BICLR%202026%20Rejected%5D%20MedFrameQA/) | ICLR 2026 Rejected | **Benchmark** - 多帧医学 VQA，2851 QA，MLLM 跨图推理 < 55% |
-| [Context Clues](./%5BICLR%202026%5D%20Context-Clues/) | ICLR 2026 | 长上下文 EHR FM，Mamba-16k EHRSHOT 9/14 SOTA，EHR 三属性分析 |
-| [EHRSHOT](./%5BNeurIPS%202023%5D%20EHRSHOT/) | NeurIPS 2023 | EHR benchmark + CLMBR-T-base FM，6739 patients，15 few-shot tasks |
-
----
-
-### 🎯 RLHF
-强化学习人类反馈
-
-| 论文 | 会议 | 方法特点 |
-|------|------|----------|
-| [MM-RLHF](./RLHF/%5BICML%202025%5D%20MM-RLHF/) | ICML 2025 | 多模态 RLHF |
-
----
-
 ## 目录结构
 
 ```
@@ -302,13 +260,7 @@ paper-reading/
 │   ├── VLA-WM/                      # VLA 策略 + 物理世界模型 + 具身 RL 系统
 │   └── VLA-RTC/                     # VLA 实时动作分块异步推理加速
 │
-├── MLLM-Token-Compression/          # 多模态大模型视觉 Token 压缩（历史专题原位保留）
-├── Video-Chaptering/                # 视频章节生成
-├── RLHF/                            # 强化学习人类反馈
-├── Medical VQA Benchmark/           # 医学视觉问答基准（待添加）
-├── [ICLR 2026 Rejected] MedFrameQA/ # Medical AI，未分组，散在根目录
-├── [ICLR 2026] Context-Clues/
-├── [NeurIPS 2023] EHRSHOT/
+├── MLLM-Token-Compression/          # 多模态大模型视觉 Token 压缩
 │
 ├── zotero/                          # 和 Zotero 的分工、插件清单、目录↔条目对照
 ├── zotero-export/                   # Zotero 笔记和批注的 Markdown 镜像（zot.py export 生成，不手改）
