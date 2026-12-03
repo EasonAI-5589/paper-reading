@@ -78,29 +78,28 @@ InsightPro 形式化为属性图 $G_L = (V_L, E_L, \tau_V, \tau_E, \phi_V, \phi_
 - **`[4]` IdeaScientist 文献新颖性 $N$（Sec 3.3 & App. C.5）**：仅用相关文献的结构化「问题–难点–机制」摘要（剔除摘要与实验结果）评机制级创新，映射到 0–100。*（注：图中画了 `in-domain`，但 App. C.5 说明实际仅计算 `All`，未算 `in-domain` 与 `Overall`。）*
 - **`[5]` IdeaScientist 六维质量 $Q$（Sec 3.3）**：Actionability、Specificity、Clarity、Impact、Soundness、Relevance 等权均值，统一映射到 0–100 分。
 
-### 3.1 主实验：38 域开放生成与 37 域历史贡献重建（Tables 1–2）
+### 3.1 主实验：38 域开放生成与 37 域历史贡献重建（Tables 1–2, App. Table 7）
 
-在 5 个主测生成模型（`GPT-6 Astra`、`Qwen3.8-27B`、`Qwen3.8-Flash-Next`、`DeepSeek-V4.1-Flash-1017`、`GLM-5.3-Flash`）+ 附录 `Claude Opus 5.5` 上，InsightPro 的 Multi 工作流在全部 5 个主测模型上均于 Contribution、Importance、Novelty、Lit. novelty 四项压过 9 个适配基线（跨 5 模型双裁判均值 Importance **3.42 vs. 3.09, +10.7%**；Novelty **3.38 vs. 3.10, +9.0%**；Lit. novelty 各模型领先 **2.3%–4.9%**），Single 紧随其后排第二；Soundness 与 Quality 处于第一梯队（与 CoI / ResearchAgent 差值在 1% 内）。
+![Table 1 编号红框标注](images/annotated/table1-main-results-boxes.png)
 
-| 生成器 / 系统（Table 1 精选 & App. Table 7） | Contribution (1–5) | Importance (1–5) | Soundness (1–5) | Novelty (0–5) | Lit. novelty (0–100) | Quality (0–100) |
-|---|---:|---:|---:|---:|---:|---:|
-| **GPT-6 Astra · IdeaScientist** | 3.01 / 2.66 | 3.55 / 2.99 | 3.75 / 3.37 | 3.76 / 3.08 | 53.80 / 52.40 | 79.30 / 68.40 |
-| **GPT-6 Astra · CoI** | 3.06 / 2.83 | 3.46 / 3.11 | 3.82 / 3.48 | 3.84 / 3.11 | 52.80 / 50.40 | 80.00 / 70.40 |
-| **GPT-6 Astra · DeepScientist** | 3.00 / 2.77 | 3.38 / 3.09 | 3.93 / 3.48 | 3.55 / 3.13 | 47.70 / 48.30 | **82.80** / 75.10 |
-| **GPT-6 Astra · ResearchAgent** | 3.02 / 2.83 | 3.61 / 2.97 | **4.01** / 3.48 | 3.76 / 3.17 | 58.50 / 55.30 | 81.20 / 76.30 |
-| **GPT-6 Astra · AI Scientist v3** | 3.06 / 2.52 | 3.64 / 3.05 | 3.38 / 3.19 | 3.70 / 2.93 | 50.20 / 47.90 | 78.30 / 67.20 |
-| **GPT-6 Astra · Single (ours)** | 3.35 / **3.02** | 4.12 / 3.24 | 3.58 / 3.47 | 3.92 / 3.48 | 57.74 / 55.26 | 81.40 / 75.00 |
-| **GPT-6 Astra · Multi (ours)** | **3.41** / **3.02** | **4.18** / **3.26** | 3.93 / **3.65** | **4.00** / **3.55** | **59.89** / **57.37** | 82.10 / **76.70** |
-| *Claude Opus 5.5 · Single (Table 7)* | 3.29 / 3.09 | 4.07 / 3.39 | 3.20 / 3.80 | 3.97 / 3.62 | 59.10 / 57.10 | 81.70 / 76.30 |
-| *Claude Opus 5.5 · Multi (Table 7)* | 3.34 / 3.11 | 4.13 / 3.43 | 3.28 / 3.87 | 3.98 / 3.68 | 59.00 / 58.60 | 81.10 / 77.90 |
+*Table 1（原文 p.11–12 跨页无缝拼接，编号红框版；[原表图](images/table1-main-results.png)）：5 个主测生成模型 × 11 套系统在 Generation 四维与 IdeaScientist 两维上的完整主表，每格为 `Astra 裁判 / Opus 5.5 裁判`。*
 
-*注：每格为 `Astra 裁判 / Opus 5.5 裁判`；跨系统与裁判的模型强弱单调排序为 `GPT-6 Astra (3.28) > GLM-5.3-Flash ≈ DeepSeek-V4.1-Flash-1017 ≥ Qwen3.8-Flash-Next > Qwen3.8-27B (2.63)`。*
+- **`[1]` GPT-6 Astra 块（最强生成器）**：Multi 拿 Contribution `3.41/3.02`、Importance `4.18/3.26`、Novelty `4.00/3.55`、Lit. novelty `59.89/57.37`，Opus 裁判下 Soundness（`3.65`）与 Quality（`76.70`）也双双第一；仅在 Astra 裁判的 Soundness（`3.93` vs. ResearchAgent `4.01`）与 Quality（`82.10` vs. DeepScientist `82.80`）微弱落后。
+- **`[2]` DeepSeek-V4.1-Flash-1017 块（12 格全线加粗霸榜）**：Multi 在全部 6 项指标 × 2 位裁判共 12 个加粗位中全拿第一（`3.10/3.01`、`3.98/3.24`、`3.56/3.46`、`3.77/3.38`、`49.50/53.80`、`70.80/69.60`）。
+- **`[3]` GLM-5.3-Flash 与 `[4]` Qwen3.8-Flash-Next（及 Qwen3.8-27B）**：跨全部 5 个能力档位，Single/Multi 在 Contribution、Importance、Novelty、Lit. novelty 四项稳定压过最强基线（五模型双裁判均值 Importance **3.42 vs. 3.09, +10.7%**；Novelty **3.38 vs. 3.10, +9.0%**；Lit. novelty 各模型领先 **2.3%–4.9%**），底座强弱呈严格单调排序（`GPT-6 Astra 3.28 > GLM-5.3-Flash ≈ DeepSeek-V4.1-Flash-1017 ≥ Qwen3.8-Flash-Next > Qwen3.8-27B 2.63`）。
 
-![Table 2: Reconstruction results by method](images/table2-reconstruction.png)
+![Table 7: Claude Opus 5.5 generator](images/table7-opus-generator.png)
 
-*Table 2（原文 p.12）：37 域历史贡献重建结果。Single（`0.94/0.73`）与 Multi（`0.93/0.75`）双裁判均分 0.84，高于最强基线 SciAgents（0.63）约 1/3；Multi 机制命中率 `21% / 11%` 接近最强基线 DeepScientist（`11% / 6%`）的两倍，也大幅领先 Raw-paper RAG（`0.62/0.44`，方向 `48%/36%`，机制 `11%/8%`）。*
+*Table 7（原文 p.29，Appendix B.1）：以 Claude Opus 5.5 作为生成器时的 Single / Multi 补充结果。关键信息：整体与 GPT-6 Astra 同档，但同系 Opus 5.5 裁判给自产 Multi 的 Soundness 打出 `3.87`，比 Astra 裁判的 `3.28` 高出 **`+0.59` 分**，提示存在明显的同家族裁判偏好。*
 
-### 3.2 人工一致性核验与核心消融（Fig 5, Tables 3–4）
+![Table 2 编号红框标注](images/annotated/table2-reconstruction-boxes.png)
+
+*Table 2（原文 p.12，编号红框版；[原表图](images/table2-reconstruction.png)）：37 域 / 58 任务 / 69 篇目标论文的历史贡献重建结果。*
+
+- **`[1]` Single / Multi（ours）**：双裁判均分 **0.84**（Single `0.94/0.73`、Multi `0.93/0.75`），较最强基线 SciAgents（`0.77/0.49`，均 0.63）高约 **1/3**；Multi 机制命中率 **`21% / 11%`** 近乎翻倍于最强基线 DeepScientist（`11% / 6%`），方向命中率达 `79% / 68%`。
+- **`[2]` Raw-paper RAG 对照**：同源原始论文检索仅得 `0.62/0.44`（方向 `48%/36%`、机制 `11%/8%`），远低于经过领域浓缩的 InsightPro。
+
+### 3.2 人工一致性核验、核心消融与稳定性（Fig 5, Tables 3–4, App. Table 8）
 
 ![Figure 5: Agreement between LLM judges and human experts](images/fig5-human-agreement.png)
 
@@ -112,7 +111,14 @@ InsightPro 形式化为属性图 $G_L = (V_L, E_L, \tau_V, \tau_E, \phi_V, \phi_
 
 ![Table 4: Comparison with raw-paper retrieval](images/table4-rag-ablation.png)
 
-*Table 4（原文 p.14）：与同源原始论文 RAG 的 4 模型消融对比（不含 DeepSeek-V4.1-Flash-1017）。Multi 在均值上全面领先（Lit. novelty 双裁判均 `51.5 vs. 43.4`，Importance `3.38 vs. 2.78`）；但两个 Qwen3.8 模型上 RAG 的 Soundness 高于 Single/Multi，再次印证 Card 较短篇幅对 Soundness 的影响。此外，Table 8 显示 Single/Multi 在 4 模型 × 190 槽中均为 **0 native failure**，而 CycleResearcher（因 19k 输出上限被 thinking token 耗尽）与 IdeaScientist 在 GLM-5.3-Flash 上分别失败 **155/190** 与 **106/190**。*
+*Table 4（原文 p.14）：与同源原始论文 RAG 的 4 模型消融对比（不含 DeepSeek-V4.1-Flash-1017）。Multi 在均值上全面领先（Lit. novelty 双裁判均 `51.5 vs. 43.4`，Importance `3.38 vs. 2.78`）；但两个 Qwen3.8 模型上 RAG 的 Soundness 高于 Single/Multi，再次印证 Card 较短篇幅对 Soundness 的影响。*
+
+![Table 8 编号红框标注](images/annotated/table8-native-failures-boxes.png)
+
+*Table 8（原文 p.29，Appendix B.1，编号红框版；[原表图](images/table8-native-failures.png)）：4 个生成模型 × 190 槽的原生失败数统计（主表评分排除了失败槽）。*
+
+- **`[1]` IdeaScientist 在 GLM-5.3-Flash 失败 `106/190`**、**`[2]` CycleResearcher 失败 `155/190`**（且在 Qwen3.8-27B 失败 `44/190`，主因是固定 19,000-token 输出上限被 thinking token 耗尽导致截断）。
+- **`[3]` Single / Multi（ours）全线 `0/190` 失败**，稳定性显著优于多数基线。
 
 ---
 
