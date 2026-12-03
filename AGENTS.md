@@ -53,8 +53,9 @@ python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否�
 
 ## 经验回流
 
-- `LESSONS.md` 是账本，不是技能。平时只记账，不打断阅读。
-- Eason 说「沉淀一下」，或某个目标技能下攒到 5 条未回流的，就调 `update-skill`：给 agent-skills 开一个待审 PR（不合并），然后把这些条目的状态改成 PR 链接。
+- `LESSONS.md` 是账本，不是技能。平时细碎经验先记账，不打断阅读。
+- **主动提待审 PR（2026-12-03 Eason 定）**：聊天或读论文时发现对 `paper-reading` 等相关技能有明确、可复用的优化点，可以直接主动推荐并调 `update-skill` 提待审 PR（不合并），把 PR 链接放进回复交由 Eason 审计，不必等攒满 5 条或反复确认。
+- Eason 说「沉淀一下」，或某个目标技能下攒到 5 条未回流的，也调 `update-skill` 开待审 PR（不合并），然后把这些条目的状态改成 PR 链接。
 - 只回流做法。论文的结论、数字、领域知识留在批读笔记里，不写进技能。
 
 ## 禁区
