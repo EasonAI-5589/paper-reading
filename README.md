@@ -132,7 +132,8 @@ Agent 任务与模拟环境基准（17 篇）、评测协议、失败归因与�
 | [Skill-Uptake-Audit](./Agent/Evaluation-Benchmark/%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit/) | arXiv 2612.01715 | **Evaluation** - 87 题 × 4 模型洁净 `NS/WS` 对照（`32.2% → 42.0%`）；自然仅 `43.4%` 读 `SKILL.md`，读后失败 `90.7%` 为契约错配（已通读） |
 | [SkillsBench-Audit](./Agent/Evaluation-Benchmark/%5BArxiv%202611.33943%5D%20SkillsBench-Audit/) | arXiv 2611.33943 | **Evaluation** - SkillsBench 源码级审计与噪声感知重分析（已通读） |
 | [Leaderboard-Harness-Audit](./Agent/Evaluation-Benchmark/%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit/) | arXiv 2612.00693 | **Evaluation** - 2×2 双重差分审计 Terminal-Bench 与 SWE-bench 榜单的 Harness 模型特异性（已通读） |
-| *其余 22 篇* | — | 金融/办公/规划/技能基准（ATLAS-Finance、BigFinanceBench、FrontierFinance、SkillsBench、GDPval、SWE-Lancer、TheAgentCompany、AgentIF、OdysseyBench、DeepPlanning、DeepSearchQA 等）与失败归因/审计（AgenTracer v1/v2、ReplayRCA、Who&When/Pro、Aegis、AgentAuditor 等）全量列表见 [Agent/Evaluation-Benchmark/README.md](./Agent/Evaluation-Benchmark/README.md) |
+| [AgenTracer-v2](./Agent/Evaluation-Benchmark/%5BNeurIPS%202026%5D%20AgenTracer-v2/) | NeurIPS 2026 | **Evaluation** - `Tracer-Flywheel` 确定性回滚合成 `8,396` 轨 + `RLOO` 训 `Qwen3-4B` 三阶段主动多跳归因；`>300K` 超 `GPT-5.2` `+17.0 pp`，同工具对照稳居第一，赋能下游最高 `+21.2%` 与 `MARTI` RL `+4.28%`（已通读） |
+| *其余 21 篇* | — | 金融/办公/规划/技能基准（ATLAS-Finance、BigFinanceBench、FrontierFinance、SkillsBench、GDPval、SWE-Lancer、TheAgentCompany、AgentIF、OdysseyBench、DeepPlanning、DeepSearchQA 等）与失败归因/审计（AgenTracer v1、ReplayRCA、Who&When/Pro、Aegis、AgentAuditor 等）全量列表见 [Agent/Evaluation-Benchmark/README.md](./Agent/Evaluation-Benchmark/README.md) |
 
 #### 🧭 Domain Agent（科研 + 生物医学 + 金融与链上，8 篇）
 垂直专业领域 Agent 系统；目录说明与分组见 [Agent/Domain-Agent/README.md](./Agent/Domain-Agent/README.md)。

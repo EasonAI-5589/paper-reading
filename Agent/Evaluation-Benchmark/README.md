@@ -35,8 +35,8 @@
 | [Skill-Uptake-Audit](./%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit/) | arXiv 2612.01715 | UNSW / Macquarie：87 题 × 4 模型洁净 `NS/WS` 对照（`32.2% → 42.0%`）；自然仅 `43.4%` 读 `SKILL.md`，读后失败 `90.7%` 为契约错配 | 已通读（含红框图解） |
 | [SkillsBench-Audit](./%5BArxiv%202611.33943%5D%20SkillsBench-Audit/) | arXiv 2611.33943 | 对 SkillsBench 做源码级审计与噪声感知重分析，拆解技能增益的真实构成 | 已通读（含红框图解） |
 | [Leaderboard-Harness-Audit](./%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit/) | arXiv 2612.00693 | 从 2×2 双重差分交互对比审计 Terminal-Bench 与 SWE-bench 榜单能否区分模型特异性 Harness 优势 | 已通读（含红框图解） |
+| [AgenTracer-v2](./%5BNeurIPS%202026%5D%20AgenTracer-v2/) | NeurIPS 2026 | NUS / NJU / CUHK / OPPO / NTU / ByteDance：`Tracer-Flywheel` 确定性状态回滚+17类注入合成 `8,396` 轨 + `RLOO` 训练 `Qwen3-4B` 三阶段主动多跳归因；`Who&When` 达 `70.19%/28.17%` 与 `74.17%/52.80%`、`>300K` 超 `GPT-5.2` `+17.0 pp`，同工具 16 步对照证伪“仅靠特权工具”，赋能自修复最高 `+21.2%` 与 `MARTI` RL `+4.28%` | 已通读（含红框图解） |
 | [AgenTracer](./%5BICLR%202026%5D%20AgenTracer/) | ICLR 2026 (`2509.03312`) | NUS / CUHK / OPPO / NTU：「反事实动作替换重跑 + 故障注入」构建 `TracerTraj-2.5K` 与多粒度 GRPO 训练 `AgenTracer-8B` | 基础收录 |
-| [AgenTracer-v2](./%5BNeurIPS%202026%5D%20AgenTracer-v2/) | NeurIPS 2026 | 面向超长轨迹的多跳工具调用主动归因与 `Tracer-Flywheel` 确定性回滚合成 | 基础收录 |
 | [ReplayRCA](./%5BArxiv%202610.41025%5D%20ReplayRCA/) | arXiv 2610.41025 | OpsWorld 提出扣除 Paired Placebo 的 Causal Repair 协议；事后归因强不等于实时拦截强 | 基础收录 |
 | [Who-and-When](./%5BICML%202025%5D%20Who-and-When/) | ICML 2025 | 奠定「最早决定性错误 $(i^*, t^*)$」形式化定义与多智能体失败归因基准 | 基础收录 |
 | [Who-and-When-Pro](./%5BNeurIPS%202026%5D%20Who-and-When-Pro/) | NeurIPS 2026 (`2607.09996`) | 12,326 轨全模态代理失败归因基准，以确定性缓存 + 动作保真校验热启动消除前缀漂移 | 基础收录 |
