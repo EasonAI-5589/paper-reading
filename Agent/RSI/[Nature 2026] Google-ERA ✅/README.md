@@ -204,7 +204,7 @@
 | [FunSearch](../%5BNature%202024%5D%20FunSearch/) / [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve%20%E2%9C%85/) | 同出 Google 系“LLM + 自动化代码搜索”；`FunSearch`/`AlphaEvolve` 偏重无外部文献探索的数学与算子/调度核“大海捞针”（依靠岛屿+MAP-Elites+diff），`ERA` 则是首篇在 *Nature* 正刊系统论证 **Flat UCB（PUCT）+ 外部文献摘要/两两重组** 解决多学科实证科学软件的代表作 |
 | [ShinkaEvolve](../%5BICLR%202026%5D%20ShinkaEvolve%20%E2%9C%85/) | 开源代码演化框架；用新颖度拒绝采样 + Bandit 选模型压低采样成本，思路上与 ERA 的单节点成本优化（Table S1）互补 |
 | [DGM](../%5BArxiv%202505.22954%5D%20DGM/) / [AutoHarness](../%5BArxiv%202603.03329%5D%20AutoHarness%20%E2%9C%85/) / [Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness/) / [RRSI](../%5BArxiv%202609.24972%5D%20RRSI%20%E2%9C%85/) / [SIM](../%5BArxiv%202611.18856%5D%20SIM%20%E2%9C%85/) | `ERA` 优化的是**面向科学任务的求解软件代码本身**（底层 LLM 提示模板固定）；而 `Meta-Harness` / `RRSI` / `SIM` 进一步把优化对象上移到**外层 Agent Harness 代码、防过拟合正则化与跨迁移自改进记忆**；[RSI-Opt](../%5BArxiv%202610.32026%5D%20RSI-Opt/) 则将演化扩展到优化器自身手册与 PDE 训练节拍 |
-| [InsightPro](../../Domain-Agent/%5BArxiv%202611.40962%5D%20InsightPro%20%E2%9C%85/) / [Biomni](../../Domain-Agent/%5BScience%202026%5D%20Biomni/) | 同样关注科学文献知识与领域工具调用；`InsightPro` 侧重离线浓缩百万篇 AI 文献成研究构想图谱，`Biomni` 侧重生物医学工具调用代理，而 `ERA` 把文献摘要与 Deep Research 假说直接送入闭环可执行的树搜索写实证软件 |
+| [InsightPro](../../Domain-Agent/%5BArxiv%202611.40962%5D%20InsightPro%20%E2%9C%85/) / [Biomni](../../Domain-Agent/%5BScience%202026%5D%20Biomni%20%E2%9C%85/) | 同样关注科学文献知识与领域工具调用；`InsightPro` 侧重离线浓缩百万篇 AI 文献成研究构想图谱，`Biomni` 侧重生物医学工具调用代理，而 `ERA` 把文献摘要与 Deep Research 假说直接送入闭环可执行的树搜索写实证软件 |
 | [NatureBench](../../Evaluation-Benchmark/%5BArxiv%202606.24530%5D%20NatureBench%20%E2%9C%85/) | 可视作评测 ERA 这类科学编码 Agent 的“抗捷径与防泄漏”标准化标尺：用算法-$A$ 边界防火墙与 `Base vs Reproduce` 双模校准测出真实超越 *Nature* 子刊 SOTA 的能力边界 |
 
 ---

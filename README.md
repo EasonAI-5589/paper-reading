@@ -121,7 +121,7 @@ Agent 任务与模拟环境基准（18 篇）、评测协议、失败归因与�
 | 论文 | 发表 | 领域与方法特点 |
 |------|------|----------------|
 | [InsightPro](./Agent/Domain-Agent/%5BArxiv%202611.40962%5D%20InsightPro%20%E2%9C%85/) | arXiv 2611.40962 | **自主科研**（已通读）- 离线将 256,227 篇十年 AI 论文压缩为 856 域 `insights`/`problems`（约 137× 压缩，1M 窗口容 ~8 域），38 域×5 模型领先 9 基线 |
-| [Biomni](./Agent/Domain-Agent/%5BScience%202026%5D%20Biomni/) | Science 2026 | **生物医学**（基础收录）- Stanford / Arc Institute：E1 从 25 域论文挖工具/数据/方案，A1 结合检索增强规划与代码执行 |
+| [Biomni](./Agent/Domain-Agent/%5BScience%202026%5D%20Biomni%20%E2%9C%85/) | Science 2026 | **生物医学**（已通读）- Stanford / Arc Institute：`E1`（150 工具/105 软件/59 库）+ `A1`（LLM 索引检索 + `[ ]` 清单 + `CodeAct`）；DbQA `74.4%` / SeqQA `81.9%` / HLE `17.3%`，含 `B2M` 克隆湿实验与附表 Prompt/口径核验 |
 | [Agentic-J](./Agent/Domain-Agent/%5BArxiv%202606.02080%5D%20Agentic-J/) | arXiv 2606.02080 | **生物医学**（基础收录）- 面向 ImageJ/Fiji 的容器化多智能体助手 |
 | [CopilotJ](./Agent/Domain-Agent/%5BNature%20Methods%202026%5D%20CopilotJ/) | Nature Methods 2026 | **生物医学**（基础收录）- 对话式多智能体生物图像分析系统 |
 | [FinMem](./Agent/Domain-Agent/%5BarXiv%202311.13743%5D%20FinMem/) | arXiv 2311.13743 | **金融交易**（基础收录）- 分层记忆与角色设计的 LLM 交易 Agent |

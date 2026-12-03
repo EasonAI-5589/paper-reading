@@ -18,7 +18,7 @@
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
-| [Biomni](./%5BScience%202026%5D%20Biomni/) | Science 2026（bioRxiv 2025-06） | Stanford / Arc Institute 等 | 通用生物医学 Agent：E1 从 25 个领域的论文挖工具、数据库和实验方案，A1 结合推理、检索增强规划和代码执行；附开源代码 `7748868` 与官网数字的对照 | 基础收录（读过前 7 页 + 开源代码） |
+| [Biomni](./%5BScience%202026%5D%20Biomni%20%E2%9C%85/) | Science 2026（bioRxiv 2025-06，88 页手稿） | Stanford / Arc Institute 等 | 通用生物医学 Agent：`Biomni-E1`（`150` 工具、`105` 软件、`59` 库［附表实列 `31` 库查询 + `63` 数据湖］）+ `Biomni-A1`（LLM 索引检索 + `[ ]` 清单规划 + Python/R/Bash `CodeAct`）；LAB-Bench DbQA `74.4%`、SeqQA `81.9%`、HLE `17.3%`，含湿实验 `B2M` 克隆验证及附表口径审计 | 已通读（含全图与红框图解） |
 | [Agentic-J](./%5BArxiv%202606.02080%5D%20Agentic-J/) | arXiv 2606.02080 (2026-06) | — | 面向 ImageJ/Fiji 的容器化多智能体助手，子智能体分管插件、代码、调试、质检和统计，产出可复现的项目结构 | 基础收录（只读摘要） |
 | [CopilotJ](./%5BNature%20Methods%202026%5D%20CopilotJ/) | Nature Methods 2026 | — | 对话式多智能体生物图像分析系统，代码 `neurogeom/CopilotJ` | 基础收录（只有元数据） |
 
