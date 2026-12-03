@@ -80,14 +80,15 @@ Latent 空间的隐式记忆/推理机制
 | [DMLR](./Agent/Latent-Memory/%5BArxiv%202512.12623%5D%20DMLR/) | arXiv 2512.12623 | **Test-time + Training-free** 多模态 latent 推理。L=4 可优化 latent think tokens，confidence-guided REINFORCE 更新 + Dynamic Visual Injection（reward-gated best patch 累积），6 backbone × 7 benchmark 95%+ 最优，VLAA-Thinking 在 MathVista +6.81% |
 
 #### 🛠 Harness
-上下文工程与 Agent 运行框架
+上下文工程与 Agent 运行框架；目录说明见 [Agent/Harness/README.md](./Agent/Harness/README.md)
 
 | 论文 | 会议 | 方法特点 |
 |------|------|----------|
+| [RADAR](./Agent/Harness/%5BArxiv%202609.32528%5D%20RADAR/) | arXiv 2609.32528 | Independent / Purdue（已通读）：揭露 `DS-STAR` 580 条零分中 `69.8%` 为“代码跑通却交错”的静默错误；以证据保真探索 + 类型化算子运行时校验使总静默错误降 `-28.6%`（转换错降 `-70.2%`），但 `Scope/selection` 仍占残余 `55.7%` |
 | [Letting Models Manage Their Own Context](./Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context/) | arXiv 2611.34147 | NVIDIA 实证报告（收录 + 通读）：同一框架 NOOA 里对比「框架管」和「模型自己管」上下文压缩，GPT-6.1 Sol 在 32K 预算下 21%→56%，但 Opus 5.5 几乎不用 API、紧预算下反而更低；后缀 KV 复用每次请求再省 4–15% prefill |
 
 #### 🧬 Skill Evolution
-技能库演化、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化；路线图见 [Agent/Skill-Evolution/README.md](./Agent/Skill-Evolution/README.md)（已建 30 篇重点卡片），222 篇全景时间线（含 ⭐ 38 篇顶级机构与大佬精选，更新至 2026-12-02）见 [TIMELINE.md](./Agent/Skill-Evolution/TIMELINE.md)
+技能库演化、Agent/Harness 递归自改进（RSI）与 LLM 驱动代码/算法演化；路线图见 [Agent/Skill-Evolution/README.md](./Agent/Skill-Evolution/README.md)（已建 31 篇重点卡片），222 篇全景时间线（含 ⭐ 38 篇顶级机构与大佬精选，更新至 2026-12-02）见 [TIMELINE.md](./Agent/Skill-Evolution/TIMELINE.md)
 
 | 论文 | 会议 | 方法特点 |
 |------|------|----------|
@@ -106,6 +107,7 @@ Latent 空间的隐式记忆/推理机制
 | [JIT-Agent](./Agent/Skill-Evolution/%5BArxiv%202608.25593%5D%20JIT-Agent/) | arXiv 2608.25593 | NUS / EverMind AI / NTU（收录 + 通读）：训练 27B 模型按题现写四模块 Harness 给别的模型执行，9 基准均值 GLM-5.2 +7.7、DeepSeek-V4-Flash +8.8；全文无消融，公开训练数据与 DeepPlanning 两个测试集的题一一对应 |
 | [RRSI](./Agent/Skill-Evolution/%5BArxiv%202609.24972%5D%20RRSI/) | arXiv 2609.24972 | Google & Stanford：六项正则化治 Harness 自进化过拟合与 Token 膨胀，降 36.3% Token 且 OOD 正迁移（仅收录） |
 | [MASS](./Agent/Skill-Evolution/%5BArxiv%202610.12176%5D%20MASS/) | arXiv 2610.12176 | UC Berkeley / Sakana AI：多智能体工作流演化与高分轨迹 SFT 交替自举，27B 内化协作（仅收录） |
+| [HSAD](./Agent/Skill-Evolution/%5BArxiv%202610.13000%5D%20HSAD/) | arXiv 2610.13000 | Samaya AI（已通读）：多臂探索 + 见真值教师写指导蒸馏给 8B 顾问实时注入冻结执行器；FrontierFinance `52.9% → 56.6%`（降本 `37%`）、拿掉指令选择验证降 `-6.7 pp`，BIRD `+3.07 pp` 伴随 `72` 例过度套用回归 |
 | [Harness²](./Agent/Skill-Evolution/%5BArxiv%202610.14224%5D%20Harness2/) | arXiv 2610.14224 | Google Cloud AI：开放世界无判分器逐题双轨提议 + 行为对比合成 + 经验库（仅收录） |
 | [Harmony Harness](./Agent/Skill-Evolution/%5BArxiv%202610.15150%5D%20Harmony-Harness/) | arXiv 2610.15150 | Google Cloud AI / DeepMind：多目标帕累托分解 + 通用机制与环境适配因子化演化（仅收录） |
 | [SIM](./Agent/Skill-Evolution/%5BArxiv%202611.18856%5D%20SIM/) | arXiv 2611.18856 | Google Cloud AI / DeepMind：按根因维护结构化自改进记忆，换模型/基准后延续进化全拿最高分（仅收录） |
@@ -129,24 +131,22 @@ Latent 空间的隐式记忆/推理机制
 |------|------|----------|
 | [InsightPro](./Agent/Research-Agent/%5BArxiv%202611.40962%5D%20InsightPro/) | arXiv 2611.40962 | Einsia.AI / 清华（收录 + 通读）：离线将 256,227 篇十年 AI 论文压缩为 856 域的 `insights`（53,301）与 `problems`（51,858），单域 ~116k tokens（约 137× 体积压缩，1M 窗口容 ~8 域）；38 域×5 模型领先 9 基线（Importance +10.7%、Novelty +9.0%），37 域历史重建机制命中率近翻倍，并以 Card vs. Blueprint 消融证明 Soundness/Quality 主要反映篇幅详略 |
 
-#### 🧪 Evaluation
-Agent 工程与专业工作流基准、静默出错与轨迹失败归因、技能转化审计及自主研发闭环评测；目录说明见 [Agent/Evaluation/README.md](./Agent/Evaluation/README.md)
+#### 🧪 Evaluation & Benchmark
+Agent 任务与模拟环境基准（Benchmark）、评测协议、失败归因与技能转化审计（Evaluation）；目录说明见 [Agent/Evaluation-Benchmark/README.md](./Agent/Evaluation-Benchmark/README.md)
 
 | 论文 | 发表 | 方法特点 |
 |------|------|----------|
-| [AgenticRL-Bench](./Agent/Evaluation/%5BEigentAI%202026%5D%20AgenticRL-Bench/) | Eigent AI 2026-11 | 22 个真实 RL 研发栈任务（19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，91% 未解尝试仍报完成（已通读） |
-| [FinEvo-Bench](./Agent/Evaluation/%5BArxiv%202608.06144%5D%20FinEvo-Bench/) | arXiv 2608.06144 | 北航 / 阿里 Qwen DianJin（收录 + 通读）：6 金融领域 × 20 场景 × 120 开放式多文件题纵向自进化基准；四框架（Qwen3.7-Max）全线 +9.33~19.37 分，揭示 Skill-only (93.71) 胜无约束 Memory+Skills (89.47)、诊断反馈胜完整参考答案、隔离提分但混排促合规迁移 |
-| [Harbor-Index](./Agent/Evaluation/%5BNeurIPS%202026%5D%20Harbor-Index/) | NeurIPS 2026 (`arXiv 2609.04298`) | Harbor Team / Cornell / PKU 等（已通读）：集成 93 适配器并在 54 基准（6,627 题）横评 8 模型 × `Terminus-2`/原生 Harness（模型效应 `0.451` vs Harness `0.087`）；审计清洗 82 题 / 29 基准元数据集（最强 `GPT-5.5 + Codex` 仅 28.0%） |
-| [ATLAS-Finance](./Agent/Evaluation/%5BArxiv%202611.22085%5D%20ATLAS-Finance/) | arXiv 2611.22085 | Handshake AI（基础收录）：13 模拟投行工作区 100 道长程建模题 + 14,280 条 Rubric；最强 `Pass@1` 仅 `10.7%`，失败主因 `53.8%` 为金融逻辑错误，揭示自检与工作簿共固化错误导致通过自检仍关键门槛零分 |
-| [BigFinanceBench](./Agent/Evaluation/%5BArxiv%202606.03829%5D%20BigFinanceBench/) | arXiv 2606.03829 / ICLR 2027 在审 | Rogo / OpenAI（基础收录）：928 道从业者撰写金融研究题（15,656 条 Rubric / 36,241 分）；榜首加权 Rubric `58.8%`，阶段拆解证明主要差距在检索与口径定义，干净设定下残余计算差异仅 `5.1 pp` |
-| [Skill-Uptake-Audit](./Agent/Evaluation/%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit/) | arXiv 2612.01715 | UNSW / Macquarie（已通读）：87 题 × 4 模型 348 对洁净 `NS/WS` 对照实验（`32.2% → 42.0%`，仅 Claude 4.6 显著 `+21.8 pp`）；自然仅 `43.4%` 读 `SKILL.md`，显式阅读比只给包高 `+18.4 pp`，读后失败 `90.7%` 源自语义/输出契约错配 |
-| [RADAR](./Agent/Evaluation/%5BArxiv%202609.32528%5D%20RADAR/) | arXiv 2609.32528 | Independent / Purdue（已通读）：揭露 `DS-STAR` 580 条零分中 `69.8%` 为“代码跑通却交错”的静默错误；以证据保真探索 + 类型化算子运行时校验使总静默错误降 `-28.6%`（转换错降 `-70.2%`），但 `Scope/selection` 仍占残余 `55.7%` |
-| [HSAD](./Agent/Evaluation/%5BArxiv%202610.13000%5D%20HSAD/) | arXiv 2610.13000 | Samaya AI（已通读）：多臂探索 + 见真值教师写指导蒸馏给 8B 顾问实时注入冻结执行器；FrontierFinance `52.9% → 56.6%`（降本 `37%`）、拿掉指令选择验证降 `-6.7 pp`，BIRD `+3.07 pp` 伴随 `72` 例过度套用回归 |
-| [AgenTracer](./Agent/Evaluation/%5BICLR%202026%5D%20AgenTracer/) | ICLR 2026 (`arXiv 2509.03312`) | NUS / CUHK / OPPO / NTU（基础收录）：「反事实替换重跑 + 故障注入」构建 `TracerTraj-2.5K` 并以多粒度 GRPO 训练 `AgenTracer-8B`；`Who&When` Handcraft 达 `69.10%` Agent 级 / `20.68%` Step 级 |
-| [ReplayRCA](./Agent/Evaluation/%5BArxiv%202610.41025%5D%20ReplayRCA/) | arXiv 2610.41025 | Canale & Soulis（基础收录）：在可复原 OpsWorld 定义扣除 **Paired Placebo** 的 **Causal Repair**；随机步重放裸修回 `27.7%`，强迫最后一步令 `GPT-6.1 Sol` 暴跌 `-17.1 pp`，事后归因强不代表实时监督强 |
+| [AgenticRL-Bench](./Agent/Evaluation-Benchmark/%5BEigentAI%202026%5D%20AgenticRL-Bench/) | Eigent AI 2026-11 | **Benchmark** - 22 个真实 RL 研发栈任务（19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，91% 未解尝试仍报完成（已通读） |
+| [FinEvo-Bench](./Agent/Evaluation-Benchmark/%5BArxiv%202608.06144%5D%20FinEvo-Bench/) | arXiv 2608.06144 | **Benchmark** - 北航 / 阿里 Qwen DianJin（收录 + 通读）：6 金融领域 × 20 场景 × 120 开放式多文件题纵向自进化基准；四框架（Qwen3.7-Max）全线 +9.33~19.37 分，揭示 Skill-only (93.71) 胜无约束 Memory+Skills (89.47)、诊断反馈胜完整参考答案、隔离提分但混排促合规迁移 |
+| [Harbor-Index](./Agent/Evaluation-Benchmark/%5BNeurIPS%202026%5D%20Harbor-Index/) | NeurIPS 2026 (`arXiv 2609.04298`) | **Benchmark** - Harbor Team / Cornell / PKU 等（已通读）：集成 93 适配器并在 54 基准（6,627 题）横评 8 模型 × `Terminus-2`/原生 Harness（模型效应 `0.451` vs Harness `0.087`）；审计清洗 82 题 / 29 基准元数据集（最强 `GPT-5.5 + Codex` 仅 28.0%） |
+| [ATLAS-Finance](./Agent/Evaluation-Benchmark/%5BArxiv%202611.22085%5D%20ATLAS-Finance/) | arXiv 2611.22085 | **Benchmark** - Handshake AI（基础收录）：13 模拟投行工作区 100 道长程建模题 + 14,280 条 Rubric；最强 `Pass@1` 仅 `10.7%`，失败主因 `53.8%` 为金融逻辑错误，揭示自检与工作簿共固化错误导致通过自检仍关键门槛零分 |
+| [BigFinanceBench](./Agent/Evaluation-Benchmark/%5BArxiv%202606.03829%5D%20BigFinanceBench/) | arXiv 2606.03829 / ICLR 2027 在审 | **Benchmark** - Rogo / OpenAI（基础收录）：928 道从业者撰写金融研究题（15,656 条 Rubric / 36,241 分）；榜首加权 Rubric `58.8%`，阶段拆解证明主要差距在检索与口径定义，干净设定下残余计算差异仅 `5.1 pp` |
+| [Skill-Uptake-Audit](./Agent/Evaluation-Benchmark/%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit/) | arXiv 2612.01715 | **Evaluation** - UNSW / Macquarie（已通读）：87 题 × 4 模型 348 对洁净 `NS/WS` 对照实验（`32.2% → 42.0%`，仅 Claude 4.6 显著 `+21.8 pp`）；自然仅 `43.4%` 读 `SKILL.md`，显式阅读比只给包高 `+18.4 pp`，读后失败 `90.7%` 源自语义/输出契约错配 |
+| [AgenTracer](./Agent/Evaluation-Benchmark/%5BICLR%202026%5D%20AgenTracer/) | ICLR 2026 (`arXiv 2509.03312`) | **Evaluation** - NUS / CUHK / OPPO / NTU（基础收录）：「反事实替换重跑 + 故障注入」构建 `TracerTraj-2.5K` 并以多粒度 GRPO 训练 `AgenTracer-8B`；`Who&When` Handcraft 达 `69.10%` Agent 级 / `20.68%` Step 级 |
+| [ReplayRCA](./Agent/Evaluation-Benchmark/%5BArxiv%202610.41025%5D%20ReplayRCA/) | arXiv 2610.41025 | **Evaluation** - Canale & Soulis（基础收录）：在可复原 OpsWorld 定义扣除 **Paired Placebo** 的 **Causal Repair**；随机步重放裸修回 `27.7%`，强迫最后一步令 `GPT-6.1 Sol` 暴跌 `-17.1 pp`，事后归因强不代表实时监督强 |
 
 #### 💹 Finance Agent
-金融与交易 Agent；评测集和模型在 [AI Finance](./AI%20Finance/)
+金融与交易 Agent；金融工作流评测基准见 [Agent/Evaluation-Benchmark](./Agent/Evaluation-Benchmark/)
 
 | 论文 | 会议 | 方法特点 |
 |------|------|----------|
@@ -256,18 +256,6 @@ VLA 实时推理加速 - Action Chunking 的异步执行与校正
 
 ---
 
-### 💹 AI Finance
-以 FinChain 为起点，扩展可验证金融推理 benchmark、金融模型与可训练基线。金融与交易 Agent 的论文在 [Agent / Finance Agent](./Agent/Finance-Agent/)
-
-| 模块 | 范围 | 内容 |
-|------|------|------|
-| [FinChain](./AI%20Finance/Financial-Benchmarks/%5BarXiv%202506.02515%5D%20FinChain/) | 核心起点 | 可执行 trace、步骤级验证与 ChainEval |
-| [Financial Benchmarks](./AI%20Finance/Financial-Benchmarks/) | 2014-2026 | FinQA、FinChain、FinEval、Finova、FinanceIQ、RealFin、FinMMEval 等 24 个评测集 |
-| [Financial Models](./AI%20Finance/Financial-Models/) | 2020-2026 | FinChain 对比模型、金融专项、过程奖励、检索、多模态与交易决策等 27 个模型系统 |
-| [Research Map](./AI%20Finance/) | 研究索引 | FinChain 引用关系、扩展文献与候选训练基线 |
-
----
-
 ### 🏥 Medical VQA Benchmark
 医学视觉问答基准
 
@@ -306,15 +294,15 @@ paper-reading/
 │   ├── Parametric-Memory/           # 参数化记忆
 │   ├── Latent-Memory/               # Latent 空间隐式记忆/推理
 │   ├── Harness/                     # 上下文工程与 Agent 运行框架
+│   ├── Skill-Evolution/             # 技能库演化与 Agent/Harness 自改进
+│   ├── Research-Agent/              # 自主科研与科学发现智能体
+│   ├── Evaluation-Benchmark/        # Agent 任务基准（Benchmark）与评测归因（Evaluation）
 │   └── Finance-Agent/               # 金融与交易 Agent
 │
 ├── VLA-WM/                          # VLA + 世界模型
 ├── VLA-RTC/                         # VLA 实时推理加速
 ├── Economic-World-Model/            # 经济世界模型与多智能体社会/宏观/市场仿真
 ├── MLLM-Token-Compression/          # 多模态大模型视觉 Token 压缩
-├── AI Finance/                      # 以 FinChain 为起点的金融推理研究地图
-│   ├── Financial-Benchmarks/        # 金融评测集卡片
-│   └── Financial-Models/            # 金融模型卡片
 ├── Video-Chaptering/                # 视频章节生成
 ├── RLHF/                            # 强化学习人类反馈
 ├── Medical VQA Benchmark/           # 医学视觉问答基准（待添加）

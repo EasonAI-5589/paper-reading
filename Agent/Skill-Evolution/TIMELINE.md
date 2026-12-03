@@ -201,7 +201,7 @@
 |---|---|---|---|---|
 | 2026-08-03 | [HarnessCompass](https://arxiv.org/abs/2608.01918) | Beijing Institute of Technology、City University of Hong Kong 等 | 改 Harness | 带全局约束、主动反馈和逐部件优化的 Harness 进化框架。 |
 | 2026-08-04 | [GDPevo](https://arxiv.org/abs/2608.03764) | PrismShadow、New York University | 评测基准 （主列在 Bench 时间线） | 评测自进化的企业任务基准，240 题、6 个领域，用规则混合保证测试增益来自训练经验。 |
-| 2026-08-06 | [FinEvo-Bench](https://arxiv.org/abs/2608.06144)（[本地通读](../Evaluation/%5BArxiv%202608.06144%5D%20FinEvo-Bench/)） | Beihang University、Qwen DianJin Team, Alibaba Cloud Computing | 评测基准 （主列在 Bench 时间线） | DianJin 团队参与的金融纵向自进化基准（120 题、20 场景、配对 state-reset 对照，仅用 Qwen3.7-Max 单底座），实测 Skill-only 胜无约束 Memory+Skills、诊断反馈胜参考答案、隔离提分但混排促合规迁移。 |
+| 2026-08-06 | [FinEvo-Bench](https://arxiv.org/abs/2608.06144)（[本地通读](../Evaluation-Benchmark/%5BArxiv%202608.06144%5D%20FinEvo-Bench/)） | Beihang University、Qwen DianJin Team, Alibaba Cloud Computing | 评测基准 （主列在 Bench 时间线） | DianJin 团队参与的金融纵向自进化基准（120 题、20 场景、配对 state-reset 对照，仅用 Qwen3.7-Max 单底座），实测 Skill-only 胜无约束 Memory+Skills、诊断反馈胜参考答案、隔离提分但混排促合规迁移。 |
 | 2026-08-13 | [Beyond Final Scores](https://arxiv.org/abs/2608.13417) | Yiwei Li 等 | 评测基准 （主列在 Bench 时间线） | 7 个前沿模型做 36 个长程研发任务，受控比较任务内和跨任务的经验复用，发现经验既可能帮忙也可能误导。 |
 | 2026-08-13 | [训练 AI 科学家复现论文](https://arxiv.org/abs/2608.13331) | Damon Falck 等 | 同时改权重 | 训练模型权重去复现机器学习论文。 |
 | 2026-08-14 | [HELIX](https://arxiv.org/abs/2608.13951) | The University of Hong Kong | 同时改权重 | 一个可追溯的 Harness 进化底座，设想模型和 Harness 共同进化；实际只在代码修复上跑了一轮。 |

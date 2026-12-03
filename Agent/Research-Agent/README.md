@@ -1,6 +1,6 @@
 # 自主科研与科学发现智能体（Research Agent）
 
-本目录收录 **自主科研（Autonomous Research / AI Scientist）** 方向的代表性论文，涵盖科研构想（Research Ideation）、领域文献知识压缩与表示、假说生成、端到端实验与论文写作闭环系统。纯科研/RL 栈评测基准见 [Evaluation](../Evaluation/)，纯代码/Harness 递归自改进见 [Skill-Evolution](../Skill-Evolution/)，纯通用记忆系统见 [Memory](../Memory/)。
+本目录收录 **自主科研（Autonomous Research / AI Scientist）** 方向的代表性论文，涵盖科研构想（Research Ideation）、领域文献知识压缩与表示、假说生成、端到端实验与论文写作闭环系统。纯科研/RL 栈评测与基准见 [Evaluation & Benchmark](../Evaluation-Benchmark/)，纯代码/Harness 递归自改进见 [Skill-Evolution](../Skill-Evolution/)，纯通用记忆系统见 [Memory](../Memory/)。
 
 ## 已收录论文
 

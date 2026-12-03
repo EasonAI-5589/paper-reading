@@ -6,9 +6,9 @@
 
 | 学者 / 团队 | 机构与实验室 | 代表方向与生态 | 与本仓库对应目录 |
 |---|---|---|---|
-| **Graham Neubig** | CMU · **NeuLab** | `OpenHands` 开源 Coding Agent、SWE/真实环境评测与轨迹归因 | [Agent/Harness](./Agent/Harness/)、[Agent/Evaluation](./Agent/Evaluation/) |
+| **Graham Neubig** | CMU · **NeuLab** | `OpenHands` 开源 Coding Agent、SWE/真实环境评测与轨迹归因 | [Agent/Harness](./Agent/Harness/)、[Agent/Evaluation](./Agent/Evaluation-Benchmark/) |
 | **Omar Khattab** | MIT · **OASYS Lab** | `DSPy`、`ColBERT`、程序化编译优化 Agent 工作流（`GEPA` 一系） | [Agent/Skill-Evolution](./Agent/Skill-Evolution/) |
-| **Dawn Song（宋晓冬）** | UC Berkeley · **BAIR / RDI** | Agent 沙盒防逃逸、Reward Hacking 防护与 Agentic RL 验证 | [Agent/Evaluation](./Agent/Evaluation/)、[Agent/Skill-Evolution](./Agent/Skill-Evolution/) |
+| **Dawn Song（宋晓冬）** | UC Berkeley · **BAIR / RDI** | Agent 沙盒防逃逸、Reward Hacking 防护与 Agentic RL 验证 | [Agent/Evaluation](./Agent/Evaluation-Benchmark/)、[Agent/Skill-Evolution](./Agent/Skill-Evolution/) |
 | **Joseph Gonzalez** | UC Berkeley · **BAIR / Sky** | 可扩展工具调用 Agent 与函数调用基准 | [Agent/](./Agent/) |
 
 ## 2. Infra 领域（算法-系统-硬件协同与推理加速）
@@ -16,7 +16,7 @@
 | 学者 / 团队 | 机构与实验室 | 代表方向与生态 | 与本仓库对应目录 |
 |---|---|---|---|
 | **韩松（Song Han，锚点）** | MIT · **HAN Lab** / NVIDIA | `AWQ`、`SVDQuant`、`StreamingLLM`、高效多模态与视觉推理加速 | [MLLM-Token-Compression](./MLLM-Token-Compression/)、[Agent/Harness](./Agent/Harness/) |
-| **Ion Stoica & Matei Zaharia & Joseph Gonzalez** | UC Berkeley · **Sky Computing Lab** *(与 BAIR 打通)* | 推理/Agentic RL 调度、**ADRS（AI 自动优化系统）**、跨硬件算子加速 | [Agent/Skill-Evolution](./Agent/Skill-Evolution/)、[Agent/Evaluation](./Agent/Evaluation/) |
+| **Ion Stoica & Matei Zaharia & Joseph Gonzalez** | UC Berkeley · **Sky Computing Lab** *(与 BAIR 打通)* | 推理/Agentic RL 调度、**ADRS（AI 自动优化系统）**、跨硬件算子加速 | [Agent/Skill-Evolution](./Agent/Skill-Evolution/)、[Agent/Evaluation](./Agent/Evaluation-Benchmark/) |
 | **Tri Dao** | Princeton · **Dao AI Lab** / Together AI | `FlashAttention`、`Mamba` 状态空间架构与 GPU 低延迟内核 | [MLLM-Token-Compression](./MLLM-Token-Compression/) |
 | **Christopher Ré** | Stanford · **Hazy Research** | `ThunderKittens` GPU 内核原语、后自回归新架构 | [Agent/Harness](./Agent/Harness/) |
 | **Tianqi Chen（陈天奇）** | CMU · **Catalyst Group** / NVIDIA | `TVM`、`MLC-LLM`、量化编译与异构后端部署 | [MLLM-Token-Compression](./MLLM-Token-Compression/) |
@@ -38,5 +38,5 @@
 
 | 学者 / 团队 | 机构与实验室 | 代表方向与生态 | 与本仓库对应目录 |
 |---|---|---|---|
-| **Aviral Kumar** | CMU | 离线/在线 RL 理论、测试时自我纠错（`SCoRe` 一系） | [RLHF](./RLHF/)、[Agent/Evaluation](./Agent/Evaluation/) |
+| **Aviral Kumar** | CMU | 离线/在线 RL 理论、测试时自我纠错（`SCoRe` 一系） | [RLHF](./RLHF/)、[Agent/Evaluation](./Agent/Evaluation-Benchmark/) |
 | **Danqi Chen（陈丹琪）** | Princeton · **Princeton NLP** *(Thinking Machines Lab)* | 长上下文检索、推理数据配比 | [Agent/Memory](./Agent/Memory/) |

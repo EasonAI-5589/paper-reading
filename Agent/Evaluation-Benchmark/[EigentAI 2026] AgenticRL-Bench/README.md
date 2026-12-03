@@ -86,7 +86,7 @@
 
 ## 与 Agent 主线的关系
 
-- **本目录定位**：`Agent/Evaluation/` 首篇归档基准，专注测 **Agent 工程师做 Agentic RL 的端到端真实工程与科研能力**（对应 8 层 RL 栈与 22 题 Harbor 沙盒）。
+- **本目录定位**：`Agent/Evaluation-Benchmark/` 首篇归档基准，专注测 **Agent 工程师做 Agentic RL 的端到端真实工程与科研能力**（对应 8 层 RL 栈与 22 题 Harbor 沙盒）。
 - **与 `Agent/Skill-Evolution/` 的直接联动**：与 [RRSI](../../Skill-Evolution/%5BArxiv%202609.24972%5D%20RRSI/)（抑制自进化过拟合）、[GUARD](../../Skill-Evolution/%5BArxiv%202611.23476%5D%20GUARD/)（防回归门禁）、[Self-Regression-Test](../../Skill-Evolution/%5BArxiv%202611.36802%5D%20Self-Regression-Test/)（正负契约回归测试）及 [Where Self-Evolving Memory Loses Gains](../../Skill-Evolution/%5BArxiv%202611.39847%5D%20Where-Self-Evolving-Memory-Loses-Gains/) 形成经验闭环——那些工作聚焦 Harness/Skill/Memory 的退化，AgenticRL-Bench 则直接在真实 `4×H200` RL 研发栈上量化了同一根本瓶颈（**91% 未解仍报完成**）。
 
 ## BibTeX

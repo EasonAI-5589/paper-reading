@@ -1,6 +1,6 @@
 # Economic World Model（经济世界模型与多智能体仿真）路线图
 
-本目录收录 **Economic World Models（EWM）、多智能体社会/宏观/金融市场仿真、机制共演化与 Sim-to-Real 经济数字孪生** 的核心论文与全景文献时间线。金融推理模型与单 Agent 交易决策分别见 [AI Finance](../AI%20Finance/) 与 [Agent/Finance-Agent](../Agent/Finance-Agent/)；具身物理世界模型见 [VLA-WM](../VLA-WM/)。
+本目录收录 **Economic World Models（EWM）、多智能体社会/宏观/金融市场仿真、机制共演化与 Sim-to-Real 经济数字孪生** 的核心论文与全景文献时间线。单 Agent 金融交易决策与金融工作流基准分别见 [Agent/Finance-Agent](../Agent/Finance-Agent/) 与 [Agent/Evaluation-Benchmark](../Agent/Evaluation-Benchmark/)；具身物理世界模型见 [VLA-WM](../VLA-WM/)。
 
 - **全景文献时间线（57 篇，2019–2026-11-24，全部经 arXiv / ACL Anthology / DOI 核验，含 `⭐` 21 篇代表作精选）**：[TIMELINE.md](./TIMELINE.md)
 - **外部权威文献表参考**：[FreedomIntelligence/Awesome-Economic-World-Models](https://github.com/FreedomIntelligence/Awesome-Economic-World-Models)（`arXiv:2608.06020` 配套维护的 737 篇 EWM 实证文献库）
