@@ -131,6 +131,15 @@ Latent 空间的隐式记忆/推理机制
 |------|------|----------|
 | [InsightPro](./Agent/Research-Agent/%5BArxiv%202611.40962%5D%20InsightPro/) | arXiv 2611.40962 | Einsia.AI / 清华（收录 + 通读）：离线将 256,227 篇十年 AI 论文压缩为 856 域的 `insights`（53,301）与 `problems`（51,858），单域 ~116k tokens（约 137× 体积压缩，1M 窗口容 ~8 域）；38 域×5 模型领先 9 基线（Importance +10.7%、Novelty +9.0%），37 域历史重建机制命中率近翻倍，并以 Card vs. Blueprint 消融证明 Soundness/Quality 主要反映篇幅详略 |
 
+#### 🧬 Bio Agent
+面向生物医学研究的 Agent：通用生物医学 Agent、生物图像分析等专用 Agent；目录说明见 [Agent/Bio-Agent/README.md](./Agent/Bio-Agent/README.md)
+
+| 论文 | 发表 | 方法特点 |
+|------|------|----------|
+| [Biomni](./Agent/Bio-Agent/%5BScience%202026%5D%20Biomni/) | Science 2026 | Stanford / Arc Institute 等（基础收录）：E1 从 25 个领域的论文挖工具、数据库和实验方案组成统一环境，A1 结合推理、检索增强规划和代码执行；附开源代码 `7748868` 对照（224 条工具说明、76 个数据湖文件、113 个软件，与官网 150 / 59 / 105 口径不同） |
+| [Agentic-J](./Agent/Bio-Agent/%5BArxiv%202606.02080%5D%20Agentic-J/) | arXiv 2606.02080 | 面向 ImageJ/Fiji 的容器化多智能体助手，子智能体分管插件、代码、调试、质检和统计，产出可复现的项目结构（基础收录，只读摘要） |
+| [CopilotJ](./Agent/Bio-Agent/%5BNature%20Methods%202026%5D%20CopilotJ/) | Nature Methods 2026 | 对话式多智能体生物图像分析系统，代码 `neurogeom/CopilotJ`（基础收录，只有元数据） |
+
 #### 🧪 Evaluation & Benchmark
 Agent 任务与模拟环境基准（Benchmark）、评测协议、失败归因与技能转化审计（Evaluation）；目录说明见 [Agent/Evaluation-Benchmark/README.md](./Agent/Evaluation-Benchmark/README.md)
 
