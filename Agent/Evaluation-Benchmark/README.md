@@ -1,15 +1,16 @@
 # Agent 评测与基准（Evaluation & Benchmark）
 
-本目录收录两类紧耦合的核心工作（共 31 篇；纯运行时控制/上下文工程归入 [Harness](../Harness/)，纯动态指令/技能生成与自进化方法归入 [RSI](../RSI/)）：
-1. **Agent Benchmarks（任务、工作流与统一环境基准，18 篇）**：真实科研/金融/研发/办公/经济/终端环境下的多文件交付、长程规划与技能评测基准；
+本目录收录两类紧耦合的核心工作（共 32 篇；纯运行时控制/上下文工程归入 [Harness](../Harness/)，纯动态指令/技能生成与自进化方法归入 [RSI](../RSI/)）：
+1. **Agent Benchmarks（任务、工作流与统一环境基准，19 篇）**：真实科研/金融/研发/办公/经济/终端环境下的多文件交付、长程规划与技能评测基准；
 2. **Agent Evaluation & Audit（评测协议、失败归因与基准/排行榜审计，13 篇）**：反事实轨迹归因、基准假难/作弊/裁判分歧审计、以及技能发现率与排行榜交互效度审计。
 
 ---
 
-## 1. Agent Benchmarks（任务、工作流与统一环境基准，18 篇）
+## 1. Agent Benchmarks（任务、工作流与统一环境基准，19 篇）
 
 | 标题 | 发布 | 核心关注 | 状态 |
 |---|---|---|---|
+| [NL2Repo-Bench](./%5BICML%202026%5D%20NL2Repo-Bench%20%E2%9C%85/) | ICML 2026 (`2512.12730`) | ByteDance Seed / PKU / M-A-P：仅给单份 ~18.8K tokens 需求书 `start.md` 从零生成 104 个可运行 Python 仓库（9 域 3 难梯）+ 上游 `pytest` 验真；榜首 `Claude-Sonnet-4.5 (Claude Code)` 仅 `40.2%`（`Pass@1=3`，最高 `5`），拆解 `Qwen3-T` `49.0%` 早停 vs `GPT-5` `84.5%` 未完成停摆，全量暴露测试上界亦仅 `59.4%` | 已通读（含全图与红框图解） |
 | [NatureBench](./%5BArxiv%202606.24530%5D%20NatureBench%20%E2%9C%85/) | arXiv 2606.24530 | 清华 / Frontis.AI / 北大 / Harvard：`NatureGym` 从 ~5,500 篇 *Nature* 子刊提炼 90 道容器化科学发现题（6 领域 333 实例，去源方法防火墙 + `Reproduce` 双模校准）；12 前沿 Agent 最强 `Claude Opus 4.7` 仅 `17.8%` Surpass-SOTA、`47.8%` Match-SOTA，`82.7%` 靠工程转译而非科学发明 | 已通读（含全图与红框图解） |
 | [AgenticRL-Bench](./%5BEigentAI%202026%5D%20AgenticRL-Bench%20%E2%9C%85/) | Tech Report 2026-11 | 跨越 Agentic RL 全栈 8 领域（22 任务：19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，揭露 `91%` 未解尝试仍报完成 | 已通读（含全栈图解） |
 | [FinEvo-Bench](./%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%E2%9C%85/) | arXiv 2608.06144 | 北航 / 阿里 Qwen DianJin：6 金融领域 × 20 场景 × 120 开放式多文件题纵向自进化基准；Skill-only 胜无约束 Memory+Skills，诊断反馈胜完整参考答案 | 已通读（含红框图解） |

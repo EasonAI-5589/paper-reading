@@ -98,11 +98,12 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 | [TTT-E2E](./Agent/Memory/%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext%20%E2%9C%85/) | arXiv 2512.23675 | **参数化** - SWA Transformer + inner-loop NTP TTT + outer-loop meta-learning，128K prefill 2.7× 加速 |
 | [DMLR](./Agent/Memory/%5BArxiv%202512.12623%5D%20DMLR%20%E2%9C%85/) | arXiv 2512.12623 | **隐式** - Test-time + Training-free 多模态 latent 推理，L=4 latent think tokens + Dynamic Visual Injection |
 
-#### 🧪 Evaluation & Benchmark（31 篇）
-Agent 任务与模拟环境基准（18 篇）、评测协议、失败归因与基准/榜单审计（13 篇）；全部 31 篇完整索引见 [Agent/Evaluation-Benchmark/README.md](./Agent/Evaluation-Benchmark/README.md)（下表列代表性通读与核心基准）：
+#### 🧪 Evaluation & Benchmark（32 篇）
+Agent 任务与模拟环境基准（19 篇）、评测协议、失败归因与基准/榜单审计（13 篇）；全部 32 篇完整索引见 [Agent/Evaluation-Benchmark/README.md](./Agent/Evaluation-Benchmark/README.md)（下表列代表性通读与核心基准）：
 
 | 论文 | 发表 | 方法特点 |
 |------|------|----------|
+| [NL2Repo-Bench](./Agent/Evaluation-Benchmark/%5BICML%202026%5D%20NL2Repo-Bench%20%E2%9C%85/) | ICML 2026 (`2512.12730`) | **Benchmark** - ByteDance Seed / PKU / M-A-P：单份 ~18.8K tokens 文档从零构建 104 个 Python 仓库 + 上游 `pytest` 验真；榜首 `40.2%`（`Pass@1=3`），暴露 `Qwen3-T` `49.0%` 早停与 `GPT-5` `84.5%` 未完成停摆，暴露测试集上界亦仅 `59.4%`（已通读） |
 | [NatureBench](./Agent/Evaluation-Benchmark/%5BArxiv%202606.24530%5D%20NatureBench%20%E2%9C%85/) | arXiv 2606.24530 | **Benchmark** - `NatureGym` 从 *Nature* 子刊提炼 90 道去源方法科研发现题（6 域 333 实例）；最强 `Opus 4.7` 仅 `17.8%` Surpass / `47.8%` Match-SOTA，`82.7%` 靠监督工程转译（已通读） |
 | [AgenticRL-Bench](./Agent/Evaluation-Benchmark/%5BEigentAI%202026%5D%20AgenticRL-Bench%20%E2%9C%85/) | Eigent AI 2026-11 | **Benchmark** - 22 个真实 RL 研发栈任务（19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，91% 未解尝试仍报完成（已通读） |
 | [FinEvo-Bench](./Agent/Evaluation-Benchmark/%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%E2%9C%85/) | arXiv 2608.06144 | **Benchmark** - 北航 / 阿里 Qwen DianJin（已通读）：6 金融领域 × 20 场景 × 120 开放式多文件题纵向自进化基准；Skill-only (93.71) 胜无约束 Memory+Skills (89.47)、诊断反馈胜完整参考答案 |
@@ -346,4 +347,4 @@ scripts/verify_bibtex.sh "Agent/Memory/[ICLR 2026] MemGen ✅"
 
 ---
 
-*更新: 2026-12-03 | 篇数以各课题目录和 [zotero/INDEX.md](./zotero/INDEX.md) 为准*
+*更新: 2026-12-04 | 篇数以各课题目录和 [zotero/INDEX.md](./zotero/INDEX.md) 为准*
