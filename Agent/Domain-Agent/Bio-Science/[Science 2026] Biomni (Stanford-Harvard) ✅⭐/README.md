@@ -8,7 +8,7 @@
 | **DOI（正刊 / 预印本）** | [doi:10.1126/science.adz4351](https://doi.org/10.1126/science.adz4351) · [bioRxiv 10.1101/2025.05.30.656746](https://doi.org/10.1101/2025.05.30.656746) |
 | **代码 / 官网 / 数据** | [GitHub: snap-stanford/Biomni](https://github.com/snap-stanford/Biomni) · [biomni.stanford.edu](https://biomni.stanford.edu/) · [Harvard Dataverse (CE4ZYG)](https://doi.org/10.7910/DVN/CE4ZYG) |
 | **类型** | 垂直领域通用科研 Agent 系统论文（统一生物医学动作空间构建 + 检索增强代码执行架构） |
-| **Zotero** | 待补录（2026-12-03 通读时本机 Zotero 未启动；见 [zotero/README.md](../../../zotero/README.md)） |
+| **Zotero** | 待补录（2026-12-03 通读时本机 Zotero 未启动；见 [zotero/README.md](../../../../zotero/README.md)） |
 
 > **当前深度**：完整通读 + 全核心图表提取与编号红框核验（2026-12-03 核实 `biomni.stanford.edu/paper.pdf` 为 `2025-05-29` 构建的 **88 页 bioRxiv 完整手稿**，逐页通读正文 p.1–28、Supplementary Notes A–F p.29–48、Supplementary Figures 1–17 p.49–63 及 Supplementary Tables 1–32 p.64–88，并结合 Crossref 正刊元数据与开源代码 commit `7748868` 交叉核对；正刊 *Science* 2026 增补至 28 位作者的排版定稿因订阅墙暂未比对）。
 
@@ -31,7 +31,7 @@
 ## 对我们的用处
 
 - **领域 Harness 的极简工程参考基线**：`Biomni-A1` 把「全量资源清单编目 → 独立检索 LLM 只回整数索引 → 选定子集注入 System Prompt → `CodeAct` Python/R/Bash 自由胶合」跑成了极低工程耦合度的模板；开源版本（commit `7748868`）已按 22 个模块组织为 `224` 条工具说明、`76` 个数据湖文件与 `113` 个软件，是设计 `Agent/Harness` 资源路由层的直接对照基线。
-- **反例警示：严格隔离「通用智能体自由规划」与「人工食谱式指令」**：阅读 `Supplementary Notes E`（p.42–44）可见，论文主文称由 Agent 自主规划的 10 步胚胎骨骼 GRN 管道，实际在 Prompt 里附带了长达两页的 9 节分步代码/阈值清单与既定中间文件目录，且穿戴式病例直接把传感器掉线尖峰（`+15.56 °C`）当作生理均值汇报。做自主科研 Agent 评测（对比 [NatureBench](../../Evaluation-Benchmark/%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/)）时，必须公开完整原始 Prompt 与输入数据清洗校验。
+- **反例警示：严格隔离「通用智能体自由规划」与「人工食谱式指令」**：阅读 `Supplementary Notes E`（p.42–44）可见，论文主文称由 Agent 自主规划的 10 步胚胎骨骼 GRN 管道，实际在 Prompt 里附带了长达两页的 9 节分步代码/阈值清单与既定中间文件目录，且穿戴式病例直接把传感器掉线尖峰（`+15.56 °C`）当作生理均值汇报。做自主科研 Agent 评测（对比 [NatureBench](../%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/)）时，必须公开完整原始 Prompt 与输入数据清洗校验。
 - **跨三方口径引用须标注版本号**：官网首页与预印本写 `150 工具 / 59 数据库 / 105 软件`，附录表格实列 `150 专用工具 + 31 库查询工具 + 63 数据湖文件 + 105 软件`，开源仓库（`7748868`）则为 `224 工具 / 76 数据湖 / 113 软件`；正刊（*Science* 2026）标题与作者数（28 人）也不同于官网手稿（23 人）。
 
 ---
@@ -202,7 +202,7 @@
    - `Supp. Fig 1` 暴露出 `o1` 在裸模型阶段强于 `Sonnet 3.7`（`8.65%` vs `6.41%`），套入 `Biomni-A1` 后反而跌到 `4.81%`（掉分过半），提示长系统提示与严格 XML 标签约束对不同推理模型范式的迁移脆性。
    - 全文未系统汇报单题 API 费用、Token 消耗及运行时长分布（仅因 API 成本把 `LAB-Bench` 截缩至 12.5% 抽样并用 `45` 题做接口调试）。
 6. **跨文献横向定位**：
-   - 相比 [InsightPro](../%5BArxiv%202611.40962%5D%20InsightPro%20%28%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/)（离线将 25.6 万篇文献蒸馏为跨论文 `insights`/`problems` 图谱驱动科研构想）和 [Google-ERA](../../RSI/%5BNature%202026%5D%20Google-ERA%20%28DeepMind-Harvard-MIT%29%20%E2%9C%85%E2%AD%90/)（`Flat UCB` 树搜索 + 思路两两重组演化科学软件），`Biomni` 主攻“离线把文献拆成可调用函数库 + 在线单一检索规划写代码执行”，缺乏跨任务经验自我演化闭环与如 [NatureBench](../../Evaluation-Benchmark/%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/) 那样的防泄漏/等算力隔离校准。
+   - 相比 [InsightPro](../../../Harness/%5BArxiv%202611.40962%5D%20InsightPro%20%28%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/)（离线将 25.6 万篇文献蒸馏为跨论文 `insights`/`problems` 图谱驱动科研构想）和 [Google-ERA](../../../RSI/%5BNature%202026%5D%20Google-ERA%20%28DeepMind-Harvard-MIT%29%20%E2%9C%85%E2%AD%90/)（`Flat UCB` 树搜索 + 思路两两重组演化科学软件），`Biomni` 主攻“离线把文献拆成可调用函数库 + 在线单一检索规划写代码执行”，缺乏跨任务经验自我演化闭环与如 [NatureBench](../%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/) 那样的防泄漏/等算力隔离校准。
 
 ---
 

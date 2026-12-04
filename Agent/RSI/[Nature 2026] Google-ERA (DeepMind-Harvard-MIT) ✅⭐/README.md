@@ -33,7 +33,7 @@
 
 - **“先建排名归一化 Flat UCB，再叠思路注入”是极低工程复杂度的科学代码搜索基线**：官方 `implementation/futs.py` 核心搜索不到 120 行代码，用 **RankScore** 把任意无界/负数/不同量纲的科学评分（WIS、负 MAE、对数相对误差、mIoU）统一映射到 `[0, 1]`，无需针对每类任务重调探索常数 $c_{\text{puct}}$，可直接作为我们自建实验/算法调优外环的通用调度器。
 - **思路重组（Recombination）应当做在“原理差异总结 + 提示词融合”，而不只是代码拼接**：ERA 在单细胞与疫情预测中先让 LLM 提炼两个成功方案的技术异同（Table S7），再强制要求融合优势生成新混血代码（Table S17），涌现出大量超越双亲的跨范式组合（如动力学 $R_t$ + 季节基线、ComBat 线性校正 + BBKNN 图构）。这比单纯在 AST/代码层面做随机 crossover 有效得多。
-- **审慎核对“外部研究任务”与“工程调优边界”**：读 ERA 在遥感、GIFT-Eval Per-dataset 与疫情回测中的实现，能清晰看到**强预训练骨架/TTA、按数据集单独搜索、事后修订历史数据、人工加库提示**对成绩的贡献比例——我们在做科研 Agent 评测或自进化基准（参考 [NatureBench](../../Evaluation-Benchmark/%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/)）时，必须把这些外部特权与核心算法收益明确隔离。
+- **审慎核对“外部研究任务”与“工程调优边界”**：读 ERA 在遥感、GIFT-Eval Per-dataset 与疫情回测中的实现，能清晰看到**强预训练骨架/TTA、按数据集单独搜索、事后修订历史数据、人工加库提示**对成绩的贡献比例——我们在做科研 Agent 评测或自进化基准（参考 [NatureBench](../../Domain-Agent/Bio-Science/%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/)）时，必须把这些外部特权与核心算法收益明确隔离。
 
 ---
 
@@ -204,8 +204,8 @@
 | [FunSearch](../%5BNature%202024%5D%20FunSearch%20%28DeepMind%29%20%E2%AD%90/) / [AlphaEvolve](../%5BArxiv%202506.13131%5D%20AlphaEvolve%20%28DeepMind%29%20%E2%9C%85%E2%AD%90/) | 同出 Google 系“LLM + 自动化代码搜索”；`FunSearch`/`AlphaEvolve` 偏重无外部文献探索的数学与算子/调度核“大海捞针”（依靠岛屿+MAP-Elites+diff），`ERA` 则是首篇在 *Nature* 正刊系统论证 **Flat UCB（PUCT）+ 外部文献摘要/两两重组** 解决多学科实证科学软件的代表作 |
 | [ShinkaEvolve](../%5BICLR%202026%5D%20ShinkaEvolve%20%28Sakana%20AI%29%20%E2%9C%85%E2%AD%90/) | 开源代码演化框架；用新颖度拒绝采样 + Bandit 选模型压低采样成本，思路上与 ERA 的单节点成本优化（Table S1）互补 |
 | [DGM](../%5BArxiv%202505.22954%5D%20DGM%20%28Sakana%20AI%29%20%E2%AD%90/) / [AutoHarness](../%5BArxiv%202603.03329%5D%20AutoHarness%20%28DeepMind%29%20%E2%9C%85%E2%AD%90/) / [Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness%20%28Stanford%29%20%E2%AD%90/) / [RRSI](../%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/) / [SIM](../%5BArxiv%202611.18856%5D%20SIM%20%28Google%20Cloud-DeepMind%29%20%E2%9C%85%E2%AD%90/) | `ERA` 优化的是**面向科学任务的求解软件代码本身**（底层 LLM 提示模板固定）；而 `Meta-Harness` / `RRSI` / `SIM` 进一步把优化对象上移到**外层 Agent Harness 代码、防过拟合正则化与跨迁移自改进记忆**；[RSI-Opt](../%5BArxiv%202610.32026%5D%20RSI-Opt/) 则将演化扩展到优化器自身手册与 PDE 训练节拍 |
-| [InsightPro](../../Domain-Agent/%5BArxiv%202611.40962%5D%20InsightPro%20%28%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/) / [Biomni](../../Domain-Agent/%5BScience%202026%5D%20Biomni%20%28Stanford-Harvard%29%20%E2%9C%85%E2%AD%90/) | 同样关注科学文献知识与领域工具调用；`InsightPro` 侧重离线浓缩百万篇 AI 文献成研究构想图谱，`Biomni` 侧重生物医学工具调用代理，而 `ERA` 把文献摘要与 Deep Research 假说直接送入闭环可执行的树搜索写实证软件 |
-| [NatureBench](../../Evaluation-Benchmark/%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/) | 可视作评测 ERA 这类科学编码 Agent 的“抗捷径与防泄漏”标准化标尺：用算法-$A$ 边界防火墙与 `Base vs Reproduce` 双模校准测出真实超越 *Nature* 子刊 SOTA 的能力边界 |
+| [InsightPro](../../Harness/%5BArxiv%202611.40962%5D%20InsightPro%20%28%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/) / [Biomni](../../Domain-Agent/Bio-Science/%5BScience%202026%5D%20Biomni%20%28Stanford-Harvard%29%20%E2%9C%85%E2%AD%90/) | 同样关注科学文献知识与领域工具调用；`InsightPro` 侧重离线浓缩百万篇 AI 文献成研究构想图谱，`Biomni` 侧重生物医学工具调用代理，而 `ERA` 把文献摘要与 Deep Research 假说直接送入闭环可执行的树搜索写实证软件 |
+| [NatureBench](../../Domain-Agent/Bio-Science/%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/) | 可视作评测 ERA 这类科学编码 Agent 的“抗捷径与防泄漏”标准化标尺：用算法-$A$ 边界防火墙与 `Base vs Reproduce` 双模校准测出真实超越 *Nature* 子刊 SOTA 的能力边界 |
 
 ---
 

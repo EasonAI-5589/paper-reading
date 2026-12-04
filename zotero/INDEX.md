@@ -6,8 +6,8 @@
 
 | 仓库目录 | Zotero collection | item key | 标识 | PDF |
 |---|---|---|---|---|
-| [Agent/Finance-Agent/[ACM TWEB 2026] Web3Agent ✅](../Agent/Domain-Agent/%5BACM%20TWEB%202026%5D%20Web3Agent%20%E2%9C%85) | AI Finance | `MY45FSZC` | DOI 10.1145/3777446 | 有 |
-| [Agent/Finance-Agent/[arXiv 2501.06781] Eliza (MIT) ✅⭐](../Agent/Domain-Agent/%5BarXiv%202501.06781%5D%20Eliza%20%28MIT%29%20%E2%9C%85%E2%AD%90) | AI Finance | `QK5HG5UE` | arXiv 2501.06781 | 无 |
+| [Agent/Finance-Agent/[ACM TWEB 2026] Web3Agent ✅](../Agent/Domain-Agent/Finance/%5BACM%20TWEB%202026%5D%20Web3Agent%20%E2%9C%85) | AI Finance | `MY45FSZC` | DOI 10.1145/3777446 | 有 |
+| [Agent/Finance-Agent/[arXiv 2501.06781] Eliza (MIT) ✅⭐](../Agent/Domain-Agent/Finance/%5BarXiv%202501.06781%5D%20Eliza%20%28MIT%29%20%E2%9C%85%E2%AD%90) | AI Finance | `QK5HG5UE` | arXiv 2501.06781 | 无 |
 | [Agent/Memory/[Arxiv 2506.17218] Mirage (MIT) ✅⭐](../Agent/Memory/%5BArxiv%202506.17218%5D%20Mirage%20%28MIT%29%20%E2%9C%85%E2%AD%90) | Agent-Memory | `H9QKQ8ZG` | arXiv 2506.17218 | 有 |
 | [Agent/Memory/[Arxiv 2511.11007] VisMem (NUS-复旦-清华) ✅](../Agent/Memory/%5BArxiv%202511.11007%5D%20VisMem%20%28NUS-%E5%A4%8D%E6%97%A6-%E6%B8%85%E5%8D%8E%29%20%E2%9C%85) | Agent-Memory | `XPHQWIVA` | arXiv 2511.11007 | 有 |
 | [Agent/Memory/[Arxiv 2512.13564] Memory in the Age of AI Agents (NUS-人大-复旦) ✅](../Agent/Memory/%5BArxiv%202512.13564%5D%20Memory%20in%20the%20Age%20of%20AI%20Agents%20%28NUS-%E4%BA%BA%E5%A4%A7-%E5%A4%8D%E6%97%A6%29%20%E2%9C%85) | Agent-Memory | `GMUF72YP` | arXiv 2512.13564 | 有 |

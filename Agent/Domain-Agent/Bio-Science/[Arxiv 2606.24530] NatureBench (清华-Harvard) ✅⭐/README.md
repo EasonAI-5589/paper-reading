@@ -9,7 +9,7 @@
 | **arXiv** | [arXiv:2606.24530](https://arxiv.org/abs/2606.24530) |
 | **代码 / 数据** | [GitHub: FrontisAI/NatureBench](https://github.com/FrontisAI/NatureBench) · [Leaderboard](https://frontisai.github.io/NatureBench/) · [HF: FrontisAI/NatureBench](https://huggingface.co/datasets/FrontisAI/NatureBench) · [HF Harbor 版](https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor)（GitHub 于 `2026-11-24` 更新 23 题 Dockerfile；`2026-11` 榜单持续收录外部提交） |
 | **类型** | 基准与自动化环境构建流水线论文（从 *Nature* 子刊提炼 90 道容器化“超越发表 SOTA”科学发现基准 + `NatureGym` 三阶段防火墙构造管线 + 12 模型实证剖析） |
-| **Zotero** | 待补录（2026-12-03 阅读时本地 Zotero 未启动，`Connection refused`；见 [zotero/README.md](../../../zotero/README.md)） |
+| **Zotero** | 待补录（2026-12-03 阅读时本地 Zotero 未启动，`Connection refused`；见 [zotero/README.md](../../../../zotero/README.md)） |
 
 > **当前深度**：完整通读 + 全核心图表提取与编号红框标注（2026-12-03 通读 arXiv v2 全文 35 页，覆盖主文 Sec 1–7 与 Appendix A–D，提取全部 8 个实验前图表及关键结果/机理/病例/成本图共 15 张原图，并对流程架构与主结果/有效性双表作零遮挡红框标注；待本机配置 `MINERU_TOKEN` 后可按需补建 `full.md` 与 `sections/` 逐节批读）。
 

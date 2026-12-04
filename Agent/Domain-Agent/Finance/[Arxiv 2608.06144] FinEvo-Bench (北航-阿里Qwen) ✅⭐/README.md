@@ -9,7 +9,7 @@
 | **arXiv** | [arXiv:2608.06144](https://arxiv.org/abs/2608.06144) |
 | **代码 / 数据** | [Anonymous Repo (OpenReview)](https://anonymous.4open.science/r/finevobench-710A/)（评审期匿名链接，长期开源状态待定） |
 | **类型** | 基准论文（面向专业金融高频重复工作流的纵向自进化 Agent 评测基准） |
-| **Zotero** | 待补录（2026-12-02 阅读时本机 Zotero 桌面端未启动，`Connection refused`；见 [zotero/README.md](../../../zotero/README.md)） |
+| **Zotero** | 待补录（2026-12-02 阅读时本机 Zotero 桌面端未启动，`Connection refused`；见 [zotero/README.md](../../../../zotero/README.md)） |
 
 > **当前深度**：完整通读 + 全图表视觉核验（2026-12-02 通读 v2 全文 23 页，含 Appendix A 完整案例与 32 条评分细则、Appendix B 三阶段协议与提示词、Appendix C 反馈→经验固化全链路追踪；注：本论文 `FinEvo-Bench` `2608.06144` 与另一篇 `FinEvolveBench` `2606.06960` 及 `FinEvolveKG` `2611.08643` 为不同工作）。
 
