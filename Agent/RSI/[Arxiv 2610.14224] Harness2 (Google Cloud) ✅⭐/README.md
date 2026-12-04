@@ -278,7 +278,7 @@ $$(H', e', \xi) = \Phi(q_t, H, \mathcal{E};\, R_t)$$
 | [Rethinking-Harness-Evolution](../%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution%20%28UW-AI2%29/) | 本文 `Harness Scaling` 基线来源：单题内无状态、无分域、无库在线改写 Harness；本文证明补齐双域提议 + 行为对照合成 + 跨题经验库后可消除其 7/12 组退化 |
 | [RHI](../%5BArxiv%202607.15524%5D%20RHI%20%28Sakana%20AI-Berkeley%29%20%E2%AD%90/) | 同样面向无真值在线递归改进，但作用于 Agent Workflow 并依赖成对输出打分，无跨题改进器更新与测试时扩展研究（Table 4） |
 | [JIT-Agent](../%5BArxiv%202608.25593%5D%20JIT-Agent%20%28NUS-NTU%29%20%E2%9C%85/) | 结合离线有监督训练编辑器 + 在线流式即时生成 Harness（Table 4 标为 `Both`）；Harness² 全程免训练、免真值标签 |
-| [HSAD](../%5BArxiv%202610.13000%5D%20HSAD%20%E2%9C%85/) | 同期互补路线：HSAD 靠离线全臂试跑与后见特权教师把逐输入结构化建议蒸馏进 4B/8B 轻量顾问（测试期极便宜，但依赖大量离线真值试跑）；Harness² 零离线训练、无真值在线重资产改写完整可执行 Harness |
+| [HSAD](../%5BArxiv%202610.13000%20TR%5D%20HSAD%20%E2%9C%85/) | 同期互补路线：HSAD 靠离线全臂试跑与后见特权教师把逐输入结构化建议蒸馏进 4B/8B 轻量顾问（测试期极便宜，但依赖大量离线真值试跑）；Harness² 零离线训练、无真值在线重资产改写完整可执行 Harness |
 | [RRSI](../%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/)、[BaseRSI](../%5BArxiv%202611.24578%5D%20BaseRSI%20%28%E6%B8%AF%E4%B8%AD%E6%B7%B1-NUS%29%20%E2%9C%85/) | 同属 Harness 递归自进化谱系，但均依赖留出验证集真值验收（BaseRSI 更进一步免反传将规则写进 VLM 权重）；Harness² 聚焦闭源/冻结模型在无判分器开放世界的纯外置脚手架双层递归 |
 | [DGM](../%5BArxiv%202505.22954%5D%20DGM%20%28Sakana%20AI%29%20%E2%AD%90/)、[Hyperagents](../%5BArxiv%202603.19461%5D%20Hyperagents%20%28Meta%29%20%E2%AD%90/) | 开放式代码级 RSI 先驱（靠基准分驱动进化与元改进过程可编辑）；Harness² 把“既改执行体又改改进机制”的思路迁移到无外部评分的在线单遍任务流 |
 

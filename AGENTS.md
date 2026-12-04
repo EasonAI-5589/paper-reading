@@ -17,10 +17,10 @@ Eason 的论文阅读仓库（公开）。要读的论文都放进这里：在 Z
 
 ```sh
 python3 scripts/check_repository.py            # 提交前必跑：本地链接、论文目录 README、大文件、导出范围
-python3 scripts/mark_paper.py "<课题>/<论文目录>" --read   # 增删目录末尾 ✅ / ⭐ 并自动修全仓相对链接（支持 --star / --unstar / --sync-read）
+python3 scripts/mark_paper.py "<课题>/<论文目录>" --read   # 增删目录末尾 ✅/⭐ 并标 Oral/Spotlight/TR（--star / --tier Oral|Spotlight|TR / --sync-read）
 python3 scripts/repo_status.py                 # Eason 问「仓库现在怎么样 / 写得怎么样」时跑，照输出讲，不凭印象答
 scripts/verify_bibtex.sh "<课题>/<论文目录>"     # 核对单篇 BibTeX
-python3 scripts/radar_arxiv.py --org google --days 30   # 按 WATCHLIST L1+L2 署名树扫 arXiv 新文并自动与本仓库对账
+python3 scripts/radar_arxiv.py --org google --days 30 --unread-only   # 按 WATCHLIST L1+L2 署名树扫 arXiv 新文并对账（自动标 Oral/Spotlight/TR/Code）
 python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否连得上
 ```
 
@@ -31,7 +31,7 @@ python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否�
    - 「收录」「先放着」：只写卡片（`<课题>/<论文目录>/README.md`），标明仅基础收录。
    - 「批读」「继续读」：写 `<课题>/[会议 年份] 短名/`，含 `README.md`、`sections/`、`images/`，格式按 [docs/batch-reading-format.md](docs/batch-reading-format.md)（原文完整保留，批注插在段落之间）。
    - 卡片都带一节「对我们的用处」，1–3 行：哪个模块或做法，对哪个方向的哪件事有用；看不出就写「暂无」。本仓库公开，投稿中的匿名项目只写方向，不写项目名。
-3. **目录命名**：已确认发表用 `[CVPR 2025] 短名`，预印本用 `[Arxiv 2507.20198] 短名`。状态与重要度后缀放在目录末尾（纯单码点 `✅` `U+2705` / `⭐` `U+2B50`，禁用变体选择符 `U+FE0F`）：凡完成精读（包括 `sections/` 逐节批读，或新版全文大纲 + 原文图表/红框精讲）的目录末尾加 ` ✅`（如 `[ICLR 2026] MemGen ✅`、`[Arxiv 2603.03329] AutoHarness ✅`），仅基础收录卡片不加 `✅`；Eason 确认的重要论文加 ` ⭐`（同时具备时固定为 ` ✅⭐`）。统一用 `scripts/mark_paper.py` 增删，不要手动 `mv`。课题目录不够用时先问 Eason 再新建。
+3. **目录命名**：已确认发表用 `[CVPR 2025] 短名`，预印本用 `[Arxiv 2507.20198] 短名`；顶会 **Oral / Spotlight** 直接标在方括号内末尾（如 `[ICLR 2026 Oral] MemAgent (字节Seed-清华) ⭐`、`[NeurIPS 2025 Spotlight] G-Memory (NUS-同济-NTU) ✅`），技术报告（Technical Report / Model Card）加 `TR`（如 `[Arxiv 2607.00248 TR] Seed2.0 (字节Seed) ⭐`、`[EigentAI 2026 TR] AgenticRL-Bench ✅`）。状态与重要度后缀放在目录末尾（纯单码点 `✅` `U+2705` / `⭐` `U+2B50`，禁用变体选择符 `U+FE0F`）：凡完成精读（包括 `sections/` 逐节批读，或新版全文大纲 + 原文图表/红框精讲）的目录末尾加 ` ✅`，仅基础收录卡片不加 `✅`；Eason 确认的重要论文加 ` ⭐`（同时具备时固定为 ` ✅⭐`）。统一用 `scripts/mark_paper.py`（`--read` / `--star` / `--org` / `--tier Oral|Spotlight|TR`）增删并自动修全仓链接，不要手动 `mv`。课题目录不够用时先问 Eason 再新建。
 4. **Agent 与 Robotic 是两大长期主线**：和 Agent 及大厂模型架构相关的论文都进 `Agent/<子方向>/`（7 个子方向：Foundation-Models、RSI、Harness、Memory、Evaluation-Benchmark、Domain-Agent、Economic-World-Model，按 [Agent/README.md](Agent/README.md) 判断）；具身机器人与世界模型相关的进 `Robotic/<子方向>/`（VLA-WM、VLA-RTC，见 [Robotic/README.md](Robotic/README.md)）。现有子方向都不合适时先问 Eason 再新建。
 5. **原文和图**来自 MinerU 解析（`full.md`、`images/`、`content_list.json`）。本机没有 `MINERU_TOKEN` 时停下告诉 Eason，不自己找替代来源冒充原文。
 

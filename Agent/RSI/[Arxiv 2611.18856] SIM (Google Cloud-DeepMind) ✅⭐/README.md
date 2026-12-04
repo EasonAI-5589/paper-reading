@@ -285,8 +285,8 @@ Table 8 提炼出极有工程价值的一条总规律（App. F.5.4, p.34）：
 | [Harness2](../%5BArxiv%202610.14224%5D%20Harness2%20%28Google%20Cloud%29%20%E2%9C%85%E2%AD%90/) | 同为跨基准复用 Harness 优化经验库；本文在 Appendix A.2 将其列为相近工作，区别在于本文严格控制同一源进化起点做有/无/部分记忆的受控续跑消融 |
 | [Harmony-Harness](../%5BArxiv%202610.15150%5D%20Harmony-Harness%20%28Google%20Cloud-DeepMind%29%20%E2%AD%90/) | 通过分离通用机制与基准特化适配来提升 Harness 迁移性；与本文 Table 8 总结的跨领域机制复用分层结论高度呼应 |
 | [Rethinking-Harness-Evolution](../%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution%20%28UW-AI2%29/) | 本文引用的“模型与 Harness 存在强交互、迁移需针对模型重调”的关键佐证之一 |
-| [Self-Harness](../%5BArxiv%202606.09498%5D%20Self-Harness%20%28%E4%B8%8A%E6%B5%B7AI%20Lab%29/)、[DGM](../%5BArxiv%202505.22954%5D%20DGM%20%28Sakana%20AI%29%20%E2%AD%90/)、[Hyperagents](../%5BArxiv%202603.19461%5D%20Hyperagents%20%28Meta%29%20%E2%AD%90/)、[GEPA](../%5BICLR%202026%5D%20GEPA%20%28Berkeley-Stanford-MIT%29%20%E2%AD%90/) | 同属自改进与 Harness/Prompt 演化谱系；本文重点不在于发明新搜索算子，而在于为这类外环提供跨迁移的记忆层 |
-| [ReasoningBank](../%5BICLR%202026%5D%20ReasoningBank%20%28Google%20Cloud%29%20%E2%AD%90/)、[HSAD](../%5BArxiv%202610.13000%5D%20HSAD%20%E2%9C%85/) | 面向**任务执行策略**的经验记忆或外置建议蒸馏；SIM 明确划清界限——服务对象是**外层 Harness 优化器**而非任务求解策略 |
+| [Self-Harness](../%5BArxiv%202606.09498%5D%20Self-Harness%20%28%E4%B8%8A%E6%B5%B7AI%20Lab%29/)、[DGM](../%5BArxiv%202505.22954%5D%20DGM%20%28Sakana%20AI%29%20%E2%AD%90/)、[Hyperagents](../%5BArxiv%202603.19461%5D%20Hyperagents%20%28Meta%29%20%E2%AD%90/)、[GEPA](../%5BICLR%202026%20Oral%5D%20GEPA%20%28Berkeley-Stanford-MIT%29%20%E2%AD%90/) | 同属自改进与 Harness/Prompt 演化谱系；本文重点不在于发明新搜索算子，而在于为这类外环提供跨迁移的记忆层 |
+| [ReasoningBank](../%5BICLR%202026%5D%20ReasoningBank%20%28Google%20Cloud%29%20%E2%AD%90/)、[HSAD](../%5BArxiv%202610.13000%20TR%5D%20HSAD%20%E2%9C%85/) | 面向**任务执行策略**的经验记忆或外置建议蒸馏；SIM 明确划清界限——服务对象是**外层 Harness 优化器**而非任务求解策略 |
 | [BaseRSI](../%5BArxiv%202611.24578%5D%20BaseRSI%20%28%E6%B8%AF%E4%B8%AD%E6%B7%B1-NUS%29%20%E2%9C%85/)、[MASS](../%5BArxiv%202610.12176%5D%20MASS%20%28Berkeley-Sakana%20AI%29%20%E2%AD%90/) | 尝试将进化出的 Harness 内化进模型权重；SIM 保持策略权重完全冻结，解决权重升级/换代后外层 Harness 的持续演进问题 |
 
 ---

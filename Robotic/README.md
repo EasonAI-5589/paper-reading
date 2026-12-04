@@ -17,7 +17,7 @@ Robotic 是本仓库与 [Agent](../Agent/) 并列的第二条长期主线，集�
 | [RoboBrain 2.0](./VLA-WM/%5BArxiv%202507.02029%5D%20RoboBrain-2.0%20%28%E5%8C%97%E5%A4%A7-%E6%99%BA%E6%BA%90%29%20%E2%9C%85/) | arXiv 2507.02029 | PKU / BAAI | Qwen2.5-VL base，统一空间 + 时间推理 |
 | [RoboBrain 2.5](./VLA-WM/%5BArxiv%202601.14352%5D%20RoboBrain-2.5%20%28%E5%8C%97%E5%A4%A7-%E6%99%BA%E6%BA%90%29%20%E2%9C%85/) | arXiv 2601.14352 | PKU / BAAI | 精确 3D 空间推理 + 密集时间价值估计 |
 | ⭐ [π0](./VLA-WM/%5BCoRL%202025%5D%20pi0%20%28PI%29%20%E2%9C%85%E2%AD%90/) | CoRL 2025 | **Physical Intelligence (PI)** | Flow matching policy |
-| ⭐ [π0.5](./VLA-WM/%5BCoRL%202025%5D%20pi0.5%20%28PI%29%20%E2%9C%85%E2%AD%90/) | CoRL 2025 Oral | **Physical Intelligence (PI)** | VLM-based robot policy |
+| ⭐ [π0.5](./VLA-WM/%5BCoRL%202025%20Oral%5D%20pi0.5%20%28PI%29%20%E2%9C%85%E2%AD%90/) | CoRL 2025 Oral | **Physical Intelligence (PI)** | VLM-based robot policy |
 | ⭐ [π0.6-RECAP](./VLA-WM/%5BICLR%202026%5D%20Pi0.6-RECAP%20%28PI%29%20%E2%9C%85%E2%AD%90/) | ICLR 2026 | **Physical Intelligence (PI)** | CoT reasoning robot policy |
 | ⭐ [π0.6-MEM](./VLA-WM/%5BPI%202026%5D%20MEM%20%28PI-Stanford-Berkeley-MIT%29%20%E2%9C%85%E2%AD%90/) | PI 2026-03 | **Physical Intelligence (PI)** / **Stanford** / **UC Berkeley** / **MIT** | **多尺度具身记忆** - 短时视频记忆（ViT 空时注意力）+ 长时语言记忆，支持 15 分钟长任务 |
 | ⭐ [Cosmos Policy](./VLA-WM/%5BArxiv%202601.16163%5D%20Cosmos-Policy%20%28NVIDIA-Stanford%29%20%E2%9C%85%E2%AD%90/) | arXiv 2601.16163 | NVIDIA / **Stanford** | **Video Model → Policy**，Latent Frame Injection，零架构修改，LIBERO 98.5% / ALOHA 93.6% |

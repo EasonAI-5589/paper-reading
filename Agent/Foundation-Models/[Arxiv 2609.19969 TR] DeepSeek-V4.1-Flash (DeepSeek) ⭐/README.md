@@ -10,7 +10,7 @@
 
 DeepSeek 团队针对长程 Agent 任务重输入、KV Cache 挤占 HBM 与 SSD 带宽的部署瓶颈推出的多模态 MoE 模型（`2026-09`）：总参数 **552B**、支持 **1M 上下文**，采用**因果编解码（Causal Encoder-Decoder, CED）**架构，使预填充仅激活 **8B** 参数而解码激活 **16B** 参数，大幅压缩输入密集型 Agent 工作负载成本。在内存压缩上，将 **Compressed Sparse Attention 2（CSA2）跨层 KV Cache 复用**与 **FP4 KV Cache** 结合，把常驻 HBM 的全局 KV 降至 **890 B/token**（约为 `DeepSeek-V4-Flash` 的 `1/4`）；再配合 **SWA Bounded Replay** 部署优化，将常驻 SSD/主机内存的持久 KV 压降至 `DeepSeek-V4-Flash` 的约 `1/8`，同时性能不降反升。模型已在 45T 多模态语料上完成预训练及完整后训练，重点覆盖文本与多模态 Agentic 场景。
 
-**与主题的关系**: 在 [DeepSeek-V4](../%5BArxiv%202606.19348%5D%20DeepSeek-V4%20%28DeepSeek%29%20%E2%AD%90/) 基础上的极速压缩迭代版（CSA → CSA2 + FP4 KV + CED 预填充/解码非对称激活），可与运行时上下文工程（如 [Letting Models Manage Their Own Context](../../../Agent/Harness/%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context%20%28NVIDIA%29%20%E2%9C%85%E2%AD%90/) 的后缀 KV 复用）对照来看模型侧与框架侧如何联合压低长程推理成本。
+**与主题的关系**: 在 [DeepSeek-V4](../%5BArxiv%202606.19348%20TR%5D%20DeepSeek-V4%20%28DeepSeek%29%20%E2%AD%90/) 基础上的极速压缩迭代版（CSA → CSA2 + FP4 KV + CED 预填充/解码非对称激活），可与运行时上下文工程（如 [Letting Models Manage Their Own Context](../../Harness/%5BArxiv%202611.34147%20TR%5D%20Letting%20Models%20Manage%20Their%20Own%20Context%20%28NVIDIA%29%20%E2%9C%85%E2%AD%90/) 的后缀 KV 复用）对照来看模型侧与框架侧如何联合压低长程推理成本。
 
 ## 对我们的用处
 

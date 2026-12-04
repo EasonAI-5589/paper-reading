@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Toggle status/importance suffix badges and institution tags on paper directories.
+"""Toggle status/importance suffix badges, org tags, and bracket tier tags on paper directories.
 
-Suffix convention: `<BaseName> (<Org>) ✅` / `<BaseName> (<Org>) ⭐` / `<BaseName> (<Org>) ✅⭐`
+Naming convention:
+  `[<Venue/Arxiv> <Year/ID> [Oral|Spotlight|TR]] <ShortName> (<Org>) ✅⭐`
 using single codepoints U+2705 (✅) and U+2B50 (⭐) without variation selectors.
 """
 
@@ -20,6 +21,8 @@ from repo_status import paper_dirs
 
 READ_BADGE = "\u2705"
 STAR_BADGE = "\u2b50"
+TIER_CHOICES = ("Oral", "Spotlight", "TR")
+TIER_CANONICAL = {t.lower(): t for t in TIER_CHOICES}
 REWRITE_PATTERN = re.compile(r"(!?\[(?:[^\[\]]|\[[^\]]*\])*\])\(([^)]+)\)")
 
 
@@ -51,6 +54,26 @@ def format_dir_name_with_org(stem: str, org: str | None, read: bool, star: bool)
     clean_org = org.replace("\ufe0f", "").strip() if org else None
     base = f"{stem} ({clean_org})" if clean_org else stem
     return format_dir_name(base, read, star)
+
+
+def split_bracket_tier(stem: str) -> tuple[str, str | None, str]:
+    """Split leading `[<prefix> [Oral|Spotlight|TR]] <rest>` into `(prefix, tier, rest)`."""
+    match = re.match(r"^\[([^\]]+)\](.*)$", stem)
+    if not match:
+        raise ValueError(f"stem does not start with bracketed tag: {stem}")
+    bracket_raw = match.group(1).strip()
+    rest = match.group(2)
+    tier_match = re.search(r"\s+(Oral|Spotlight|TR)$", bracket_raw, re.I)
+    if not tier_match:
+        return bracket_raw, None, rest
+    tier = TIER_CANONICAL[tier_match.group(1).lower()]
+    return bracket_raw[: tier_match.start()].strip(), tier, rest
+
+
+def format_stem_with_tier(bracket_base: str, tier: str | None, rest: str) -> str:
+    """Rebuild `[<bracket_base> [tier]]<rest>` from split components."""
+    bracket = f"{bracket_base} {tier}" if tier else bracket_base
+    return f"[{bracket}]{rest}"
 
 
 def dirty_paper_dirs() -> set[Path]:
@@ -173,6 +196,13 @@ def build_parser() -> argparse.ArgumentParser:
     org_group = parser.add_mutually_exclusive_group()
     org_group.add_argument("--org", metavar="ORG", help="Set or replace trailing (<ORG>) institution tag.")
     org_group.add_argument("--clear-org", action="store_true", help="Remove trailing (<ORG>) institution tag.")
+    tier_group = parser.add_mutually_exclusive_group()
+    tier_group.add_argument(
+        "--tier",
+        choices=TIER_CHOICES,
+        help="Add or replace bracket tag inside leading [...] (Oral, Spotlight, or TR).",
+    )
+    tier_group.add_argument("--clear-tier", action="store_true", help="Remove Oral/Spotlight/TR tag from leading [...].")
     parser.add_argument(
         "--sync-read",
         action="store_true",
@@ -187,12 +217,33 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     if args.sync_read:
-        if args.paths or args.read is not None or args.org is not None or args.clear_org:
-            parser.error("--sync-read cannot be combined with explicit paths, --read/--unread, or --org/--clear-org")
+        if (
+            args.paths
+            or args.read is not None
+            or args.org is not None
+            or args.clear_org
+            or args.tier is not None
+            or args.clear_tier
+        ):
+            parser.error(
+                "--sync-read cannot be combined with explicit paths, --read/--unread, --org/--clear-org, or --tier/--clear-tier"
+            )
         targets = [p.resolve() for p in paper_dirs()]
     else:
-        if not args.paths or (args.read is None and args.star is None and args.org is None and not args.clear_org):
-            parser.error("provide paper path(s) with --read/--unread/--star/--unstar/--org/--clear-org, or pass --sync-read")
+        if (
+            not args.paths
+            or (
+                args.read is None
+                and args.star is None
+                and args.org is None
+                and not args.clear_org
+                and args.tier is None
+                and not args.clear_tier
+            )
+        ):
+            parser.error(
+                "provide paper path(s) with --read/--unread/--star/--unstar/--org/--clear-org/--tier/--clear-tier, or pass --sync-read"
+            )
         try:
             targets = [resolve_input_dir(p) for p in args.paths]
         except ValueError as exc:
@@ -207,15 +258,23 @@ def main(argv: list[str] | None = None) -> int:
             continue
         base, has_read, has_star = parse_badges(old_dir.name)
         stem, cur_org = split_org(base)
+        bracket_base, cur_tier, title_rest = split_bracket_tier(stem)
         if args.clear_org:
             target_org = None
         elif args.org is not None:
             target_org = args.org.strip() or None
         else:
             target_org = cur_org
+        if args.clear_tier:
+            target_tier = None
+        elif args.tier is not None:
+            target_tier = args.tier
+        else:
+            target_tier = cur_tier
+        target_stem = format_stem_with_tier(bracket_base, target_tier, title_rest)
         target_read = is_deep_read(old_dir) if args.sync_read else (has_read if args.read is None else args.read)
         target_star = has_star if args.star is None else args.star
-        new_name = format_dir_name_with_org(stem, target_org, target_read, target_star)
+        new_name = format_dir_name_with_org(target_stem, target_org, target_read, target_star)
         if new_name != old_dir.name:
             new_dir = old_dir.parent / new_name
             if new_dir.exists() and new_dir.resolve() != old_dir:

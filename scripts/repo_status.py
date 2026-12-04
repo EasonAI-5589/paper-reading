@@ -7,6 +7,7 @@ Standard library only; nothing is written.
 
 from __future__ import annotations
 
+import re
 import subprocess
 import sys
 from collections import defaultdict
@@ -64,8 +65,19 @@ def main() -> int:
         rows.append((topic, len(items), len(deep), len(items) - len(deep), len(boxed), topic_readme))
 
     starred = sum("\u2b50" in p.name for p in papers)
+    tiers = defaultdict(int)
+    for p in papers:
+        m = re.match(r"^\[([^\]]+)\]", p.name)
+        if m:
+            t = re.search(r"\b(Oral|Spotlight|TR)\b$", m.group(1).strip(), re.I)
+            if t:
+                canonical = {"oral": "Oral", "spotlight": "Spotlight", "tr": "TR"}[t.group(1).lower()]
+                tiers[canonical] += 1
     print(f"# paper-reading 现状\n")
-    print(f"共 {len(papers)} 个论文目录：已完成精读 {read}（✅），仅卡片 {cards}，重点标星 {starred}（⭐）。\n")
+    print(
+        f"共 {len(papers)} 个论文目录：已完成精读 {read}（✅），仅卡片 {cards}，重点标星 {starred}（⭐）；"
+        f"级别标注 Oral {tiers['Oral']} · Spotlight {tiers['Spotlight']} · TR {tiers['TR']}。\n"
+    )
     print("| 课题目录 | 论文 | 精读 | 仅卡片 | 红框图 | 课题 README |")
     print("|---|---|---|---|---|---|")
     for row in rows:

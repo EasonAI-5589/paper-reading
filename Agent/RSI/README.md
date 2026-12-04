@@ -31,7 +31,7 @@
 | --- | --- | --- | --- | --- |
 | **1. 三级级联评估（Cascade Evaluation）** | [AlphaEvolve](./%5BArxiv%202506.13131%5D%20AlphaEvolve%20%28DeepMind%29%20%E2%9C%85%E2%AD%90/) (`2506.13131`) | 每次变异全量重测烧不起 | **L0 语法/单测（<1s）→ L1 小样本快筛 → L2 全量精评**，低分候选提前淘汰 | 省 ~80% 算力与 Token；L0 查非法操作/泄漏，过门槛再跑全量 |
 | **2. MAP-Elites + 岛屿种群 + 新颖度过滤** | [FunSearch](./%5BNature%202024%5D%20FunSearch%20%28DeepMind%29%20%E2%AD%90/) / [AlphaEvolve](./%5BArxiv%202506.13131%5D%20AlphaEvolve%20%28DeepMind%29%20%E2%9C%85%E2%AD%90/) / [ShinkaEvolve](./%5BICLR%202026%5D%20ShinkaEvolve%20%28Sakana%20AI%29%20%E2%9C%85%E2%AD%90/) / [Google-ERA](./%5BNature%202026%5D%20Google-ERA%20%28DeepMind-Harvard-MIT%29%20%E2%9C%85%E2%AD%90/) / [ArchAgent v2](./%5BArxiv%202608.09874%5D%20ArchAgent-v2%20%28DeepMind-Berkeley%29%20%E2%9C%85%E2%AD%90/) | 只留全局第 1 名导致早熟收敛与同质化 | 按「效果 × 复杂度/成本」分格留赛道冠军 + 分岛交叉迁移 + 新颖度拒绝采样 + Bandit 选模型 + `Flat UCB` 两两重组 / 存储感知级联分治 | 防单线塌缩；并行养「低成本稳健型」与「高上限激进型」多岛 |
-| **3. 失败轨迹诊断反思 + 帕累托采样** | [GEPA](./%5BICLR%202026%5D%20GEPA%20%28Berkeley-Stanford-MIT%29%20%E2%AD%90/) (`2507.19457`) | 只喂标量总分信息太稀薄 | 把具体翻车轨迹与明细证据喂给反思器定向改写，按逐题帕累托前沿留种 | 样本效率远超纯标量 RL，最贴合 Skill/Prompt 与工作流迭代 |
+| **3. 失败轨迹诊断反思 + 帕累托采样** | [GEPA](./%5BICLR%202026%20Oral%5D%20GEPA%20%28Berkeley-Stanford-MIT%29%20%E2%AD%90/) (`2507.19457`) | 只喂标量总分信息太稀薄 | 把具体翻车轨迹与明细证据喂给反思器定向改写，按逐题帕累托前沿留种 | 样本效率远超纯标量 RL，最贴合 Skill/Prompt 与工作流迭代 |
 | **4. 六项防过拟合正则化（RRSI）** | [RRSI](./%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/) (`2609.24972`) | 自进化越改越肿、测试集反退化 | $L_0$ 退火限改动、历史失败负账本、噪声地板 $\delta$、Token 自证、泄漏预审、定期剪枝 | 做自进化与基准实验的底线纪律，严防背训练集 |
 | **5. 脑-身协同与双角色共训** | [Self-HPO](./%5BArxiv%202610.22791%5D%20Self-HPO%20%28Microsoft%29%20%E2%AD%90/) / [CoEvo-RSI](./%5BArxiv%202610.25078%5D%20CoEvo-RSI%20%28NUS%29/) / [Evo²](./%5BArxiv%202610.13025%5D%20Evo2%20%28UIUC-Google%29%20%E2%AD%90/) | 冻结权重 Harness 触顶；单改一侧产生脑-身错配 | H-step（自提 Harness）与 P-step（RL/SFT 训权重）交替，或同步检索/合并历史 checkpoint | 先按 `2610.11655` 拆清流程错 vs 内容错，再决定先改 Harness 还是协同训权重 |
 | **6. 主张索引审计 + 验证器门控** | [Auditing-Product-Not-Recursion](./%5BArxiv%202610.27610%5D%20Auditing-Product-Not-Recursion%20%E2%AD%90/) / [UCoE](./%5BArxiv%202610.17609%5D%20UCoE/) | 虚假 RSI 宣称与验证器腐化 | 宣称“改进器变强”必做同起点等预算对比 + 多轮重跑；开放任务用对比集最弱项分辨力门控验证器 | 写论文前自检防审稿人狙击，跑无真值闭环防脏经验污染 |
@@ -74,7 +74,7 @@
 
 | 论文 | 发表 / ID | 机构 / 作者 | 核心机制 | 状态 |
 | --- | --- | --- | --- | --- |
-| ⭐ [GEPA](./%5BICLR%202026%5D%20GEPA%20%28Berkeley-Stanford-MIT%29%20%E2%AD%90/) | ICLR 2026 Oral (`2507.19457`) | **UC Berkeley** / **Stanford** / **MIT** | 读完整执行轨迹做自然语言反思变异 + 逐题帕累托采样，几百次 rollout 胜过数万次 GRPO | 基础收录 |
+| ⭐ [GEPA](./%5BICLR%202026%20Oral%5D%20GEPA%20%28Berkeley-Stanford-MIT%29%20%E2%AD%90/) | ICLR 2026 Oral (`2507.19457`) | **UC Berkeley** / **Stanford** / **MIT** | 读完整执行轨迹做自然语言反思变异 + 逐题帕累托采样，几百次 rollout 胜过数万次 GRPO | 基础收录 |
 | ⭐ [ReasoningBank](./%5BICLR%202026%5D%20ReasoningBank%20%28Google%20Cloud%29%20%E2%AD%90/) | ICLR 2026 (`2509.25140`) | **Google Cloud AI Research** | 测试题流自评成败并提炼通用策略记忆，固定检索框架对照四种经验载体 | 基础收录 |
 | ⭐ [AutoHarness](./%5BArxiv%202603.03329%5D%20AutoHarness%20%28DeepMind%29%20%E2%9C%85%E2%AD%90/) | arXiv 2603.03329 | **Google DeepMind** | 汤普森采样树搜索合成代码护栏/纯代码策略，145 题自测 100% 合法，Flash 反超 Pro | 已通读（含红框图解） |
 | ⭐ [Meta-Harness](./%5BArxiv%202603.28052%5D%20Meta-Harness%20%28Stanford%29%20%E2%AD%90/) | arXiv 2603.28052 | **Stanford** / KRAFTON | 保留全量历史源码与原始轨迹，由编码 Agent 自主翻日志端到端改写 Harness | 基础收录 |
@@ -86,7 +86,7 @@
 | [JIT-Agent](./%5BArxiv%202608.25593%5D%20JIT-Agent%20%28NUS-NTU%29%20%E2%9C%85/) | arXiv 2608.25593 | NUS / EverMind AI / NTU | 训练 27B 生成器按题现写四模块 Harness（写 → 修 → Evo-GDPO），执行模型冻结 | 已通读（含红框图解） |
 | [RSIAgent](./%5BArxiv%202609.15364%5D%20RSIAgent%20%28UCSD%29/) | arXiv 2609.15364 | UCSD 等 | 免训练 Curriculum-Actor-Verifier + broad-then-deep 自主探索因果记忆，Kimi-K3/GLM-5.3 反超 GPT-6 | 基础收录 |
 | ⭐ [RRSI](./%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/) | arXiv 2609.24972 | **Google Cloud AI** / **Stanford** | 提案 3 项 + 筛选 4 项正则化治过拟合与膨胀，三域八基准 OOD 全正迁移且降 `36.3%` Token | 已通读（含红框图解） |
-| [HSAD](./%5BArxiv%202610.13000%5D%20HSAD%20%E2%9C%85/) | arXiv 2610.13000 | Samaya AI | 多臂探索 + 见真值教师写指导蒸馏给 8B 顾问实时注入冻结执行器，FrontierFinance `52.9%→56.6%` | 已通读（含红框图解） |
+| [HSAD](./%5BArxiv%202610.13000%20TR%5D%20HSAD%20%E2%9C%85/) | arXiv 2610.13000 | Samaya AI | 多臂探索 + 见真值教师写指导蒸馏给 8B 顾问实时注入冻结执行器，FrontierFinance `52.9%→56.6%` | 已通读（含红框图解） |
 | ⭐ [Harness²](./%5BArxiv%202610.14224%5D%20Harness2%20%28Google%20Cloud%29%20%E2%9C%85%E2%AD%90/) | arXiv 2610.14224 | Northwestern / **Google Cloud AI** | 无判分器逐题双轨提议（INV/DOM）+ 行为对比合成 + 经验库，三基准四配置全线涨分 | 已通读（含红框图解） |
 | ⭐ [Harmony Harness](./%5BArxiv%202610.15150%5D%20Harmony-Harness%20%28Google%20Cloud-DeepMind%29%20%E2%AD%90/) | arXiv 2610.15150 | **Google Cloud AI** / **Google DeepMind** | 多目标帕累托分解 + 通用机制与环境适配因子化组合演化 | 基础收录 |
 | ⭐ [RiseHarness](./%5BArxiv%202610.27435%5D%20RiseHarness%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) | arXiv 2610.27435 | **Tencent HY LLM Frontier** 等 | 专抓同配置时成时败临界题做成功参照诊断，并结合内部监控追踪与跨开源框架借实现演化 | 基础收录 |

@@ -15,8 +15,8 @@
 | [Survey: Memory in the Age of AI Agents](./%5BArxiv%202512.13564%5D%20Memory%20in%20the%20Age%20of%20AI%20Agents%20%28NUS-%E4%BA%BA%E5%A4%A7-%E5%A4%8D%E6%97%A6%29%20%E2%9C%85/) | arXiv 2512.13564 | NUS / 人大 / 复旦 / 北大 / NTU / OPPO 等 | **综述** - Forms × Functions × Dynamics 三维分类框架，400+ 文献 |
 | ⭐ [Coconut](./%5BICLR%202025%5D%20Coconut%20%28Meta%29%20%E2%9C%85%E2%AD%90/) | ICLR 2025 | **Meta FAIR** / UC San Diego | Chain of Continuous Thought，hidden state 直接反馈做 latent reasoning，涌现 BFS |
 | ⭐ [MA-LMM](./%5BCVPR%202024%5D%20MA-LMM%20%28Meta%29%20%E2%9C%85%E2%AD%90/) | CVPR 2024 | UMD / **Meta** / UCF | Dual memory bank (visual+query) + MBC 压缩，在线逐帧处理，plug-and-play |
-| [G-Memory](./%5BNeurIPS%202025%5D%20G-Memory%20%28NUS-%E5%90%8C%E6%B5%8E-NTU%29%20%E2%9C%85/) | NeurIPS 2025 Spotlight | NUS / 同济 / UCLA / A*STAR / NTU | 三层图记忆（Query → Insight → Interaction），双向遍历 + agentic update |
-| ⭐ [MemAgent](./%5BICLR%202026%5D%20MemAgent%20%28%E5%AD%97%E8%8A%82Seed-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) | ICLR 2026 Oral (`2507.02259`) | **ByteDance Seed** / 清华 AIR | **工作记忆 RL**：固定长度覆写槽 + Multi-Conv DAPO，8K 窗口外推至 3.5M tokens（衰退 <5%） |
+| [G-Memory](./%5BNeurIPS%202025%20Spotlight%5D%20G-Memory%20%28NUS-%E5%90%8C%E6%B5%8E-NTU%29%20%E2%9C%85/) | NeurIPS 2025 Spotlight | NUS / 同济 / UCLA / A*STAR / NTU | 三层图记忆（Query → Insight → Interaction），双向遍历 + agentic update |
+| ⭐ [MemAgent](./%5BICLR%202026%20Oral%5D%20MemAgent%20%28%E5%AD%97%E8%8A%82Seed-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) | ICLR 2026 Oral (`2507.02259`) | **ByteDance Seed** / 清华 AIR | **工作记忆 RL**：固定长度覆写槽 + Multi-Conv DAPO，8K 窗口外推至 3.5M tokens（衰退 <5%） |
 | [VisMem](./%5BArxiv%202511.11007%5D%20VisMem%20%28NUS-%E5%A4%8D%E6%97%A6-%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/) | arXiv 2511.11007 | NUS / 复旦 / 清华 / 浙大 / 中科大 / vivo | 短期（视觉）+ 长期（语义）latent vision memory，特殊 token 按需调用，两阶段 GRPO |
 | ⭐ [Mirage](./%5BArxiv%202506.17218%5D%20Mirage%20%28MIT%29%20%E2%9C%85%E2%AD%90/) | arXiv 2506.17218 | UMass Amherst / **MIT** | Machine Mental Imagery，hidden state 重铸为 latent visual token，两阶段 SFT+RL |
 | ⭐ [MemEvolve](./%5BArxiv%202512.18746%5D%20MemEvolve%20%28OPPO-NUS%29%20%E2%9C%85%E2%AD%90/) | ICML 2026 | OPPO AI Agent Team / LV-NUS | EvolveLab 四组件统一记忆库（12 套系统）+ 双层元进化（Diagnose-and-Design），完整批读 |
@@ -39,7 +39,7 @@
 | ⭐ [In-Place TTT](./%5BICLR%202026%5D%20In-Place%20TTT%20%28%E5%AD%97%E8%8A%82Seed-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/) | ICLR 2026 | **ByteDance Seed** / PKU | MLP $W_{\text{down}}$ 复用为 fast weights，NTP 对齐目标 + chunk-wise 更新 |
 | ⭐ [LaCT (TTT Done Right)](./%5BArxiv%202505.23884%5D%20TTT-Done-Right%20%28MIT%29%20%E2%9C%85%E2%AD%90/) | arXiv 2505.23884 | **MIT** / Adobe Research | **Large Chunk TTT** - chunk size 2K~1M，GPU 利用率 <5%→70%，SwiGLU+Muon，三模态 |
 | ⭐ [TTT-E2E](./%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext%20%28NVIDIA-Stanford-Berkeley%29%20%E2%9C%85%E2%AD%90/) | arXiv 2512.23675 | Astera / NVIDIA / **Stanford** / **UC Berkeley** / UCSD | 标准 SWA Transformer + inner-loop NTP TTT + outer-loop meta-learning，128K prefill 2.7× 加速 |
-| ⭐ [Cortex](./%5BArxiv%202610.20399%5D%20Cortex%20%28%E5%AD%97%E8%8A%82Seed-%E6%B5%99%E5%A4%A7%29%20%E2%AD%90/) | arXiv 2610.20399 | **ByteDance Seed** × 浙大 | （基础收录）前瞻性查询蒸馏为结构化 FFN 更新，50 次连续编辑恢复 `88.9%` 增益并保留 `99.8%` 非目标能力 |
+| ⭐ [Cortex](./%5BArxiv%202610.20399%20TR%5D%20Cortex%20%28%E5%AD%97%E8%8A%82Seed-%E6%B5%99%E5%A4%A7%29%20%E2%AD%90/) | arXiv 2610.20399 | **ByteDance Seed** × 浙大 | （基础收录）前瞻性查询蒸馏为结构化 FFN 更新，50 次连续编辑恢复 `88.9%` 增益并保留 `99.8%` 非目标能力 |
 
 ## 3. 隐式空间推理（1 篇）
 

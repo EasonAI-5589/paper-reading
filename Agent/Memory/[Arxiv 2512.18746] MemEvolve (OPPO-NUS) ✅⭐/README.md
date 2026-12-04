@@ -78,7 +78,7 @@
 
 | 论文 | 关系 |
 |---|---|
-| **[G-Memory](../%5BNeurIPS%202025%5D%20G-Memory%20%28NUS-%E5%90%8C%E6%B5%8E-NTU%29%20%E2%9C%85/)**（同作者） | EvolveLab 中 12 套基线之一；三层图记忆 |
+| **[G-Memory](../%5BNeurIPS%202025%20Spotlight%5D%20G-Memory%20%28NUS-%E5%90%8C%E6%B5%8E-NTU%29%20%E2%9C%85/)**（同作者） | EvolveLab 中 12 套基线之一；三层图记忆 |
 | **[MemGen](../%5BICLR%202026%5D%20MemGen%20%28NUS%29%20%E2%9C%85/)**（同作者） | 生成式隐式记忆；MemEvolve 面向显式记忆系统的上层架构搜索 |
 | **[MemSkill](../%5BArxiv%202602.02474%5D%20MemSkill%20%28NTU%29%20%E2%9C%85/)** | 将记忆操作本身变成可学习可进化 skill，与 MemEvolve 在「元层改写记忆机制」上高度互补 |
 | **[AlphaEvolve](../../RSI/%5BArxiv%202506.13131%5D%20AlphaEvolve%20%28DeepMind%29%20%E2%9C%85%E2%AD%90/) / [Meta-Harness](../../RSI/%5BArxiv%202603.28052%5D%20Meta-Harness%20%28Stanford%29%20%E2%AD%90/)** | 同属 `Agent/RSI` 代码级演化谱系，MemEvolve 将演化对象约束在 Memory 四组件接口内 |

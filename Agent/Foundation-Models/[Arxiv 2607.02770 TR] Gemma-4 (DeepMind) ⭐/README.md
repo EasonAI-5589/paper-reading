@@ -10,7 +10,7 @@
 
 Google DeepMind 于 `2026-07` 发布的开源原生多模态模型家族 `Gemma 4` 技术报告：覆盖 **2.3B 到 31B** 规模，同时囊括**稠密（Dense）与 MoE** 两种架构，是海外大厂在端侧/中小尺度开放的最完整架构样本。除全面升级全系列视觉与音频编码器外，报告特别在 **12B 模型上落地统一的无编码器（encoder-free）原生多模态架构**——直接摄入原始音频与图像 patch 进行统一建模；同时全家族原生集成**思考模式（thinking mode）**（先生成内部推理轨迹再作答）与长上下文优化，在 STEM、多模态与长上下文基准上实现代际跃迁。
 
-**与主题的关系**: 与国内 [Qwen3.8-Omni](../%5BArxiv%202609.25611%5D%20Qwen3.8-Omni%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)（1M 全模态 MoE）形成端侧中小尺度 vs 云端超大窗对比；其 12B encoder-free 原生 patch 输入设计也可与 [MLLM-Token-Compression](../../../MLLM-Token-Compression/) 中的视觉 token 压缩方法对照。
+**与主题的关系**: 与国内 [Qwen3.8-Omni](../%5BArxiv%202609.25611%20TR%5D%20Qwen3.8-Omni%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)（1M 全模态 MoE）形成端侧中小尺度 vs 云端超大窗对比；其 12B encoder-free 原生 patch 输入设计也可与 [MLLM-Token-Compression](../../../MLLM-Token-Compression/) 中的视觉 token 压缩方法对照。
 
 ## 对我们的用处
 

@@ -151,7 +151,7 @@
 
 | 论文 | 关系 |
 |---|---|
-| [RRSI](../%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/)、[Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness%20%28Stanford%29%20%E2%AD%90/)、[GEPA](../%5BICLR%202026%5D%20GEPA%20%28Berkeley-Stanford-MIT%29%20%E2%AD%90/) | 本文的基线，都只改 Harness 或提示，不动权重 |
+| [RRSI](../%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/)、[Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness%20%28Stanford%29%20%E2%AD%90/)、[GEPA](../%5BICLR%202026%20Oral%5D%20GEPA%20%28Berkeley-Stanford-MIT%29%20%E2%AD%90/) | 本文的基线，都只改 Harness 或提示，不动权重 |
 | [RHI](../%5BArxiv%202607.15524%5D%20RHI%20%28Sakana%20AI-Berkeley%29%20%E2%AD%90/) | 本文引用的「只改 Harness」代表 |
 | [MASS](../%5BArxiv%202610.12176%5D%20MASS%20%28Berkeley-Sakana%20AI%29%20%E2%AD%90/) | 同样把 Harness 的作用收进权重，但用 LoRA SFT；本文不反传 |
 | [In-Place TTT](../../Memory/%5BICLR%202026%5D%20In-Place%20TTT%20%28%E5%AD%97%E8%8A%82Seed-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/) | 都改 MLP 权重；它在推理时更新，本文离线写好后固定 |

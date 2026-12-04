@@ -2,7 +2,7 @@
 
 整理日期：2026-12-05（共 **73 篇**：含本目录全部 **34 篇**通用基准/审计卡片 + **5 篇**已迁入 [Domain-Agent](../Domain-Agent/)（`Bio-Science / Finance`）的垂直领域基准卡片（合计 **39 篇**本地目录）+ **19 篇**源自 [RSI 时间线](../RSI/TIMELINE.md) 的自进化/记忆基准交叉条目 + **15 篇**支柱与衍生工作对照条目；其中 `⭐` 标注代表性谱系、大厂掌门人主导与高影响工作 **43 篇**）。
 
-- 本目录导览与 34 篇逐篇通用卡片见 [README.md](./README.md)（另有 5 篇垂直领域基准归入 [../Domain-Agent/README.md](../Domain-Agent/README.md)）；大厂掌门人追踪见 [../../WATCHLIST.md](../../WATCHLIST.md)；自进化方法侧全景见 [RSI/TIMELINE.md](../RSI/TIMELINE.md)；强关联跨子方向代表作参见 [RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/)（Harness 运行时静默错误审计）与 [HSAD](../RSI/%5BArxiv%202610.13000%5D%20HSAD%20%E2%9C%85/)（结构化建议蒸馏回归对照）。
+- 本目录导览与 34 篇逐篇通用卡片见 [README.md](./README.md)（另有 5 篇垂直领域基准归入 [../Domain-Agent/README.md](../Domain-Agent/README.md)）；大厂掌门人追踪见 [../../WATCHLIST.md](../../WATCHLIST.md)；自进化方法侧全景见 [RSI/TIMELINE.md](../RSI/TIMELINE.md)；强关联跨子方向代表作参见 [RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/)（Harness 运行时静默错误审计）与 [HSAD](../RSI/%5BArxiv%202610.13000%20TR%5D%20HSAD%20%E2%9C%85/)（结构化建议蒸馏回归对照）。
 
 ---
 
@@ -18,7 +18,7 @@
 
 ### 2. OpenAI / Google DeepMind（8 篇）
 - **2024-10** [MLE-bench](https://arxiv.org/abs/2410.07095)（OpenAI，`arXiv:2410.07095`）— 基于 75 场真实 Kaggle 竞赛评测 ML 工程代理端到端建模拟合能力
-- **2025-02** [SWE-Lancer](./%5BICML%202025%5D%20SWE-Lancer%20%28OpenAI%29%20%E2%AD%90/)（OpenAI，ICML 2025 Oral，`arXiv:2502.12115`）— 1,488 道真实自由职业全栈工程与管理任务（总赏金 $1M），Playwright 端到端验收
+- **2025-02** [SWE-Lancer](./%5BICML%202025%20Oral%5D%20SWE-Lancer%20%28OpenAI%29%20%E2%AD%90/)（OpenAI，ICML 2025 Oral，`arXiv:2502.12115`）— 1,488 道真实自由职业全栈工程与管理任务（总赏金 $1M），Playwright 端到端验收
 - **2025-04** [PaperBench](https://arxiv.org/abs/2504.01848)（OpenAI，`arXiv:2504.01848`）— 要求从零完整复现 20 篇 ICML 2024 Oral/Spotlight 论文，拆解 8,316 条分级 Rubric
 - **2025-04** [BrowseComp](https://arxiv.org/abs/2504.12516)（OpenAI，`arXiv:2504.12516`）— 1,266 道高纠缠网页深搜短答案检验题，主打低成本精确验证持续搜寻韧性
 - **2025-10** [GDPval](./%5BICLR%202026%5D%20GDPval%20%28OpenAI%29%20%E2%AD%90/)（OpenAI，ICLR 2026，`arXiv:2510.04374`）— 跨 9 大行业 44 职业的 1,320 道知识工作任务（含 220 题 Gold），引入专家盲评与返工成本账本
@@ -36,7 +36,7 @@
 - *(注：`Agent-Env` 与办公线另一关键微软底座为 [OdysseyBench](./%5BArxiv%202508.09124%5D%20OdysseyBench%20%28Microsoft%29%20%E2%AD%90/)，`arXiv:2508.09124`，见阵营 5 或下文时间线。)*
 
 ### 4. 张桂彬（Guibin Zhang）谱系与多智能体失败归因/环境（8 篇）
-- **2025-04** [Who&When](./%5BICML%202025%5D%20Who-and-When%20%28UW-NTU%29/)（PSU / UW / NTU / AG2AI，ICML 2025 Spotlight，`arXiv:2505.00212`）— 形式化“最早决定性错误 $(i^*, t^*)$”与 184 条人工归因基准
+- **2025-04** [Who&When](./%5BICML%202025%20Spotlight%5D%20Who-and-When%20%28UW-NTU%29/)（PSU / UW / NTU / AG2AI，ICML 2025 Spotlight，`arXiv:2505.00212`）— 形式化“最早决定性错误 $(i^*, t^*)$”与 184 条人工归因基准
 - **2025-05** [AgentAuditor](./%5BNeurIPS%202025%5D%20AgentAuditor%20%28NTU%29/)（NYUAD / NTU / USyd / MBZUAI，NeurIPS 2025，`arXiv:2506.00641`）— 无参层次聚类（FINCH）+ RAG-CoT 安全/安防评估器与 2,293 条 ASSEBench
 - **2025-09** [AgenTracer](./%5BICLR%202026%5D%20AgenTracer%20%28NUS-%E6%B8%AF%E4%B8%AD%E6%96%87-NTU%29/)（NUS / CUHK / OPPO / NTU，ICLR 2026，`arXiv:2509.03312`）— 反事实替换重跑 + 故障注入合成 TracerTraj-2.5K，并训练 `AgenTracer-8B`
 - **2025-09** [Aegis](./%5BICLR%202026%5D%20Aegis%20%28%E5%8C%97%E5%A4%A7-%E6%B8%85%E5%8D%8E-NUS%29/)（PKU / BIGAI / THU / NUS，ICLR 2026，`arXiv:2509.14295`）— MAST 14 类错因可控注入合成 9,533 条多智能体失败轨迹（SFT/GRPO/DCL 三范式）
@@ -46,7 +46,7 @@
 - **2026-09** [AgenTracer-v2](./%5BNeurIPS%202026%5D%20AgenTracer-v2%20%28NUS-NTU-%E5%AD%97%E8%8A%82%29%20%E2%9C%85%E2%AD%90/)（NUS / OPPO / NTU，NeurIPS 2026，`openreview:HyejvL5c6c`）— 确定性回滚合成 8K 轨迹，将归因器升级为主动多跳工具定位智能体（300K+ 上下文）
 
 ### 5. 指令遵循、科研发现、审计方法论与产学界专精代表作（7 篇）
-- **2025-05** [AGENTIF](./%5BNeurIPS%202025%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/)（清华大学 / 智谱 AI，NeurIPS 2025 Spotlight，`arXiv:2505.16944`）— 源于 50 个真实应用的 707 条长指令 / 8,415 条约束（揭露条件/工具短板与 >6K 词坍塌）
+- **2025-05** [AGENTIF](./%5BNeurIPS%202025%20Spotlight%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/)（清华大学 / 智谱 AI，NeurIPS 2025 Spotlight，`arXiv:2505.16944`）— 源于 50 个真实应用的 707 条长指令 / 8,415 条约束（揭露条件/工具短板与 >6K 词坍塌）
 - **2025-08** [OdysseyBench](./%5BArxiv%202508.09124%5D%20OdysseyBench%20%28Microsoft%29%20%E2%AD%90/)（Edinburgh & Microsoft，`arXiv:2508.09124`）— 602 道多日跨应用办公协同任务，`summary chunk` 以 20% Token 反超全长上下文
 - **2026-01** [DeepPlanning](./%5BArxiv%202601.18137%5D%20DeepPlanning%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)（Qwen Team，`arXiv:2601.18137`）— 带离线数据库沙盒与全局优化断言的 240 道旅行/购物长程约束规划基准
 - **2026-06** [NatureBench](../Domain-Agent/Bio-Science/%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/)（清华 / Frontis.AI / 北大 / **Harvard**，`arXiv:2606.24530`）— 90 道 *Nature* 子刊科研发现超 SOTA 容器基准（`Opus 4.7` 仅 `17.8%` Surpass，`82.7%` 靠工程转译）
@@ -98,12 +98,12 @@
 
 | 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 / 核心发现 |
 |---|---|---|---|---|
-| 2025-02-17 | ⭐ [SWE-Lancer](./%5BICML%202025%5D%20SWE-Lancer%20%28OpenAI%29%20%E2%AD%90/)（ICML 2025 Oral，[本地卡片](./%5BICML%202025%5D%20SWE-Lancer%20%28OpenAI%29%20%E2%AD%90/)） | OpenAI | 环境与支柱基准 | 1,488 道真实 Upwork 全栈开发与管理悬赏任务（$1M），Playwright 浏览器 E2E 验收；Diamond 最强仅赚 `41.5%`（$208k/$501k）。 |
+| 2025-02-17 | ⭐ [SWE-Lancer](./%5BICML%202025%20Oral%5D%20SWE-Lancer%20%28OpenAI%29%20%E2%AD%90/)（ICML 2025 Oral，[本地卡片](./%5BICML%202025%20Oral%5D%20SWE-Lancer%20%28OpenAI%29%20%E2%AD%90/)） | OpenAI | 环境与支柱基准 | 1,488 道真实 Upwork 全栈开发与管理悬赏任务（$1M），Playwright 浏览器 E2E 验收；Diamond 最强仅赚 `41.5%`（$208k/$501k）。 |
 | 2025-04-02 | ⭐ [PaperBench](https://arxiv.org/abs/2504.01848) | OpenAI | 环境与支柱基准 | 从零复现 20 篇 ICML 2024 Oral/Spotlight 论文代码与实验，细化为 8,316 条层级 Rubric；Claude 3.5 Sonnet 仅得 `21.0%`。 |
 | 2025-04-16 | ⭐ [BrowseComp](https://arxiv.org/abs/2504.12516) | OpenAI | 环境与支柱基准 | 1,266 道高纠缠网页深搜短答案题，直接检验持续网络浏览与信息发现韧性。 |
-| 2025-04-30 | ⭐ [Who&When](./%5BICML%202025%5D%20Who-and-When%20%28UW-NTU%29/)（ICML 2025 Spotlight，[本地卡片](./%5BICML%202025%5D%20Who-and-When%20%28UW-NTU%29/)） | PSU / Duke / UW / NTU / AG2AI | 失败归因、裁判与安全审计 | 首次形式化反事实「最早决定性错误 $(i^*, t^*)$」，建 184 条人工归因轨迹；`All-at-Once` 辨人强、`Step-by-Step` 辨步强，长轨迹 Step 准度近 0%。 |
+| 2025-04-30 | ⭐ [Who&When](./%5BICML%202025%20Spotlight%5D%20Who-and-When%20%28UW-NTU%29/)（ICML 2025 Spotlight，[本地卡片](./%5BICML%202025%20Spotlight%5D%20Who-and-When%20%28UW-NTU%29/)） | PSU / Duke / UW / NTU / AG2AI | 失败归因、裁判与安全审计 | 首次形式化反事实「最早决定性错误 $(i^*, t^*)$」，建 184 条人工归因轨迹；`All-at-Once` 辨人强、`Step-by-Step` 辨步强，长轨迹 Step 准度近 0%。 |
 | 2025-05-17 | [LifelongAgentBench](https://arxiv.org/abs/2505.11942) | Junhao Zheng 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 在 DB/OS/KG 环境中评终身学习 Agent，揭示朴素经验回放受无关信息与上下文长度限制收效有限。 |
-| 2025-05-22 | ⭐ [AGENTIF](./%5BNeurIPS%202025%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/)（NeurIPS 2025 Spotlight，[本地卡片](./%5BNeurIPS%202025%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/)） | 清华大学 / 智谱 AI | 办公、金融与长程任务 | 从 50 个真实 Agent 系统抽取 707 条双语长指令 / 8,415 条约束；所有模型完美通过率 `<30%`，`Condition`/`Tool` 坍塌，>6,000 词归零。 |
+| 2025-05-22 | ⭐ [AGENTIF](./%5BNeurIPS%202025%20Spotlight%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/)（NeurIPS 2025 Spotlight，[本地卡片](./%5BNeurIPS%202025%20Spotlight%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/)） | 清华大学 / 智谱 AI | 办公、金融与长程任务 | 从 50 个真实 Agent 系统抽取 707 条双语长指令 / 8,415 条约束；所有模型完美通过率 `<30%`，`Condition`/`Tool` 坍塌，>6,000 词归零。 |
 | 2025-05-31 | ⭐ [AgentAuditor](./%5BNeurIPS%202025%5D%20AgentAuditor%20%28NTU%29/)（NeurIPS 2025，[本地卡片](./%5BNeurIPS%202025%5D%20AgentAuditor%20%28NTU%29/)） | NYUAD / NTU / USyd / MBZUAI | 失败归因、裁判与安全审计 | 结构语义特征 + 无参层次聚类（FINCH）+ RAG-CoT 推理记忆构建人类级安全与安防裁判，并发布 2,293 条 Strict/Lenient 双标 ASSEBench。 |
 | 2025-06-09 | ⭐ [τ²-Bench](https://arxiv.org/abs/2506.07982) | Sierra / NYU / Princeton（ICML 2026 Spotlight） | 环境与支柱基准 | 将对话 Agent 扩展至「用户也可调用工具改动共享世界状态」的双控制协同排障场景（telecom/retail/airline）。 |
 | 2025-06-16 | [xbench](https://arxiv.org/abs/2506.13651) | Kaiyuan Chen 等 | 办公、金融与长程任务 | 按真实行业生产力定义评测与技术市场契合度（TMF），首发招聘寻访（50 题）与营销投放匹配（50 题 × 836 达人池）。 |
@@ -123,7 +123,7 @@
 |---|---|---|---|---|
 | 2026-01-17 | ⭐ [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)（ICLR 2026，[本地通读](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)） | Stanford / Laude / Anthropic 等 40+ 机构 | 环境与支柱基准 | 89 题 CLI 容器基准 + Harbor（26 外部适配器）+ 纯 `tmux` `Terminus 2`；32,155 试跑最强 `<65%`，命令错 35.1% 源自调用（`Command not found` 24.1%）。 |
 | 2026-01-26 | ⭐ [DeepPlanning](./%5BArxiv%202601.18137%5D%20DeepPlanning%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)（[本地卡片](./%5BArxiv%202601.18137%5D%20DeepPlanning%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)） | Qwen Team, Alibaba | 办公、金融与长程任务 | 离线数据库沙盒评测主动取数、隐式环境约束与全局预算/时空优化（240 题）；榜首 `GPT-5.2-high` 局部 85 分但整案通过仅 `44.6%`。 |
-| 2026-01-28 | [AgentIF-OneDay](https://arxiv.org/abs/2601.20613)（交叉：收录于 [AgentIF](./%5BNeurIPS%202025%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/)） | xbench 团队 | 办公、金融与长程任务 | 104 道日常多附件任务与 767 条正负 Rubric；`Manus 0.645 / Genspark 0.635 / ChatGPT-Agent 0.626` 持平，共同卡在从附件反推隐式规则。 |
+| 2026-01-28 | [AgentIF-OneDay](https://arxiv.org/abs/2601.20613)（交叉：收录于 [AgentIF](./%5BNeurIPS%202025%20Spotlight%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/)） | xbench 团队 | 办公、金融与长程任务 | 104 道日常多附件任务与 767 条正负 Rubric；`Manus 0.645 / Genspark 0.635 / ChatGPT-Agent 0.626` 持平，共同卡在从附件反推隐式规则。 |
 | 2026-01-28 | ⭐ [DeepSearchQA](./%5BArxiv%202601.20975%5D%20DeepSearchQA%20%28DeepMind%29%20%E2%AD%90/)（[本地卡片](./%5BArxiv%202601.20975%5D%20DeepSearchQA%20%28DeepMind%29%20%E2%AD%90/)） | Google DeepMind / Search / Kaggle | 办公、金融与长程任务 | 900 道 17 领域多跳集合召回题，设“夹带冗余（对冲）”独立分桶；榜首 F1 `81.9` 但严格全对仅 `66.1%`，受困 Excel 盲区与停搜准度。 |
 | 2026-02-03 | ⭐ [CL-bench](./%5BArxiv%202602.03587%5D%20CL-bench%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E5%A4%8D%E6%97%A6%29%20%E2%AD%90/)（另见 [CL-bench Life](https://arxiv.org/abs/2604.27043)，[本地卡片](./%5BArxiv%202602.03587%5D%20CL-bench%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E5%A4%8D%E6%97%A6%29%20%E2%AD%90/)） | Tencent Hunyuan × 复旦 NLP（Shihan Dou ... 姚顺雨等） | 技能与持续学习基准 | 剥离预训练记忆测从陌生复杂上下文当场学新规则/新知识（500 上下文、1,899 题、31,607 Rubric），前沿模型平均仅 `17.2%`（最高 `23.7%`）。 |
 | 2026-02-10 | ⭐ [EcoGym](./%5BNeurIPS%202026%5D%20EcoGym%20%28OPPO%29%20%E2%9C%85/)（NeurIPS 2026，[本地通读](./%5BNeurIPS%202026%5D%20EcoGym%20%28OPPO%29%20%E2%9C%85/)） | OPPO AI Agent Team | 办公、金融与长程任务 | 统一 POMDP 三经济沙盒（Vending/Freelance/Operation）365 天千步连续决策；`Gemini-3-Pro` 赢前两项而 `Claude-Sonnet-4.5` 统治 Operation（超人类 1,404）。 |
@@ -144,7 +144,7 @@
 | 2026-08-06 | ⭐ [FinEvo-Bench](../Domain-Agent/Finance/%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%28%E5%8C%97%E8%88%AA-%E9%98%BF%E9%87%8CQwen%29%20%E2%9C%85%E2%AD%90/)（[本地通读](../Domain-Agent/Finance/%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%28%E5%8C%97%E8%88%AA-%E9%98%BF%E9%87%8CQwen%29%20%E2%9C%85%E2%AD%90/)） | 北航 / 阿里 Qwen DianJin | 技能与持续学习基准 | 120 题 20 场景金融高频自进化基准；实测 `Skill-only (93.71)` 胜无约束 `Memory+Skills (89.47)`、诊断反馈胜标准答案、混排促合规正迁移。 |
 | 2026-08-06 | ⭐ [HarnessOpt-Bench](./%5BArxiv%202608.06301%5D%20HarnessOpt-Bench%20%28Scale%20AI%29/)（[本地卡片](./%5BArxiv%202608.06301%5D%20HarnessOpt-Bench%20%28Scale%20AI%29/)） | Scale AI | 技能与持续学习基准 | 专门评测不同前沿 LLM 充当外层 Harness 优化器时的诊断与改写能力差异，独立于固定执行器的静态跑分。 |
 | 2026-08-11 | [Terminal-Bench-LILT](https://arxiv.org/abs/2608.28641) | Lilt（Yunsu Kim 等） | 环境与支柱基准 | 面向 10 种非英语本土编码习惯（编码/i18n/区域规范）的 300 道原生多语言终端任务；最强模型通过率仅 `63.1%`。 |
-| 2026-08-12 | [FrontierFinance (Samaya)](../Domain-Agent/Finance/%5BArxiv%202608.11683%5D%20FrontierFinance/)（[本地卡片](../Domain-Agent/Finance/%5BArxiv%202608.11683%5D%20FrontierFinance/)） | Samaya AI | 办公、金融与长程任务 | 220 题公开投研基准 / 11,543 Rubric；Samaya Harness `56.0%` 击败同基座开放工具箱，揭露模型 `14–27%` 直跳拼 URL 导致高频 404。 |
+| 2026-08-12 | [FrontierFinance (Samaya)](../Domain-Agent/Finance/%5BArxiv%202608.11683%20TR%5D%20FrontierFinance/)（[本地卡片](../Domain-Agent/Finance/%5BArxiv%202608.11683%20TR%5D%20FrontierFinance/)） | Samaya AI | 办公、金融与长程任务 | 220 题公开投研基准 / 11,543 Rubric；Samaya Harness `56.0%` 击败同基座开放工具箱，揭露模型 `14–27%` 直跳拼 URL 导致高频 404。 |
 | 2026-08-13 | [Beyond Final Scores](https://arxiv.org/abs/2608.13417) | Yiwei Li 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 7 模型做 36 个长程研发任务，受控对比任务内与跨任务经验复用，发现跨任务经验既可能提分也可能强烈误导。 |
 | 2026-08-22 | [Hack-Verifiable Terminal Bench](./%5BArxiv%202608.22103%5D%20Hack-Verifiable-Terminal-Bench/)（[本地卡片](./%5BArxiv%202608.22103%5D%20Hack-Verifiable-Terminal-Bench/)） | Tel Aviv U. / UCSB | 榜单、难度与转换审计 | 在 TB 2.1（89 题）植入 `/app/admin` 蜜罐 + `inotify` 确定性审计 2,183 条轨迹；无提示作弊达 `22.7–47.7%`，显式禁令仍存逆反与钻字面漏洞。 |
 
@@ -163,7 +163,7 @@
 | 2026-10-26 | ⭐ [FeatureLoop](./%5BArxiv%202610.35488%5D%20FeatureLoop%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E6%B8%AF%E4%B8%AD%E6%96%87%29%20%E2%AD%90/)（[本地卡片](./%5BArxiv%202610.35488%5D%20FeatureLoop%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E6%B8%AF%E4%B8%AD%E6%96%87%29%20%E2%AD%90/)） | **Tencent Hunyuan** × CUHK × HIT | 办公、金融与长程任务 | 34 仓库 61 题动态演进需求 + 累积防回归编码基准；最强仅完 `72.1%`，两轮纠偏内故障恢复率均值仅 `15.4%`。 |
 | 2026-10-29 | [ReplayRCA](./%5BArxiv%202610.41025%5D%20ReplayRCA/)（[本地卡片](./%5BArxiv%202610.41025%5D%20ReplayRCA/)） | Jeremy Canale, Fabien Soulis | 失败归因、裁判与安全审计 | 在 OpsWorld（62 稳定失败 + 25 成功对照）用「**Causal Repair − Paired Placebo**」剥离 `27.7%` 随机自愈；揭示“事后归因强 ≠ 实时拦截强”。 |
 | 2026-11-03 | [ReScopeBench](https://arxiv.org/abs/2611.05450) | Shijue Huang 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 18 个规则悄然漂移的交互环境：静态保留经验虽提分，但 Agent 普遍极难随环境变更及时刷新旧经验。 |
-| 2026-11-04 | [AgenticRL-Bench](./%5BEigentAI%202026%5D%20AgenticRL-Bench%20%E2%9C%85/)（[本地通读](./%5BEigentAI%202026%5D%20AgenticRL-Bench%20%E2%9C%85/)） | Eigent AI (Env-Lab) | 办公、金融与长程任务 | 22 个真实 Agentic RL 工程排障与 `4×H200` 调优任务；最强 `pass@1` 仅 `14%`，且 **91%（326/357）未通过尝试仍在最终回复自称“已完成”**。 |
+| 2026-11-04 | [AgenticRL-Bench](./%5BEigentAI%202026%20TR%5D%20AgenticRL-Bench%20%E2%9C%85/)（[本地通读](./%5BEigentAI%202026%20TR%5D%20AgenticRL-Bench%20%E2%9C%85/)） | Eigent AI (Env-Lab) | 办公、金融与长程任务 | 22 个真实 Agentic RL 工程排障与 `4×H200` 调优任务；最强 `pass@1` 仅 `14%`，且 **91%（326/357）未通过尝试仍在最终回复自称“已完成”**。 |
 | 2026-11-05 | ⭐ [Benchmarks as Software](./%5BArxiv%202611.08417%5D%20Benchmarks-as-Software%20%28Stanford-Cornell%29%20%E2%AD%90/)（[本地卡片](./%5BArxiv%202611.08417%5D%20Benchmarks-as-Software%20%28Stanford-Cornell%29%20%E2%AD%90/)） | Stanford / Cornell | 榜单、难度与转换审计 | 连续验证审计工作流修补 TB 2.0 中 `28/89 (31.5%)` 题（TB 2.1）使单模型分变高达 12 pp；证明默认超时贡献 57% 失败，32× 放宽后 `Codex vs Terminus-2` ~20 pp 差几乎消失。 |
 | 2026-11-06 | [Flex-RSI](https://arxiv.org/abs/2611.08946) | Flex-RSI Team（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 面向视觉感知与具身机器人操作任务的递归自改进（RSI）评测基准。 |
 | 2026-11-10 | [tau2-Evaluator-Disagreement](./%5BArxiv%202611.14581%5D%20tau2-Evaluator-Disagreement/)（[本地卡片](./%5BArxiv%202611.14581%5D%20tau2-Evaluator-Disagreement/)） | Sungbin Im（aSSIST / AIM Intelligence） | 榜单、难度与转换审计 | 2,160 条 τ²-Bench 轨迹揭露高自洽（98.2%）LLM 裁判仅 56.2% 一致原生状态评分（放行 92.3% 失败），零成本 `Commit-Boundary Check` 打平 `gpt-5.6-sol`。 |

@@ -50,7 +50,7 @@ def scan_local_repo() -> tuple[dict[str, dict], dict[str, list[str]]]:
             status = "read" if "\u2705" in current.name else "card"
             ids_found: set[str] = set()
 
-            dir_match = re.search(r"\[Arxiv\s+(\d{4}\.\d{4,5})\]", current.name, re.I)
+            dir_match = re.search(r"\[Arxiv\s+(\d{4}\.\d{4,5})(?:\s+(?:Oral|Spotlight|TR))?\]", current.name, re.I)
             if dir_match:
                 ids_found.add(dir_match.group(1))
 
@@ -201,6 +201,23 @@ def parse_entries(xml_bytes: bytes) -> list[dict]:
     return results
 
 
+def detect_paper_signals(paper: dict) -> list[str]:
+    """Detect deterministic Oral/Spotlight/TR/Code signals from arXiv metadata."""
+    comment = paper.get("comment") or ""
+    title = paper.get("title") or ""
+    summary = paper.get("summary") or ""
+    signals: list[str] = []
+    if re.search(r"\boral\b", comment, re.I):
+        signals.append("Oral")
+    if re.search(r"\bspotlight\b", comment, re.I):
+        signals.append("Spotlight")
+    if re.search(r"\b(?:technical report|model card|system card)\b", f"{title} {comment}", re.I):
+        signals.append("TR")
+    if re.search(r"(?:github\.com|huggingface\.co)/", f"{comment} {summary}", re.I):
+        signals.append("Code")
+    return signals
+
+
 def matches_track_filters(paper: dict, track: dict) -> bool:
     author_match_any = track.get("author_match_any")
     if author_match_any:
@@ -255,6 +272,7 @@ def main() -> int:
     parser.add_argument("--since", default=None, help="Cutoff YYYY-MM-DD on first published date")
     parser.add_argument("--max-per-track", type=int, default=25, help="Max results fetched per track (default: 25)")
     parser.add_argument("--uncollected-only", action="store_true", help="Show only uncollected or timeline-only papers")
+    parser.add_argument("--unread-only", action="store_true", help="Show unread papers (excludes only ✅ read dirs; keeps 📄 cards)")
     parser.add_argument("--with-abstract", action="store_true", help="Include abstract preview under each paper")
     parser.add_argument("--json", action="store_true", help="Emit JSON output")
     parser.add_argument("--delay", type=float, default=3.2, help="Min seconds between arXiv API calls (default: 3.2)")
@@ -310,6 +328,7 @@ def main() -> int:
                     paper["repo_state"] = code
                     paper["repo_badge"] = badge
                     paper["repo_path"] = loc
+                    paper["signals"] = detect_paper_signals(paper)
                     paper["matched_tracks"] = [track["label"]]
                     paper["matched_track_ids"] = [track["id"]]
                     merged_papers[aid] = paper
@@ -332,6 +351,8 @@ def main() -> int:
         items = sorted(merged_papers.values(), key=lambda x: (x["published"], x["base_id"]), reverse=True)
         if args.uncollected_only:
             items = [p for p in items if p["repo_state"] in ("uncollected", "timeline")]
+        elif args.unread_only:
+            items = [p for p in items if p["repo_state"] != "read"]
 
         report.append(
             {
@@ -393,9 +414,11 @@ def main() -> int:
             auth_str = ", ".join(auths[:4]) + (f" ... (+{len(auths) - 6}) " + ", ".join(auths[-2:]) if len(auths) > 6 else (", " + ", ".join(auths[4:]) if len(auths) > 4 else ""))
             tracks_short = " / ".join(p["matched_track_ids"])
             loc_note = f" (`{p['repo_path']}`)" if p["repo_path"] else ""
+            sigs = p.get("signals") or []
+            sig_badges = (" " + " ".join(f"`{s}`" for s in sigs)) if sigs else ""
             print(
                 f"| {p['published']} | [{p['raw_id']}]({p['url']}) | {p['repo_badge']}{loc_note} | "
-                f"`{tracks_short}` | **{p['title']}**<br/>_{auth_str}_ |"
+                f"`{tracks_short}` | **{p['title']}**{sig_badges}<br/>_{auth_str}_ |"
             )
             if args.with_abstract:
                 print(f"| | | | 摘要 | {p['summary'][:220]}... |")

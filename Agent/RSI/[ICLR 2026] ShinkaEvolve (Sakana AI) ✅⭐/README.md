@@ -325,7 +325,7 @@ ShinkaEvolve 维护一个受精英容量约束的定长归档池，沿用 [FunSe
 | [Google-ERA](../%5BNature%202026%5D%20Google-ERA%20%28DeepMind-Harvard-MIT%29%20%E2%9C%85%E2%AD%90/)（*Nature* 2026） | 同样探索高性价比开源科学代码搜索：Google-ERA 舍弃多岛复杂超参，用极简 RankScore Flat UCB（`futs.py`）+ 文献脱名摘要与概念空间两两重组，把演化从闭式数学拓展到单细胞、流行病学与时序等实证科学软件 |
 | [ArchAgent v2](../%5BArxiv%202608.09874%5D%20ArchAgent-v2%20%28DeepMind-Berkeley%29%20%E2%9C%85%E2%AD%90/)（arXiv 2608.09874） | AlphaEvolve 谱系向重型硬件微架构仿真（三级片上数据预取器）的延伸：当单次评估长达半天且有硬物理容量墙时，靠前置尺寸拦截门禁 + 级联分治协同与跨岛谱系摘要解决高代价耦合搜索 |
 | [Hyperagents (DGM-H)](../%5BArxiv%202603.19461%5D%20Hyperagents%20%28Meta%29%20%E2%AD%90/)（arXiv 2603.19461） | 把任务 Agent 与元修改器一起纳入可编辑代码循环，正对应 ShinkaEvolve Sec 6 "Future Directions" 展望的自我指涉元学习方向 |
-| [GEPA](../%5BICLR%202026%5D%20GEPA%20%28Berkeley-Stanford-MIT%29%20%E2%AD%90/)（ICLR 2026 Oral） | 同届 ICLR 2026 高样本效率代表：GEPA 侧重在无数值目标或复杂多模块系统里靠完整执行轨迹自然语言反思 + 逐题帕累托合并改写 Prompt/指令；ShinkaEvolve 侧重有硬验证器的可执行代码搜索 |
+| [GEPA](../%5BICLR%202026%20Oral%5D%20GEPA%20%28Berkeley-Stanford-MIT%29%20%E2%AD%90/)（ICLR 2026 Oral） | 同届 ICLR 2026 高样本效率代表：GEPA 侧重在无数值目标或复杂多模块系统里靠完整执行轨迹自然语言反思 + 逐题帕累托合并改写 Prompt/指令；ShinkaEvolve 侧重有硬验证器的可执行代码搜索 |
 | [Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness%20%28Stanford%29%20%E2%AD%90/) / [RRSI](../%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/) / [SIM](../%5BArxiv%202611.18856%5D%20SIM%20%28Google%20Cloud-DeepMind%29%20%E2%9C%85%E2%AD%90/) | Agent Harness 自进化后继谱系：ShinkaEvolve 4.2 节用代码演化框架搜索出 AIME 脚手架是一次成功示范；后续 `Meta-Harness`、`RRSI` 与 `SIM` 则针对"长程轨迹全量检索、Harness 膨胀与过拟合正则化、跨模型/跨数据迁移记忆"做了系统深化 |
 
 ---

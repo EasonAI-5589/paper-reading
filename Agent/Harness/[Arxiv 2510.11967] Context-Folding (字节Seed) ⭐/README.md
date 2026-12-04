@@ -10,7 +10,7 @@
 
 LLM Agent 在长程任务上的核心瓶颈之一是不断膨胀的历史轨迹受制于上下文窗口上限。ByteDance Seed 团队提出 **Context-Folding（FoldAgent）** 框架，赋予 Agent 主动管理工作上下文的程序化控制权：Agent 可以在遇到独立子任务时 **branch** 派生一条子轨迹去执行细节探测，子任务结束后再通过 **fold** 将冗长的中间过程步骤折叠丢弃、仅把简明结果摘要写回主上下文流。为了让这一动作真正可学习而非依赖脆弱启发式规则，本文提出端到端强化学习框架 **FoldGRPO**，利用专门设计的**过程奖励（process rewards）**引导策略学会高质量的任务拆解与折叠时机选择。在 Deep Research 与 SWE 等复杂长程任务上，Context-Folding 在**活跃上下文缩小 10×** 的条件下达到或超越常规 ReAct 基线，并显著击败依赖被动滚动摘要的上下文管理方法。
 
-**与主题的关系**: 在 [Agent/Harness](../) 中与 [Demystifying Autoresearch Harness](../%5BArxiv%202611.28244%5D%20Demystifying-Autoresearch-Harness%20%28%E6%B8%AF%E7%A7%91%E5%A4%A7-NTU-NVIDIA%29/)（消融发现独立记录 + Context Folding 胜过滚动摘要）及 [Letting Models Manage Their Own Context](../%5BArxiv%202611.34147%5D%20Letting%20Models%20Manage%20Their%20Own%20Context%20%28NVIDIA%29%20%E2%9C%85%E2%AD%90/)（实证不同底座主控 `collapse` 差异）构成长程上下文折叠的三部曲。
+**与主题的关系**: 在 [Agent/Harness](../) 中与 [Demystifying Autoresearch Harness](../%5BArxiv%202611.28244%5D%20Demystifying-Autoresearch-Harness%20%28%E6%B8%AF%E7%A7%91%E5%A4%A7-NTU-NVIDIA%29/)（消融发现独立记录 + Context Folding 胜过滚动摘要）及 [Letting Models Manage Their Own Context](../%5BArxiv%202611.34147%20TR%5D%20Letting%20Models%20Manage%20Their%20Own%20Context%20%28NVIDIA%29%20%E2%9C%85%E2%AD%90/)（实证不同底座主控 `collapse` 差异）构成长程上下文折叠的三部曲。
 
 ## 对我们的用处
 

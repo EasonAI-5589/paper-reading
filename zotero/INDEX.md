@@ -19,7 +19,7 @@
 | [Agent/Memory/[CVPR 2024] MA-LMM (Meta) ✅⭐](../Agent/Memory/%5BCVPR%202024%5D%20MA-LMM%20%28Meta%29%20%E2%9C%85%E2%AD%90) | Agent-Memory | `EZYUBAUC` | arXiv 2404.05726 | 有 |
 | [Agent/Memory/[ICLR 2025] Coconut (Meta) ✅⭐](../Agent/Memory/%5BICLR%202025%5D%20Coconut%20%28Meta%29%20%E2%9C%85%E2%AD%90) | Agent-Memory | `K4Q8FELJ` | arXiv 2412.06769 | 有 |
 | [Agent/Memory/[ICLR 2026] MemGen (NUS) ✅](../Agent/Memory/%5BICLR%202026%5D%20MemGen%20%28NUS%29%20%E2%9C%85) | Agent-Memory | `QFLWXQ2A` | arXiv 2509.24704 | 有 |
-| [Agent/Memory/[NeurIPS 2025] G-Memory (NUS-同济-NTU) ✅](../Agent/Memory/%5BNeurIPS%202025%5D%20G-Memory%20%28NUS-%E5%90%8C%E6%B5%8E-NTU%29%20%E2%9C%85) | Agent-Memory | `KUV624NS` | arXiv 2506.07398 | 有 |
+| [Agent/Memory/[NeurIPS 2025 Spotlight] G-Memory (NUS-同济-NTU) ✅](../Agent/Memory/%5BNeurIPS%202025%20Spotlight%5D%20G-Memory%20%28NUS-%E5%90%8C%E6%B5%8E-NTU%29%20%E2%9C%85) | Agent-Memory | `KUV624NS` | arXiv 2506.07398 | 有 |
 | [Agent/Latent-Memory/[Arxiv 2512.12623] DMLR (Stanford) ✅⭐](../Agent/Memory/%5BArxiv%202512.12623%5D%20DMLR%20%28Stanford%29%20%E2%9C%85%E2%AD%90) | Latent Memory | `V39IWYVT` | arXiv 2512.12623 | 有 |
 | [MLLM-Token-Compression/[Arxiv 2502.11494] StopLooking (上交-上海AI Lab-北大) ✅](../MLLM-Token-Compression/%5BArxiv%202502.11494%5D%20StopLooking%20%28%E4%B8%8A%E4%BA%A4-%E4%B8%8A%E6%B5%B7AI%20Lab-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85) | MLLM-Token-Compression | `6HYTXM4U` | arXiv 2502.11494 | 无 |
 | [MLLM-Token-Compression/[Arxiv 2505.18757] ToDRE (NTU) ✅](../MLLM-Token-Compression/%5BArxiv%202505.18757%5D%20ToDRE%20%28NTU%29%20%E2%9C%85) | MLLM-Token-Compression | `5L8Y8W2I` | arXiv 2505.18757 | 有 |
@@ -63,7 +63,7 @@
 | [VLA-WM/[CVPR 2025] RoboBrain (北大-智源) ✅](../Robotic/VLA-WM/%5BCVPR%202025%5D%20RoboBrain%20%28%E5%8C%97%E5%A4%A7-%E6%99%BA%E6%BA%90%29%20%E2%9C%85) | VLA-WM | `EF3KCBYH` | arXiv 2502.21257 | 有 |
 | [VLA-WM/[CVPR 2026] Robo-Dopamine (北大-智源) ✅⭐](../Robotic/VLA-WM/%5BCVPR%202026%5D%20Robo-Dopamine%20%28%E5%8C%97%E5%A4%A7-%E6%99%BA%E6%BA%90%29%20%E2%9C%85%E2%AD%90) | VLA-WM | `DHNUTB2R` | arXiv 2512.23703 | 有 |
 | [VLA-WM/[CoRL 2025] pi0 (PI) ✅⭐](../Robotic/VLA-WM/%5BCoRL%202025%5D%20pi0%20%28PI%29%20%E2%9C%85%E2%AD%90) | VLA-WM | `SE6IGDEH` | arXiv 2410.24164 | 有 |
-| [VLA-WM/[CoRL 2025] pi0.5 (PI) ✅⭐](../Robotic/VLA-WM/%5BCoRL%202025%5D%20pi0.5%20%28PI%29%20%E2%9C%85%E2%AD%90) | VLA-WM | `FMSS72BF` | arXiv 2504.16054 | 有 |
+| [VLA-WM/[CoRL 2025 Oral] pi0.5 (PI) ✅⭐](../Robotic/VLA-WM/%5BCoRL%202025%20Oral%5D%20pi0.5%20%28PI%29%20%E2%9C%85%E2%AD%90) | VLA-WM | `FMSS72BF` | arXiv 2504.16054 | 有 |
 | [VLA-WM/[ICLR 2026] Ctrl-World (Stanford-清华) ✅⭐](../Robotic/VLA-WM/%5BICLR%202026%5D%20Ctrl-World%20%28Stanford-%E6%B8%85%E5%8D%8E%29%20%E2%9C%85%E2%AD%90) | VLA-WM | `INQBD5X9` | arXiv 2510.10125 | 有 |
 | [VLA-WM/[ICLR 2026] Pi0.6-RECAP (PI) ✅⭐](../Robotic/VLA-WM/%5BICLR%202026%5D%20Pi0.6-RECAP%20%28PI%29%20%E2%9C%85%E2%AD%90) | VLA-WM | `ZJQU4NYL` | arXiv 2511.14759 | 有 |
 | [VLA-WM/[PI 2026] MEM (PI-Stanford-Berkeley-MIT) ✅⭐](../Robotic/VLA-WM/%5BPI%202026%5D%20MEM%20%28PI-Stanford-Berkeley-MIT%29%20%E2%9C%85%E2%AD%90) | VLA-WM | `XBNWDBGX` | arXiv 2603.03596 | 有 |
