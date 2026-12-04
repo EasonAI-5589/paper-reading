@@ -3,7 +3,7 @@
 本目录系统收录 **Agent 递归自我改进（RSI）、代码/算法演化、Harness/Skill 自进化、权重×Harness 共演化、验证器共演化与 RSI 综述/元审计** 的核心论文与全景文献时间线（2026-12-03 由原 `Skill-Evolution/` 升级重构，彻底理清边界：**静态运行时框架与上下文/组件工程进 [Harness](../Harness/)，所有动态递归自改进与演化闭环进本目录 `RSI/`**）。
 
 - **全景文献时间线（242 篇，2023–2026-12-04，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
-- **已收录重点卡片（57 篇）**：4 篇综述与元审计 + 5 大 RSI 方向共 53 篇重点论文（其中 `AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、 `HSAD`、`Harness²`、`SIM`、`BaseRSI` 已完成通读与红框图解）。
+- **已收录重点卡片（57 篇）**：4 篇综述与元审计 + 5 大 RSI 方向共 53 篇重点论文（其中 `AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`BaseRSI` 已完成通读与红框图解）。
 
 > Zotero 同步状态（2026-12-03）：待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 统一补建 `Agent/RSI` collection 与条目。
 
@@ -110,7 +110,7 @@
 | ⭐ [Harness Evolution Hits a Ceiling](./%5BArxiv%202610.11655%5D%20Harness-Evolution-Ceiling%20%28Berkeley%29%20%E2%AD%90/) | arXiv 2610.11655 | **UC Berkeley** 等 | 按首触发信号拆分 Process（Harness 修）vs Content（LoRA 修），确立何时从改 Harness 切入训权重 | 基础收录 |
 | ⭐ [MASS](./%5BArxiv%202610.12176%5D%20MASS%20%28Berkeley-Sakana%20AI%29%20%E2%AD%90/) | arXiv 2610.12176 | **UC Berkeley** / **Sakana AI** | 多智能体工作流演化与高分轨迹 SFT 交替自举（27B 内化协作） | 基础收录 |
 | ⭐ [Evo²](./%5BArxiv%202610.13025%5D%20Evo2%20%28UIUC-Google%29%20%E2%AD%90/) | arXiv 2610.13025 | UIUC / **Google** 等 | 单策略双角色（Proposer+Reflector）+ EvoTIDE 交错 GRPO 权重-Harness 共演化，Polyglot `82.1%` | 基础收录 |
-| ⭐ [Terminal-RSI](./%5BArxiv%202610.22192%5D%20Terminal-RSI%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-NUS%29%20%E2%AD%90/) | arXiv 2610.22192 | **Tencent HY LLM Frontier** × NUS | 五阶段交替 RSR 自重写与评论家传承 RPR（TB-GAE + FDR + SPR），TB 2.1 达 `86.52%`、LHTB 翻倍 | 基础收录 |
+| ⭐ [Terminal-RSI](./%5BArxiv%202610.22192%5D%20Terminal-RSI%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-NUS%29%20%E2%9C%85%E2%AD%90/) | arXiv 2610.22192 | **Tencent HY LLM Frontier** × NUS | 五阶段交替 RSR 自重写与评论家传承 RPR（`FDR → SPR` + 4 步冻结校准 + `TB-GAE`），TB 2.1 `86.52%`、Hard `79.00%`、LHTB `0.37`（附开源配置与口径核验） | 已通读（含红框图解） |
 | ⭐ [Self-HPO](./%5BArxiv%202610.22791%5D%20Self-HPO%20%28Microsoft%29%20%E2%AD%90/) | arXiv 2610.22791 | **Microsoft Research** / UVA | H-step（策略自提 Harness）与 P-step（RL 训权重）交替，联合增益超两者之和（`57.8%→64.8%`） | 基础收录 |
 | [CoEvo-RSI](./%5BArxiv%202610.25078%5D%20CoEvo-RSI%20%28NUS%29/) | arXiv 2610.25078 | NUS / A*STAR 等 | 双向历史继承（Harness 演进 + checkpoint 挑选/合并 + SFT）治脑-身错配，9B 反超 DeepSeek-V4-Pro | 基础收录 |
 | ⭐ [HarnessRL](./%5BArxiv%202610.26426%5D%20HarnessRL%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) | arXiv 2610.26426 | Alibaba Tongyi ConvAI | 训练期 Harness（任务采样/rollout 指引/Rubric）随 RL 策略共演化，提 `2.8–3.1` 分且近乎腰斩步数 | 基础收录 |
