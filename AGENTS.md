@@ -20,6 +20,7 @@ python3 scripts/check_repository.py            # 提交前必跑：本地链接�
 python3 scripts/mark_paper.py "<课题>/<论文目录>" --read   # 增删目录末尾 ✅ / ⭐ 并自动修全仓相对链接（支持 --star / --unstar / --sync-read）
 python3 scripts/repo_status.py                 # Eason 问「仓库现在怎么样 / 写得怎么样」时跑，照输出讲，不凭印象答
 scripts/verify_bibtex.sh "<课题>/<论文目录>"     # 核对单篇 BibTeX
+python3 scripts/radar_arxiv.py --org google --days 30   # 按 WATCHLIST L1+L2 署名树扫 arXiv 新文并自动与本仓库对账
 python3 ~/.agents/skills/paper-reading/scripts/zot.py status   # Zotero 是否连得上
 ```
 

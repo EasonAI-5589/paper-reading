@@ -30,7 +30,7 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 - **放论文**：把 arXiv 号、DOI 或 PDF 丢给 agent，说清要「收录」还是「批读」。agent 先在 Zotero 建条目，再把笔记写进对应课题目录，读完自动提交并推到 `main`。
 - **读图**：架构图、方法图在原图副本上打编号红框逐框讲；读到画得好的图记进 [FIGURES.md](./FIGURES.md)，作为画图参考图库的候选。
 - **经验回流**：每篇读完把学到的读法、写法、画图做法记进 [LESSONS.md](./LESSONS.md)，攒够了给技能库 [agent-skills](https://github.com/EasonAI-5589/agent-skills) 开 PR。技能都在技能库，本仓库不放技能。
-- **关注追踪**：按 **「大厂前沿技术掌门人（腾讯混元/字节 Seed/Google/OpenAI/Anthropic 等）× 顶级高校实验室 PI」** 双轨组织的清单见 [WATCHLIST.md](./WATCHLIST.md)（与小红书 `xiaohongshu` 检索词表同步）。
+- **关注追踪**：按 **「国内 5+1 × 国外 7 家（L1 掌门 → L2 一线高频署名 TL）× 顶级高校 PI」** 组织的追踪树见 [WATCHLIST.md](./WATCHLIST.md)，配套一键雷达 `python3 scripts/radar_arxiv.py --org google --days 30`（配置见 [scripts/watchlist_anchors.json](./scripts/watchlist_anchors.json)）。
 - agent 的完整约定见 [AGENTS.md](./AGENTS.md)，批读格式见 [docs/batch-reading-format.md](./docs/batch-reading-format.md)。
 
 ---
@@ -257,7 +257,7 @@ paper-reading/
 ├── zotero/                          # 和 Zotero 的分工、插件清单、目录↔条目对照
 ├── zotero-export/                   # Zotero 笔记和批注的 Markdown 镜像（zot.py export 生成，不手改）
 ├── docs/batch-reading-format.md     # 批读格式与 MinerU 解析参考
-├── scripts/                         # check_repository.py、mark_paper.py、repo_status.py、verify_bibtex.sh
+├── scripts/                         # check_repository.py、mark_paper.py、radar_arxiv.py、repo_status.py、verify_bibtex.sh
 ├── AGENTS.md                        # agent 在本仓库的工作约定（CLAUDE.md 导入它）
 ├── LESSONS.md                       # 读论文学到的做法，待回流到 agent-skills
 ├── FIGURES.md                       # 读到的好图，figure-skills 参考图库候选
