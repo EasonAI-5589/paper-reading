@@ -2,7 +2,7 @@
 
 本目录系统收录 **Agent 递归自我改进（RSI）、代码/算法演化、Harness/Skill 自进化、权重×Harness 共演化、验证器共演化与 RSI 综述/元审计** 的核心论文与全景文献时间线（2026-12-03 由原 `Skill-Evolution/` 升级重构，彻底理清边界：**静态运行时框架与上下文/组件工程进 [Harness](../Harness/)，所有动态递归自改进与演化闭环进本目录 `RSI/`**）。
 
-- **全景文献时间线（230 篇，2023–2026-12-03，含 `⭐` 顶级机构精选）**：[TIMELINE.md](./TIMELINE.md)
+- **全景文献时间线（242 篇，2023–2026-12-04，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
 - **已收录重点卡片（48 篇）**：4 篇综述与元审计 + 5 大 RSI 方向共 44 篇重点论文（其中 `AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、 `HSAD`、`Harness²`、`SIM`、`BaseRSI` 已完成通读与红框图解）。
 
 > Zotero 同步状态（2026-12-03）：待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 统一补建 `Agent/RSI` collection 与条目。

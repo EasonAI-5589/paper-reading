@@ -30,7 +30,7 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 - **放论文**：把 arXiv 号、DOI 或 PDF 丢给 agent，说清要「收录」还是「批读」。agent 先在 Zotero 建条目，再把笔记写进对应课题目录，读完自动提交并推到 `main`。
 - **读图**：架构图、方法图在原图副本上打编号红框逐框讲；读到画得好的图记进 [FIGURES.md](./FIGURES.md)，作为画图参考图库的候选。
 - **经验回流**：每篇读完把学到的读法、写法、画图做法记进 [LESSONS.md](./LESSONS.md)，攒够了给技能库 [agent-skills](https://github.com/EasonAI-5589/agent-skills) 开 PR。技能都在技能库，本仓库不放技能。
-- **关注追踪**：按 Agent / Infra / Model 分域的重点学者与实验室清单见 [WATCHLIST.md](./WATCHLIST.md)（与小红书 `xiaohongshu` 检索词表同步）。
+- **关注追踪**：按 **「大厂前沿技术掌门人（腾讯混元/字节 Seed/Google/OpenAI/Anthropic 等）× 顶级高校实验室 PI」** 双轨组织的清单见 [WATCHLIST.md](./WATCHLIST.md)（与小红书 `xiaohongshu` 检索词表同步）。
 - agent 的完整约定见 [AGENTS.md](./AGENTS.md)，批读格式见 [docs/batch-reading-format.md](./docs/batch-reading-format.md)。
 
 ---
@@ -41,14 +41,14 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 所有和 Agent 及底层大模型架构相关的论文都收在 [`Agent/`](./Agent/) 下，按 7 个子方向归类；收什么/不收什么见 [Agent/README.md](./Agent/README.md)。
 
 #### 🏗️ Foundation Models（大厂模型架构与技术报告）
-大厂旗舰底座模型的架构创新（注意力/MoE/长上下文）与 Agentic 后训练技术报告（Kimi、DeepSeek、Qwen、Claude、Gemini 等）；目录说明见 [Agent/Foundation-Models/README.md](./Agent/Foundation-Models/README.md)。
+大厂旗舰底座模型的架构创新（注意力/MoE/长上下文）与 Agentic 后训练技术报告（Kimi、DeepSeek、Qwen、ByteDance Seed、Tencent Hunyuan、Claude、Gemini 等）；目录说明见 [Agent/Foundation-Models/README.md](./Agent/Foundation-Models/README.md)。
 
 | 论文 | 发布 | 机构 | 核心架构 / 技术亮点 |
 |------|------|------|----------------------|
-| *待收录* | — | — | 准备收录 Kimi / DeepSeek / Qwen 等大厂架构级论文 |
+| *待收录* | — | — | 准备收录 Kimi / DeepSeek / Qwen / ByteDance Seed / Tencent Hunyuan 等大厂架构级论文 |
 
 #### 🧬 RSI（递归自我改进与自演化，48 篇）
-涵盖 RSI 综述与元审计（4 篇）及五大方向：代码/算法演化（5）、自指元改进（5）、冻结权重 Harness/Skill 自改进（20）、Harness×权重协同演化（8）、验证器共演化与祛魅门控（6）；完整分节地图、七大可复用机制与推荐阅读顺序见 [Agent/RSI/README.md](./Agent/RSI/README.md)，230 篇全景时间线见 [TIMELINE.md](./Agent/RSI/TIMELINE.md)。
+涵盖 RSI 综述与元审计（4 篇）及五大方向：代码/算法演化（5）、自指元改进（5）、冻结权重 Harness/Skill 自改进（20）、Harness×权重协同演化（8）、验证器共演化与祛魅门控（6）；完整分节地图、七大可复用机制与推荐阅读顺序见 [Agent/RSI/README.md](./Agent/RSI/README.md)，242 篇全景时间线见 [TIMELINE.md](./Agent/RSI/TIMELINE.md)。
 
 | 论文 | 会议 / ID | 方向与核心机制 |
 |------|-----------|----------------|
