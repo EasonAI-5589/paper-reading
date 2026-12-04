@@ -406,10 +406,10 @@
       "tracks": [
         {
           "id": "seed-corporate",
-          "label": "ByteDance Seed (Model Cards & Flagship Reports)",
+          "label": "ByteDance Seed & Seedance (Model Cards & Flagship Reports)",
           "repo_dirs": ["Agent/Foundation-Models"],
-          "query": "au:\"Bytedance Seed\" OR au:\"ByteDance Seed\"",
-          "author_match_any": ["Bytedance Seed", "ByteDance Seed"]
+          "query": "au:\"Bytedance Seed\" OR au:\"ByteDance Seed\" OR au:\"Team Seedance\"",
+          "author_match_any": ["Bytedance Seed", "ByteDance Seed", "Team Seedance"]
         },
         {
           "id": "seed-l2-agent-rl",

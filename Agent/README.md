@@ -6,7 +6,7 @@ Agent 是本仓库与 [Robotic](../Robotic/) 并列的两大长期主线之一�
 
 | 子方向 | 收什么 | 不收什么 |
 |---|---|---|
-| [Foundation-Models](./Foundation-Models/) | 大厂旗舰底座模型的架构级论文与系统技术报告（如 Kimi、DeepSeek、Qwen、Claude、Gemini 的注意力/MoE/长上下文/Agentic 后训练） | 纯外置记忆或测试时权重记忆进 Memory；纯运行时框架进 Harness |
+| [Foundation-Models](./Foundation-Models/) | 近一年大厂旗舰底座的技术报告与底层架构（DeepSeek、Kimi、Qwen、ByteDance Seed & Seedance、腾讯混元、GLM-5、MiniMax-M2、Gemma 4：注意力/MoE/残差/原生多模态与音视频世界生成/Agentic 后训练） | 纯外置记忆或测试时权重记忆进 Memory；纯运行时框架进 Harness |
 | [RSI](./RSI/) | 递归自我改进（RSI）全谱系：综述与元审计、代码/算法演化（AlphaEvolve 系）、自指元改进、冻结权重 Harness/Skill 自改进、Harness×权重协同演化、验证器共演化与防退化门控 | 静态/运行时 Harness 设计与上下文工程进 Harness；纯记忆存取进 Memory |
 | [Harness](./Harness/) | Agent 静态/运行时框架、上下文工程（压缩、KV 复用，含通用 AI 科研文献压缩 `InsightPro`）、组件解剖与执行期防静默错误校验 | 动态闭环改写 Harness/Skill/权重的递归自改进进 RSI；纯记忆存储检索进 Memory |
 | [Memory](./Memory/) | Agent 记忆系统全谱系：外置/架构记忆、参数化记忆与 TTT（Fast Weights）、隐式空间（Latent）记忆与推理 | 大厂通用底座架构技术报告进 Foundation-Models |

@@ -40,12 +40,17 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 ### 🤖 Agent（长期主线）
 所有和 Agent 及底层大模型架构相关的论文都收在 [`Agent/`](./Agent/) 下，按 7 个子方向归类；收什么/不收什么见 [Agent/README.md](./Agent/README.md)。
 
-#### 🏗️ Foundation Models（大厂模型架构与技术报告，1 篇）
-大厂旗舰底座模型的架构创新（注意力/MoE/长上下文）与 Agentic 后训练技术报告（Kimi、DeepSeek、Qwen、ByteDance Seed、Tencent Hunyuan、Claude、Gemini 等）；目录说明见 [Agent/Foundation-Models/README.md](./Agent/Foundation-Models/README.md)。
+#### 🏗️ Foundation Models（近一年大厂模型架构与技术报告，24 篇）
+2025-12 – 2026-12 大厂旗舰语言/Agentic 底座（10）、原生全模态与音视频世界生成（4）及注意力/MoE/残差/后训练架构（10）；完整分节总表见 [Agent/Foundation-Models/README.md](./Agent/Foundation-Models/README.md)。
 
-| 论文 | 发布 | 机构 | 核心架构 / 技术亮点 |
-|------|------|------|----------------------|
-| ⭐ [Seed2.0 Model Card](./Agent/Foundation-Models/%5BArxiv%202607.00248%5D%20Seed2.0%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) | arXiv 2607.00248 | **ByteDance Seed** | **前瞻性评测牵引的旗舰底座**（基础收录）- 重点攻克长尾知识与复杂指令遵循，强化推理、视觉与搜索能力 |
+| 方向 / 代表条目 | 发布 | 机构 | 核心架构与技术亮点 |
+|---|---|---|---|
+| ⭐ [Seed2.0](./Agent/Foundation-Models/%5BArxiv%202607.00248%5D%20Seed2.0%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) · ⭐ [Seed1.8](./Agent/Foundation-Models/%5BArxiv%202603.20633%5D%20Seed1.8%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) | 2607 / 2603 | **ByteDance Seed** | **旗舰 Agentic 底座** - 前瞻性真实评测牵引长尾知识与复杂指令，统一搜索/代码/GUI 接口与可配置思考模式 |
+| ⭐ [DeepSeek-V4.1-Flash](./Agent/Foundation-Models/%5BArxiv%202609.19969%5D%20DeepSeek-V4.1-Flash%20%28DeepSeek%29%20%E2%AD%90/) · ⭐ [V4](./Agent/Foundation-Models/%5BArxiv%202606.19348%5D%20DeepSeek-V4%20%28DeepSeek%29%20%E2%AD%90/) · ⭐ [V3.2](./Agent/Foundation-Models/%5BArxiv%202512.02556%5D%20DeepSeek-V3.2%20%28DeepSeek%29%20%E2%AD%90/) | 2609 / 2606 / 2512 | **DeepSeek** | **百万上下文极致效率** - `CED` 非对称激活（Prefill 8B/Decode 16B）+ `CSA2`+FP4 将 HBM KV 压至 1/4、`V4` 1M 窗 FLOPs 降至 27% |
+| ⭐ [Kimi K3](./Agent/Foundation-Models/%5BArxiv%202607.24653%5D%20Kimi-K3%20%28Kimi%29%20%E2%AD%90/) · ⭐ [Kimi K2.5](./Agent/Foundation-Models/%5BArxiv%202602.02276%5D%20Kimi-K2.5%20%28Kimi%29%20%E2%AD%90/) | 2607 / 2602 | **Moonshot AI (Kimi)** | **2.8T-A104B + Agent Swarm** - `KDA`+`AttnRes`+`LatentMoE` 提 2.5× 缩放效率，并发 Swarm 降延迟 4.5× |
+| ⭐ [Hunyuan-A13B](./Agent/Foundation-Models/%5BArxiv%202609.27284%5D%20Hunyuan-A13B%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) · ⭐ [GLM-5](./Agent/Foundation-Models/%5BArxiv%202602.15763%5D%20GLM-5%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/) · ⭐ [MiniMax-M2](./Agent/Foundation-Models/%5BArxiv%202605.26494%5D%20MiniMax-M2%20%28MiniMax%29%20%E2%AD%90/) | 2609 / 2602 / 2605 | **Tencent** / **Zhipu** / **MiniMax** | **轻量高效与异步 Agent RL** - 80B-A13B 快慢双模 CoT / `GLM-5` 异步解耦 RL / `M2`（9.8B 激活）`Forge` 与自改脚手架 |
+| ⭐ [Seedance 2.0](./Agent/Foundation-Models/%5BArxiv%202604.14148%5D%20Seedance-2.0%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) · ⭐ [1.5 Pro](./Agent/Foundation-Models/%5BArxiv%202512.13507%5D%20Seedance-1.5-Pro%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) · ⭐ [Qwen3.8-Omni](./Agent/Foundation-Models/%5BArxiv%202609.25611%5D%20Qwen3.8-Omni%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) · ⭐ [Gemma 4](./Agent/Foundation-Models/%5BArxiv%202607.02770%5D%20Gemma-4%20%28DeepMind%29%20%E2%AD%90/) | 2604 / 2512 / 2609 / 2607 | **Seed** / **Qwen** / **DeepMind** | **原生全模态与音视频世界生成** - Seedance 四模态联合参考音画生成 / `Qwen3.8-Omni`+`Live-Harness` / `Gemma 4` 12B encoder-free |
+| ⭐ [Qwen3.8-Next](./Agent/Foundation-Models/%5BArxiv%202608.30320%5D%20Qwen3.8-Next-Arch%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) · ⭐ [mHC](./Agent/Foundation-Models/%5BArxiv%202512.24880%5D%20mHC%20%28DeepSeek%29%20%E2%AD%90/) · ⭐ [Engram](./Agent/Foundation-Models/%5BArxiv%202601.07372%5D%20Conditional-Memory-Engram%20%28DeepSeek-%E5%8C%97%E5%A4%A7%29%20%E2%AD%90/) · ⭐ [AttnRes](./Agent/Foundation-Models/%5BArxiv%202603.15031%5D%20Attention-Residuals%20%28Kimi%29%20%E2%AD%90/) · ⭐ [KDA+](./Agent/Foundation-Models/%5BArxiv%202611.34051%5D%20KDA-Plus%20%28Kimi%29%20%E2%AD%90/) · ⭐ [ID Balancing](./Agent/Foundation-Models/%5BArxiv%202609.39137%5D%20ID-Balancing%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) · ⭐ [T⁵](./Agent/Foundation-Models/%5BArxiv%202609.32791%5D%20T5-Twin-Critic%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) · ⭐ [HiLS](./Agent/Foundation-Models/%5BArxiv%202607.02980%5D%20HiLS-Attention%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) | 2512 – 2611 | **Qwen** / **DeepSeek** / **Kimi** / **Hunyuan** | **底层架构与训推系统（共 10 篇）** - 混合 GDN+QSA / `mHC`&`AttnRes` 残差重构 / `Engram` 主机查表 / `KDA+` $O(\sqrt{T})$ 稳定态 / MoE PID 控制 / `T⁵` 强化中训练（另含 [DSpark](./Agent/Foundation-Models/%5BArxiv%202607.05147%5D%20DSpark%20%28DeepSeek-%E5%8C%97%E5%A4%A7%29/)、[FlashQLA](./Agent/Foundation-Models/%5BArxiv%202611.32039%5D%20FlashQLA%20%28%E9%98%BF%E9%87%8CQwen%29/)） |
 
 #### 🧬 RSI（递归自我改进与自演化，57 篇）
 涵盖 RSI 综述与元审计（4 篇）及五大方向：代码/算法演化（5）、自指元改进（5）、冻结权重 Harness/Skill 自改进（25）、Harness×权重协同演化（11）、验证器共演化与祛魅门控（7）；完整分节地图、七大可复用机制与推荐阅读顺序见 [Agent/RSI/README.md](./Agent/RSI/README.md)，242 篇全景时间线见 [TIMELINE.md](./Agent/RSI/TIMELINE.md)。
@@ -242,7 +247,7 @@ VLA 实时推理加速 - Action Chunking 的异步执行与校正
 paper-reading/
 ├── Agent/                           # 主线 1：Agent 与大厂底层模型架构（7 个子方向）
 │   ├── README.md                    # Agent 主线地图：子方向怎么分、新论文放哪
-│   ├── Foundation-Models/           # 大厂旗舰模型架构与技术报告（Kimi / DeepSeek / Qwen 等）
+│   ├── Foundation-Models/           # 近一年大厂旗舰模型架构与技术报告（DeepSeek / Kimi / Qwen / Seed & Seedance / 混元等）
 │   ├── RSI/                         # 递归自我改进（RSI）全谱系：综述/代码演化/自指/Harness×权重共演化
 │   ├── Harness/                     # 静态/运行时框架、上下文工程（含 InsightPro）与防静默错误校验
 │   ├── Memory/                      # 外置记忆 + 参数化记忆/TTT + 隐式记忆（三合一）
