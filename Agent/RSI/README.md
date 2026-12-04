@@ -3,7 +3,7 @@
 本目录系统收录 **Agent 递归自我改进（RSI）、代码/算法演化、Harness/Skill 自进化、权重×Harness 共演化、验证器共演化与 RSI 综述/元审计** 的核心论文与全景文献时间线（2026-12-03 由原 `Skill-Evolution/` 升级重构，彻底理清边界：**静态运行时框架与上下文/组件工程进 [Harness](../Harness/)，所有动态递归自改进与演化闭环进本目录 `RSI/`**）。
 
 - **全景文献时间线（242 篇，2023–2026-12-04，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
-- **已收录重点卡片（48 篇）**：4 篇综述与元审计 + 5 大 RSI 方向共 44 篇重点论文（其中 `AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、 `HSAD`、`Harness²`、`SIM`、`BaseRSI` 已完成通读与红框图解）。
+- **已收录重点卡片（57 篇）**：4 篇综述与元审计 + 5 大 RSI 方向共 53 篇重点论文（其中 `AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、 `HSAD`、`Harness²`、`SIM`、`BaseRSI` 已完成通读与红框图解）。
 
 > Zotero 同步状态（2026-12-03）：待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 统一补建 `Agent/RSI` collection 与条目。
 
@@ -39,7 +39,7 @@
 
 ---
 
-## 重点论文收录（48 篇）
+## 重点论文收录（57 篇）
 
 ### 0. 综述与元审计（4 篇）
 
@@ -70,7 +70,7 @@
 | [RSI-Opt](./%5BArxiv%202610.32026%5D%20RSI-Opt/) | arXiv 2610.32026 | Purdue 等 | 面向模型训练的 RSI 优化器 Agent，演化 Prompt/手册/代码库/决策节拍，PDE 误差降 `2.7×–8.8×` | 基础收录 |
 | [SIM](./%5BArxiv%202611.18856%5D%20SIM%20%E2%9C%85/) | arXiv 2611.18856 | Google Cloud AI / DeepMind | 面向优化器的按根因结构化自改进记忆，跨数据与跨模型续跑全胜 | 已通读（含红框图解） |
 
-### 3. 冻结权重 Harness / Skill 自改进（20 篇）
+### 3. 冻结权重 Harness / Skill 自改进（25 篇）
 
 | 论文 | 发表 / ID | 机构 / 作者 | 核心机制 | 状态 |
 | --- | --- | --- | --- | --- |
@@ -78,7 +78,10 @@
 | [ReasoningBank](./%5BICLR%202026%5D%20ReasoningBank/) | ICLR 2026 (`2509.25140`) | Google Cloud AI Research | 测试题流自评成败并提炼通用策略记忆，固定检索框架对照四种经验载体 | 基础收录 |
 | [AutoHarness](./%5BArxiv%202603.03329%5D%20AutoHarness%20%E2%9C%85/) | arXiv 2603.03329 | Google DeepMind | 汤普森采样树搜索合成代码护栏/纯代码策略，145 题自测 100% 合法，Flash 反超 Pro | 已通读（含红框图解） |
 | [Meta-Harness](./%5BArxiv%202603.28052%5D%20Meta-Harness/) | arXiv 2603.28052 | Stanford / KRAFTON | 保留全量历史源码与原始轨迹，由编码 Agent 自主翻日志端到端改写 Harness | 基础收录 |
+| [AHE (NexAU-AHE)](./%5BArxiv%202604.25850%5D%20AHE/) | arXiv 2604.25850 | Fudan / PKU / 奇绩智峰 | 组件文件化 + 分层轨迹语料 + 可证伪预测决策三层可观测闭环，TB2 `69.7%→77.0%` 且跨家族迁移 | 基础收录 |
 | [Self-Harness](./%5BArxiv%202606.09498%5D%20Self-Harness/) | arXiv 2606.09498 | Shanghai AI Lab | 同模型聚类失败证据包、逐处局部改写 + 零退步回归门禁 | 基础收录 |
+| [HarnessX](./%5BArxiv%202606.14249%5D%20HarnessX/) | arXiv 2606.14249 | Darwin Agent Team | 原语替换代数 + AEGIS 符号/RL 对偶演化，五基准均增 `+14.5%`（`RRSI` 先驱基线） | 基础收录 |
+| [TTHE](./%5BArxiv%202607.08124%5D%20TTHE/) | arXiv 2607.08124 | HKBU / USTC / HKGAI / TCL | 无标签测试批测试时 Harness 种群演化与代理筛选，6 基准胜固定 ReAct | 基础收录 |
 | [RHI](./%5BArxiv%202607.15524%5D%20RHI/) | arXiv 2607.15524 | Sakana AI / UC Berkeley | 成对历史反馈递归改 Harness，低推理设置反超满推理并省 60% 成本 | 基础收录 |
 | [JIT-Agent](./%5BArxiv%202608.25593%5D%20JIT-Agent%20%E2%9C%85/) | arXiv 2608.25593 | NUS / EverMind AI / NTU | 训练 27B 生成器按题现写四模块 Harness（写 → 修 → Evo-GDPO），执行模型冻结 | 已通读（含红框图解） |
 | [RSIAgent](./%5BArxiv%202609.15364%5D%20RSIAgent/) | arXiv 2609.15364 | UCSD 等 | 免训练 Curriculum-Actor-Verifier + broad-then-deep 自主探索因果记忆，Kimi-K3/GLM-5.3 反超 GPT-6 | 基础收录 |
@@ -86,6 +89,7 @@
 | [HSAD](./%5BArxiv%202610.13000%5D%20HSAD%20%E2%9C%85/) | arXiv 2610.13000 | Samaya AI | 多臂探索 + 见真值教师写指导蒸馏给 8B 顾问实时注入冻结执行器，FrontierFinance `52.9%→56.6%` | 已通读（含红框图解） |
 | [Harness²](./%5BArxiv%202610.14224%5D%20Harness2%20%E2%9C%85/) | arXiv 2610.14224 | Northwestern / Google Cloud AI | 无判分器逐题双轨提议（INV/DOM）+ 行为对比合成 + 经验库，三基准四配置全线涨分 | 已通读（含红框图解） |
 | [Harmony Harness](./%5BArxiv%202610.15150%5D%20Harmony-Harness/) | arXiv 2610.15150 | Google Cloud AI / DeepMind | 多目标帕累托分解 + 通用机制与环境适配因子化组合演化 | 基础收录 |
+| [RiseHarness](./%5BArxiv%202610.27435%5D%20RiseHarness/) | arXiv 2610.27435 | Tencent HY LLM Frontier 等 | 专抓同配置时成时败临界题做成功参照诊断，并结合内部监控追踪与跨开源框架借实现演化 | 基础收录 |
 | [MaD-RSI](./%5BArxiv%202610.28201%5D%20MaD-RSI/) | arXiv 2610.28201 | Yu Cui 等 | Model-as-Data：将多异构 LLM 的差异化失败轨迹作为训练证据优化跨模型共享 Harness | 基础收录 |
 | [GUARD](./%5BArxiv%202611.23476%5D%20GUARD/) | arXiv 2611.23476 | Google Cloud AI Research | 执行前自检项 + 方向性 Regret + Soft-HURT 门控防持续进化回归与膨胀 | 基础收录 |
 | [HyperHarness](./%5BArxiv%202611.29062%5D%20HyperHarness/) | arXiv 2611.29062 | Notre Dame / UCSB / Microsoft | 共享历史→Harness 生成器单遍按对象合成个性化代码 Harness（省 90% Token） | 基础收录 |
@@ -94,26 +98,31 @@
 | [TransHarness](./%5BArxiv%202611.33757%5D%20TransHarness/) | arXiv 2611.33757 | Tianze Xia 等 | 同题成败对比演化「触发条件-诊断指导」策略 + 跨任务回放防过拟合 | 基础收录 |
 | [MASH](./%5BArxiv%202611.38998%5D%20MASH/) | arXiv 2611.38998 | NUS / USTC / CMU / PolyU | 沿 Node/Edge/Graph 三层做信息缺口根因去重诊断与渐进筛查 | 基础收录 |
 | [MESH](./%5BArxiv%202612.00733%5D%20MESH/) | arXiv 2612.00733 | GWU 等 | 显式全局假设信念（Beliefs）与候选解双层共演化，MLGym & MLE-bench 19 题拿 17 项第一 | 基础收录 |
+| [SKILLTIDE](./%5BArxiv%202612.04441%5D%20SKILLTIDE/) | arXiv 2612.04441 | Wuhan U. / Tencent TEG / CUHK | 30 团队 1,277 MAU 半年实证：执行回执用例构建 + 局部受控演化 + 读写分离持续回归，缺陷率 `15.29%→3.05%` | 基础收录 |
 
-### 4. Harness × 模型权重协同演化（8 篇）
+### 4. Harness × 模型权重协同演化（11 篇）
 
 | 论文 | 发表 / ID | 机构 / 作者 | 核心机制 | 状态 |
 | --- | --- | --- | --- | --- |
 | ⭐ [TTT-Discover](./%5BArxiv%202601.16175%5D%20TTT-Discover%20%E2%9C%85/) | arXiv 2601.16175 | Stanford / Together AI / UC Berkeley 等 | 单题测试时 RL：KL 约束熵目标 $J_\beta(\theta)$ 专冲最大值 + `max`-`PUCT` 复用高分代码状态 + 在线 LoRA 更新，开源权重反超 AlphaEvolve | 已通读（含红框图解） |
+| [Environment Evolution](./%5BArxiv%202609.04128%5D%20Environment-Evolution/) | arXiv 2609.04128 | Tencent Hunyuan Team | 从多轮目标推导三维难度 + 多智能体 Harness 离策略进化高难环境供给长程 RL，TB 2.1 提 `+14.4~+18.0 pp` | 基础收录 |
+| [Recursive Self-Rewrite](./%5BArxiv%202610.02826%5D%20Recursive-Self-Rewrite/) | arXiv 2610.02826 | Tencent HY LLM Frontier 等 | 特化 Harness 搜出难题解经 Planner–Critic 提炼 Runbook 并在通用 Harness 重走蒸馏 11K 轨，TB2 `57.0%→74.2%` | 基础收录 |
 | [Harness Evolution Hits a Ceiling](./%5BArxiv%202610.11655%5D%20Harness-Evolution-Ceiling/) | arXiv 2610.11655 | UC Berkeley 等 | 按首触发信号拆分 Process（Harness 修）vs Content（LoRA 修），确立何时从改 Harness 切入训权重 | 基础收录 |
 | [MASS](./%5BArxiv%202610.12176%5D%20MASS/) | arXiv 2610.12176 | UC Berkeley / Sakana AI | 多智能体工作流演化与高分轨迹 SFT 交替自举（27B 内化协作） | 基础收录 |
 | [Evo²](./%5BArxiv%202610.13025%5D%20Evo2/) | arXiv 2610.13025 | UIUC / Google 等 | 单策略双角色（Proposer+Reflector）+ EvoTIDE 交错 GRPO 权重-Harness 共演化，Polyglot `82.1%` | 基础收录 |
+| [Terminal-RSI](./%5BArxiv%202610.22192%5D%20Terminal-RSI/) | arXiv 2610.22192 | Tencent HY LLM Frontier × NUS | 五阶段交替 RSR 自重写与评论家传承 RPR（TB-GAE + FDR + SPR），TB 2.1 达 `86.52%`、LHTB 翻倍 | 基础收录 |
 | [Self-HPO](./%5BArxiv%202610.22791%5D%20Self-HPO/) | arXiv 2610.22791 | Microsoft Research / UVA | H-step（策略自提 Harness）与 P-step（RL 训权重）交替，联合增益超两者之和（`57.8%→64.8%`） | 基础收录 |
 | [CoEvo-RSI](./%5BArxiv%202610.25078%5D%20CoEvo-RSI/) | arXiv 2610.25078 | NUS / A*STAR 等 | 双向历史继承（Harness 演进 + checkpoint 挑选/合并 + SFT）治脑-身错配，9B 反超 DeepSeek-V4-Pro | 基础收录 |
 | [HarnessRL](./%5BArxiv%202610.26426%5D%20HarnessRL/) | arXiv 2610.26426 | Alibaba Tongyi ConvAI | 训练期 Harness（任务采样/rollout 指引/Rubric）随 RL 策略共演化，提 `2.8–3.1` 分且近乎腰斩步数 | 基础收录 |
 | [BaseRSI](./%5BArxiv%202611.24578%5D%20BaseRSI%20%E2%9C%85/) | arXiv 2611.24578 | CUHK-Shenzhen / NUS 等 | 外层进化 Harness、内层免反传写进 VLM 权重（注：实测约 2/3 增益来自提高看图分辨率） | 已通读（含红框图解） |
 
-### 5. 验证器共演化 & RSI 祛魅 / 组合门控（6 篇）
+### 5. 验证器共演化 & RSI 祛魅 / 组合门控（7 篇）
 
 | 论文 | 发表 / ID | 机构 / 作者 | 核心机制 | 状态 |
 | --- | --- | --- | --- | --- |
 | [Rethinking Harness Evolution](./%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution/) | arXiv 2607.12227 | UW 等 | 等预算简单搜索基线 + 严格三切分测试，检验新题真实净收益 | 基础收录 |
 | [UCoE](./%5BArxiv%202610.17609%5D%20UCoE/) | arXiv 2610.17609 | PSU / OSU 等 | 免训练演化可执行验证器程序 + Harness 状态，用最弱对比族分辨力（driving capacity）门控 | 基础收录 |
+| [More Memory, Worse Agents](./%5BArxiv%202610.27406%5D%20More-Memory-Worse-Agents/) | arXiv 2610.27406 | Indiana U. × Tencent HY | 揭示持久化规则/摘要引爆 Error Reproduction 环；提出只存原始轨迹、提示按需合成用后即焚的 Anti-Persistence | 基础收录 |
 | [Which Failure Does an Intervention Repair?](./%5BArxiv%202611.29290%5D%20Which-Failure-Intervention-Repairs/) | arXiv 2611.29290 | Zihan Jin 等 | 90 万条轨迹控制变量审计：揭示干预非加性、自进化 Skill 天花板与 20 题模型路由 | 基础收录 |
 | [When Skills Fail to Compose](./%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/) | arXiv 2611.34398 | Yan Lin 等 | 评测技能间组合兼容性与保持率：显式多步接口远稳于单步隐式叠加 | 基础收录 |
 | [Self-Regression-Test](./%5BArxiv%202611.36802%5D%20Self-Regression-Test/) | arXiv 2611.36802 | Xinjian Yi 等 | 为每个 Skill 配持久正负向行为契约回归套件，大幅抑制改写退化 | 基础收录 |

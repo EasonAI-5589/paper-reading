@@ -1,8 +1,8 @@
 # Agent 评测与基准文献时间线（69 篇）
 
-整理日期：2026-12-04（共 **69 篇**：含本目录 **30 篇**重点卡片/通读精读 + **19 篇**源自 [RSI 时间线](../RSI/TIMELINE.md) 的自进化/记忆基准交叉条目 + **20 篇**支柱与衍生工作对照条目；其中 `⭐` 标注代表性谱系、大厂掌门人主导与高影响工作 **38 篇**）。
+整理日期：2026-12-04（共 **69 篇**：含本目录 **35 篇**重点卡片/通读精读 + **19 篇**源自 [RSI 时间线](../RSI/TIMELINE.md) 的自进化/记忆基准交叉条目 + **15 篇**支柱与衍生工作对照条目；其中 `⭐` 标注代表性谱系、大厂掌门人主导与高影响工作 **38 篇**）。
 
-- 本目录导览与 30 篇逐篇卡片见 [README.md](./README.md)；大厂掌门人追踪见 [../../WATCHLIST.md](../../WATCHLIST.md)；自进化方法侧全景见 [RSI/TIMELINE.md](../RSI/TIMELINE.md)；强关联跨子方向代表作参见 [RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/)（Harness 运行时静默错误审计）与 [HSAD](../RSI/%5BArxiv%202610.13000%5D%20HSAD%20%E2%9C%85/)（结构化建议蒸馏回归对照）。
+- 本目录导览与 37 篇逐篇卡片见 [README.md](./README.md)；大厂掌门人追踪见 [../../WATCHLIST.md](../../WATCHLIST.md)；自进化方法侧全景见 [RSI/TIMELINE.md](../RSI/TIMELINE.md)；强关联跨子方向代表作参见 [RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/)（Harness 运行时静默错误审计）与 [HSAD](../RSI/%5BArxiv%202610.13000%5D%20HSAD%20%E2%9C%85/)（结构化建议蒸馏回归对照）。
 
 ---
 
@@ -11,7 +11,7 @@
 ### 1. Terminal-Bench / Harbor / SkillsBench / Harness 评测核心生态（6 篇）
 - **2026-01** [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench%20%E2%9C%85/)（Stanford / Laude / Anthropic 等，ICLR 2026，`arXiv:2601.11868`）— 89 道端到端容器 CLI 高难任务、Harbor 执行器与纯终端中立基线 `Terminus 2`
 - **2026-02** [SkillsBench](./%5BNeurIPS%202026%5D%20SkillsBench/)（UC Berkeley / Stanford / CMU / OSU / BenchFlow，NeurIPS 2026，`arXiv:2602.12670`）— 87 题容器化 `No Skills vs Curated Skills` 配对基准（+16.6 pp，自生成 Skill 全线负收益）
-- **2026-08** [HarnessOpt-Bench](https://arxiv.org/abs/2608.06301)（Scale AI，`arXiv:2608.06301`）— 专门评测不同 LLM 充当外层优化器自动改写 Agent Harness 的能力差异
+- **2026-08** [HarnessOpt-Bench](./%5BArxiv%202608.06301%5D%20HarnessOpt-Bench/)（Scale AI，`arXiv:2608.06301`）— 专门评测不同 LLM 充当外层优化器自动改写 Agent Harness 的能力差异
 - **2026-09** [Harbor-Index](./%5BNeurIPS%202026%5D%20Harbor-Index%20%E2%9C%85/)（Harbor Team / Cornell Tech / PKU 等，NeurIPS 2026，`arXiv:2609.04298`）— 93 适配器统一框架、54 基准 ~30 万轨迹方差拆解与 82 题精选元基准
 - **2026-09** [Terminal-Hardness-Audit](./%5BArxiv%202609.26826%5D%20Terminal-Hardness-Audit/)（`arXiv:2609.26826`）— 对 125 道全败任务与 555 个被拒 PR 做裁决审计，区分真难（62.4%）与坏 Oracle / 基建故障 / 可作弊假难
 - **2026-11** [Benchmarks as Software](./%5BArxiv%202611.08417%5D%20Benchmarks-as-Software/)（Stanford / Cornell，`arXiv:2611.08417`）— 持续审计修补 TB 2.0 中 28/89 题形成 TB 2.1，揭露 32× 放宽超时后 Harness 差距几乎抹平
@@ -53,11 +53,11 @@
 - **2026-12** [Leaderboard-Harness-Audit](./%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit%20%E2%9C%85/)（UW 等，`arXiv:2612.00693`）— 二部图 2×2 方阵审计 TB 2.0 与 SWE-bench Top-20（版本/时间筛选后模型特异性可辨识率均归零 `0/17`、`0/13`）
 
 ### 6. 字节跳动 Seed & 腾讯混元前沿基准（5 篇）
-- **2026-02** [CL-bench](https://arxiv.org/abs/2602.03587)（Tencent Hunyuan × 复旦 NLP，姚顺雨参与，`arXiv:2602.03587`，续作 `CL-bench Life` `2604.27043`）— 剥离预训练记忆评测从上下文即时学习新规则/新知识的能力（1,899 题 / 31,607 Rubric，前沿均值仅 `17.2%`）
-- **2026-06** [PhoneHarness](https://arxiv.org/abs/2606.14832)（Tencent Hunyuan，胡瀚主导，`arXiv:2606.14832`）— 移动端 GUI + 设备端 CLI + MCP 工具混合动作 Harness 与副作用可审计基准
-- **2026-07** [EdgeBench](https://arxiv.org/abs/2607.05155)（ByteDance Seed，`arXiv:2607.05155`）— 134 题 $\ge 12$ 小时真实科研/SWE/数学/游戏环境持续学习基准（~38,000 小时交互测出 log-sigmoid 扩展律）
-- **2026-09** [HarnessDev](https://arxiv.org/abs/2609.01437)（ByteDance Seed × SUTD × Georgia Tech，`arXiv:2609.01437`）— 反向评测模型从极简种子自建（Creation）与迭代演化（Evolution）自身可运行 Harness 的能力（2,207 题）
-- **2026-10** [LHTB 2.0](https://arxiv.org/abs/2610.14146)（Tencent HY LLM Frontier，`arXiv:2610.14146`）— 77 题 / 13 域 3 小时进程检查点与密集进度阶梯终端长程基准
+- **2026-02** [CL-bench](./%5BArxiv%202602.03587%5D%20CL-bench/)（Tencent Hunyuan × 复旦 NLP，姚顺雨参与，`arXiv:2602.03587`，续作 `CL-bench Life` `2604.27043`）— 剥离预训练记忆评测从上下文即时学习新规则/新知识的能力（1,899 题 / 31,607 Rubric，前沿均值仅 `17.2%`）
+- **2026-06** [PhoneHarness](../Harness/%5BArxiv%202606.14832%5D%20PhoneHarness/)（Tencent Hunyuan，胡瀚主导，`arXiv:2606.14832`）— 移动端 GUI + 设备端 CLI + MCP 工具混合动作 Harness 与副作用可审计基准
+- **2026-07** [EdgeBench](./%5BArxiv%202607.05155%5D%20EdgeBench/)（ByteDance Seed，`arXiv:2607.05155`）— 134 题 $\ge 12$ 小时真实科研/SWE/数学/游戏环境持续学习基准（~38,000 小时交互测出 log-sigmoid 扩展律）
+- **2026-09** [HarnessDev](./%5BArxiv%202609.01437%5D%20HarnessDev/)（ByteDance Seed × SUTD × Georgia Tech，`arXiv:2609.01437`）— 反向评测模型从极简种子自建（Creation）与迭代演化（Evolution）自身可运行 Harness 的能力（2,207 题）
+- **2026-10** [LHTB 2.0](./%5BArxiv%202610.14146%5D%20LHTB-2.0/)（Tencent HY LLM Frontier，`arXiv:2610.14146`）— 77 题 / 13 域 3 小时进程检查点与密集进度阶梯终端长程基准
 
 ---
 
@@ -75,7 +75,7 @@
 
 ## 全部文献时间线（共 69 篇）
 
-> 说明：凡本仓库 `Agent/Evaluation-Benchmark/` 已建档的 **30 篇**均在标题后附本地相对链接（`本地通读` = 8 篇全文+红框/图解精读；`本地卡片` = 22 篇结构化收录卡片）。
+> 说明：凡本仓库 `Agent/Evaluation-Benchmark/` 已建档并收入本时间线的 **35 篇**均在标题后附本地相对链接（`本地通读` = 8 篇全文+红框/图解精读；`本地卡片` = 27 篇结构化收录卡片；另有 `PhoneHarness` 卡片归入 `Agent/Harness/` 并附跨目录链接）。
 
 ### 2023–2024 年（7 篇）
 
@@ -118,7 +118,7 @@
 | 2026-01-26 | ⭐ [DeepPlanning](./%5BArxiv%202601.18137%5D%20DeepPlanning/)（[本地卡片](./%5BArxiv%202601.18137%5D%20DeepPlanning/)） | Qwen Team, Alibaba | 办公、金融与长程任务 | 离线数据库沙盒评测主动取数、隐式环境约束与全局预算/时空优化（240 题）；榜首 `GPT-5.2-high` 局部 85 分但整案通过仅 `44.6%`。 |
 | 2026-01-28 | [AgentIF-OneDay](https://arxiv.org/abs/2601.20613)（交叉：收录于 [AgentIF](./%5BNeurIPS%202025%5D%20AgentIF/)） | xbench 团队 | 办公、金融与长程任务 | 104 道日常多附件任务与 767 条正负 Rubric；`Manus 0.645 / Genspark 0.635 / ChatGPT-Agent 0.626` 持平，共同卡在从附件反推隐式规则。 |
 | 2026-01-28 | ⭐ [DeepSearchQA](./%5BArxiv%202601.20975%5D%20DeepSearchQA/)（[本地卡片](./%5BArxiv%202601.20975%5D%20DeepSearchQA/)） | Google DeepMind / Search / Kaggle | 办公、金融与长程任务 | 900 道 17 领域多跳集合召回题，设“夹带冗余（对冲）”独立分桶；榜首 F1 `81.9` 但严格全对仅 `66.1%`，受困 Excel 盲区与停搜准度。 |
-| 2026-02-03 | ⭐ [CL-bench](https://arxiv.org/abs/2602.03587)（另见 [CL-bench Life](https://arxiv.org/abs/2604.27043)） | Tencent Hunyuan × 复旦 NLP（Shihan Dou ... 姚顺雨等） | 技能与持续学习基准 | 剥离预训练记忆测从陌生复杂上下文当场学新规则/新知识（500 上下文、1,899 题、31,607 Rubric），前沿模型平均仅 `17.2%`（最高 `23.7%`）。 |
+| 2026-02-03 | ⭐ [CL-bench](./%5BArxiv%202602.03587%5D%20CL-bench/)（另见 [CL-bench Life](https://arxiv.org/abs/2604.27043)，[本地卡片](./%5BArxiv%202602.03587%5D%20CL-bench/)） | Tencent Hunyuan × 复旦 NLP（Shihan Dou ... 姚顺雨等） | 技能与持续学习基准 | 剥离预训练记忆测从陌生复杂上下文当场学新规则/新知识（500 上下文、1,899 题、31,607 Rubric），前沿模型平均仅 `17.2%`（最高 `23.7%`）。 |
 | 2026-02-10 | ⭐ [EcoGym](./%5BNeurIPS%202026%5D%20EcoGym%20%E2%9C%85/)（NeurIPS 2026，[本地通读](./%5BNeurIPS%202026%5D%20EcoGym%20%E2%9C%85/)） | OPPO AI Agent Team | 办公、金融与长程任务 | 统一 POMDP 三经济沙盒（Vending/Freelance/Operation）365 天千步连续决策；`Gemini-3-Pro` 赢前两项而 `Claude-Sonnet-4.5` 统治 Operation（超人类 1,404）。 |
 | 2026-02-13 | ⭐ [SkillsBench](./%5BNeurIPS%202026%5D%20SkillsBench/)（NeurIPS 2026，[本地卡片](./%5BNeurIPS%202026%5D%20SkillsBench/)） | UC Berkeley / Stanford / CMU / OSU 等 | 技能与持续学习基准 | 87 题 × 18 配置 `No Skills vs Curated Skills`（`33.9%→50.5%`, `+16.6 pp`）；自写 Skill 全线跌分 `-8.1~-11.5 pp`，`1–3` 个聚焦简短 Skill 最优。 |
 | 2026-03-16 | [SWE-Skills-Bench](https://arxiv.org/abs/2603.15401) | Tingxu Han 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 把 98 个公开技能配到固定代码仓跑 3,920 组配对实验；92 个无显著效应，总通过率仅从 `76.6% → 76.9%`。 |
@@ -128,13 +128,13 @@
 | 2026-05-29 | [Controlled SkillsBench Study](https://arxiv.org/abs/2605.31408) | Xiaonan Xu, Wenjing Wu | 技能与持续学习基准 | 在 SkillsBench 30 题子集跑 1,800 次受控实验：有/无 Skill 差 `+18~+36 pp`，但抽象粒度与单示例对比差值不确定且跨零。 |
 | 2026-06-01 | [AgentCL](https://arxiv.org/abs/2606.02461) | Yiheng Shu 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 拆分依赖经验流、常规流与留出独立任务，证明常规任务流无法有效区分不同记忆架构优劣。 |
 | 2026-06-02 | [BigFinanceBench](./%5BArxiv%202606.03829%5D%20BigFinanceBench/)（[本地卡片](./%5BArxiv%202606.03829%5D%20BigFinanceBench/)） | Rogo / OpenAI | 办公、金融与长程任务 | 928 道投行/买方研究题（15,656 条 Rubric）；榜首加权 Rubric 仅 `58.8%`，一旦数据源与口径全对，残余计算差仅 `5.1 pp`。 |
-| 2026-06-12 | ⭐ [PhoneHarness](https://arxiv.org/abs/2606.14832) | Tencent Hunyuan（Chenxin Li / Han Hu 等 21 人） | 环境与支柱基准 | 打破纯屏幕点击 GUI 局限，将移动端 GUI + 设备端 CLI + MCP 工具统一进混合动作 Harness，并按可观测副作用与轨迹验真（通过率 `75.0%`）。 |
-| 2026-07-06 | ⭐ [EdgeBench](https://arxiv.org/abs/2607.05155) | ByteDance Seed（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 134 道连续运行 $\ge 12$ 小时真实科研/SWE/数学/游戏任务（~38,000 小时交互），首次测出环境学习 **log-sigmoid 扩展律（$R^2=0.998$）**，学习速度每 3 月翻倍。 |
+| 2026-06-12 | ⭐ [PhoneHarness](../Harness/%5BArxiv%202606.14832%5D%20PhoneHarness/)（[本地卡片](../Harness/%5BArxiv%202606.14832%5D%20PhoneHarness/)） | Tencent Hunyuan（Chenxin Li / Han Hu 等 21 人） | 环境与支柱基准 | 打破纯屏幕点击 GUI 局限，将移动端 GUI + 设备端 CLI + MCP 工具统一进混合动作 Harness，并按可观测副作用与轨迹验真（通过率 `75.0%`）。 |
+| 2026-07-06 | ⭐ [EdgeBench](./%5BArxiv%202607.05155%5D%20EdgeBench/)（[本地卡片](./%5BArxiv%202607.05155%5D%20EdgeBench/)） | ByteDance Seed（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 134 道连续运行 $\ge 12$ 小时真实科研/SWE/数学/游戏任务（~38,000 小时交互），首次测出环境学习 **log-sigmoid 扩展律（$R^2=0.998$）**，学习速度每 3 月翻倍。 |
 | 2026-07-10 | ⭐ [Who&When Pro](./%5BNeurIPS%202026%5D%20Who-and-When-Pro/)（NeurIPS 2026，[本地卡片](./%5BNeurIPS%202026%5D%20Who-and-When-Pro/)） | PSU / MBZUAI / OSU / AG2ai | 失败归因、裁判与安全审计 | SHA-256 缓存 + 动作保真校验热启动消除前缀漂移，建成 12,326 条 Text/Image/Video 归因集；发现 `All-at-Once` 在长上下文下反超 `Step-by-Step`。 |
 | 2026-07-15 | [Do Agent Optimizers Compound?](https://arxiv.org/abs/2607.14004) | Wenxiao Wang 等（UMD） | 技能与持续学习基准 | 基于 TB 2.0 难题建两阶段持续优化评测：`GEPA` 迁移掉分、`Meta-Harness` 二次优化停滞，唯带回归控制的 `RELAI-VCL` 复合提分至 `76.4%`。 |
 | 2026-08-04 | [GDPevo](https://arxiv.org/abs/2608.03764)（交叉：[RSI 线](../RSI/TIMELINE.md) & [GDPval](./%5BICLR%202026%5D%20GDPval/)） | PrismShadow / NYU | 技能与持续学习基准 | 以规则杂交把隐性规则拆入训练并在 240 题留出测试重组的自进化基准；最高提 `+16.44 pp`，`reflect-3` 跨组负迁移最小。 |
 | 2026-08-06 | ⭐ [FinEvo-Bench](./%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%E2%9C%85/)（[本地通读](./%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%E2%9C%85/)） | 北航 / 阿里 Qwen DianJin | 技能与持续学习基准 | 120 题 20 场景金融高频自进化基准；实测 `Skill-only (93.71)` 胜无约束 `Memory+Skills (89.47)`、诊断反馈胜标准答案、混排促合规正迁移。 |
-| 2026-08-06 | ⭐ [HarnessOpt-Bench](https://arxiv.org/abs/2608.06301) | Scale AI | 技能与持续学习基准 | 专门评测不同前沿 LLM 充当外层 Harness 优化器时的诊断与改写能力差异，独立于固定执行器的静态跑分。 |
+| 2026-08-06 | ⭐ [HarnessOpt-Bench](./%5BArxiv%202608.06301%5D%20HarnessOpt-Bench/)（[本地卡片](./%5BArxiv%202608.06301%5D%20HarnessOpt-Bench/)） | Scale AI | 技能与持续学习基准 | 专门评测不同前沿 LLM 充当外层 Harness 优化器时的诊断与改写能力差异，独立于固定执行器的静态跑分。 |
 | 2026-08-11 | [Terminal-Bench-LILT](https://arxiv.org/abs/2608.28641) | Lilt（Yunsu Kim 等） | 环境与支柱基准 | 面向 10 种非英语本土编码习惯（编码/i18n/区域规范）的 300 道原生多语言终端任务；最强模型通过率仅 `63.1%`。 |
 | 2026-08-12 | [FrontierFinance (Samaya)](./%5BArxiv%202608.11683%5D%20FrontierFinance/)（[本地卡片](./%5BArxiv%202608.11683%5D%20FrontierFinance/)） | Samaya AI | 办公、金融与长程任务 | 220 题公开投研基准 / 11,543 Rubric；Samaya Harness `56.0%` 击败同基座开放工具箱，揭露模型 `14–27%` 直跳拼 URL 导致高频 404。 |
 | 2026-08-13 | [Beyond Final Scores](https://arxiv.org/abs/2608.13417) | Yiwei Li 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 7 模型做 36 个长程研发任务，受控对比任务内与跨任务经验复用，发现跨任务经验既可能提分也可能强烈误导。 |
@@ -144,11 +144,11 @@
 
 | 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 / 核心发现 |
 |---|---|---|---|---|
-| 2026-09-01 | ⭐ [HarnessDev](https://arxiv.org/abs/2609.01437) | ByteDance Seed、SUTD、Georgia Tech（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 2,207 题反向基准：测模型能否从极简种子自主创建（Creation）并迭代演化（Evolution）自身可运行 Harness；写作/ML 追平人类，代码/深搜仍落后。 |
+| 2026-09-01 | ⭐ [HarnessDev](./%5BArxiv%202609.01437%5D%20HarnessDev/)（[本地卡片](./%5BArxiv%202609.01437%5D%20HarnessDev/)） | ByteDance Seed、SUTD、Georgia Tech（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 2,207 题反向基准：测模型能否从极简种子自主创建（Creation）并迭代演化（Evolution）自身可运行 Harness；写作/ML 追平人类，代码/深搜仍落后。 |
 | 2026-09-03 | ⭐ [Harbor-Index](./%5BNeurIPS%202026%5D%20Harbor-Index%20%E2%9C%85/)（NeurIPS 2026，[本地通读](./%5BNeurIPS%202026%5D%20Harbor-Index%20%E2%9C%85/)） | Harbor Team / Cornell / PKU / NTU 等 | 环境与支柱基准 | 集成 93 适配器并在 54 基准（~30 万轨迹）测出模型效应（`0.451`）是 Harness（`0.087`）的 `5.2×`、最难候选题 ~`1/3` 坏题；精炼 82 题元集最高 `28.0%`。 |
 | 2026-09-20 | ⭐ [Terminal-Hardness-Audit](./%5BArxiv%202609.26826%5D%20Terminal-Hardness-Audit/)（[本地卡片](./%5BArxiv%202609.26826%5D%20Terminal-Hardness-Audit/)） | Edward Lue Chee Lip 等 | 榜单、难度与转换审计 | 审计 TB3/Frontier-Bench 28,801 试跑与 555 个被拒 PR：125 道全败题仅 `78 (62.4%)` 有效（47 道坏 Oracle/基建故障/作弊/未证实），首通输出 token 可分层难度（`AUC=0.750`）。 |
 | 2026-09-24 | ⭐ [AgenTracer-v2](./%5BNeurIPS%202026%5D%20AgenTracer-v2%20%E2%9C%85/)（NeurIPS 2026，[本地卡片](./%5BNeurIPS%202026%5D%20AgenTracer-v2%20%E2%9C%85/)） | NUS / OPPO / NTU（Guibin Zhang 等） | 失败归因、裁判与安全审计 | 确定性系统回滚 `Tracer-Flywheel` 合成 8K 轨迹，将归因器做成全局摘要+定向钻取的主动多跳工具智能体（公开摘要报告超越前沿模型最高 +21.83%，稳健覆盖 >300K tokens）。 |
-| 2026-10-09 | ⭐ [LHTB 2.0 (Long-Horizon-Terminal-Bench 2.0)](https://arxiv.org/abs/2610.14146) | Tencent HY LLM Frontier（Zongxia Li / Haitao Mi / Leowei Liang 等） | 环境与支柱基准 | 扩至 77 题 / 13 域并引入 3 小时进程检查点与密集进度阶梯（重建任务二元终态 `0.221` vs 过程梯 `0.653`），剥离纯终态遮蔽的中间进展。 |
+| 2026-10-09 | ⭐ [LHTB 2.0 (Long-Horizon-Terminal-Bench 2.0)](./%5BArxiv%202610.14146%5D%20LHTB-2.0/)（[本地卡片](./%5BArxiv%202610.14146%5D%20LHTB-2.0/)） | Tencent HY LLM Frontier（Zongxia Li / Haitao Mi / Leowei Liang 等） | 环境与支柱基准 | 扩至 77 题 / 13 域并引入 3 小时进程检查点与密集进度阶梯（重建任务二元终态 `0.221` vs 过程梯 `0.653`），剥离纯终态遮蔽的中间进展。 |
 | 2026-10-10 | [EvoCowork](https://arxiv.org/abs/2610.14828) | PKU / SYSU 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 240 题真实办公流基准，专门评测 Harness 级工作流与上下文自进化收益。 |
 | 2026-10-13 | [LifeSearch](https://arxiv.org/abs/2610.18092) | Tencent Hunyuan（Yibo Wang 等） | 办公、金融与长程任务 | 面向真实生活与日常生产力而非纯学术问答的 Deep Research 长程深搜与证据综合基准。 |
 | 2026-10-25 | [Continual Learning Exam](https://arxiv.org/abs/2610.33956) | Haoyu Zhao 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 120 道专业工作题覆盖 89 个岗位，每题分 5 级逐级通关测试持续迁移。 |

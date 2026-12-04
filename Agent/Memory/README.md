@@ -8,7 +8,7 @@
 
 > 纯上下文压缩与运行框架见 [Harness](../Harness/)；大厂旗舰模型底层架构与注意力机制见 [Foundation-Models](../Foundation-Models/)；Skill/Harness 递归自改进见 [RSI](../RSI/)。
 
-## 1. 外置与架构记忆（12 篇）
+## 1. 外置与架构记忆（13 篇）
 
 | 论文 | 发表 | 核心机制 |
 |---|---|---|
@@ -24,8 +24,9 @@
 | [MemSkill](./%5BArxiv%202602.02474%5D%20MemSkill%20%E2%9C%85/) | arXiv 2602.02474 | Memory 操作 → 可学习可进化 skill，Controller(RL)+Executor+Designer 闭环 |
 | [LatentMem](./%5BArxiv%202602.03036%5D%20LatentMem%20%E2%9C%85/) | arXiv 2602.03036 | 可学习多智能体 latent memory，Memory Composer + LMPO，角色感知 + token 高效 |
 | [MemGen](./%5BICLR%202026%5D%20MemGen%20%E2%9C%85/) | ICLR 2026 | 生成式隐式记忆，推理-记忆交织，超 ExpeL/AWM 38% |
+| [Hy-Memory-30B-A3B](./%5BArxiv%202610.22196%5D%20Hy-Memory-30B-A3B/) | arXiv 2610.22196 | Tencent Hunyuan（基础收录）：Memory OPD + Attributed RL 专训 30B-A3B MoE 记忆写入器，全胜 Mem0/MemOS/EverMemOS（`55.49%` 胜 Opus 5） |
 
-## 2. 参数化记忆与 TTT（8 篇）
+## 2. 参数化记忆与 TTT（9 篇）
 
 | 论文 | 发表 | 核心机制 |
 |---|---|---|
@@ -37,6 +38,7 @@
 | [In-Place TTT](./%5BICLR%202026%5D%20In-Place%20TTT%20%E2%9C%85/) | ICLR 2026 | MLP $W_{\text{down}}$ 复用为 fast weights，NTP 对齐目标 + chunk-wise 更新 |
 | ⭐ [LaCT (TTT Done Right)](./%5BArxiv%202505.23884%5D%20TTT-Done-Right%20%E2%9C%85/) | arXiv 2505.23884 | **Large Chunk TTT** - chunk size 2K~1M，GPU 利用率 <5%→70%，SwiGLU+Muon，三模态 |
 | [TTT-E2E](./%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext%20%E2%9C%85/) | arXiv 2512.23675 | 标准 SWA Transformer + inner-loop NTP TTT + outer-loop meta-learning，128K prefill 2.7× 加速 |
+| [Cortex](./%5BArxiv%202610.20399%5D%20Cortex/) | arXiv 2610.20399 | ByteDance Seed × 浙大（基础收录）：前瞻性查询蒸馏为结构化 FFN 更新，50 次连续编辑恢复 `88.9%` 增益并保留 `99.8%` 非目标能力 |
 
 ## 3. 隐式空间推理（1 篇）
 

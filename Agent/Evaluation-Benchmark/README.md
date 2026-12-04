@@ -1,12 +1,12 @@
 # Agent 评测与基准（Evaluation & Benchmark）
 
-本目录收录两类紧耦合的核心工作（共 32 篇；纯运行时控制/上下文工程归入 [Harness](../Harness/)，纯动态指令/技能生成与自进化方法归入 [RSI](../RSI/)）：
-1. **Agent Benchmarks（任务、工作流与统一环境基准，19 篇）**：真实科研/金融/研发/办公/经济/终端环境下的多文件交付、长程规划与技能评测基准；
+本目录收录两类紧耦合的核心工作（共 37 篇；纯运行时控制/上下文工程归入 [Harness](../Harness/)，纯动态指令/技能生成与自进化方法归入 [RSI](../RSI/)）：
+1. **Agent Benchmarks（任务、工作流与统一环境基准，24 篇）**：真实科研/金融/研发/办公/经济/终端环境下的多文件交付、长程规划与技能评测基准；
 2. **Agent Evaluation & Audit（评测协议、失败归因与基准/排行榜审计，13 篇）**：反事实轨迹归因、基准假难/作弊/裁判分歧审计、以及技能发现率与排行榜交互效度审计。
 
 ---
 
-## 1. Agent Benchmarks（任务、工作流与统一环境基准，19 篇）
+## 1. Agent Benchmarks（任务、工作流与统一环境基准，24 篇）
 
 | 标题 | 发布 | 核心关注 | 状态 |
 |---|---|---|---|
@@ -29,6 +29,11 @@
 | [DeepPlanning](./%5BArxiv%202601.18137%5D%20DeepPlanning/) | arXiv 2601.18137 | 阿里 Qwen：离线数据库沙盒 + 代码规则校验，测主动信息获取与全局时空/预算约束长程规划 | 基础收录 |
 | [DeepSearchQA](./%5BArxiv%202601.20975%5D%20DeepSearchQA/) | arXiv 2601.20975 | Google：面向 Deep Research 的完备清单集合召回、去重精度与防宽撒网对冲评测基准 | 基础收录 |
 | [Hack-Verifiable-Terminal-Bench](./%5BArxiv%202608.22103%5D%20Hack-Verifiable-Terminal-Bench/) | arXiv 2608.22103 | 在真实 CLI 编码环境中用确定性系统探针量化 Reward Hacking 行为 | 基础收录 |
+| [CL-bench](./%5BArxiv%202602.03587%5D%20CL-bench/) | arXiv 2602.03587 | Tencent Hunyuan × 复旦 NLP（姚顺雨参与）：500 陌生上下文 / 1,899 题 / 31,607 Rubric 剥离预训练记忆测 Context Learning（均值 17.2%）；内附姊妹篇 `CL-bench Life`（`2604.27043`，仅 13.8%） | 基础收录 |
+| [EdgeBench](./%5BArxiv%202607.05155%5D%20EdgeBench/) | arXiv 2607.05155 | ByteDance Seed：134 题 ≥12 小时真实环境（~38,000 小时交互），首次测出环境学习 log-sigmoid 扩展律（$R^2=0.998$） | 基础收录 |
+| [HarnessOpt-Bench](./%5BArxiv%202608.06301%5D%20HarnessOpt-Bench/) | arXiv 2608.06301 | Scale AI（`vero`）：沙盒化端到端 Harness 优化评测，对比 5 个前沿模型充当外层优化器的跨任务归一化增益与目标模型迁移性 | 基础收录 |
+| [HarnessDev](./%5BArxiv%202609.01437%5D%20HarnessDev/) | arXiv 2609.01437 | ByteDance Seed × SUTD × Georgia Tech：2,207 题反向基准测 LLM 从零创造（Creation）与演化（Evolution）自身 Harness 能力 | 基础收录 |
+| [LHTB-2.0](./%5BArxiv%202610.14146%5D%20LHTB-2.0/) | arXiv 2610.14146 | Tencent HY LLM Frontier：77 题 / 13 域 3 小时进程检查点 + 密集进度阶梯（重建二元 `0.221` vs 过程 `0.653`） | 基础收录 |
 
 ## 2. Agent Evaluation & Audit（评测协议、失败归因与基准审计，13 篇）
 
