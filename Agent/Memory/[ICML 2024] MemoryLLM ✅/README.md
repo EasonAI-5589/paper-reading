@@ -1,6 +1,7 @@
 # MEMORYLLM: Towards Self-Updatable Large Language Models
 
 **作者**: Yu Wang, Yifan Gao, Xiusi Chen, Haoming Jiang, Shiyang Li, Jingfeng Yang, Qingyu Yin, Zheng Li, Xian Li, Bing Yin, Jingbo Shang, Julian McAuley
+**机构**: UC San Diego · Amazon · UCLA
 **会议**: ICML 2024 | **年份**: 2024
 **链接**: [arXiv](https://arxiv.org/abs/2402.04624) | [GitHub](https://github.com/wangyu-ustc/MemoryLLM)
 

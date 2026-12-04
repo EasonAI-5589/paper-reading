@@ -4,6 +4,7 @@
 |---|---|
 | **标题** | MaD-RSI: Model-as-Data for Recursive Self-Improvement of Agent Harnesses |
 | **作者** | Yu Cui, Hong He, Ruiqing Yue, Sicheng Pan, Zhuoyu Sun, Yifei Liu, Ting Li, Wenzhuo Zhu, Baohan Huang, Haibin Zhang, Cong Zuo |
+| **机构** | BIT · Tsinghua University · CAS 等 |
 | **发表** | arXiv 预印本（2026-10-20） |
 | **arXiv** | [arXiv:2610.28201](https://arxiv.org/abs/2610.28201) |
 | **代码 / 资源** | 原文摘要未列代码仓 |

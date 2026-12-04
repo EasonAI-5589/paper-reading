@@ -1,5 +1,7 @@
 # HiDivDrop: Vision Token Reduction in MLLMs via Late Injection and Differentiable Top-K
 
+**作者**: Hao Wu, Yingqi Fan, Jinyang Dai, Junlong Tong, Yunpu Ma, Xiaoyu Shen  
+**机构**: EIT Ningbo · SJTU · USTC · LMU Munich  
 **会议**: **ICLR 2026 (Accepted)** ✅
 **链接**: [OpenReview](https://openreview.net/forum?id=2baJBgfr9S)
 

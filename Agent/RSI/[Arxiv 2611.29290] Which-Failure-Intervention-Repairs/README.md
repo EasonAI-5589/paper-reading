@@ -2,6 +2,7 @@
 
 - **论文**: Which Failure Does an Intervention Repair? When Agent Interventions Help, and Where Self-Evolving Skills Stall
 - **作者**: Zihan Jin, Gaoyuan Du, Jiate Li, Dongze Ye, Shawn Li, Yue Zhao, Defu Cao
+- **机构**: University of Southern California (USC) 等
 - **发表**: arXiv 预印本（2026-11-22）
 - **arXiv / DOI**: [arXiv:2611.29290](https://arxiv.org/abs/2611.29290)
 - **代码 / 数据**: [Zihan-Zoe/same-skill-different-harness](https://github.com/Zihan-Zoe/same-skill-different-harness) · [HF Dataset](https://huggingface.co/datasets/Zihan-Zoe/same-skill-different-harness)

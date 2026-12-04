@@ -243,10 +243,10 @@
 | 论文 | 关系 |
 |---|---|
 | [HyperHarness](../%5BArxiv%202611.29062%5D%20HyperHarness/) | 最近似范式：同样训练共享生成器单遍输出定制 Harness，但按用户交互历史定制而非按单题即时生成 |
-| [Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness/)、[AutoHarness](../%5BArxiv%202603.03329%5D%20AutoHarness%20%E2%9C%85/)、[RHI](../%5BArxiv%202607.15524%5D%20RHI/) | 本文归为 AOT 范式，仅在 Table 4 做结构对照，未做同条件跑分 |
+| [Meta-Harness](../%5BArxiv%202603.28052%5D%20Meta-Harness%20%E2%AD%90/)、[AutoHarness](../%5BArxiv%202603.03329%5D%20AutoHarness%20%E2%9C%85%E2%AD%90/)、[RHI](../%5BArxiv%202607.15524%5D%20RHI/) | 本文归为 AOT 范式，仅在 Table 4 做结构对照，未做同条件跑分 |
 | [Rethinking Harness Evolution](../%5BArxiv%202607.12227%5D%20Rethinking-Harness-Evolution/) | 补齐本文缺失的等预算简单基线与严格留出集检验的方法论参照 |
 | [BaseRSI](../%5BArxiv%202611.24578%5D%20BaseRSI%20%E2%9C%85/)、[MASS](../%5BArxiv%202610.12176%5D%20MASS/) | 将 Harness 增益内化进执行模型权重；本文冻结执行模型，转而训练外部 Harness 生成器 |
-| [MemEvolve](../../Memory/%5BArxiv%202512.18746%5D%20MemEvolve%20%E2%9C%85/)、[G-Memory](../../Memory/%5BNeurIPS%202025%5D%20G-Memory%20%E2%9C%85/)、[MemGen](../../Memory/%5BICLR%202026%5D%20MemGen%20%E2%9C%85/) | 同一一作（Guibin Zhang）系列演进：从单模块记忆演化（MemEvolve）扩展到四模块整套 Harness 即时生成 |
+| [MemEvolve](../../Memory/%5BArxiv%202512.18746%5D%20MemEvolve%20%E2%9C%85%E2%AD%90/)、[G-Memory](../../Memory/%5BNeurIPS%202025%5D%20G-Memory%20%E2%9C%85/)、[MemGen](../../Memory/%5BICLR%202026%5D%20MemGen%20%E2%9C%85/) | 同一一作（Guibin Zhang）系列演进：从单模块记忆演化（MemEvolve）扩展到四模块整套 Harness 即时生成 |
 
 ## BibTeX
 

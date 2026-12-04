@@ -4,6 +4,7 @@
 |---|---|
 | **标题** | RSI-Opt: Recursive Self-Improvement Optimizer Agents For Model Training |
 | **作者** | Binghang Lu, Yige Sun, Guang Lin |
+| **机构** | Purdue University |
 | **发表** | arXiv 预印本（2026-10-23） |
 | **arXiv** | [arXiv:2610.32026](https://arxiv.org/abs/2610.32026) |
 | **代码 / 资源** | 原文摘要未列代码仓 |

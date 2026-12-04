@@ -2,6 +2,7 @@
 
 - **论文**: Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents
 - **作者**: Xinjian Yi, Rui Qian, Xutao Mao, Yingbo Zhou, Boxue Yang, Junming Liu, Jiulin Cai, Zhisheng Chen, Jingyu Sun, Yu Li, Yuhe Wu
+- **机构**: Southeast University · Fudan University · CityUHK 等
 - **发表**: arXiv 预印本（2026-11-27）
 - **arXiv / DOI**: [arXiv:2611.36802](https://arxiv.org/abs/2611.36802)
 - **代码**: 未见公开官方仓库

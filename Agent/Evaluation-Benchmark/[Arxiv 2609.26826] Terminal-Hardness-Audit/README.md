@@ -2,6 +2,7 @@
 
 - **论文**: What Makes a Terminal-Bench Task Hard? Separating Genuine Hardness from Fake-Hardness on an Adjudicated Agentic Corpus
 - **作者**: Edward Lue Chee Lip, Boden Moraski, Tim Knappe, Lang Xiong, Sarvesh Gharat, Antonio Mari, Ivan Bercovich
+- **机构**: XJTLU / Kairo Intelligence · UCSB / Independent
 - **发表**: arXiv 预印本（2026-09-20，8 页 3 图 2 表，cs.LG）
 - **arXiv / DOI**: [arXiv:2609.26826](https://arxiv.org/abs/2609.26826)
 - **代码 / 数据**: 正文未附公开代码仓库链接（基于冻结的 `Terminal-Bench 3 / Frontier-Bench 0.1` 快照 `3c5be84efd707da8`，PR 截止 `PR 1416`）

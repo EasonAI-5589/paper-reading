@@ -2,6 +2,7 @@
 
 - **论文**: Rethinking the Evaluation of Harness Evolution for Agents
 - **作者**: Yike Wang, Huaisheng Zhu, Zhengyu Hu, Yige Yuan, Zhengyu Chen, Shakti Senthil, Hannaneh Hajishirzi, Yulia Tsvetkov, Noah A. Smith, Pradeep Dasigi, Teng Xiao
+- **机构**: University of Washington (UW) · Allen Institute for AI (AI2) 等
 - **发表**: arXiv 预印本（v1 2026-07-14，v4 2026-10-05）
 - **arXiv / DOI**: [arXiv:2607.12227](https://arxiv.org/abs/2607.12227)
 - **代码**: 待核实官方仓库链接

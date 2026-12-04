@@ -2,6 +2,7 @@
 
 - **论文**: Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop
 - **作者**: Bowen Fang, Xiaobin Wang, Tianshu Xiao, Kangning Zhang, Xiaoqing Zhang, Liang Wang, Xiaonan Shi, Junming Chen, Pengjun Xie
+- **机构**: NLPR (CASIA) · UCAS · Zhongguancun Academy
 - **发表**: arXiv 预印本（2026-11-29，52 页）
 - **arXiv / DOI**: [arXiv:2611.39847](https://arxiv.org/abs/2611.39847)
 - **代码**: 未见公开官方仓库

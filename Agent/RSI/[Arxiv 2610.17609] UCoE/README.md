@@ -4,6 +4,7 @@
 |---|---|
 | **标题** | Verifier-Harness Co-Evolution for Training-Free Self-Improvement on Open-Ended Tasks |
 | **作者** | Tianyi Xu, Yaolun Zhang, Yiran Wu, Joe Nguyen, Shengyu Dai, Saba Moeinizade, Zhenwen Shao, Qingyun Wu, Huazheng Wang |
+| **机构** | PSU · Oregon State University (OSU) 等 |
 | **发表** | arXiv 预印本（2026-10-13） |
 | **arXiv** | [arXiv:2610.17609](https://arxiv.org/abs/2610.17609) |
 | **代码 / 资源** | [tianyi0216/Unified-Co-Evolution](https://github.com/tianyi0216/Unified-Co-Evolution) |

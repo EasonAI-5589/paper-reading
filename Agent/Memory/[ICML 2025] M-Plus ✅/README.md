@@ -1,6 +1,7 @@
 # M+: Extending MemoryLLM with Scalable Long-Term Memory
 
 **作者**: Yu Wang, Dmitry Krotov, Yuanzhe Hu, Yifan Gao, Wangchunshu Zhou, Julian McAuley, Dan Gutfreund, Rogério Feris, Zexue He
+**机构**: UC San Diego · **MIT-IBM Watson AI Lab** · IBM Research · USTC · AI2
 **会议**: ICML 2025 | **年份**: 2025
 **链接**: [arXiv](https://arxiv.org/abs/2502.00592) | [GitHub](https://github.com/wangyu-ustc/MemoryLLM)
 

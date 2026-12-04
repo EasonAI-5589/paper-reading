@@ -2,6 +2,7 @@
 
 - **论文**: Agentic-J: An AI Agent for Biological Microscopy Image Analysis
 - **作者**: Lukas Johanns, Marilin Moor, Davide Panzeri, Yu Zhou, Xinyi Chen, Nora F. K. Pauly, Zixuan Pan, Matthias Gunzer, Andreas Müller, Yiyu Shi, Hedi Peterson, Jianxu Chen（共 12 人）
+- **机构**: ISAS Dortmund (AMBIOM) 等
 - **发表**: arXiv 预印本，v1 2026-06-01（[arXiv:2606.02080](https://arxiv.org/abs/2606.02080)）；arXiv 注释为 Cell Biology at Scale 2026 海报
 - **项目**: [mmv-lab.github.io/Agentic-J](https://mmv-lab.github.io/Agentic-J/)
 - **Zotero**: 未登记（2026-12-03 Eason 定暂不用 Zotero）
@@ -13,7 +14,7 @@ Agentic-J 是装在容器里的多智能体助手，主要面向 ImageJ/Fiji。�
 ## 对我们的用处
 
 - 给 ImageJ/Fiji 这类专业软件写工具或 MCP 接口时的参照：按插件管理、代码生成、调试、质检、统计拆子智能体，产出落成可复现的项目目录。
-- 可与 [Biomni](../%5BScience%202026%5D%20Biomni%20%E2%9C%85/) 的「通用 Agent + 大工具库」路线对照：专用软件深度集成和通用资源检索怎么取舍。
+- 可与 [Biomni](../%5BScience%202026%5D%20Biomni%20%E2%9C%85%E2%AD%90/) 的「通用 Agent + 大工具库」路线对照：专用软件深度集成和通用资源检索怎么取舍。
 
 ## BibTeX
 

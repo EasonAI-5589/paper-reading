@@ -2,6 +2,7 @@
 
 - **论文**: TransHarness: From Benchmark Overfitting to Transferable Harness Evolution
 - **作者**: Tianze Xia, Zimo Wang, Heng Tong, Zhaoxiang Liu, Shiguo Lian, Fan Huang, Wenyu Liu, Yunchao Wei, Xinggang Wang
+- **机构**: Huazhong University of Science and Technology (HUST) · China Unicom 等
 - **发表**: arXiv 预印本（v1 2026-11-25，v2 2026-11-28）
 - **arXiv / DOI**: [arXiv:2611.33757](https://arxiv.org/abs/2611.33757)
 - **代码**: 未见公开官方仓库

@@ -4,6 +4,7 @@
 |---|---|
 | **标题** | Evo^2: Evolving the Evolver through Weight-Harness Co-Evolution |
 | **作者** | Chejian Xu, Shujian Zhang, Wenxuan Zhou, John Lambert, Beck Chen, Bo Li, Andrew Hard, Rajiv Mathews |
+| **机构** | UIUC · **Google** 等 |
 | **发表** | arXiv 预印本（2026-10-09） |
 | **arXiv** | [arXiv:2610.13025](https://arxiv.org/abs/2610.13025) |
 | **代码 / 资源** | 原文摘要未列代码仓 |

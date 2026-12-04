@@ -1,6 +1,7 @@
 # SparseVLM: Visual Token Sparsification for Efficient Vision-Language Model Inference
 
 **作者**: Yuan Zhang, Chun-Kai Fan, Junpeng Ma, Wenzhao Zheng, Tao Huang, Kuan Cheng, Denis Gudovskiy, Tomoyuki Okuno, Yohei Nakata, Kurt Keutzer, Shanghang Zhang  
+**机构**: Peking University · Fudan University · **UC Berkeley** · SJTU · Panasonic R&D  
 **会议**: ICML 2025  
 **链接**: [arXiv](https://arxiv.org/abs/2410.04417) | [GitHub](https://github.com/Gumpest/SparseVLMs)
 

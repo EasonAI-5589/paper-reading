@@ -2,6 +2,7 @@
 
 **完整标题**: FinMem: A Performance-Enhanced LLM Trading Agent with Layered Memory and Character Design  
 **作者**: Yangyang Yu, Haohang Li, Zhi Chen, Yuechen Jiang, Yang Li, Denghui Zhang, Rong Liu, Jordan W. Suchow, Khaldoun Khashanah  
+**机构**: Stevens Institute of Technology  
 **arXiv**: [2311.13743](https://arxiv.org/abs/2311.13743)  
 **版本**: v2, 2023-12-03  
 **发表 Venue**: arXiv 预印本（截至 2026-06-12，未查到正式会议或期刊发表记录）  

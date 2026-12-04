@@ -2,6 +2,7 @@
 
 **完整标题**: A Multimodal Foundation Agent for Financial Trading: Tool-Augmented, Diversified, and Generalist  
 **作者**: Wentao Zhang, Lingxuan Zhao, Haochong Xia, Shuo Sun, Jiaze Sun, Molei Qin, Xinyi Li, Yuqing Zhao, Yilei Zhao, Xinyu Cai, Longtao Zheng, Xinrun Wang, Bo An  
+**机构**: Nanyang Technological University (NTU) · NUS · Zhejiang University · SMU  
 **arXiv**: [2402.18485](https://arxiv.org/abs/2402.18485)  
 **版本**: v3, 2024-06-28  
 **发表 Venue**: arXiv 预印本（截至 2026-06-12，未查到正式会议或期刊发表记录）  

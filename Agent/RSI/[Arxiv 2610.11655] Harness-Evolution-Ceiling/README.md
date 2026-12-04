@@ -4,6 +4,7 @@
 |---|---|
 | **标题** | Harness Evolution Hits a Ceiling: When Weight Training Should Begin |
 | **作者** | Yuan Tian, Bing Hu, Hao Wang, Binghang Lu, Fang Wu |
+| **机构** | **UC Berkeley** 等 |
 | **发表** | arXiv 预印本（2026-10-08） |
 | **arXiv** | [arXiv:2610.11655](https://arxiv.org/abs/2610.11655) |
 | **代码 / 资源** | 原文摘要未列代码仓 |

@@ -4,6 +4,7 @@
 |---|---|
 | **标题** | Skill^∞: Recursive Self-Improvement for Agent Skill Optimization |
 | **作者** | Wangcheng Tao, Zhanglu Yan, Han Wu, Weng-Fai Wong |
+| **机构** | National University of Singapore (NUS) |
 | **发表** | arXiv 预印本（2026-10-26） |
 | **arXiv** | [arXiv:2610.35434](https://arxiv.org/abs/2610.35434) |
 | **代码 / 资源** | 原文摘要未列代码仓 |

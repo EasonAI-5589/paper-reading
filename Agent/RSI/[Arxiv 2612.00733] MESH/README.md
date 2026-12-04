@@ -4,6 +4,7 @@
 |---|---|
 | **标题** | MESH: Co-Evolving Beliefs and Solutions for Recursively Self-Improving Discovery |
 | **作者** | Sizhe Tang, Tian Lan |
+| **机构** | George Washington University (GWU) |
 | **发表** | arXiv 预印本（2026-12-01） |
 | **arXiv** | [arXiv:2612.00733](https://arxiv.org/abs/2612.00733) |
 | **代码 / 资源** | 原文摘要未列代码仓 |

@@ -2,6 +2,7 @@
 
 - **论文**: CopilotJ: a conversational multi-agent system for intelligent and efficient bioimage analysis
 - **作者**: Zhaoqi Lu, Zexin Yuan, Yan Chen, Zihao Chen, Zhihai Qiu, Haiyun Ren, Lei Sun, Yimin Wang（共 8 人）
+- **机构**: The Hong Kong Polytechnic University (PolyU) · GDIIST 等
 - **发表**: Nature Methods，2026-10-28 在线发表（[DOI 10.1038/s41592-026-03290-9](https://doi.org/10.1038/s41592-026-03290-9)）
 - **代码**: [GitHub: neurogeom/CopilotJ](https://github.com/neurogeom/CopilotJ)（仓库简介与论文标题一致）
 - **Zotero**: 未登记（2026-12-03 Eason 定暂不用 Zotero）

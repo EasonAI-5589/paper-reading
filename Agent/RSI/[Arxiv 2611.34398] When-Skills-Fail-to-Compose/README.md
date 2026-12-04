@@ -2,6 +2,7 @@
 
 - **论文**: When Skills Fail to Compose: Compatibility and Retention in Language Models
 - **作者**: Yan Lin, Zhongliang Guo, Jingyu Sun, Qiyan Zhao, Ruihong Zeng, Ying Chen, Zhengtao Yao, Yan Wen, Kunyu Peng, Yuxia Wang
+- **机构**: Newcastle University 等
 - **发表**: arXiv 预印本（2026-11-25）
 - **arXiv / DOI**: [arXiv:2611.34398](https://arxiv.org/abs/2611.34398)
 - **代码**: [YanLin-Quinne/SkillCompatibility](https://github.com/YanLin-Quinne/SkillCompatibility)

@@ -4,6 +4,7 @@
 |---|---|
 | **标题** | RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments |
 | **作者** | Sibo Zhu, Shicheng Fan, Xinyue Wang, Wenyi Wu, Kun Zhou, Biwei Huang |
+| **机构** | UC San Diego (UCSD) 等 |
 | **发表** | arXiv 预印本（v2 2026-09-14） |
 | **arXiv** | [arXiv:2609.15364](https://arxiv.org/abs/2609.15364) |
 | **代码 / 资源** | 原文摘要未列代码仓 |

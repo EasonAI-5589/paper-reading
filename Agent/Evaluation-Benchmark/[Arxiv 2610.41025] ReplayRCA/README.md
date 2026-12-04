@@ -2,6 +2,7 @@
 
 - **论文**: ReplayRCA: Measuring Post-hoc Diagnosis and Live Oversight of Agent Failures by Counterfactual Replay
 - **作者**: Jeremy Canale, Fabien Soulis
+- **机构**: Independent Researchers (OpsWorld)
 - **发表**: arXiv 预印本（2026-10-29，29 页 10 图 16 表）
 - **arXiv / DOI**: [arXiv:2610.41025](https://arxiv.org/abs/2610.41025)
 - **代码 / 数据**: [jeremy1392/RCAreplay](https://github.com/jeremy1392/RCAreplay)

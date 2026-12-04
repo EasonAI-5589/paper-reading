@@ -4,6 +4,7 @@
 |---|---|
 | **标题** | Trustworthy Recursive Self-Improvement in the Era of Large Models: Foundation, Risks, Evaluation and Open Challenges |
 | **作者** | Jiayue Pu, Ang Gao, Jinyi Bai, Qipeng Wang, Tongyu Wen, Jiahao Zhao, Keyu Qu, Junhao Zhang, Chenglei Shen, Zhongxiang Sun, Jun Xu, Xiao Zhang |
+| **机构** | Renmin University of China (RUC) · UCAS |
 | **发表** | arXiv 预印本（2026-10-26） |
 | **arXiv** | [arXiv:2610.35193](https://arxiv.org/abs/2610.35193) |
 | **代码 / 资源** | 原文摘要未列代码仓 |

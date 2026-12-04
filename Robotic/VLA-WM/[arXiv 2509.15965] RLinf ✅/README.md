@@ -44,6 +44,6 @@
 
 | 论文 | 关系 |
 |------|------|
-| [Robo-Dopamine](../%5BCVPR%202026%5D%20Robo-Dopamine%20%E2%9C%85/) | Dopamine-RL 使用 PPO/Cal-QL，RLinf 可作为其训练基础设施 |
-| [pi0](../%5BCoRL%202025%5D%20pi0%20%E2%9C%85/) | RLinf 已支持 Pi0 模型的 RL 训练 |
+| [Robo-Dopamine](../%5BCVPR%202026%5D%20Robo-Dopamine%20%E2%9C%85%E2%AD%90/) | Dopamine-RL 使用 PPO/Cal-QL，RLinf 可作为其训练基础设施 |
+| [pi0](../%5BCoRL%202025%5D%20pi0%20%E2%9C%85%E2%AD%90/) | RLinf 已支持 Pi0 模型的 RL 训练 |
 | SimpleVLA-RL | RLinf 在 LIBERO 上 2.43x 加速 vs SimpleVLA-RL |

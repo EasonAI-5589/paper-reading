@@ -1,6 +1,7 @@
 # ParamMem: Augmenting Language Agents with Parametric Reflective Memory
 
 **作者**: Tianjun Yao, Yongqiang Chen, Yujia Zheng, Pan Li, Zhiqiang Shen, Kun Zhang
+**机构**: MBZUAI · **CMU** 等
 **来源**: arXiv 2602.23320 | **年份**: 2026
 **链接**: [arXiv](https://arxiv.org/abs/2602.23320) | [GitHub](https://github.com/tianyao-aka/ParamAgent)
 
