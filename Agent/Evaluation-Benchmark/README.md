@@ -10,31 +10,31 @@
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
-| ⭐ [NL2Repo-Bench](./%5BICML%202026%5D%20NL2Repo-Bench%20%E2%9C%85%E2%AD%90/) | ICML 2026 (`2512.12730`) | **ByteDance Seed** / PKU / M-A-P | 仅给单份 ~18.8K tokens 需求书 `start.md` 从零生成 104 个可运行 Python 仓库（9 域 3 难梯）+ 上游 `pytest` 验真；榜首 `Claude-Sonnet-4.5 (Claude Code)` 仅 `40.2%`（`Pass@1=3`，最高 `5`），拆解 `Qwen3-T` `49.0%` 早停 vs `GPT-5` `84.5%` 未完成停摆，全量暴露测试上界亦仅 `59.4%` | 已通读（含全图与红框图解） |
-| ⭐ [NatureBench](./%5BArxiv%202606.24530%5D%20NatureBench%20%E2%9C%85%E2%AD%90/) | arXiv 2606.24530 | 清华 / Frontis.AI / PKU / **Harvard** | `NatureGym` 从 ~5,500 篇 *Nature* 子刊提炼 90 道容器化科学发现题（6 领域 333 实例，去源方法防火墙 + `Reproduce` 双模校准）；12 前沿 Agent 最强 `Claude Opus 4.7` 仅 `17.8%` Surpass-SOTA、`47.8%` Match-SOTA，`82.7%` 靠工程转译而非科学发明 | 已通读（含全图与红框图解） |
+| ⭐ [NL2Repo-Bench](./%5BICML%202026%5D%20NL2Repo-Bench%20%28%E5%AD%97%E8%8A%82Seed-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/) | ICML 2026 (`2512.12730`) | **ByteDance Seed** / PKU / M-A-P | 仅给单份 ~18.8K tokens 需求书 `start.md` 从零生成 104 个可运行 Python 仓库（9 域 3 难梯）+ 上游 `pytest` 验真；榜首 `Claude-Sonnet-4.5 (Claude Code)` 仅 `40.2%`（`Pass@1=3`，最高 `5`），拆解 `Qwen3-T` `49.0%` 早停 vs `GPT-5` `84.5%` 未完成停摆，全量暴露测试上界亦仅 `59.4%` | 已通读（含全图与红框图解） |
+| ⭐ [NatureBench](./%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/) | arXiv 2606.24530 | 清华 / Frontis.AI / PKU / **Harvard** | `NatureGym` 从 ~5,500 篇 *Nature* 子刊提炼 90 道容器化科学发现题（6 领域 333 实例，去源方法防火墙 + `Reproduce` 双模校准）；12 前沿 Agent 最强 `Claude Opus 4.7` 仅 `17.8%` Surpass-SOTA、`47.8%` Match-SOTA，`82.7%` 靠工程转译而非科学发明 | 已通读（含全图与红框图解） |
 | [AgenticRL-Bench](./%5BEigentAI%202026%5D%20AgenticRL-Bench%20%E2%9C%85/) | Tech Report 2026-11 | Eigent AI (CAMEL-AI) | 跨越 Agentic RL 全栈 8 领域（22 任务：19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，揭露 `91%` 未解尝试仍报完成 | 已通读（含全栈图解） |
-| [FinEvo-Bench](./%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%E2%9C%85/) | arXiv 2608.06144 | 北航 / 阿里 Qwen DianJin | 6 金融领域 × 20 场景 × 120 开放式多文件题纵向自进化基准；Skill-only 胜无约束 Memory+Skills，诊断反馈胜完整参考答案 | 已通读（含红框图解） |
-| ⭐ [Harbor-Index](./%5BNeurIPS%202026%5D%20Harbor-Index%20%E2%9C%85%E2%AD%90/) | NeurIPS 2026 (`2609.04298`) | Cornell / PKU / NTU / **Stanford** / **CMU** / **Anthropic** 等 | 统一 93 套适配器横评 54 基准（6,627 题）；模型效应（`0.451`）是 Harness（`0.087`）的 `5.2×`；精炼 82 题 Harbor-Index 1.0 | 已通读（含双红框图解） |
-| ⭐ [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench%20%E2%9C%85%E2%AD%90/) | ICLR 2026 (`2601.11868`) | **Stanford** / Laude / **Anthropic** / **MIT** / **UC Berkeley** 等 | 容器化命令行终端评测框架与精审高难数据集 Terminal-Bench 2.0 | 已通读（含红框图解） |
-| [EcoGym](./%5BNeurIPS%202026%5D%20EcoGym%20%E2%9C%85/) | NeurIPS 2026 (`2602.09514`) | OPPO AI Agent Team | 统一 POMDP 接口下 3 套可连续运行 365 天（1,000+ 步）长程交互经济环境 + 8 维诊断消融 | 已通读（含红框图解） |
-| ⭐ [WideSearch](./%5BArxiv%202508.07999%5D%20WideSearch%20%E2%AD%90/) | arXiv 2508.07999 | **ByteDance Seed** | 200 道中英双语宽规模原子信息收集与整表验真基准（15+ 域）；Item F1 ~58% 但整表零漏成功率 SOTA 仅 `0–5%` vs 人类近 `100%` | 基础收录 |
-| ⭐ [CL-bench](./%5BArxiv%202602.03587%5D%20CL-bench%20%E2%AD%90/) | arXiv 2602.03587 | **Tencent Hunyuan** × 复旦 NLP（姚顺雨参与） | 500 陌生上下文 / 1,899 题 / 31,607 Rubric 剥离预训练记忆测 Context Learning（均值 17.2%）；内附姊妹篇 `CL-bench Life`（`2604.27043`，仅 13.8%） | 基础收录 |
-| ⭐ [EdgeBench](./%5BArxiv%202607.05155%5D%20EdgeBench%20%E2%AD%90/) | arXiv 2607.05155 | **ByteDance Seed**（Seed Edge） | 134 题 ≥12 小时真实环境（~38,000 小时交互），首次测出环境学习 log-sigmoid 扩展律（$R^2=0.998$） | 基础收录 |
-| [HarnessOpt-Bench](./%5BArxiv%202608.06301%5D%20HarnessOpt-Bench/) | arXiv 2608.06301 | Scale AI (`vero`) | 沙盒化端到端 Harness 优化评测，对比 5 个前沿模型充当外层优化器的跨任务归一化增益与目标模型迁移性 | 基础收录 |
-| ⭐ [HarnessDev](./%5BArxiv%202609.01437%5D%20HarnessDev%20%E2%AD%90/) | arXiv 2609.01437 | **ByteDance Seed** × SUTD × Georgia Tech | 2,207 题反向基准测 LLM 从零创造（Creation）与演化（Evolution）自身 Harness 能力 | 基础收录 |
-| ⭐ [LHTB-2.0](./%5BArxiv%202610.14146%5D%20LHTB-2.0%20%E2%AD%90/) | arXiv 2610.14146 | **Tencent HY LLM Frontier** × UMD / NUS 等 | 77 题 / 13 域 3 小时进程检查点 + 密集进度阶梯（重建二元 `0.221` vs 过程 `0.653`） | 基础收录 |
-| ⭐ [FeatureLoop](./%5BArxiv%202610.35488%5D%20FeatureLoop%20%E2%AD%90/) | arXiv 2610.35488 | **Tencent Hunyuan** × CUHK × HIT | 34 仓库 61 题动态演进需求编码基准（Evolution/Completion 双反馈环 + 累积防回归）；两轮内修复恢复率仅 `15.4%` | 基础收录 |
+| ⭐ [FinEvo-Bench](./%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%28%E5%8C%97%E8%88%AA-%E9%98%BF%E9%87%8CQwen%29%20%E2%9C%85%E2%AD%90/) | arXiv 2608.06144 | 北航 / 阿里 Qwen DianJin | 6 金融领域 × 20 场景 × 120 开放式多文件题纵向自进化基准；Skill-only 胜无约束 Memory+Skills，诊断反馈胜完整参考答案 | 已通读（含红框图解） |
+| ⭐ [Harbor-Index](./%5BNeurIPS%202026%5D%20Harbor-Index%20%28Cornell-%E5%8C%97%E5%A4%A7-Stanford%29%20%E2%9C%85%E2%AD%90/) | NeurIPS 2026 (`2609.04298`) | Cornell / PKU / NTU / **Stanford** / **CMU** / **Anthropic** 等 | 统一 93 套适配器横评 54 基准（6,627 题）；模型效应（`0.451`）是 Harness（`0.087`）的 `5.2×`；精炼 82 题 Harbor-Index 1.0 | 已通读（含双红框图解） |
+| ⭐ [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/) | ICLR 2026 (`2601.11868`) | **Stanford** / Laude / **Anthropic** / **MIT** / **UC Berkeley** 等 | 容器化命令行终端评测框架与精审高难数据集 Terminal-Bench 2.0 | 已通读（含红框图解） |
+| [EcoGym](./%5BNeurIPS%202026%5D%20EcoGym%20%28OPPO%29%20%E2%9C%85/) | NeurIPS 2026 (`2602.09514`) | OPPO AI Agent Team | 统一 POMDP 接口下 3 套可连续运行 365 天（1,000+ 步）长程交互经济环境 + 8 维诊断消融 | 已通读（含红框图解） |
+| ⭐ [WideSearch](./%5BArxiv%202508.07999%5D%20WideSearch%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) | arXiv 2508.07999 | **ByteDance Seed** | 200 道中英双语宽规模原子信息收集与整表验真基准（15+ 域）；Item F1 ~58% 但整表零漏成功率 SOTA 仅 `0–5%` vs 人类近 `100%` | 基础收录 |
+| ⭐ [CL-bench](./%5BArxiv%202602.03587%5D%20CL-bench%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E5%A4%8D%E6%97%A6%29%20%E2%AD%90/) | arXiv 2602.03587 | **Tencent Hunyuan** × 复旦 NLP（姚顺雨参与） | 500 陌生上下文 / 1,899 题 / 31,607 Rubric 剥离预训练记忆测 Context Learning（均值 17.2%）；内附姊妹篇 `CL-bench Life`（`2604.27043`，仅 13.8%） | 基础收录 |
+| ⭐ [EdgeBench](./%5BArxiv%202607.05155%5D%20EdgeBench%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) | arXiv 2607.05155 | **ByteDance Seed**（Seed Edge） | 134 题 ≥12 小时真实环境（~38,000 小时交互），首次测出环境学习 log-sigmoid 扩展律（$R^2=0.998$） | 基础收录 |
+| [HarnessOpt-Bench](./%5BArxiv%202608.06301%5D%20HarnessOpt-Bench%20%28Scale%20AI%29/) | arXiv 2608.06301 | Scale AI (`vero`) | 沙盒化端到端 Harness 优化评测，对比 5 个前沿模型充当外层优化器的跨任务归一化增益与目标模型迁移性 | 基础收录 |
+| ⭐ [HarnessDev](./%5BArxiv%202609.01437%5D%20HarnessDev%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) | arXiv 2609.01437 | **ByteDance Seed** × SUTD × Georgia Tech | 2,207 题反向基准测 LLM 从零创造（Creation）与演化（Evolution）自身 Harness 能力 | 基础收录 |
+| ⭐ [LHTB-2.0](./%5BArxiv%202610.14146%5D%20LHTB-2.0%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) | arXiv 2610.14146 | **Tencent HY LLM Frontier** × UMD / NUS 等 | 77 题 / 13 域 3 小时进程检查点 + 密集进度阶梯（重建二元 `0.221` vs 过程 `0.653`） | 基础收录 |
+| ⭐ [FeatureLoop](./%5BArxiv%202610.35488%5D%20FeatureLoop%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E6%B8%AF%E4%B8%AD%E6%96%87%29%20%E2%AD%90/) | arXiv 2610.35488 | **Tencent Hunyuan** × CUHK × HIT | 34 仓库 61 题动态演进需求编码基准（Evolution/Completion 双反馈环 + 累积防回归）；两轮内修复恢复率仅 `15.4%` | 基础收录 |
 | [ATLAS-Finance](./%5BArxiv%202611.22085%5D%20ATLAS-Finance/) | arXiv 2611.22085 | Handshake AI | 13 模拟投行工作区 100 道长程建模题 + 14,280 条 Rubric；最强 `Pass@1` 仅 `10.7%`，`53.8%` 为金融逻辑错误 | 基础收录 |
-| [BigFinanceBench](./%5BArxiv%202606.03829%5D%20BigFinanceBench/) | arXiv 2606.03829 | Rogo / **OpenAI** | 928 道从业者金融研究题（15,656 条 Rubric）；榜首仅 `58.8%`，差距主要在检索与口径定义 | 基础收录 |
+| ⭐ [BigFinanceBench](./%5BArxiv%202606.03829%5D%20BigFinanceBench%20%28OpenAI%29%20%E2%AD%90/) | arXiv 2606.03829 | Rogo / **OpenAI** | 928 道从业者金融研究题（15,656 条 Rubric）；榜首仅 `58.8%`，差距主要在检索与口径定义 | 基础收录 |
 | [FrontierFinance](./%5BArxiv%202608.11683%5D%20FrontierFinance/) | arXiv 2608.11683 | Samaya AI | 220 题 / 11,543 条溯源 Rubric 的全公开开放域投研工作流基准 | 基础收录 |
-| ⭐ [SkillsBench](./%5BNeurIPS%202026%5D%20SkillsBench%20%E2%AD%90/) | NeurIPS 2026 (`2602.12670`) | **UC Berkeley** / **Stanford** / **CMU** / OSU | 首个将 Agent Skills 作为一等评测对象的容器化配对基准（`No Skills` vs `Curated Skills` + 100% `pytest` 验卷） | 基础收录 |
-| ⭐ [GDPval](./%5BICLR%202026%5D%20GDPval%20%E2%AD%90/) | ICLR 2026 (`2510.04374`) | **OpenAI** | 将职业经济价值核算、多模态办公交付物盲评与人工返工账本引入能力评测 | 基础收录 |
-| ⭐ [SWE-Lancer](./%5BICML%202025%5D%20SWE-Lancer%20%E2%AD%90/) | ICML 2025 Oral (`2502.12115`) | **OpenAI** | 将软件工程评测扩展到全栈商业产品 E2E 浏览器验证、技术管理决策与真实 Upwork 货币产出 | 基础收录 |
-| ⭐ [TheAgentCompany](./%5BNeurIPS%202025%5D%20TheAgentCompany%20%E2%AD%90/) | NeurIPS 2025 D&B (`2412.14161`) | **CMU** / Duke | 全自托管容器多部门企业办公软件栈 + NPC 同事沟通 + Checkpoint 部分分公司级长程基准 | 基础收录 |
-| [AgentIF](./%5BNeurIPS%202025%5D%20AgentIF/) | NeurIPS 2025 (`2505.16944`) | 清华大学 / 智谱 AI | 真实系统提示的原子化条件/工具/元约束遵循评测（AgentIF / AgentIF-OneDay） | 基础收录 |
-| [OdysseyBench](./%5BArxiv%202508.09124%5D%20OdysseyBench/) | arXiv 2508.09124 | Edinburgh / **Microsoft** | 跨 Word/Excel/PDF/Email/Calendar 的多日长对话意图抽取与跨应用协同办公基准 | 基础收录 |
-| [DeepPlanning](./%5BArxiv%202601.18137%5D%20DeepPlanning/) | arXiv 2601.18137 | Alibaba Qwen Team | 离线数据库沙盒 + 代码规则校验，测主动信息获取与全局时空/预算约束长程规划 | 基础收录 |
-| ⭐ [DeepSearchQA](./%5BArxiv%202601.20975%5D%20DeepSearchQA%20%E2%AD%90/) | arXiv 2601.20975 | **Google DeepMind** / Search / Kaggle | 面向 Deep Research 的完备清单集合召回、去重精度与防宽撒网对冲评测基准 | 基础收录 |
+| ⭐ [SkillsBench](./%5BNeurIPS%202026%5D%20SkillsBench%20%28Berkeley-Stanford-CMU%29%20%E2%AD%90/) | NeurIPS 2026 (`2602.12670`) | **UC Berkeley** / **Stanford** / **CMU** / OSU | 首个将 Agent Skills 作为一等评测对象的容器化配对基准（`No Skills` vs `Curated Skills` + 100% `pytest` 验卷） | 基础收录 |
+| ⭐ [GDPval](./%5BICLR%202026%5D%20GDPval%20%28OpenAI%29%20%E2%AD%90/) | ICLR 2026 (`2510.04374`) | **OpenAI** | 将职业经济价值核算、多模态办公交付物盲评与人工返工账本引入能力评测 | 基础收录 |
+| ⭐ [SWE-Lancer](./%5BICML%202025%5D%20SWE-Lancer%20%28OpenAI%29%20%E2%AD%90/) | ICML 2025 Oral (`2502.12115`) | **OpenAI** | 将软件工程评测扩展到全栈商业产品 E2E 浏览器验证、技术管理决策与真实 Upwork 货币产出 | 基础收录 |
+| ⭐ [TheAgentCompany](./%5BNeurIPS%202025%5D%20TheAgentCompany%20%28CMU%29%20%E2%AD%90/) | NeurIPS 2025 D&B (`2412.14161`) | **CMU** / Duke | 全自托管容器多部门企业办公软件栈 + NPC 同事沟通 + Checkpoint 部分分公司级长程基准 | 基础收录 |
+| ⭐ [AgentIF](./%5BNeurIPS%202025%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/) | NeurIPS 2025 (`2505.16944`) | 清华大学 / 智谱 AI | 真实系统提示的原子化条件/工具/元约束遵循评测（AgentIF / AgentIF-OneDay） | 基础收录 |
+| ⭐ [OdysseyBench](./%5BArxiv%202508.09124%5D%20OdysseyBench%20%28Microsoft%29%20%E2%AD%90/) | arXiv 2508.09124 | Edinburgh / **Microsoft** | 跨 Word/Excel/PDF/Email/Calendar 的多日长对话意图抽取与跨应用协同办公基准 | 基础收录 |
+| ⭐ [DeepPlanning](./%5BArxiv%202601.18137%5D%20DeepPlanning%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) | arXiv 2601.18137 | Alibaba Qwen Team | 离线数据库沙盒 + 代码规则校验，测主动信息获取与全局时空/预算约束长程规划 | 基础收录 |
+| ⭐ [DeepSearchQA](./%5BArxiv%202601.20975%5D%20DeepSearchQA%20%28DeepMind%29%20%E2%AD%90/) | arXiv 2601.20975 | **Google DeepMind** / Search / Kaggle | 面向 Deep Research 的完备清单集合召回、去重精度与防宽撒网对冲评测基准 | 基础收录 |
 | [Hack-Verifiable-Terminal-Bench](./%5BArxiv%202608.22103%5D%20Hack-Verifiable-Terminal-Bench/) | arXiv 2608.22103 | Tel Aviv U. / UCSB | 在真实 CLI 编码环境中用确定性系统探针量化 Reward Hacking 行为 | 基础收录 |
 
 ## 2. Agent Evaluation & Audit（评测协议、失败归因与基准审计，13 篇）
@@ -42,17 +42,17 @@
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
 | [Skill-Uptake-Audit](./%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit%20%E2%9C%85/) | arXiv 2612.01715 | UNSW / Macquarie | 87 题 × 4 模型洁净 `NS/WS` 对照（`32.2% → 42.0%`）；自然仅 `43.4%` 读 `SKILL.md`，读后失败 `90.7%` 为契约错配 | 已通读（含红框图解） |
-| [SkillsBench-Audit](./%5BArxiv%202611.33943%5D%20SkillsBench-Audit%20%E2%9C%85/) | arXiv 2611.33943 | Trine U. / NUS | 对 SkillsBench 做源码级审计与噪声感知重分析，拆解技能增益的真实构成 | 已通读（含红框图解） |
-| [Leaderboard-Harness-Audit](./%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit%20%E2%9C%85/) | arXiv 2612.00693 | Independent / UW | 从 2×2 双重差分交互对比审计 Terminal-Bench 与 SWE-bench 榜单能否区分模型特异性 Harness 优势 | 已通读（含红框图解） |
-| ⭐ [AgenTracer-v2](./%5BNeurIPS%202026%5D%20AgenTracer-v2%20%E2%9C%85%E2%AD%90/) | NeurIPS 2026 | NUS / NJU / CUHK / OPPO / NTU / **ByteDance** | `Tracer-Flywheel` 确定性状态回滚+17类注入合成 `8,396` 轨 + `RLOO` 训练 `Qwen3-4B` 三阶段主动多跳归因；`Who&When` 达 `70.19%/28.17%` 与 `74.17%/52.80%`、`>300K` 超 `GPT-5.2` `+17.0 pp`，同工具 16 步对照证伪“仅靠特权工具”，赋能自修复最高 `+21.2%` 与 `MARTI` RL `+4.28%` | 已通读（含红框图解） |
-| [AgenTracer](./%5BICLR%202026%5D%20AgenTracer/) | ICLR 2026 (`2509.03312`) | NUS / CUHK / OPPO / NTU | 「反事实动作替换重跑 + 故障注入」构建 `TracerTraj-2.5K` 与多粒度 GRPO 训练 `AgenTracer-8B` | 基础收录 |
+| [SkillsBench-Audit](./%5BArxiv%202611.33943%5D%20SkillsBench-Audit%20%28NUS%29%20%E2%9C%85/) | arXiv 2611.33943 | Trine U. / NUS | 对 SkillsBench 做源码级审计与噪声感知重分析，拆解技能增益的真实构成 | 已通读（含红框图解） |
+| [Leaderboard-Harness-Audit](./%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit%20%28UW%29%20%E2%9C%85/) | arXiv 2612.00693 | Independent / UW | 从 2×2 双重差分交互对比审计 Terminal-Bench 与 SWE-bench 榜单能否区分模型特异性 Harness 优势 | 已通读（含红框图解） |
+| ⭐ [AgenTracer-v2](./%5BNeurIPS%202026%5D%20AgenTracer-v2%20%28NUS-NTU-%E5%AD%97%E8%8A%82%29%20%E2%9C%85%E2%AD%90/) | NeurIPS 2026 | NUS / NJU / CUHK / OPPO / NTU / **ByteDance** | `Tracer-Flywheel` 确定性状态回滚+17类注入合成 `8,396` 轨 + `RLOO` 训练 `Qwen3-4B` 三阶段主动多跳归因；`Who&When` 达 `70.19%/28.17%` 与 `74.17%/52.80%`、`>300K` 超 `GPT-5.2` `+17.0 pp`，同工具 16 步对照证伪“仅靠特权工具”，赋能自修复最高 `+21.2%` 与 `MARTI` RL `+4.28%` | 已通读（含红框图解） |
+| [AgenTracer](./%5BICLR%202026%5D%20AgenTracer%20%28NUS-%E6%B8%AF%E4%B8%AD%E6%96%87-NTU%29/) | ICLR 2026 (`2509.03312`) | NUS / CUHK / OPPO / NTU | 「反事实动作替换重跑 + 故障注入」构建 `TracerTraj-2.5K` 与多粒度 GRPO 训练 `AgenTracer-8B` | 基础收录 |
 | [ReplayRCA](./%5BArxiv%202610.41025%5D%20ReplayRCA/) | arXiv 2610.41025 | Independent (OpsWorld) | 提出扣除 Paired Placebo 的 Causal Repair 协议；事后归因强不等于实时拦截强 | 基础收录 |
-| [Who-and-When](./%5BICML%202025%5D%20Who-and-When/) | ICML 2025 (`2505.00212`) | PSU / Duke / UW / NTU / AG2AI | 奠定「最早决定性错误 $(i^*, t^*)$」形式化定义与多智能体失败归因基准 | 基础收录 |
+| [Who-and-When](./%5BICML%202025%5D%20Who-and-When%20%28UW-NTU%29/) | ICML 2025 (`2505.00212`) | PSU / Duke / UW / NTU / AG2AI | 奠定「最早决定性错误 $(i^*, t^*)$」形式化定义与多智能体失败归因基准 | 基础收录 |
 | [Who-and-When-Pro](./%5BNeurIPS%202026%5D%20Who-and-When-Pro/) | NeurIPS 2026 (`2607.09996`) | PSU / MBZUAI / OSU / AG2ai | 12,326 轨全模态代理失败归因基准，以确定性缓存 + 动作保真校验热启动消除前缀漂移 | 基础收录 |
-| [Aegis](./%5BICLR%202026%5D%20Aegis/) | ICLR 2026 (`2509.14295`) | PKU / BIGAI / THU / NUS | 多智能体 `MAST` 14 类错因规模化自动错误生成与归因基准 | 基础收录 |
-| [AgentAuditor](./%5BNeurIPS%202025%5D%20AgentAuditor/) | NeurIPS 2025 (`2506.00641`) | NYUAD / NTU / USyd / MBZUAI | 语义结构标签 + 无参层次聚类（FINCH）+ RAG-CoT 记忆构建人类水平安全评估器 | 基础收录 |
+| [Aegis](./%5BICLR%202026%5D%20Aegis%20%28%E5%8C%97%E5%A4%A7-%E6%B8%85%E5%8D%8E-NUS%29/) | ICLR 2026 (`2509.14295`) | PKU / BIGAI / THU / NUS | 多智能体 `MAST` 14 类错因规模化自动错误生成与归因基准 | 基础收录 |
+| [AgentAuditor](./%5BNeurIPS%202025%5D%20AgentAuditor%20%28NTU%29/) | NeurIPS 2025 (`2506.00641`) | NYUAD / NTU / USyd / MBZUAI | 语义结构标签 + 无参层次聚类（FINCH）+ RAG-CoT 记忆构建人类水平安全评估器 | 基础收录 |
 | [Terminal-Hardness-Audit](./%5BArxiv%202609.26826%5D%20Terminal-Hardness-Audit/) | arXiv 2609.26826 | XJTLU / UCSB | 把 Terminal-Bench 全败 0 分集按证据拆解为五类可审计状态，区分「真难」与「假难（坏 Oracle/基建故障）」 | 基础收录 |
-| ⭐ [Benchmarks-as-Software](./%5BArxiv%202611.08417%5D%20Benchmarks-as-Software%20%E2%AD%90/) | arXiv 2611.08417 | **Stanford** / Cornell | 确立持续维护的基准工程观，拆穿固定超时下慢 Harness 的速度劣势被误读为能力劣势 | 基础收录 |
+| ⭐ [Benchmarks-as-Software](./%5BArxiv%202611.08417%5D%20Benchmarks-as-Software%20%28Stanford-Cornell%29%20%E2%AD%90/) | arXiv 2611.08417 | **Stanford** / Cornell | 确立持续维护的基准工程观，拆穿固定超时下慢 Harness 的速度劣势被误读为能力劣势 | 基础收录 |
 | [tau2-Evaluator-Disagreement](./%5BArxiv%202611.14581%5D%20tau2-Evaluator-Disagreement/) | arXiv 2611.14581 | aSSIST / AIM Intelligence | 实证 LLM 裁判与离线状态真值 Oracle 的测量效度分歧，提出低成本 CI 边界校验 | 基础收录 |
 
 ---
@@ -60,4 +60,4 @@
 ## 跨子方向关联
 
 - 与 [Harness](../Harness/) 强相关：[RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/) 审计 `DS-STAR` 580 条零分运行发现 `69.8%` 为静默错误；`AgenticRL-Bench` 与 `Harbor-Index` 定量拆解了模型效应与 Harness 效应。
-- 与 [RSI](../RSI/) 强相关：[HSAD](../RSI/%5BArxiv%202610.13000%5D%20HSAD%20%E2%9C%85/)、`Skill-Uptake-Audit` 与 `SkillsBench-Audit` 从正反两面揭示了经验/技能注入的真实增益边界（对照 [RRSI](../RSI/%5BArxiv%202609.24972%5D%20RRSI%20%E2%9C%85%E2%AD%90/)、[GUARD](../RSI/%5BArxiv%202611.23476%5D%20GUARD/)、[When Skills Fail to Compose](../RSI/%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/)）。
+- 与 [RSI](../RSI/) 强相关：[HSAD](../RSI/%5BArxiv%202610.13000%5D%20HSAD%20%E2%9C%85/)、`Skill-Uptake-Audit` 与 `SkillsBench-Audit` 从正反两面揭示了经验/技能注入的真实增益边界（对照 [RRSI](../RSI/%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/)、[GUARD](../RSI/%5BArxiv%202611.23476%5D%20GUARD%20%28Google%20Cloud%29%20%E2%AD%90/)、[When Skills Fail to Compose](../RSI/%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/)）。

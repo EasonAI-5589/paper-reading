@@ -370,7 +370,7 @@ curl -X POST "https://api.semanticscholar.org/recommendations/v1/papers/?fields=
 - Semantic Scholar 链接：从 paper detail 的 `paperId` 构造
 
 #### 参考示例
-见 [LatentMem 的 README](../Agent/Memory/%5BArxiv%202602.03036%5D%20LatentMem%20%E2%9C%85/README.md) 的 📊 Citation Landscape section。
+见 [LatentMem 的 README](../Agent/Memory/%5BArxiv%202602.03036%5D%20LatentMem%20%28%E5%90%8C%E6%B5%8E-%E4%B8%8A%E6%B5%B7AI%20Lab-NUS%29%20%E2%9C%85/README.md) 的 📊 Citation Landscape section。
 
 ---
 
@@ -472,8 +472,8 @@ Step 3: Agent 补充详细解释，更新到对应 section 文件
 
 | 论文 | 位置 |
 |------|------|
-| RoboBrain (CVPR 2025) | [Robotic/VLA-WM/[CVPR 2025] RoboBrain ✅](../Robotic/VLA-WM/%5BCVPR%202025%5D%20RoboBrain%20%E2%9C%85/) |
-| RoboBrain 2.0 | [Robotic/VLA-WM/[Arxiv 2507.02029] RoboBrain-2.0 ✅](../Robotic/VLA-WM/%5BArxiv%202507.02029%5D%20RoboBrain-2.0%20%E2%9C%85/) |
+| RoboBrain (CVPR 2025) | [Robotic/VLA-WM/[CVPR 2025] RoboBrain (北大-智源) ✅](../Robotic/VLA-WM/%5BCVPR%202025%5D%20RoboBrain%20%28%E5%8C%97%E5%A4%A7-%E6%99%BA%E6%BA%90%29%20%E2%9C%85/) |
+| RoboBrain 2.0 | [Robotic/VLA-WM/[Arxiv 2507.02029] RoboBrain-2.0 (北大-智源) ✅](../Robotic/VLA-WM/%5BArxiv%202507.02029%5D%20RoboBrain-2.0%20%28%E5%8C%97%E5%A4%A7-%E6%99%BA%E6%BA%90%29%20%E2%9C%85/) |
 
 ---
 

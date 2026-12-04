@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Toggle status/importance suffix badges on paper directories and update links.
+"""Toggle status/importance suffix badges and institution tags on paper directories.
 
-Suffix convention: `<BaseName> ✅` / `<BaseName> ⭐` / `<BaseName> ✅⭐`
+Suffix convention: `<BaseName> (<Org>) ✅` / `<BaseName> (<Org>) ⭐` / `<BaseName> (<Org>) ✅⭐`
 using single codepoints U+2705 (✅) and U+2B50 (⭐) without variation selectors.
 """
 
@@ -36,6 +36,21 @@ def format_dir_name(base: str, read: bool, star: bool) -> str:
     """Build canonical directory name with ` ✅`, ` ⭐`, or ` ✅⭐` suffix."""
     badges = (READ_BADGE if read else "") + (STAR_BADGE if star else "")
     return f"{base} {badges}" if badges else base
+
+
+def split_org(base: str) -> tuple[str, str | None]:
+    """Split trailing ` (<org>)` tag from a directory base name without badges."""
+    match = re.search(r"\s+\(([^()]+)\)$", base)
+    if not match:
+        return base, None
+    return base[: match.start()], match.group(1).strip()
+
+
+def format_dir_name_with_org(stem: str, org: str | None, read: bool, star: bool) -> str:
+    """Build canonical directory name with optional ` (<org>)` and ` ✅` / ` ⭐` / ` ✅⭐` suffix."""
+    clean_org = org.replace("\ufe0f", "").strip() if org else None
+    base = f"{stem} ({clean_org})" if clean_org else stem
+    return format_dir_name(base, read, star)
 
 
 def dirty_paper_dirs() -> set[Path]:
@@ -155,6 +170,9 @@ def build_parser() -> argparse.ArgumentParser:
     star_group = parser.add_mutually_exclusive_group()
     star_group.add_argument("--star", dest="star", action="store_const", const=True, help="Add ⭐ suffix.")
     star_group.add_argument("--unstar", dest="star", action="store_const", const=False, help="Remove ⭐ suffix.")
+    org_group = parser.add_mutually_exclusive_group()
+    org_group.add_argument("--org", metavar="ORG", help="Set or replace trailing (<ORG>) institution tag.")
+    org_group.add_argument("--clear-org", action="store_true", help="Remove trailing (<ORG>) institution tag.")
     parser.add_argument(
         "--sync-read",
         action="store_true",
@@ -169,12 +187,12 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     if args.sync_read:
-        if args.paths or args.read is not None:
-            parser.error("--sync-read cannot be combined with explicit paths or --read/--unread")
+        if args.paths or args.read is not None or args.org is not None or args.clear_org:
+            parser.error("--sync-read cannot be combined with explicit paths, --read/--unread, or --org/--clear-org")
         targets = [p.resolve() for p in paper_dirs()]
     else:
-        if not args.paths or (args.read is None and args.star is None):
-            parser.error("provide paper path(s) with --read/--unread/--star/--unstar, or pass --sync-read")
+        if not args.paths or (args.read is None and args.star is None and args.org is None and not args.clear_org):
+            parser.error("provide paper path(s) with --read/--unread/--star/--unstar/--org/--clear-org, or pass --sync-read")
         try:
             targets = [resolve_input_dir(p) for p in args.paths]
         except ValueError as exc:
@@ -188,9 +206,16 @@ def main(argv: list[str] | None = None) -> int:
             print(f"SKIP (uncommitted changes): {old_dir.relative_to(ROOT)}")
             continue
         base, has_read, has_star = parse_badges(old_dir.name)
+        stem, cur_org = split_org(base)
+        if args.clear_org:
+            target_org = None
+        elif args.org is not None:
+            target_org = args.org.strip() or None
+        else:
+            target_org = cur_org
         target_read = is_deep_read(old_dir) if args.sync_read else (has_read if args.read is None else args.read)
         target_star = has_star if args.star is None else args.star
-        new_name = format_dir_name(base, target_read, target_star)
+        new_name = format_dir_name_with_org(stem, target_org, target_read, target_star)
         if new_name != old_dir.name:
             new_dir = old_dir.parent / new_name
             if new_dir.exists() and new_dir.resolve() != old_dir:
