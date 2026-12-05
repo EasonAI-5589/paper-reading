@@ -1,12 +1,12 @@
 # Agent 评测与基准（Evaluation & Benchmark）
 
-本目录收录通用 Agent 评测与审计的核心工作（共 34 篇；纯运行时控制/上下文工程归入 [Harness](../Harness/)，纯动态指令/技能生成与自进化方法归入 [RSI](../RSI/)，垂直生医/自然科学基准 `NatureBench` 与金融投研基准 `FinEvo-Bench` / `BigFinanceBench` / `ATLAS-Finance` / `FrontierFinance` 已迁入 [Domain-Agent](../Domain-Agent/)）：
-1. **Agent Benchmarks（通用任务、工作流与统一环境基准，21 篇）**：通用研发、终端命令、长程规划、办公协作、经济沙盒与技能评测基准；
-2. **Agent Evaluation & Audit（评测协议、失败归因与基准/排行榜审计，13 篇）**：反事实轨迹归因、基准假难/作弊/裁判分歧审计、以及技能发现率与排行榜交互效度审计。
+本目录收录通用 Agent 评测与审计的核心工作（共 40 篇；纯运行时控制/上下文工程归入 [Harness](../Harness/)，CUA/Browser/GUI+CLI 系统方法归入 [Tool-Use](../Tool-Use/)，纯动态指令/技能生成与自进化方法归入 [RSI](../RSI/)，垂直生医/自然科学基准 `NatureBench` 与金融投研基准 `FinEvo-Bench` / `BigFinanceBench` / `ATLAS-Finance` / `FrontierFinance` 已迁入 [Domain-Agent](../Domain-Agent/)）：
+1. **Agent Benchmarks（通用任务、工作流与统一环境基准，26 篇）**：通用研发、终端命令、长程规划、网页/GUI+CLI 混合办公协作、经济沙盒与技能评测基准；
+2. **Agent Evaluation & Audit（评测协议、失败归因与基准/排行榜审计，14 篇）**：反事实轨迹归因、基准假难/作弊/裁判分歧审计、GUI Harness Tax、技能发现率与排行榜交互效度审计。
 
 ---
 
-## 1. Agent Benchmarks（通用任务、工作流与统一环境基准，21 篇）
+## 1. Agent Benchmarks（通用任务、工作流与统一环境基准，26 篇）
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
@@ -31,8 +31,13 @@
 | ⭐ [DeepPlanning](./%5BArxiv%202601.18137%5D%20DeepPlanning%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) | arXiv 2601.18137 | Alibaba Qwen Team | 离线数据库沙盒 + 代码规则校验，测主动信息获取与全局时空/预算约束长程规划 | 基础收录 |
 | ⭐ [DeepSearchQA](./%5BArxiv%202601.20975%5D%20DeepSearchQA%20%28DeepMind%29%20%E2%AD%90/) | arXiv 2601.20975 | **Google DeepMind** / Search / Kaggle | 面向 Deep Research 的完备清单集合召回、去重精度与防宽撒网对冲评测基准 | 基础收录 |
 | [Hack-Verifiable-Terminal-Bench](./%5BArxiv%202608.22103%5D%20Hack-Verifiable-Terminal-Bench/) | arXiv 2608.22103 | Tel Aviv U. / UCSB | 在真实 CLI 编码环境中用确定性系统探针量化 Reward Hacking 行为 | 基础收录 |
+| ⭐ [Co-Design Bench](./%5BArxiv%202610.35138%5D%20Co-Design-Bench%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) | arXiv 2610.35138 | **Alibaba Qwen** | 从 26K 真实编码回滚与追问筛选 273 个应用修改题（2,331 条隐藏检查表）+ Judge-then-Refute 反驳验证 | 基础收录 |
+| ⭐ [WildTrace](./%5BArxiv%202607.09328%5D%20WildTrace%20%28%E9%98%BF%E9%87%8CQwen-%E6%B8%AF%E7%A7%91%E5%A4%A7%29%20%E2%AD%90/) | arXiv 2607.09328 | **Alibaba Qwen** / HKUST | 214 篇天然长文档（事故报告/叙事）× 481 项 Source-First 真实因果追溯题 + 线索必要性消融，摆脱人工插针伪像 | 基础收录 |
+| ⭐ [E-Commerce Bench](./%5BArxiv%202608.30730%5D%20E-Commerce-Bench%20%28%E9%98%BF%E9%87%8CQwen-%E6%B8%AF%E7%A7%91%E5%A4%A7%29%20%E2%AD%90/) | arXiv 2608.30730 | **Alibaba Qwen** / HKUST | 确定性博弈内核 + LLM 自然语言外壳，测 365 天多店并发自主电商经营、多轮议价、大促与反欺诈 | 基础收录 |
+| ⭐ [WebArena-Pro](./%5BNeurIPS%202026%5D%20WebArena-Pro%20%28Mila%29%20%E2%AD%90/) | NeurIPS 2026 (`2611.17955`) | Mila 等 | 20 个自托管异构 Web 应用 300 题，首次将内嵌音视频升为一等观测；实测 Coding Agent `62.3%` 碾压 WebAgent `30.3%` | 基础收录 |
+| ⭐ [WeaveBench](./%5BArxiv%202606.09426%5D%20WeaveBench%20%28Microsoft%29%20%E2%AD%90/) | arXiv 2606.09426 | **Microsoft Research** | 8 域 114 道真实桌面长程任务，单条轨迹强制交织 GUI + CLI + Code + Browser 并配轨迹感知防作弊裁判 | 基础收录 |
 
-## 2. Agent Evaluation & Audit（评测协议、失败归因与基准审计，13 篇）
+## 2. Agent Evaluation & Audit（评测协议、失败归因与基准审计，14 篇）
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
@@ -49,6 +54,7 @@
 | [Terminal-Hardness-Audit](./%5BArxiv%202609.26826%5D%20Terminal-Hardness-Audit/) | arXiv 2609.26826 | XJTLU / UCSB | 把 Terminal-Bench 全败 0 分集按证据拆解为五类可审计状态，区分「真难」与「假难（坏 Oracle/基建故障）」 | 基础收录 |
 | ⭐ [Benchmarks-as-Software](./%5BArxiv%202611.08417%5D%20Benchmarks-as-Software%20%28Stanford-Cornell%29%20%E2%AD%90/) | arXiv 2611.08417 | **Stanford** / Cornell | 确立持续维护的基准工程观，拆穿固定超时下慢 Harness 的速度劣势被误读为能力劣势 | 基础收录 |
 | [tau2-Evaluator-Disagreement](./%5BArxiv%202611.14581%5D%20tau2-Evaluator-Disagreement/) | arXiv 2611.14581 | aSSIST / AIM Intelligence | 实证 LLM 裁判与离线状态真值 Oracle 的测量效度分歧，提出低成本 CI 边界校验 | 基础收录 |
+| ⭐ [Harness Tax for GUI Agents](./%5BArxiv%202611.36377%5D%20GUI-Harness-Tax%20%28%E4%B8%8A%E6%B5%B7AI%20Lab%29%20%E2%AD%90/) | arXiv 2611.36377 | Shanghai AI Lab | 通过 126 种正交组合 `$Harness^2$` 框架定量审计 GUI Harness Tax：换一套动作/提示协议可差出 50+ pp 甚至排名反转 | 基础收录 |
 
 ---
 
@@ -56,4 +62,5 @@
 
 - 与 [Domain-Agent](../Domain-Agent/) 强相关：垂直生物医学与自然科学发现基准 [NatureBench](../Domain-Agent/Bio-Science/%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/) 归入 [Domain-Agent/Bio-Science](../Domain-Agent/Bio-Science/)，金融投研与自进化基准 [FinEvo-Bench](../Domain-Agent/Finance/%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%28%E5%8C%97%E8%88%AA-%E9%98%BF%E9%87%8CQwen%29%20%E2%9C%85%E2%AD%90/)、[BigFinanceBench](../Domain-Agent/Finance/%5BArxiv%202606.03829%5D%20BigFinanceBench%20%28OpenAI%29%20%E2%AD%90/)、[ATLAS-Finance](../Domain-Agent/Finance/%5BArxiv%202611.22085%5D%20ATLAS-Finance/) 与 [FrontierFinance](../Domain-Agent/Finance/%5BArxiv%202608.11683%20TR%5D%20FrontierFinance/) 归入 [Domain-Agent/Finance](../Domain-Agent/Finance/)（全景评测时间线 [TIMELINE.md](./TIMELINE.md) 仍保留跨目录对比）。
 - 与 [Harness](../Harness/) 强相关：[RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/) 审计 `DS-STAR` 580 条零分运行发现 `69.8%` 为静默错误；`AgenticRL-Bench` 与 `Harbor-Index` 定量拆解了模型效应与 Harness 效应。
+- 与 [Tool-Use](../Tool-Use/) 强相关：`WebArena-Pro`、`WeaveBench` 与 `GUI-Harness-Tax` 分别从网页多模态观测、GUI+CLI 混合编排与脚手架税三个维度，定量呼应 [GUI vs. CLI](../Tool-Use/%5BArxiv%202606.24551%5D%20GUI-vs-CLI%20%28Yale%29%20%E2%AD%90/)、[Unbrowse](../Tool-Use/%5BArxiv%202604.00694%5D%20Unbrowse-Shadow-APIs%20%28NUS%29%20%E2%AD%90/) 与 [CUAWright](../Tool-Use/%5BArxiv%202610.04116%5D%20CUAWright%20%28Microsoft%29%20%E2%AD%90/)。
 - 与 [RSI](../RSI/) 强相关：[HSAD](../RSI/%5BArxiv%202610.13000%20TR%5D%20HSAD%20%E2%9C%85/)、`Skill-Uptake-Audit` 与 `SkillsBench-Audit` 从正反两面揭示了经验/技能注入的真实增益边界（对照 [RRSI](../RSI/%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/)、[GUARD](../RSI/%5BArxiv%202611.23476%5D%20GUARD%20%28Google%20Cloud%29%20%E2%AD%90/)、[When Skills Fail to Compose](../RSI/%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/)）。
