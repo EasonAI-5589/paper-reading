@@ -26,7 +26,7 @@
 | [Web3Agent](./Finance/%5BACM%20TWEB%202026%5D%20Web3Agent%20%E2%9C%85/) | ACM TWEB 2026 | 对外经贸 / 庆应义塾大学 | LLM Agent 端到端链上操作，六模块流水线 + 领域专用 RAG，94.1% Query SR / 80.3% Op SR | 已批读 |
 | ⭐ [FinEvo-Bench](./Finance/%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%28%E5%8C%97%E8%88%AA-%E9%98%BF%E9%87%8CQwen%29%20%E2%9C%85%E2%AD%90/) | arXiv 2608.06144 | 北航 / **Alibaba Qwen** DianJin | **金融纵向自进化基准**：6 金融领域 × 20 场景 × 120 开放式多文件题；Skill-only 胜无约束 Memory+Skills，诊断反馈胜完整参考答案 | 已通读（含红框图解） |
 | ⭐ [BigFinanceBench](./Finance/%5BArxiv%202606.03829%5D%20BigFinanceBench%20%28OpenAI%29%20%E2%AD%90/) | arXiv 2606.03829 | Rogo / **OpenAI** | **从业者金融研究基准**：928 道投行/买方研究题（15,656 条 Rubric）；榜首仅 `58.8%`，差距主要在检索与口径定义 | 基础收录 |
-| [ATLAS-Finance](./Finance/%5BArxiv%202611.22085%5D%20ATLAS-Finance/) | arXiv 2611.22085 | Handshake AI | **模拟投行长程建模基准**：13 模拟投行工作区 100 道长程建模题 + 14,280 条 Rubric；最强 `Pass@1` 仅 `10.7%`，`53.8%` 为金融逻辑错误 | 基础收录 |
+| [ATLAS-Finance](./Finance/%5BArxiv%202611.22085%5D%20ATLAS-Finance%20%E2%9C%85/) | arXiv 2611.22085 | Handshake AI | **模拟投行长程建模基准**：13 模拟投行工作区 100 道长程建模题 + 14,280 条 Rubric；最强 `Pass@1` 仅 `10.7%`，`53.8%` 为金融逻辑错误；信息一次给全可涨 +7.5～+11.8 分，Python 影子模型与 Excel 同错致 13/13 自检全过 | 已通读 |
 | [FrontierFinance](./Finance/%5BArxiv%202608.11683%20TR%5D%20FrontierFinance/) | arXiv 2608.11683 | Samaya AI | **公开开放域投研基准**：220 题 / 11,543 条溯源 Rubric 的全公开开放域投研工作流基准 | 基础收录 |
 
 ## 跨子方向关联
