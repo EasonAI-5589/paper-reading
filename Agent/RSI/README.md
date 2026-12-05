@@ -3,7 +3,7 @@
 本目录系统收录 **Agent 递归自我改进（RSI）、代码/算法演化、Harness/Skill 自进化、权重×Harness 共演化、验证器共演化与 RSI 综述/元审计** 的核心论文与全景文献时间线（2026-12-03 由原 `Skill-Evolution/` 升级重构，彻底理清边界：**静态运行时框架与上下文/组件工程进 [Harness](../Harness/)，所有动态递归自改进与演化闭环进本目录 `RSI/`**）。
 
 - **全景文献时间线（242 篇，2023–2026-12-04，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
-- **已收录重点卡片（60 篇）**：4 篇综述与元审计 + 5 大 RSI 方向共 56 篇重点论文（其中 `AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`BaseRSI` 已完成通读与红框图解）。
+- **已收录重点卡片（61 篇）**：5 篇综述与元审计 + 5 大 RSI 方向共 56 篇重点论文（其中 `AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`BaseRSI` 已完成通读与红框图解）。
 
 > Zotero 同步状态（2026-12-03）：待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 统一补建 `Agent/RSI` collection 与条目。
 
@@ -39,15 +39,16 @@
 
 ---
 
-## 重点论文收录（60 篇）
+## 重点论文收录（61 篇）
 
-### 0. 综述与元审计（4 篇）
+### 0. 综述与元审计（5 篇）
 
 | 论文 | 发表 / ID | 机构 / 作者 | 核心框架与关键发现 | 状态 |
 | --- | --- | --- | --- | --- |
 | ⭐ [Survey: Two Perspectives on RSI](./%5BArxiv%202610.14625%5D%20Survey-RSI-Two-Perspectives%20%28%E5%8C%97%E5%A4%A7%29%20%E2%AD%90/) | arXiv 2610.14625 | PrismShadow / PKU 等 | 4 组 9 维统一 RSI 设计空间 + 深度学习/演化计算机制映射（附 `awesome-rsi`） | 基础收录 |
 | ⭐ [Survey: What Improves, Who Drives It](./%5BArxiv%202611.37168%5D%20Survey-RSI-Roadmap%20%E2%AD%90/) | arXiv 2611.37168 | Jilin University 等 | 「What Improves × Who Drives Improve」双轴分类 + 7 阶段可靠 RSI 路线图 | 基础收录 |
 | [Survey: Trustworthy RSI](./%5BArxiv%202610.35193%5D%20Survey-Trustworthy-RSI%20%28%E4%BA%BA%E5%A4%A7%29/) | arXiv 2610.35193 | Renmin University (RUC) / UCAS | 可信 RSI 四大主题 × 三视角 × S1–S4+RI 分阶段风险、退化与可控性框架 | 基础收录 |
+| [Survey: When, Where, and How Experience Becomes Structure](./%5BOpenReview%202026%5D%20Survey-RSI-Experience-Structure%20%28%E4%B8%AD%E7%A7%91%E9%99%A2%E8%87%AA%E5%8A%A8%E5%8C%96%E6%89%80-%E7%BE%8E%E5%9B%A2%29/) | OpenReview 2026（X8epsNeCZk） | 中科院自动化所 / 美团 等 | 冻结权重下 Prompt/Memory/Skill/Harness 四组件 × Collect→…→Consolidate 七阶段生命周期；区分触发修改的反馈与支持保留的证据 | 基础收录 |
 | ⭐ [Auditing the Product, Not the Recursion](./%5BArxiv%202610.27610%5D%20Auditing-Product-Not-Recursion%20%E2%AD%90/) | arXiv 2610.27610 | Stevens Tech / UMass Boston | **114 篇全文编码元审计**：90 篇自称 RSI 仅 22% 重跑 ≥2 轮，26 篇宣称改进器变强仅 **4 篇**同起点等预算对比 | 基础收录 |
 
 ### 1. 代码 / 算法演化（AlphaEvolve 谱系，5 篇）
