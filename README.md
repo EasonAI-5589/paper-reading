@@ -191,7 +191,7 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 ### 🦾 Robotic（长期主线）
 所有具身 VLA、物理世界模型、实时动作分块推理加速与具身 Agent 论文收在 [`Robotic/`](./Robotic/) 下；主线总览见 [Robotic/README.md](./Robotic/README.md)。
 
-#### 🌐 VLA & World Model（22 篇）
+#### 🌐 VLA & World Model（37 篇）
 视觉-语言-动作模型、具身物理世界模型与 RL 训练系统
 
 | 论文 | 会议 | 机构 | 方法特点 |
@@ -217,6 +217,8 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 | ⭐ [Xiaomi Robotics 1](./Robotic/VLA-WM/%5BArxiv%202607.15330%20TR%5D%20Xiaomi-Robotics-1%20%28%E5%B0%8F%E7%B1%B3%29%20%E2%AD%90/) | arXiv 2607.15330 TR | **Xiaomi** | **10 万小时 UMI 真实轨迹预训练** + 场景状态转移自动语言标注，RoboCasa365 57.6% / RoboDojo 20.07 分（基础收录） |
 | ⭐ [Meituan Robotics 0](./Robotic/VLA-WM/%5BArxiv%202611.08577%20TR%5D%20Meituan-Robotics-0%20%28%E7%BE%8E%E5%9B%A2%29%20%E2%AD%90/) | arXiv 2611.08577 TR | **Meituan** | **VLA + 事件驱动 Agent**，Rollback 正负监督 CFG-DAgger、异步动作块合并，RoboTwin 2.0 93.6%（基础收录） |
 | ⭐ [Gemini Veo Policy Eval](./Robotic/VLA-WM/%5BArxiv%202512.10675%20TR%5D%20Gemini-Veo-Policy-Eval%20%28Google%20DeepMind%29%20%E2%AD%90/) | arXiv 2512.10675 TR | **Google DeepMind** | **Veo 视频模型当策略评测器**：常规 / OOD / 安全红队全谱评测，1,600+ 次真机校验（基础收录） |
+| [MLA](./Robotic/VLA-WM/%5BArxiv%202509.26642%5D%20MLA%20%28%E5%8C%97%E5%A4%A7-%E5%8C%97%E4%BA%AC%E4%BA%BA%E5%BD%A2%29/) · ⭐ [Physical-Words](./Robotic/VLA-WM/%5BArxiv%202610.26854%5D%20Physical-Words%20%28NVIDIA-%E5%8C%97%E5%A4%A7-Berkeley%29%20%E2%AD%90/) · [Lift3D-VLA](./Robotic/VLA-WM/%5BArxiv%202607.06564%5D%20Lift3D-VLA%20%28%E5%8C%97%E5%A4%A7%29/) · [TwinRL](./Robotic/VLA-WM/%5BArxiv%202602.09023%5D%20TwinRL%20%28%E5%8C%97%E5%A4%A7-%E6%B8%85%E5%8D%8E%29/) · [DualVLA](./Robotic/VLA-WM/%5BArxiv%202511.22134%5D%20DualVLA%20%28%E4%B8%AD%E7%A7%91%E5%A4%A7-%E5%8C%97%E5%A4%A7%29/) · [ManualVLA](./Robotic/VLA-WM/%5BArxiv%202512.02013%5D%20ManualVLA%20%28%E5%8C%97%E5%A4%A7-%E6%B8%AF%E4%B8%AD%E6%96%87%29/) · [RoboMIND-2.0](./Robotic/VLA-WM/%5BArxiv%202512.24653%5D%20RoboMIND-2.0%20%28%E5%8C%97%E5%A4%A7-%E5%8C%97%E4%BA%AC%E4%BA%BA%E5%BD%A2%29/) | 2509 – 2610 | **PKU** / **NVIDIA** / **UC Berkeley** / 北京人形 / USTC / CUHK | **刘卓洋 / 北大 HMI 组 VLA 与世界建模线（7 篇）**：多感官未来预测（MLA）、动作词隐空间推理（PhysWord，LIBERO-Long 99.6%）、3D 几何未来预测、数字孪生 RL、动作退化与双教师蒸馏、说明书 CoT、RoboMIND 2.0 数据（另：AW-0 三流 Agentic WAM 见 Embodied Agent） |
+| ⭐ [SuperMimic](./Robotic/VLA-WM/%5BArxiv%202610.28480%5D%20SuperMimic%20%28Berkeley%29%20%E2%AD%90/) · [DynaMimic](./Robotic/VLA-WM/%5BArxiv%202611.32944%5D%20DynaMimic%20%28%E6%B8%AF%E7%A7%91%E5%B9%BF-%E6%99%BA%E5%85%83%29/) · [Taming-WM-Gradients](./Robotic/VLA-WM/%5BArxiv%202612.05318%5D%20Taming-WM-Gradients/) · [Trust-What-Repeats](./Robotic/VLA-WM/%5BArxiv%202611.27648%5D%20Trust-What-Repeats%20%28CTU%E5%B8%83%E6%8B%89%E6%A0%BC%29/) · [Muscle-Driven-WM](./Robotic/VLA-WM/%5BArxiv%202611.33460%5D%20Muscle-Driven-WM%20%28%E6%B8%85%E5%8D%8E%29/) · ⭐ [Holosoma-Tracker](./Robotic/VLA-WM/%5BArxiv%202611.40248%5D%20Holosoma-Tracker%20%28Amazon%20FAR%29%20%E2%AD%90/) · [BlinkMimic](./Robotic/VLA-WM/%5BArxiv%202611.16422%5D%20BlinkMimic/) · [XMimic-XSoma](./Robotic/VLA-WM/%5BArxiv%202611.20452%5D%20XMimic-XSoma%20%28TU%20Darmstadt%29/) | 2610 – 2612 | **UC Berkeley** / **Amazon FAR** / HKUST(GZ)-AgiBot / Tsinghua / TU Darmstadt / CTU | **可微世界模型 × 人形全身控制（SuperMimic 系，8 篇）**：世界模型给跟踪策略解析梯度，单卡 3 h 超 128 卡 7 天基线（>1000× 省算力）；后续补物理先验、梯度封顶、肌骨人体、开源统一评测与 1 分钟训练 |
 
 #### ⚡ VLA Real-Time Chunking（4 篇）
 VLA 实时推理加速 - Action Chunking 的异步执行与校正
@@ -228,8 +230,8 @@ VLA 实时推理加速 - Action Chunking 的异步执行与校正
 | ⭐ [VLASH](./Robotic/VLA-RTC/%5BArxiv%202512.01031%5D%20VLASH%20%28MIT-NVIDIA%29%20%E2%9C%85%E2%AD%90/) | arXiv 2512.01031 | **MIT Han Lab** / NVIDIA | Future-State-Aware 异步推理，2.03× 加速 / 17.4× 反应延迟降低 |
 | [A2C2](./Robotic/VLA-RTC/%5BArxiv%202509.23224%5D%20A2C2%20Leave-No-Observation-Behind%20%28UTokyo%29%20%E2%9C%85/) | arXiv 2509.23224 | The University of Tokyo | 轻量校正头，per-step correction，+23% over RTC on Kinetix，plug-in |
 
-#### 🤖 Embodied Agent（具身 Agent：底座、Harness、RSI 与评测，55 篇）
-2026-12-06 新建。具身大脑 11、具身 Harness 与 Robot-Use Agent 15、具身 RSI 11、工具调用 / 记忆与造数 5、评测基准 9、综述 4；完整分节表、RoboDojo 官方榜快照（2026-12-05）与北大 PyRUA 系列见 [Robotic/Embodied-Agent/README.md](./Robotic/Embodied-Agent/README.md)（下表列代表作）：
+#### 🤖 Embodied Agent（具身 Agent：底座、Harness、RSI 与评测，57 篇）
+2026-12-06 新建。具身大脑 12、具身 Harness 与 Robot-Use Agent 15、具身 RSI 11、工具调用 / 记忆与造数 5、评测基准 9、综述 5；完整分节表、RoboDojo 官方榜快照（2026-12-05）与北大 PyRUA 系列见 [Robotic/Embodied-Agent/README.md](./Robotic/Embodied-Agent/README.md)（下表列代表作）：
 
 | 论文 | 发表 | 机构 | 方法特点 |
 |------|------|------|----------|

@@ -1,6 +1,6 @@
 # Robotic / Embodied-Agent（具身 Agent：底座、Harness、RSI 与评测）
 
-本目录收录 **具身 Agent** 方向的论文：不再只看「训一个 VLA 输出动作」，而是看**基础模型 + Harness** 怎样在物理世界里规划、调用工具、写代码控制机器人、自我改进，以及这些系统怎样被评测（2026-12-06 新建，共 55 篇，全部为基础收录卡片）。
+本目录收录 **具身 Agent** 方向的论文：不再只看「训一个 VLA 输出动作」，而是看**基础模型 + Harness** 怎样在物理世界里规划、调用工具、写代码控制机器人、自我改进，以及这些系统怎样被评测（2026-12-06 新建，共 57 篇，全部为基础收录卡片）。
 
 **为什么单开一个子方向**：2026-09 GPT-6 Astra 发布后，「前沿模型 + 具身 Harness」（Robot-Use Agent，RUA）在 RoboDojo 等榜单上迅速超过 VLA / WAM；同期字节、腾讯、阿里、小米、理想、Google DeepMind 都发布了面向物理世界 Agent 的「具身大脑」。这些工作既不是 VLA 策略本身（[VLA-WM](../VLA-WM/)），也不是推理加速（[VLA-RTC](../VLA-RTC/)），所以单独归档。
 
@@ -33,7 +33,7 @@
 
 **一句话读榜**：前 10 名里 RUA 占绝大多数，纯 VLA / WAM 最好约 44%；但 RUA 高分多依赖每任务布局上的探索与工具构建，判据暴露会虚高（[RSIJudge-Criteria-Exposure](./%5BArxiv%202611.08318%5D%20RSIJudge-Criteria-Exposure%20%28%E5%8C%97%E5%A4%A7%29/)），比较时要看清协议；跨基准的统一标尺见 [Embodied-Progress-Meta-Analysis](./%5BArxiv%202611.37509%5D%20Embodied-Progress-Meta-Analysis%20%28NUS-MIT%29%20%E2%AD%90/)。
 
-## A. 具身 Agent 底座 / 具身大脑（11 篇）
+## A. 具身 Agent 底座 / 具身大脑（12 篇）
 
 大厂与头部团队面向物理世界 Agent 的统一模型：负责规划、进度估计、失败恢复与人机交互，向下编排 VLA 或控制器。
 
@@ -50,6 +50,7 @@
 | ⭐ [RynnBrain](./%5BArxiv%202602.14979%20TR%5D%20RynnBrain%20%28%E9%98%BF%E9%87%8C%E8%BE%BE%E6%91%A9%E9%99%A2%29%20%E2%AD%90/) | arXiv 2602.14979 (2026-02) TR | Alibaba DAMO Academy | 一个具身大脑主干 + 导航 / 规划 / VLA / 空间推理四个后训练分支 | 基础收录 |
 | [PhysBrain-1.5](./%5BArxiv%202609.14973%20TR%5D%20PhysBrain-1.5%20%28DeepCybo%29/) | arXiv 2609.14973 (2026-09) TR | DeepCybo Team | 只用人类交互视频做具身预训练 | 基础收录 |
 | [ACE-Brain-0.5](./%5BArxiv%202607.04426%20TR%5D%20ACE-Brain-0.5/) | arXiv 2607.04426 (2026-07) TR | ACE-Brain Team（论文首页未列机构，见文末作者表） | 自我改进只更新外部执行状态（任务 schema、空间记忆、失败案例），不动权重 | 基础收录 |
+| ⭐ [Agentic-WAM](./%5BArxiv%202610.30136%5D%20Agentic-WAM%20%28Berkeley-NVIDIA-UPenn%29%20%E2%AD%90/) | arXiv 2610.30136 (2026-10) | UC Berkeley / NVIDIA / UPenn（一作刘卓洋 Zhuoyang Liu，合作者含 Jiaming Liu、Renrui Zhang） | 代码 / 视频 / 动作三流 MoT | 基础收录 |
 
 ## B. 具身 Harness 与 Robot-Use Agent（前沿模型直接当策略）（15 篇）
 
@@ -119,7 +120,7 @@ VLA 与工具的两种组合方式（VLA 调工具 / VLA 当工具）、agentic 
 | [Galbot-Astra-Policies](./%5BArxiv%202609.38537%20TR%5D%20Galbot-Astra-Policies%20%28%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%29/) | arXiv 2609.38537 (2026-09) TR | Galbot（银河通用） | 按本体类型分别给出「能用 / 不能用」与 token、延迟账单 | 基础收录 |
 | ⭐ [Embodied-Progress-Meta-Analysis](./%5BArxiv%202611.37509%5D%20Embodied-Progress-Meta-Analysis%20%28NUS-MIT%29%20%E2%AD%90/) | arXiv 2611.37509 (2026-11) | NUS Advanced Robotics Centre / SMART / MIT Center for Collective Intelligence（Thomas W. Malone） | 用 Elo + 测验等值把不同基准放到一个量表上 | 基础收录 |
 
-## F. 综述与范式文（4 篇）
+## F. 综述与范式文（5 篇）
 
 agentic robots 的地图式综述和从 computer-use 到 robot-use 的统一框架。
 
@@ -129,14 +130,15 @@ agentic robots 的地图式综述和从 computer-use 到 robot-use 的统一框�
 | [Survey-MMEA-PAPAV](./%5BArxiv%202610.30108%5D%20Survey-MMEA-PAPAV%20%28NUS%29/) | arXiv 2610.30108 (2026-10) | NUS Show Lab（Mike Zheng Shou 组） | PAPAV 五能力 +「Anticipate / Verify 几乎没人评」的缺口 | 基础收录 |
 | [Survey-VideoGen-Agent-Harness](./%5BArxiv%202610.40191%5D%20Survey-VideoGen-Agent-Harness%20%28Video%20Rebirth-NUS-NTU%29/) | arXiv 2610.40191 (2026-10) | Video Rebirth / NUS（Mike Zheng Shou）/ NTU / HKUST / USTC 等 | 「程序维护世界状态 + 视频模型渲染观测」的混合世界模型设计 | 基础收录 |
 | [Survey-EVA-Virtual-to-Real](./%5BArxiv%202611.39809%5D%20Survey-EVA-Virtual-to-Real/) | arXiv 2611.39809 (2026-11) | 未在论文首页披露 | 按「环境逐步变难、Agent 持续自改进」组织文献 | 基础收录 |
+| ⭐ [Survey-Agentic-Robotics-Functional](./%5BArxiv%202611.39572%5D%20Survey-Agentic-Robotics-Functional%20%28%E6%B8%AF%E7%A7%91%E5%A4%A7-MIT-%E5%93%88%E4%BD%9B-Stanford%29%20%E2%AD%90/) | arXiv 2611.39572 (2026-11) | HKUST（Fangneng Zhan 通讯）牵头，作者含 MIT（Paul Liang）、Harvard、Stanford（Mac Schwager）、CUHK 等，刘卓洋为作者之一 | 按功能（感知 / 接口 / 决策 / 闭环改进）组织 agentic robotics | 基础收录 |
 
 ## 推荐阅读顺序
 
-1. **先看范式**：[Envisioning-Agentic-Robotics](./%5BArxiv%202611.18359%5D%20Envisioning-Agentic-Robotics%20%28Grid%20Robotics%29/) → [Survey-Agentic-Robots](./%5BArxiv%202610.20442%5D%20Survey-Agentic-Robots%20%28%E6%B8%AF%E4%B8%AD%E6%96%87-%E5%A4%8D%E6%97%A6-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/)（四域 17 类地图）。
+1. **先看范式**：[Envisioning-Agentic-Robotics](./%5BArxiv%202611.18359%5D%20Envisioning-Agentic-Robotics%20%28Grid%20Robotics%29/) → [Survey-Agentic-Robots](./%5BArxiv%202610.20442%5D%20Survey-Agentic-Robots%20%28%E6%B8%AF%E4%B8%AD%E6%96%87-%E5%A4%8D%E6%97%A6-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/)（四域 17 类地图）/ [Survey-Agentic-Robotics-Functional](./%5BArxiv%202611.39572%5D%20Survey-Agentic-Robotics-Functional%20%28%E6%B8%AF%E7%A7%91%E5%A4%A7-MIT-%E5%93%88%E4%BD%9B-Stanford%29%20%E2%AD%90/)（按功能切）。
 2. **再看榜单与基线**：[RoboDojo](./%5BArxiv%202607.04434%5D%20RoboDojo%20%28%E6%B8%AF%E5%A4%A7-Berkeley-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) → [Astra-on-RoboDojo](./%5BArxiv%202609.24170%5D%20Astra-on-RoboDojo%20%28RoboDojo-%E6%B8%AF%E5%A4%A7-%E6%B8%85%E5%8D%8E%29/) → [Has-GPT-6-Astra-Embodied](./%5BArxiv%202610.22471%20TR%5D%20Has-GPT-6-Astra-Embodied%20%28%E5%95%86%E6%B1%A4%29%20%E2%AD%90/) → [Embodied-Progress-Meta-Analysis](./%5BArxiv%202611.37509%5D%20Embodied-Progress-Meta-Analysis%20%28NUS-MIT%29%20%E2%AD%90/)（跨基准统一标尺）。
 3. **Harness 设计**：[JustRUA](./%5BArxiv%202611.16009%5D%20JustRUA%20%28%E6%B8%85%E5%8D%8E-%E9%9D%A2%E5%A3%81-%E8%85%BE%E8%AE%AF%29%20%E2%AD%90/)（设计空间消融总账）→ [Embo-Harness](./%5BArxiv%202611.31201%5D%20Embo-Harness%20%28NTU-%E5%95%86%E6%B1%A4%29%20%E2%AD%90/)（六条经验）→ [HexaShell](./%5BArxiv%202610.23479%5D%20HexaShell%20%28HexaFuture%29%20%E2%AD%90/) / [PyRUA-Lean](./%5BArxiv%202610.01939%5D%20PyRUA-Lean%20%28%E5%8C%97%E5%A4%A7-NUS-NVIDIA%29%20%E2%AD%90/) / [SOLVE](./%5BArxiv%202611.34750%5D%20SOLVE%20%28%E6%B8%85%E5%8D%8E-NVIDIA%29%20%E2%AD%90/) / [OpenRUA](./%5BArxiv%202610.02459%5D%20OpenRUA%20%28UCL-CMU%29/)（四种动作接口）。
 4. **具身 RSI**：[ENPIRE](./%5BArxiv%202606.19980%5D%20ENPIRE%20%28NVIDIA-CMU-Berkeley%29%20%E2%AD%90/) → [RAX](./%5BArxiv%202610.22496%5D%20RAX%20%28%E5%93%88%E4%BD%9B-NVIDIA-Berkeley-MIT-Stanford%29%20%E2%AD%90/) → [SEEK](./%5BArxiv%202611.33915%5D%20SEEK%20%28NTU-Microsoft-NUS%29%20%E2%AD%90/) / [EmbodiedEvo](./%5BArxiv%202610.18867%5D%20EmbodiedEvo%20%28Einsia-%E6%B8%85%E5%8D%8E%29/) → [RSIJudge-Criteria-Exposure](./%5BArxiv%202611.08318%5D%20RSIJudge-Criteria-Exposure%20%28%E5%8C%97%E5%A4%A7%29/) / [Grounded-RSI](./%5BArxiv%202611.39595%5D%20Grounded-RSI%20%28%E6%B7%B1%E5%A4%A7-%E4%B8%AD%E7%A7%91%E5%A4%A7%29/)（先看祛魅与定级再信高分）。
-5. **大厂底座**：[Gemini-Robotics-1.5](./%5BArxiv%202510.03342%20TR%5D%20Gemini-Robotics-1.5%20%28Google%20DeepMind%29%20%E2%AD%90/) → [Robix](./%5BArxiv%202509.01106%20TR%5D%20Robix%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) → [OmniBrain-0](./%5BArxiv%202610.36013%20TR%5D%20OmniBrain-0%20%28%E5%B0%8F%E7%B1%B3-%E6%BE%B3%E5%A4%A7-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) / [ME-Brain-1.0](./%5BArxiv%202609.24271%20TR%5D%20ME-Brain-1.0%20%28%E7%90%86%E6%83%B3%E6%B1%BD%E8%BD%A6%29%20%E2%AD%90/)。
+5. **大厂底座**：[Gemini-Robotics-1.5](./%5BArxiv%202510.03342%20TR%5D%20Gemini-Robotics-1.5%20%28Google%20DeepMind%29%20%E2%AD%90/) → [Robix](./%5BArxiv%202509.01106%20TR%5D%20Robix%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) → [OmniBrain-0](./%5BArxiv%202610.36013%20TR%5D%20OmniBrain-0%20%28%E5%B0%8F%E7%B1%B3-%E6%BE%B3%E5%A4%A7-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) / [ME-Brain-1.0](./%5BArxiv%202609.24271%20TR%5D%20ME-Brain-1.0%20%28%E7%90%86%E6%83%B3%E6%B1%BD%E8%BD%A6%29%20%E2%AD%90/)；想看「代码技能 + 世界模型」合一的模型读 [Agentic-WAM](./%5BArxiv%202610.30136%5D%20Agentic-WAM%20%28Berkeley-NVIDIA-UPenn%29%20%E2%AD%90/)。
 
 ## 北大 PyRUA 系列（DAGroup，周大权组）
 
@@ -144,4 +146,4 @@ agentic robots 的地图式综述和从 computer-use 到 robot-use 的统一框�
 
 ## 来源
 
-2026-12-05 / 12-06 用 `opencli arxiv search` 检索 27 组关键词，`opencli hf paper` 取 HF 热度，arXiv HTML 首页核对机构；RoboDojo 榜单见上文说明。首批 34 篇为精选，2026-12-06 按 Eason 要求补收其余 21 篇备选（另 3 篇大厂 VLA 进 VLA-WM）。
+2026-12-05 / 12-06 用 `opencli arxiv search` 检索 27 组关键词，`opencli hf paper` 取 HF 热度，arXiv HTML 首页核对机构；RoboDojo 榜单见上文说明。首批 34 篇为精选，2026-12-06 按 Eason 要求补收其余 21 篇备选（另 3 篇大厂 VLA 进 VLA-WM）；同日第三批补收刘卓洋（Zhuoyang Liu）一作的 [Agentic-WAM](./%5BArxiv%202610.30136%5D%20Agentic-WAM%20%28Berkeley-NVIDIA-UPenn%29%20%E2%AD%90/) 与 [Survey-Agentic-Robotics-Functional](./%5BArxiv%202611.39572%5D%20Survey-Agentic-Robotics-Functional%20%28%E6%B8%AF%E7%A7%91%E5%A4%A7-MIT-%E5%93%88%E4%BD%9B-Stanford%29%20%E2%AD%90/)（他的其余 VLA / 世界建模论文与 SuperMimic 可微世界模型人形控制系列见 [Robotic/README.md](../README.md) 1b / 1c 节）。
