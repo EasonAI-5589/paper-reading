@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-05",
-  "description": "L1+L2 arXiv radar anchor config for paper-reading (Domestic 5+1 + Foreign 7 labs)",
+  "version": "2026-12-06",
+  "description": "L1+L2 arXiv radar anchor config for paper-reading (Domestic 5+1 + Foreign 7 labs + cross-institution teams)",
   "groups": {
     "domestic": ["tencent", "bytedance-seed", "alibaba", "kimi", "deepseek", "ant"],
     "foreign": ["google", "microsoft", "meta", "sakana", "nvidia", "openai", "anthropic"],
@@ -8,9 +8,11 @@
       "google", "microsoft", "meta", "sakana", "nvidia",
       "tencent", "bytedance-seed", "alibaba", "kimi", "deepseek", "ant"
     ],
+    "teams": ["terminal-bench"],
     "all": [
       "google", "microsoft", "meta", "sakana", "nvidia", "openai", "anthropic",
-      "tencent", "bytedance-seed", "alibaba", "kimi", "deepseek", "ant"
+      "tencent", "bytedance-seed", "alibaba", "kimi", "deepseek", "ant",
+      "terminal-bench"
     ]
   },
   "orgs": [
@@ -539,6 +541,41 @@
           "repo_dirs": ["Agent/RSI", "Agent/Harness"],
           "query": "au:\"Yi Wu\" AND (all:\"AReaL\" OR all:\"InclusionAI\" OR all:\"Code-to-Harness\" OR all:\"agentic\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.CL)",
           "author_match_any": ["Yi Wu"]
+        }
+      ]
+    },
+    {
+      "id": "terminal-bench",
+      "name": "Terminal-Bench / Harbor 团队 (Stanford × Laude Institute)",
+      "region": "foreign",
+      "tier": "team",
+      "l1_leaders": ["Mike A. Merrill", "Alexander G. Shaw", "Ludwig Schmidt", "Andy Konwinski"],
+      "non_arxiv_channels": [
+        {
+          "name": "Harbor GitHub (harbor-framework)",
+          "url": "https://github.com/harbor-framework"
+        },
+        {
+          "name": "Terminal-Bench 官网与榜单",
+          "url": "https://www.tbench.ai/"
+        }
+      ],
+      "tracks": [
+        {
+          "id": "tb-core",
+          "label": "Terminal-Bench 核心作者 (Merrill & Shaw)",
+          "repo_dirs": ["Agent/Evaluation-Benchmark", "Agent/Harness"],
+          "query": "(au:\"Mike A. Merrill\" OR au:\"Mike Merrill\" OR au:\"Alexander G. Shaw\" OR au:\"Alex Shaw\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
+          "author_match_any": ["Mike A. Merrill", "Mike Merrill", "Alexander G. Shaw", "Alex Shaw"],
+          "require_any_keywords": ["agent", "benchmark", "terminal", "harbor", "terminus", "evaluation", "environment"]
+        },
+        {
+          "id": "tb-advisors",
+          "label": "Terminal-Bench 带队与 Laude (Ludwig Schmidt & Andy Konwinski)",
+          "repo_dirs": ["Agent/Evaluation-Benchmark", "Agent/RSI"],
+          "query": "(au:\"Ludwig Schmidt\" OR au:\"Andy Konwinski\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE) AND (all:agent OR all:agents OR all:agentic OR all:terminal OR all:harbor)",
+          "author_match_any": ["Ludwig Schmidt", "Andy Konwinski"],
+          "require_any_keywords": ["agent", "terminal", "harbor", "terminus"]
         }
       ]
     }

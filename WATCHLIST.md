@@ -8,10 +8,11 @@
 ### ⚡ 一键雷达命令速查
 
 ```sh
-python3 scripts/radar_arxiv.py --list-orgs                              # 查看 13 家核心池与分组别名（零网络）
+python3 scripts/radar_arxiv.py --list-orgs                              # 查看 13 家机构 + 跨机构团队与分组别名（零网络）
 python3 scripts/radar_arxiv.py --org google --since 2026-01-01          # 拉取 Google 全年 5 条 L2 线并与本地库对账
 python3 scripts/radar_arxiv.py --org domestic --days 30 --uncollected-only   # 扫描国内 5+1 近 30 天未收录新文
-python3 scripts/radar_arxiv.py --org all --days 14 --uncollected-only   # 全池 13 家近 14 天新增未收录巡检
+python3 scripts/radar_arxiv.py --org teams --days 30 --uncollected-only # 跨机构项目团队（如 Terminal-Bench）近 30 天未收录新文
+python3 scripts/radar_arxiv.py --org all --days 14 --uncollected-only   # 全池（13 家机构 + 团队）近 14 天新增未收录巡检
 ```
 
 ---
@@ -57,7 +58,15 @@ python3 scripts/radar_arxiv.py --org all --days 14 --uncollected-only   # 全池
 | **2026 下半年** | 周畅（Chang Zhou / 花名时光） | 离开字节 Seed 多模态生成线 → 转向 **Physical AI** 方向创业 | 字节 Seed 视觉/世界模型工作需核查作者署名时间点 |
 | **2026-10** | 黄文灏（Wenhao Huang） | 离开字节 Seed（原评测 Evals 与规划负责人）→ 离职创业 | 评测路线已随 Seed 2026-08/10 架构重组调整（Evals 注意结合 `Ge Zhang`） |
 
-### 0.4 次级观察与垂类补充（不占核心扫描配额）
+### 0.4 跨机构项目团队（Team · 2026-12-06 新增）
+
+> 追踪粒度说明：大厂内部的团队已经按「机构 → L2 线」拆好（如腾讯的 `tencent-hy-frontier` 混元 HY LLM Frontier 线、字节的 `seed-corporate` / `seed-l2-agent-rl` 两条 Seed 线）。这一节放**不归属单一大厂、按项目聚在一起的团队**，在 [watchlist_anchors.json](./scripts/watchlist_anchors.json) 里记为 `tier: team`，组合别名 `teams`。
+
+| 团队 | 核心成员（arXiv 检索锚点） | 一手通道 | 代表作（本仓库） | 本仓库对应目录 |
+|---|---|---|---|---|
+| **Terminal-Bench / Harbor 团队**（Stanford × Laude Institute，40 余家机构共建） | **`Mike A. Merrill`**、**`Alexander G. Shaw`**（共同一作）；带队 **`Ludwig Schmidt`**（Stanford，只抓 Agent 相关）、**`Andy Konwinski`**（Laude Institute） | [harbor-framework GitHub](https://github.com/harbor-framework) · [tbench.ai](https://www.tbench.ai/) | [Terminal-Bench](./Agent/Evaluation-Benchmark/%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)（发布 Harbor 与 Terminus 2）、[Harbor-Index](./Agent/Evaluation-Benchmark/%5BNeurIPS%202026%5D%20Harbor-Index%20%28Cornell-%E5%8C%97%E5%A4%A7-Stanford%29%20%E2%9C%85%E2%AD%90/)；TB 2.1 修订见 [Benchmarks-as-Software](./Agent/Evaluation-Benchmark/%5BArxiv%202611.08417%5D%20Benchmarks-as-Software%20%28Stanford-Cornell%29%20%E2%AD%90/)（Ré 组，作者不在锚点里） | [Evaluation-Benchmark](./Agent/Evaluation-Benchmark/)、[Harness](./Agent/Harness/) |
+
+### 0.5 次级观察与垂类补充（不占核心扫描配额）
 
 | 机构 / 团队 | 定位 | 关注点 / 代表人物 |
 |---|---|---|
