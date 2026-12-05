@@ -1,6 +1,6 @@
 # Robotic 主线地图（具身智能与机器人控制）
 
-Robotic 是本仓库与 [Agent](../Agent/) 并列的第二条长期主线，集中收录 **具身 VLA（Vision-Language-Action）、物理世界模型（World Models）与实时动作分块推理加速（Real-Time Chunking）** 相关论文。
+Robotic 是本仓库与 [Agent](../Agent/) 并列的第二条长期主线，集中收录 **具身 VLA（Vision-Language-Action）、物理世界模型（World Models）、实时动作分块推理加速（Real-Time Chunking）与具身 Agent（底座、Harness、RSI 与评测）** 相关论文。
 
 ## 子方向
 
@@ -8,6 +8,7 @@ Robotic 是本仓库与 [Agent](../Agent/) 并列的第二条长期主线，集�
 |---|---|---|
 | [VLA-WM](./VLA-WM/) | 具身 VLA 策略模型、视频/隐空间物理世界模型、具身过程奖励与 RL 训推协同 | 涵盖 RoboBrain、π0/0.5/0.6-MEM、Cosmos-Policy、Ctrl-World、VLAW、WoVR、Fast-WAM、LeWorldModel、Motus、RLinf 等 |
 | [VLA-RTC](./VLA-RTC/) | VLA 实时异步推理与 Action Chunking 延迟校正 | 涵盖 RTC、Training-time RTC、VLASH、A2C2 |
+| [Embodied-Agent](./Embodied-Agent/) | 具身 Agent 底座 / 具身大脑、具身 Harness 与 Robot-Use Agent、具身 RSI、具身工具调用与造数、具身 Agent 评测与综述 | 涵盖 Gemini Robotics 1.5、Robix、Hy-Embodied、RynnBrain 1.1、OmniBrain-0、ME-Brain、Embo-Harness、HexaShell、PyRUA 系列、ENPIRE、RAX、RoboDojo 等（2026-12-06 新建） |
 
 ## 1. VLA & World Model（19 篇）
 
@@ -41,6 +42,19 @@ Robotic 是本仓库与 [Agent](../Agent/) 并列的第二条长期主线，集�
 | ⭐ [Training-time RTC](./VLA-RTC/%5BArxiv%202512.05964%5D%20Training-time%20RTC%20%28PI%29%20%E2%AD%90/) | arXiv 2512.05964 | **Physical Intelligence (PI)** | 训练时模拟延迟 + action prefix conditioning，RTC 的 drop-in 替代 |
 | ⭐ [VLASH](./VLA-RTC/%5BArxiv%202512.01031%5D%20VLASH%20%28MIT-NVIDIA%29%20%E2%9C%85%E2%AD%90/) | arXiv 2512.01031 | **MIT Han Lab** / NVIDIA | Future-State-Aware 异步推理，2.03× 加速 / 17.4× 反应延迟降低 |
 | [A2C2](./VLA-RTC/%5BArxiv%202509.23224%5D%20A2C2%20Leave-No-Observation-Behind%20%28UTokyo%29%20%E2%9C%85/) | arXiv 2509.23224 | The University of Tokyo | 轻量校正头，per-step correction，Kinetix 超 RTC +23%，plug-in |
+
+## 3. Embodied Agent（34 篇）
+
+按功能分 6 节；完整表格、RoboDojo 官方榜快照（2026-12-05）与推荐阅读顺序见 [Embodied-Agent/README.md](./Embodied-Agent/README.md)。
+
+| 小节 | 篇数 | 论文 |
+|---|---|---|
+| 具身 Agent 底座 / 具身大脑 | 8 | ⭐ [Gemini-Robotics-1.5](./Embodied-Agent/%5BArxiv%202510.03342%20TR%5D%20Gemini-Robotics-1.5%20%28Google%20DeepMind%29%20%E2%AD%90/) · ⭐ [Robix](./Embodied-Agent/%5BArxiv%202509.01106%20TR%5D%20Robix%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) · ⭐ [Hy-Embodied-VLM-1.0](./Embodied-Agent/%5BArxiv%202607.12894%20TR%5D%20Hy-Embodied-VLM-1.0%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) · ⭐ [RynnBrain-1.1](./Embodied-Agent/%5BArxiv%202607.17977%20TR%5D%20RynnBrain-1.1%20%28%E9%98%BF%E9%87%8C%E8%BE%BE%E6%91%A9%E9%99%A2%29%20%E2%AD%90/) · ⭐ [OmniBrain-0](./Embodied-Agent/%5BArxiv%202610.36013%20TR%5D%20OmniBrain-0%20%28%E5%B0%8F%E7%B1%B3-%E6%BE%B3%E5%A4%A7-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) · ⭐ [ME-VLM](./Embodied-Agent/%5BArxiv%202609.24526%20TR%5D%20ME-VLM%20%28%E7%90%86%E6%83%B3%E6%B1%BD%E8%BD%A6%29%20%E2%AD%90/) · ⭐ [ME-Brain-1.0](./Embodied-Agent/%5BArxiv%202609.24271%20TR%5D%20ME-Brain-1.0%20%28%E7%90%86%E6%83%B3%E6%B1%BD%E8%BD%A6%29%20%E2%AD%90/) · ⭐ [Embodied-R1.5](./Embodied-Agent/%5BArxiv%202606.11324%5D%20Embodied-R1.5%20%28%E5%A4%A9%E5%A4%A7-%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) |
+| 具身 Harness 与 Robot-Use Agent | 10 | ⭐ [Embo-Harness](./Embodied-Agent/%5BArxiv%202611.31201%5D%20Embo-Harness%20%28NTU-%E5%95%86%E6%B1%A4%29%20%E2%AD%90/) · ⭐ [Show-Harness](./Embodied-Agent/%5BArxiv%202609.10522%5D%20Show-Harness%20%28NUS%29%20%E2%AD%90/) · ⭐ [HexaShell](./Embodied-Agent/%5BArxiv%202610.23479%5D%20HexaShell%20%28HexaFuture%29%20%E2%AD%90/) · ⭐ [PyRUA-Lean](./Embodied-Agent/%5BArxiv%202610.01939%5D%20PyRUA-Lean%20%28%E5%8C%97%E5%A4%A7-NUS-NVIDIA%29%20%E2%AD%90/) · ⭐ [SOLVE](./Embodied-Agent/%5BArxiv%202611.34750%5D%20SOLVE%20%28%E6%B8%85%E5%8D%8E-NVIDIA%29%20%E2%AD%90/) · [Auriga](./Embodied-Agent/%5BArxiv%202611.01112%20TR%5D%20Auriga/) · ⭐ [uni-robot-agent](./Embodied-Agent/%5BArxiv%202611.01560%5D%20uni-robot-agent%20%28%E6%B8%85%E5%8D%8E-Berkeley%29%20%E2%AD%90/) · [Envisioning-Agentic-Robotics](./Embodied-Agent/%5BArxiv%202611.18359%5D%20Envisioning-Agentic-Robotics%20%28Grid%20Robotics%29/) · [CUA-Embodied-Generalists](./Embodied-Agent/%5BArxiv%202611.09847%5D%20CUA-Embodied-Generalists%20%28CMU%29/) · [PyRUA-Dex](./Embodied-Agent/%5BArxiv%202611.33144%5D%20PyRUA-Dex%20%28%E5%8C%97%E5%A4%A7%29/) |
+| 具身 RSI 与自我改进 | 5 | ⭐ [ENPIRE](./Embodied-Agent/%5BArxiv%202606.19980%5D%20ENPIRE%20%28NVIDIA-CMU-Berkeley%29%20%E2%AD%90/) · ⭐ [RAX](./Embodied-Agent/%5BArxiv%202610.22496%5D%20RAX%20%28%E5%93%88%E4%BD%9B-NVIDIA-Berkeley-MIT-Stanford%29%20%E2%AD%90/) · [PyRUA-REAL](./Embodied-Agent/%5BArxiv%202611.06768%5D%20PyRUA-REAL%20%28%E5%8C%97%E5%A4%A7%29/) · [RSIJudge-Criteria-Exposure](./Embodied-Agent/%5BArxiv%202611.08318%5D%20RSIJudge-Criteria-Exposure%20%28%E5%8C%97%E5%A4%A7%29/) · ⭐ [SHAPER](./Embodied-Agent/%5BArxiv%202608.11350%5D%20SHAPER%20%28Microsoft-%E4%B8%9C%E5%8C%97%E5%A4%A7%E5%AD%A6%29%20%E2%AD%90/) |
+| 具身工具调用与数据生成 | 3 | [ART-VLA-Tool-Use](./Embodied-Agent/%5BArxiv%202608.14047%5D%20ART-VLA-Tool-Use%20%28Astribot-%E6%B8%85%E5%8D%8E-%E6%B8%AF%E4%B8%AD%E6%96%87%29/) · [VLAs-as-Tools](./Embodied-Agent/%5BArxiv%202605.13119%5D%20VLAs-as-Tools%20%28%E4%B8%8A%E4%BA%A4%29/) · [PyRUA-DataFarm](./Embodied-Agent/%5BArxiv%202611.05320%5D%20PyRUA-DataFarm%20%28%E5%8C%97%E5%A4%A7%29/) |
+| 具身 Agent 评测基准 | 6 | ⭐ [RoboDojo](./Embodied-Agent/%5BArxiv%202607.04434%5D%20RoboDojo%20%28%E6%B8%AF%E5%A4%A7-Berkeley-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) · [Astra-on-RoboDojo](./Embodied-Agent/%5BArxiv%202609.24170%5D%20Astra-on-RoboDojo%20%28RoboDojo-%E6%B8%AF%E5%A4%A7-%E6%B8%85%E5%8D%8E%29/) · ⭐ [Has-GPT-6-Astra-Embodied](./Embodied-Agent/%5BArxiv%202610.22471%20TR%5D%20Has-GPT-6-Astra-Embodied%20%28%E5%95%86%E6%B1%A4%29%20%E2%AD%90/) · [Embodied-Agent-Arena](./Embodied-Agent/%5BArxiv%202610.00854%5D%20Embodied-Agent-Arena%20%28%E6%B8%AF%E7%A7%91%E5%B9%BF-%E6%B8%AF%E4%B8%AD%E6%96%87%29/) · [EmbodiedCLBench](./Embodied-Agent/%5BArxiv%202610.13021%5D%20EmbodiedCLBench%20%28%E5%8C%97%E5%A4%A7-%E9%80%9A%E7%A0%94%E9%99%A2%29/) · [EmbodiedMemory-Bench](./Embodied-Agent/%5BArxiv%202609.28236%5D%20EmbodiedMemory-Bench%20%28%E6%B5%99%E5%A4%A7%29/) |
+| 综述与范式文 | 2 | ⭐ [Survey-Agentic-Robots](./Embodied-Agent/%5BArxiv%202610.20442%5D%20Survey-Agentic-Robots%20%28%E6%B8%AF%E4%B8%AD%E6%96%87-%E5%A4%8D%E6%97%A6-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) · [Survey-MMEA-PAPAV](./Embodied-Agent/%5BArxiv%202610.30108%5D%20Survey-MMEA-PAPAV%20%28NUS%29/) |
 
 ## 迁移记录
 

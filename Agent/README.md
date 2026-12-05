@@ -6,7 +6,7 @@ Agent 是本仓库与 [Robotic](../Robotic/) 并列的两大长期主线之一�
 
 | 子方向 | 收什么 | 不收什么 |
 |---|---|---|
-| [Foundation-Models](./Foundation-Models/) | 近一年大厂旗舰底座的技术报告与底层架构，二级分为 `./LLM/`（语言/全模态底座与注意力/MoE/残差组件）与 `./Video-Generation/`（NVIDIA Cosmos/Lyra/Causal-rCM、阿里 Qwen-RobotWorld/Wan、Seedance、Kling、Vidu 等原生视频与物理世界生成底座） | 纯外置记忆或测试时权重记忆进 Memory；纯运行时框架进 Harness；真机机械臂 VLA 策略与具身评测进 [Robotic/VLA-WM](../Robotic/VLA-WM/) |
+| [Foundation-Models](./Foundation-Models/) | 近一年大厂旗舰底座的技术报告与底层架构，二级分为 `./LLM/`（语言/全模态底座与注意力/MoE/残差组件）与 `./Video-Generation/`（NVIDIA Cosmos/Lyra/Causal-rCM、阿里 Qwen-RobotWorld/Wan、Seedance、Kling、Vidu 等原生视频与物理世界生成底座） | 纯外置记忆或测试时权重记忆进 Memory；纯运行时框架进 Harness；真机机械臂 VLA 策略进 [Robotic/VLA-WM](../Robotic/VLA-WM/)；具身大脑、具身 Harness / Robot-Use Agent、具身 RSI 与具身 Agent 评测进 [Robotic/Embodied-Agent](../Robotic/Embodied-Agent/) |
 | [RSI](./RSI/) | 递归自我改进（RSI）全谱系：综述与元审计、代码/算法演化（AlphaEvolve 系）、自指元改进、冻结权重 Harness/Skill 自改进、Harness×权重协同演化（含可验证环境/轨迹重建）、验证器共演化与防退化门控 | 静态/运行时 Harness 设计与上下文工程进 Harness；纯记忆存取进 Memory |
 | [Harness](./Harness/) | Agent 静态/运行时框架、上下文工程（压缩、KV 复用，含通用 AI 科研文献压缩 `InsightPro`）、组件解剖与执行期防静默错误校验 | 动态闭环改写 Harness/Skill/权重的递归自改进进 RSI；CUA/浏览器/Shadow API 动作接口专题进 Tool-Use；纯记忆存储检索进 Memory |
 | [Memory](./Memory/) | Agent 记忆系统全谱系：外置/架构记忆、参数化记忆与 TTT（Fast Weights）、隐式空间（Latent）记忆与推理 | 大厂通用底座架构技术报告进 Foundation-Models |

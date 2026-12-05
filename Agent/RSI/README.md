@@ -21,7 +21,7 @@
 | **④ Harness × 权重协同演化** | 外层 Harness + 内层模型权重（SFT / RL / 权重编辑） | 2026 Q4 最大主浪潮：解决「脑-身错配」（`CoEvo-RSI`），交替做 Harness 与 RL（`Self-HPO`/`Evo²`/`HarnessRL`）或免反传写入权重（`BaseRSI`） | 算力与归因成本高；必须做「空改动/安慰剂 LoRA」对照以防把预处理/算力涨分误归因于协同 |
 | **⑤ 验证器共演化 & 祛魅/防退化门控** | 评分细则、验证器程序、回归测试与统计规则 | 防止“静默失败被吸收进持久记忆”：引入对比集分辨力（`UCoE`）、正负契约回归测试（`Self-Regression-Test`）、六项正则化（`RRSI`）、防重测假阳性（`LBR`） | 无真值开放域下验证器防漂移与多技能组合保持率（`When Skills Fail to Compose`）仍是硬骨头 |
 
-*(物理世界具身 RSI 综述见 `arXiv:2610.38266` / `2610.18842`，具身 VLA 与世界模型卡片见 [Robotic/VLA-WM](../../Robotic/VLA-WM/)。)*
+*(物理世界具身 RSI 综述见 `arXiv:2610.38266` / `2610.18842`，具身 VLA 与世界模型卡片见 [Robotic/VLA-WM](../../Robotic/VLA-WM/)；编码 Agent 在真机 / 仿真中自我改进的具身 RSI（ENPIRE、RAX、PyRUA-REAL、SHAPER）与判据暴露审计见 [Robotic/Embodied-Agent](../../Robotic/Embodied-Agent/) C 节。)*
 
 ---
 

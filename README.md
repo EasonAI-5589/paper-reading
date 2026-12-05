@@ -19,7 +19,7 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 
 三个定位：
 
-1. **Agent 与 Robotic 是两大长期主线。** 所有 Agent 及大厂模型架构相关论文统一收在 [`Agent/`](./Agent/)（8 个子方向）；具身智能 VLA、物理世界模型与实时推理加速统一收在 [`Robotic/`](./Robotic/)（2 个子方向）；另有 `MLLM-Token-Compression/` 保留在顶层。
+1. **Agent 与 Robotic 是两大长期主线。** 所有 Agent 及大厂模型架构相关论文统一收在 [`Agent/`](./Agent/)（8 个子方向）；具身智能 VLA、物理世界模型、实时推理加速与具身 Agent 统一收在 [`Robotic/`](./Robotic/)（3 个子方向）；另有 `MLLM-Token-Compression/` 保留在顶层。
 2. **一个课题读到啃透为止。** 同一课题的论文在同一个会话里接着读，上下文一直攒着，不读一篇收一篇。
 3. **这是后续工作的语料库。** 全文、批读和图解都按固定结构留痕，写论文、做实验、让 agent 检索时直接拿来用。
 
@@ -189,7 +189,7 @@ Eason 的文献阅读仓库，以 **Agent** 与 **Robotic** 为两大长期主�
 ---
 
 ### 🦾 Robotic（长期主线）
-所有具身 VLA、物理世界模型与实时动作分块推理加速论文收在 [`Robotic/`](./Robotic/) 下；主线总览见 [Robotic/README.md](./Robotic/README.md)。
+所有具身 VLA、物理世界模型、实时动作分块推理加速与具身 Agent 论文收在 [`Robotic/`](./Robotic/) 下；主线总览见 [Robotic/README.md](./Robotic/README.md)。
 
 #### 🌐 VLA & World Model（19 篇）
 视觉-语言-动作模型、具身物理世界模型与 RL 训练系统
@@ -224,6 +224,16 @@ VLA 实时推理加速 - Action Chunking 的异步执行与校正
 | ⭐ [Training-time RTC](./Robotic/VLA-RTC/%5BArxiv%202512.05964%5D%20Training-time%20RTC%20%28PI%29%20%E2%AD%90/) | arXiv 2512.05964 | **Physical Intelligence (PI)** | 训练时模拟延迟 + action prefix conditioning，RTC 的 drop-in 替代，更低开销 |
 | ⭐ [VLASH](./Robotic/VLA-RTC/%5BArxiv%202512.01031%5D%20VLASH%20%28MIT-NVIDIA%29%20%E2%9C%85%E2%AD%90/) | arXiv 2512.01031 | **MIT Han Lab** / NVIDIA | Future-State-Aware 异步推理，2.03× 加速 / 17.4× 反应延迟降低 |
 | [A2C2](./Robotic/VLA-RTC/%5BArxiv%202509.23224%5D%20A2C2%20Leave-No-Observation-Behind%20%28UTokyo%29%20%E2%9C%85/) | arXiv 2509.23224 | The University of Tokyo | 轻量校正头，per-step correction，+23% over RTC on Kinetix，plug-in |
+
+#### 🤖 Embodied Agent（具身 Agent：底座、Harness、RSI 与评测，34 篇）
+2026-12-06 新建。具身大脑 8、具身 Harness 与 Robot-Use Agent 10、具身 RSI 5、工具调用与造数 3、评测基准 6、综述 2；完整分节表、RoboDojo 官方榜快照（2026-12-05）与北大 PyRUA 系列见 [Robotic/Embodied-Agent/README.md](./Robotic/Embodied-Agent/README.md)（下表列代表作）：
+
+| 论文 | 发表 | 机构 | 方法特点 |
+|------|------|------|----------|
+| ⭐ [Gemini Robotics 1.5](./Robotic/Embodied-Agent/%5BArxiv%202510.03342%20TR%5D%20Gemini-Robotics-1.5%20%28Google%20DeepMind%29%20%E2%AD%90/) · ⭐ [Robix](./Robotic/Embodied-Agent/%5BArxiv%202509.01106%20TR%5D%20Robix%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) · ⭐ [Hy-Embodied](./Robotic/Embodied-Agent/%5BArxiv%202607.12894%20TR%5D%20Hy-Embodied-VLM-1.0%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) · ⭐ [RynnBrain 1.1](./Robotic/Embodied-Agent/%5BArxiv%202607.17977%20TR%5D%20RynnBrain-1.1%20%28%E9%98%BF%E9%87%8C%E8%BE%BE%E6%91%A9%E9%99%A2%29%20%E2%AD%90/) · ⭐ [OmniBrain-0](./Robotic/Embodied-Agent/%5BArxiv%202610.36013%20TR%5D%20OmniBrain-0%20%28%E5%B0%8F%E7%B1%B3-%E6%BE%B3%E5%A4%A7-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) · ⭐ [ME-Brain](./Robotic/Embodied-Agent/%5BArxiv%202609.24271%20TR%5D%20ME-Brain-1.0%20%28%E7%90%86%E6%83%B3%E6%B1%BD%E8%BD%A6%29%20%E2%AD%90/) | 2509 – 2610 | **Google DeepMind** / **ByteDance Seed** / **Tencent** / **Alibaba DAMO** / **Xiaomi** / **Li Auto** | **大厂具身大脑**：高层具身推理编排 + VLA 执行、交互与打断处理、动作中心预训练、多教师蒸馏与 RSI 数据飞轮 |
+| ⭐ [Embo-Harness](./Robotic/Embodied-Agent/%5BArxiv%202611.31201%5D%20Embo-Harness%20%28NTU-%E5%95%86%E6%B1%A4%29%20%E2%AD%90/) · ⭐ [Show-Harness](./Robotic/Embodied-Agent/%5BArxiv%202609.10522%5D%20Show-Harness%20%28NUS%29%20%E2%AD%90/) · ⭐ [HexaShell](./Robotic/Embodied-Agent/%5BArxiv%202610.23479%5D%20HexaShell%20%28HexaFuture%29%20%E2%AD%90/) · ⭐ [PyRUA-Lean](./Robotic/Embodied-Agent/%5BArxiv%202610.01939%5D%20PyRUA-Lean%20%28%E5%8C%97%E5%A4%A7-NUS-NVIDIA%29%20%E2%AD%90/) · ⭐ [SOLVE](./Robotic/Embodied-Agent/%5BArxiv%202611.34750%5D%20SOLVE%20%28%E6%B8%85%E5%8D%8E-NVIDIA%29%20%E2%AD%90/) | 2609 – 2611 | **NTU** / **NUS** / HexaFuture / **PKU** / **Tsinghua**-**NVIDIA** | **前沿模型当策略（RUA）**：Harness 六条经验、语义动作单元、编码 Agent 写工具（RoboDojo 榜首 89.8%）、代码 cell 省 65% Token、稀疏关键位姿 |
+| ⭐ [ENPIRE](./Robotic/Embodied-Agent/%5BArxiv%202606.19980%5D%20ENPIRE%20%28NVIDIA-CMU-Berkeley%29%20%E2%AD%90/) · ⭐ [RAX](./Robotic/Embodied-Agent/%5BArxiv%202610.22496%5D%20RAX%20%28%E5%93%88%E4%BD%9B-NVIDIA-Berkeley-MIT-Stanford%29%20%E2%AD%90/) · ⭐ [SHAPER](./Robotic/Embodied-Agent/%5BArxiv%202608.11350%5D%20SHAPER%20%28Microsoft-%E4%B8%9C%E5%8C%97%E5%A4%A7%E5%AD%A6%29%20%E2%AD%90/) · [RSIJudge](./Robotic/Embodied-Agent/%5BArxiv%202611.08318%5D%20RSIJudge-Criteria-Exposure%20%28%E5%8C%97%E5%A4%A7%29/) | 2606 – 2611 | **NVIDIA** / **Harvard** / **MIT** / **Stanford** / **UC Berkeley** / **Microsoft** / PKU | **具身 RSI**：真机「重置-执行-验证-改进」闭环、探索规模 → 泛化、Skill + Harness 自演化、判据暴露祛魅 |
+| ⭐ [RoboDojo](./Robotic/Embodied-Agent/%5BArxiv%202607.04434%5D%20RoboDojo%20%28%E6%B8%AF%E5%A4%A7-Berkeley-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) · ⭐ [Has GPT-6-Astra Achieved Embodied Intelligence?](./Robotic/Embodied-Agent/%5BArxiv%202610.22471%20TR%5D%20Has-GPT-6-Astra-Embodied%20%28%E5%95%86%E6%B1%A4%29%20%E2%AD%90/) · ⭐ [Towards Agentic Robots](./Robotic/Embodied-Agent/%5BArxiv%202610.20442%5D%20Survey-Agentic-Robots%20%28%E6%B8%AF%E4%B8%AD%E6%96%87-%E5%A4%8D%E6%97%A6-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) | 2607 – 2610 | **HKU** / **SenseTime** / **CUHK** | **评测与综述**：仿真 + 真机统一榜、System 2 + System 1 闭环评测、Model / Data / Environment / Harness 四域地图 |
 
 ---
 
