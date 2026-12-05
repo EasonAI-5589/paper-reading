@@ -92,22 +92,31 @@ def scan_local_repo() -> tuple[dict[str, dict], dict[str, list[str]]]:
     return collected, timeline_only
 
 
-def resolve_org_ids(config: dict, raw_org: str) -> list[str]:
+def resolve_org_ids(config: dict, raw_org: str) -> list[tuple[str, set[str] | None]]:
+    """Resolve --org tokens to (org_id, track_ids) pairs; track_ids None means all tracks.
+
+    Tokens and group members may be an org id or "org_id/track_id" (one team inside a lab).
+    """
     groups = config.get("groups", {})
-    valid_ids = {org["id"] for org in config["orgs"]}
-    selected: list[str] = []
+    tracks_by_org = {org["id"]: {t["id"] for t in org["tracks"]} for org in config["orgs"]}
+    selected: dict[str, set[str] | None] = {}
+
+    def add(member: str) -> None:
+        oid, _, tid = member.partition("/")
+        if oid not in tracks_by_org or (tid and tid not in tracks_by_org[oid]):
+            known = ", ".join(list(groups.keys()) + sorted(tracks_by_org))
+            raise SystemExit(f"Unknown --org token '{member}'. Valid options: {known} (or org/track)")
+        if not tid:
+            selected[oid] = None
+        elif oid not in selected:
+            selected[oid] = {tid}
+        elif selected[oid] is not None:
+            selected[oid].add(tid)
+
     for token in (part.strip().lower() for part in raw_org.split(",") if part.strip()):
-        if token in groups:
-            for member in groups[token]:
-                if member not in selected:
-                    selected.append(member)
-        elif token in valid_ids:
-            if token not in selected:
-                selected.append(token)
-        else:
-            known = ", ".join(list(groups.keys()) + sorted(valid_ids))
-            raise SystemExit(f"Unknown --org token '{token}'. Valid options: {known}")
-    return selected
+        for member in groups.get(token, [token]):
+            add(member)
+    return list(selected.items())
 
 
 def fetch_arxiv_xml(
@@ -293,12 +302,14 @@ def main() -> int:
     delay_state = {"calls": 0, "last_net": 0.0}
 
     report: list[dict] = []
-    for oid in org_ids:
+    for oid, track_ids in org_ids:
         org = orgs_by_id[oid]
         merged_papers: dict[str, dict] = {}
         track_stats: list[dict] = []
 
         for track in org["tracks"]:
+            if track_ids is not None and track["id"] not in track_ids:
+                continue
             xml_bytes, from_cache, err = fetch_arxiv_xml(
                 query=track["query"],
                 max_results=args.max_per_track,

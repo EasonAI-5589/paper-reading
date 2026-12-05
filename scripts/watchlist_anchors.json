@@ -8,7 +8,7 @@
       "google", "microsoft", "meta", "sakana", "nvidia",
       "tencent", "bytedance-seed", "alibaba", "kimi", "deepseek", "ant"
     ],
-    "teams": ["terminal-bench"],
+    "teams": ["tencent/tencent-hy-frontier", "bytedance-seed/seed-l2-agent-rl", "terminal-bench"],
     "all": [
       "google", "microsoft", "meta", "sakana", "nvidia", "openai", "anthropic",
       "tencent", "bytedance-seed", "alibaba", "kimi", "deepseek", "ant",
@@ -549,7 +549,7 @@
       "name": "Terminal-Bench / Harbor 团队 (Stanford × Laude Institute)",
       "region": "foreign",
       "tier": "team",
-      "l1_leaders": ["Mike A. Merrill", "Alexander G. Shaw", "Ludwig Schmidt", "Andy Konwinski"],
+      "l1_leaders": ["Mike A. Merrill", "Alexander G. Shaw", "Ryan Marten", "Ludwig Schmidt", "Andy Konwinski"],
       "non_arxiv_channels": [
         {
           "name": "Harbor GitHub (harbor-framework)",
@@ -563,10 +563,10 @@
       "tracks": [
         {
           "id": "tb-core",
-          "label": "Terminal-Bench 核心作者 (Merrill & Shaw)",
+          "label": "Terminal-Bench 核心作者 (Merrill & Shaw & Marten)",
           "repo_dirs": ["Agent/Evaluation-Benchmark", "Agent/Harness"],
-          "query": "(au:\"Mike A. Merrill\" OR au:\"Mike Merrill\" OR au:\"Alexander G. Shaw\" OR au:\"Alex Shaw\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
-          "author_match_any": ["Mike A. Merrill", "Mike Merrill", "Alexander G. Shaw", "Alex Shaw"],
+          "query": "(au:\"Mike A. Merrill\" OR au:\"Mike Merrill\" OR au:\"Alexander G. Shaw\" OR au:\"Alex Shaw\" OR au:\"Ryan Marten\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
+          "author_match_any": ["Mike A. Merrill", "Mike Merrill", "Alexander G. Shaw", "Alex Shaw", "Ryan Marten"],
           "require_any_keywords": ["agent", "benchmark", "terminal", "harbor", "terminus", "evaluation", "environment"]
         },
         {
