@@ -9,7 +9,7 @@
 ## ⭐ 顶级机构与代表谱系精选索引（共 43 篇）
 
 ### 1. Terminal-Bench / Harbor / SkillsBench / Harness 评测核心生态（6 篇）
-- **2026-01** [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)（Stanford / Laude / Anthropic 等，ICLR 2026，`arXiv:2601.11868`）— 89 道端到端容器 CLI 高难任务、Harbor 执行器与纯终端中立基线 `Terminus 2`
+- **2026-01** [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)（Stanford / Laude / Anthropic 等，ICLR 2026，`arXiv:2601.11868`）— 89 道端到端容器 CLI 高难任务、Harbor 执行器与纯终端中立基线 `Terminus 2`（内附 `TB 1.0 → 4.1` 迭代与 `TB-Science 0.1 / Challenges` 谱系）
 - **2026-02** [SkillsBench](./%5BNeurIPS%202026%5D%20SkillsBench%20%28Berkeley-Stanford-CMU%29%20%E2%AD%90/)（UC Berkeley / Stanford / CMU / OSU / BenchFlow，NeurIPS 2026，`arXiv:2602.12670`）— 87 题容器化 `No Skills vs Curated Skills` 配对基准（+16.6 pp，自生成 Skill 全线负收益）
 - **2026-08** [HarnessOpt-Bench](./%5BArxiv%202608.06301%5D%20HarnessOpt-Bench%20%28Scale%20AI%29/)（Scale AI，`arXiv:2608.06301`）— 专门评测不同 LLM 充当外层优化器自动改写 Agent Harness 的能力差异
 - **2026-09** [Harbor-Index](./%5BNeurIPS%202026%5D%20Harbor-Index%20%28Cornell-%E5%8C%97%E5%A4%A7-Stanford%29%20%E2%9C%85%E2%AD%90/)（Harbor Team / Cornell Tech / PKU 等，NeurIPS 2026，`arXiv:2609.04298`）— 93 适配器统一框架、54 基准 ~30 万轨迹方差拆解与 82 题精选元基准
@@ -121,7 +121,7 @@
 
 | 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 / 核心发现 |
 |---|---|---|---|---|
-| 2026-01-17 | ⭐ [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)（ICLR 2026，[本地通读](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)） | Stanford / Laude / Anthropic 等 40+ 机构 | 环境与支柱基准 | 89 题 CLI 容器基准 + Harbor（26 外部适配器）+ 纯 `tmux` `Terminus 2`；32,155 试跑最强 `<65%`，命令错 35.1% 源自调用（`Command not found` 24.1%）。 |
+| 2026-01-17 | ⭐ [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)（ICLR 2026，[本地通读](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)） | Stanford / Laude / Anthropic 等 40+ 机构 | 环境与支柱基准 | 89 题 CLI 容器基准 + Harbor（26 外部适配器）+ 纯 `tmux` `Terminus 2`；32,155 试跑最强 `<65%`，命令错 35.1% 源自调用（`Command not found` 24.1%）；文末附 `TB 1.0 → 4.1` 持续版本迭代及 `TB-Science 0.1 / Challenges` 谱系。 |
 | 2026-01-26 | ⭐ [DeepPlanning](./%5BArxiv%202601.18137%5D%20DeepPlanning%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)（[本地卡片](./%5BArxiv%202601.18137%5D%20DeepPlanning%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)） | Qwen Team, Alibaba | 办公、金融与长程任务 | 离线数据库沙盒评测主动取数、隐式环境约束与全局预算/时空优化（240 题）；榜首 `GPT-5.2-high` 局部 85 分但整案通过仅 `44.6%`。 |
 | 2026-01-28 | [AgentIF-OneDay](https://arxiv.org/abs/2601.20613)（交叉：收录于 [AgentIF](./%5BNeurIPS%202025%20Spotlight%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/)） | xbench 团队 | 办公、金融与长程任务 | 104 道日常多附件任务与 767 条正负 Rubric；`Manus 0.645 / Genspark 0.635 / ChatGPT-Agent 0.626` 持平，共同卡在从附件反推隐式规则。 |
 | 2026-01-28 | ⭐ [DeepSearchQA](./%5BArxiv%202601.20975%5D%20DeepSearchQA%20%28DeepMind%29%20%E2%AD%90/)（[本地卡片](./%5BArxiv%202601.20975%5D%20DeepSearchQA%20%28DeepMind%29%20%E2%AD%90/)） | Google DeepMind / Search / Kaggle | 办公、金融与长程任务 | 900 道 17 领域多跳集合召回题，设“夹带冗余（对冲）”独立分桶；榜首 F1 `81.9` 但严格全对仅 `66.1%`，受困 Excel 盲区与停搜准度。 |

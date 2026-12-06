@@ -7,7 +7,7 @@
 | **机构** | Stanford University、Laude Institute、Anthropic、UC Berkeley、CMU、MIT、NUS、Peking University 等 40 余家高校与研究机构 |
 | **发表** | **ICLR 2026 Poster**（OpenReview: [`a7Qa4CcHak`](https://openreview.net/forum?id=a7Qa4CcHak)；arXiv 预印本 v1，2026-01-17，84 页） |
 | **arXiv** | [arXiv:2601.11868](https://arxiv.org/abs/2601.11868) |
-| **项目 / 代码** | [tbench.ai](https://www.tbench.ai) · [实验配置仓库: laude-institute/terminal-bench-experiments](https://github.com/laude-institute/terminal-bench-experiments) · [生态仓库: laude-institute/terminal-bench](https://github.com/laude-institute/terminal-bench) |
+| **项目 / 代码** | [tbench.ai](https://www.tbench.ai) · [持续主仓: harbor-framework/terminal-bench](https://github.com/harbor-framework/terminal-bench) · [TB-Science](https://github.com/harbor-framework/terminal-bench-science) · [TB-Challenges](https://github.com/harbor-framework/terminal-bench-challenges) · [实验配置: terminal-bench-experiments](https://github.com/laude-institute/terminal-bench-experiments) · [生态仓库: laude-institute/terminal-bench](https://github.com/laude-institute/terminal-bench) |
 | **类型** | 基准数据集与评测框架论文（CLI 终端沙盒任务集 Terminal-Bench 2.0 + 规模化执行框架 Harbor + 无偏向纯终端基准代理 Terminus 2 + 双粒度失败分类体系） |
 | **Zotero** | 待补录（2026-12-03 离线通读建档，Zotero 条目与本地目录索引待补齐；见 [zotero/README.md](../../../zotero/README.md)） |
 
@@ -39,6 +39,8 @@
 现实中的软件工程、系统运维、科学计算与信息安全高度依赖命令行界面（CLI）的探索性交互。现有基准要么局限在静态或单步工具调用（HumanEval、BFCL），要么局限于 GitHub 补丁修复（SWE-Bench）或浏览器/桌面 GUI（WebArena、OSWorld），缺乏足够难度、长程依赖且贴近真实专业工作流的端到端评测环境。
 
 > **关于 Terminal-Bench 1.0 与 2.0 的任务数核验说明**：**本文 arXiv v1 正文（84 页）仅报告 Terminal-Bench 2.0，未在论文中给出 Terminal-Bench 1.0 的具体任务数与对照数据**。据项目官网 [tbench.ai](https://www.tbench.ai) 与官方归档仓库 [`harbor-framework/terminal-bench-1`](https://github.com/harbor-framework/terminal-bench-1) 公开资料，初代 **Terminal-Bench 1.0（`terminal-bench-core`）于 2025 年中发布，包含 80 个任务**，随后因外部网络资源变动、反爬拦截及部分任务验证不够严谨引发维护债务，促成团队引入 Harbor 框架并经严格人机联合审计推出 **Terminal-Bench 2.0（89 个任务）**。
+>
+> 后续主线版本演进（`TB 2.1 → 3.0 → 4.0 → 4.1`，以及筹备中的 `v5.0`）与官方衍生分支（`Terminal-Bench Challenges`、`Terminal-Bench-Science 0.1`）详见文末 [第 7 节](#7-后续版本迭代与官方衍生谱系2025-05--2026-11非-iclr-2026-原文)。
 
 ### 1.2 排行榜全览与任务容器架构（Figure 1 & Figure 2）
 
@@ -202,6 +204,59 @@
 
 ---
 
+## 7. 后续版本迭代与官方衍生谱系（2025-05 – 2026-11，非 ICLR 2026 原文）
+
+> **来源说明**：本节整理自官方博客 [tbench.ai/news](https://www.tbench.ai/news)、[harbor-framework](https://github.com/harbor-framework) 各 GitHub 仓库 Release 与 README（核验截至 **2026-12-06**），用于补全 ICLR 2026 论文定稿之后的连续基准演进脉络。截至目前，Terminal-Bench 共有 **6 个已发布主线版本（`1.0 → 2.0 → 2.1 → 3.0 → 4.0 → 4.1`）+ 1 个开发中里程碑（`v5.0`）**，以及 **2 个官方独立衍生分支（`Terminal-Bench Challenges`、`Terminal-Bench-Science 0.1`）**。
+
+### 7.1 主线版本演进总表（TB 1.0 → 4.1）
+
+| 版本 | 发布时间 | 题数 | 核心变化与定位 | 代表成绩（官方发布口径） | 官方通道 |
+|---|---|---|---|---|---|
+| **Terminal-Bench 1.0**（`T-Bench-Core-v0`） | 2025-05-19 | **80 题** | 初代容器终端基准，配套研究预览版 `Terminus`；后续因外网反爬/依赖漂移与部分验证不严引发维护债务 | 早期 `Claude 4` / `Warp`（52%）刷新当时榜单 | [Announcement](https://www.tbench.ai/news/announcement) · [GitHub](https://github.com/harbor-framework/terminal-bench-1) |
+| **Terminal-Bench 2.0** | 2025-11-07（论文 `2026-01-17`） | **89 题**（16 域） | 229 题七步审计精选 + 发布 **Harbor** 与 **Terminus 2**（见本笔记正文 1–6 节） | ICLR 2026 论文最高 `GPT-5.2 (Codex CLI)` `62.9% ± 3.0%` | [Announcement 2.0](https://www.tbench.ai/news/announcement-2-0) · [GitHub](https://github.com/harbor-framework/terminal-bench-2) |
+| **Terminal-Bench 2.1** | 2026-05-06（对应论文 `2026-11-05`） | **89 题** | 联合 Ré 组与 Z.AI（`TB 2.0 Verified`）修补 **28 题**（GitHub README 记为 26 题），消除此前所有 0 分无解题 | `GPT-5.3-Codex (Codex CLI)` `73.3% → 79.1%`；`Opus 4.6 (Claude Code)` `58.0% → 70.1%`（`+12.1 pp`） | [TB 2.1](https://www.tbench.ai/news/terminal-bench-2-1) · [GitHub](https://github.com/harbor-framework/terminal-bench-2-1) |
+| **Terminal-Bench 3.0** | GitHub `2026-07-23` / 博客 `2026-07-30` | **74 题**（7 域） | 切入 **Continuous Benchmark** 与语义化版本，收口至 `harbor-framework/terminal-bench`；**Agent 与 Verifier 双容器隔离**；扩至多容器网络、GPU 与非编码产物 | `GPT-5.6 Sol (Codex)` **`34.4%`**；`Fable 5 (Claude Code)` `33.8%`；`Opus 4.8` `21.1%` | [TB 3.0](https://www.tbench.ai/news/terminal-bench-3-0) · [Release v3.0.0](https://github.com/harbor-framework/terminal-bench/releases/tag/v3.0.0) |
+| **Terminal-Bench 4.0** | GitHub `2026-08-26` / 博客 `2026-08-28` | **66 题**（`-8`） | 删 8 题（饱和 2 / 拒答 2 / 公开解 2 / 质量兼容 2）并修 19 题；全任务 Agent 超时统一校准至 **8 小时** | 压低超时噪声；语义化大版本升级（不可直接复用 3.0 旧轨） | [TB 4.0](https://www.tbench.ai/news/terminal-bench-4-0) · [Release v4.0.0](https://github.com/harbor-framework/terminal-bench/releases/tag/v4.0.0) |
+| **Terminal-Bench 4.1** | GitHub `2026-11-03` / 博客 `2026-11-09` | **66 题**（另附 **63 题 CPU-only**） | 更新全部 66 题验证器：Harbor 产物清理 + **RewardKit `Worker`** 隔离执行防作弊；复用 4.0 缓存产物 **$0 成本重判** `11,550` 轨 | `Opus 5.5 (Claude Code, max)` `64.85% → 65.76%`；`Sonnet 5.5` `61.82% → 63.94%`；`GPT-6.1 Sol` `58.18% → 60.91%` | [TB 4.1](https://www.tbench.ai/news/terminal-bench-4-1) · [Release v4.1.0](https://github.com/harbor-framework/terminal-bench/releases/tag/v4.1.0) |
+| **Terminal-Bench 5.0** *(筹备中)* | — | 待定 | GitHub `v5.0` Milestone 开放中（222 open / 127 closed），目标纳入新一代高难任务 | — | [v5.0 Milestone](https://github.com/harbor-framework/terminal-bench/milestones) |
+
+### 7.2 关键版本演进要点（TB 2.1 / 3.0 / 4.0 / 4.1）
+
+1. **TB 2.1（2026-05）：解决静态基准的“维护债务”**（完整审计见仓内 [Benchmarks-as-Software](../%5BArxiv%202611.08417%5D%20Benchmarks-as-Software%20%28Stanford-Cornell%29%20%E2%AD%90/) 笔记）
+   - 官方公告与 [PR #53](https://github.com/harbor-framework/terminal-bench-2/pull/53)（以及配套论文）统计共修补 **28 / 89 题**（注：`terminal-bench-2-1` GitHub README 写作 26 题），涵盖三类故障：**外部依赖漂移（9 题）**、**资源预算不足（8 题）**、**指令与单测不匹配**（如 `query-optimize` 指令要求 PostgreSQL 而测试测 Spark SQL，修订后统一为 PostgreSQL）。
+   - 修复后 TB 2.1 消除了 TB 2.0 中长期 0 分的无解题，代表提升：`polyglot-c-py` (`+84.3%`)、`polyglot-rust-c` (`+74.3%`)、`caffe-cifar-10` (`+64.3%`)；`overfull-hbox` 收紧假阳性后下降 `18.6%`。
+2. **TB 3.0（2026-07）：转向持续演进基准（[Continuous Benchmarks](https://www.tbench.ai/news/continuous-benchmarks)）**
+   - 伴随 TB 2.1 饱和度升高（`Fable 5` 达 `83.8%`、`Opus 4.8` 达 `78.9%`），由 Ryan Marten、Alex Shaw、Andy Konwinski 执笔推出 TB 3.0（首发 **74 题 / 7 大域**：Software、Science、Operations、ML、Security、Hardware、Media，中位数任务约含 20 个文件、4,000 行代码）。
+   - **架构核心变革**：采用 **Agent 容器与 Verifier 容器分离**——Agent 在联网容器（仅靠提示禁止网上搜题解）运行完毕后，提取终态产物（`.sql`/`pg.dump`/`.safetensors`/RTL `.v`/Lean `.lean`/`.qcow2`/乐谱 `.mxl`/CAD `.step` 等）再上传至独立验证器容器打分，从基础设施层阻断测试泄漏并使“修改验证器后零推理成本重判历史轨迹”成为可能。
+   - **区分度拉大**：`Fable 5 (Claude Code)` 与 `Opus 4.8 (Claude Code)` 差距从 TB 2.1 的 `4.9 pp` 拉大至 TB 3.0 的 **`12.7 pp`**（`33.8%` vs `21.1%`）；`GPT-5.6 Sol (Codex)` 达 `34.4%`，且成本和 token 消耗比 `Fable 5` 分别低约 40% 与 50%。
+3. **TB 4.0（2026-08）：语义化大版本裁剪与 8 小时超时校准**
+   - **为什么不是 3.1 而是 4.0**：在连续基准的语义化版本规范下，改动 Agent 运行时资源与删减题目会改变环境分布并迫使重跑轨迹，属于破坏性变更（Major bump），而非传统“另建一套新题”的续集。
+   - 依据资源校准实证将全部任务 Agent 超时统一拉齐至 **8 小时**，显著消除此前 `AgentTimeoutError`；删除 8 题（饱和 2 题［最新代全部模型族 5/5 全通］、拒答 2 题、公开题解 2 题、平台兼容/质量问题 2 题）并修补 19 题，题集精炼为 **66 题**（`harbor run -d terminal-bench/terminal-bench@4.0.0`）。同时指出 `Sonnet 5` 单轮运行耗时方差大，跑完整榜输出/上下文总量达 `21.6B` tokens（对比 `Opus 5` 为 `6.5B`）。
+4. **TB 4.1（2026-11）：RewardKit `Worker` 防作弊加固与 `$0` 重判**
+   - 回应 Epoch、Tokenless、Preference Model 等外部安全审计对“44 道任务在验证阶段执行 Agent 生成代码”的风险质疑：Harbor 主机先剥离危险 symlink 与越权权限，再由 **RewardKit `Worker`** 以非特权用户在独立子进程运行 Agent 代码并在结束后强杀残留后台进程，最后由受信任 grader 打分。
+   - 针对原耗费 `$116k` 推理费的 TB 4.0 榜单提交产物直接执行 **$0 推理成本离线重判**（`11,550` 条轨迹中 162 条分数变化，134 条确认源自验证器修正——`89` 条修复过窄假阴性［如 `music-harmony` 允许巴赫延迟解决、`freecad-platform-drawing` 允许原生 3D 基元建模］、`45` 条收紧假阳性——仅占 `1.16%`，全部 35 个上榜配置仍落在原 95% 置信区间内）；同步发布 **63 题纯 CPU 子集**（`terminal-bench/terminal-bench-cpu@4.1.0`）。
+
+### 7.3 官方衍生分支（Terminal-Bench Challenges & Terminal-Bench-Science）
+
+1. **Terminal-Bench Challenges（2026-06-18 发布，Lead: Andrew Wang）**
+   - 定位：**超长程、高 token、单任务工程级基准**（与 `SWE-bench` / `TB` 的对比：单题耗时从分钟–小时跃升至 **数天**，成本 **`~$1k+`**，解规模 **`~10k–500k` 行代码**，取消时间与计算资源上限，继续沿用 Harbor 任务格式）。
+   - 首发 **3 道挑战题**：`Rust Compiler Speedup`（在 52 个 `rustc-perf` crate 上压降编译指令数）、`Inference Engine Codegolf`（单文件 `<25 KB` C/CUDA 部署 `Kimi 2.5`，测 TTFT/TPS/TPOT Pareto 前沿）、`WASM WebGL Renderer`（零依赖 JS/WASM 替代 `headless-gl`）。
+   - 初测结果（12 小时无干预）：`Claude Code (Opus 4.8)` 在前两题均未达成有效通关；`Devin (Fable 5)` 在 WebGL 1.0 测试集跑通 `96.4%` 但 WebGL 2.0 仅 `20.5%`。作者总结两大新瓶颈：**解空间探索不足（不愿推翻重构大段既有代码）** 与 **测试套件过度频繁全量重跑（单次 >20 分钟）**。
+   - 通道：[TB Challenges 公告](https://www.tbench.ai/news/terminal-bench-challenges) · [GitHub](https://github.com/harbor-framework/terminal-bench-challenges)
+2. **Terminal-Bench-Science 0.1（GitHub `v0.1.0` `2026-08-26` / 博客 `2026-08-27`，DOI: [`10.5281/zenodo.22110254`](https://doi.org/10.5281/zenodo.22110254)）**
+   - 定位：由 Stanford（SAIL / HAI / AIMS）、Laude Institute 联合 Allen Institute / Ai2 等打造，**Ludwig Schmidt** 与 **Sanmi Koyejo** 任总顾问，Steven Dillmann 执笔；面向生命科学、物理、地球科学、数学与工程五大科学领域的真实科研计算工作流。
+   - 严苛筛选：22 国 376 位贡献者提交 **920 份提案 → 464 个立项 → 386 个 PR → 仅 70 题入库（7.6% 提案入选率）**，每题须过领域专家、技术审校与 bar raiser 三重关卡。
+   - 实测榜（每题 3 次独立运行）：`Claude Opus 5 (Claude Code)` **`30.0%`**（总费 `$7.0k`）、`GPT-5.6 Sol (Codex)` `22.4%`（`$4.2k`，不到 Fable 5 费用 1/3）、`Claude Fable 5 (Claude Code)` `21.4%`（`$14.2k`，但 token 比 GPT-5.6 Sol 少约 1/4：`6.4B` vs `8.4B`）、`Claude Opus 4.8` `10.5%`、开源最强 `GLM 5.3 (Claude Code)` `8.1%`、`Kimi K3` `7.1%`、`Grok 4.6` `7.1%`、`GPT-5.6 Luna` `3.3%`；同模型得分比 TB 3.0 普遍再低 `>10 pp`。`v0.2` PR 征集截止 `2026-10-05`（截至 `2026-12-06` 尚无 `v0.2.0` Release）。
+   - 通道：[TB-Science 0.1 公告](https://www.tbench.ai/news/terminal-bench-science-0-1) · [官网](https://terminal-bench-science.ai/) · [GitHub](https://github.com/harbor-framework/terminal-bench-science)
+
+### 7.4 对我们评测与 Harness 工程的增量启发
+
+- **语义化版本 + 产物隔离重判（TB 3.0 → 4.1）**：当评测集需要持续修 bug 或防作弊升级时，把“Agent 运行环境”与“Verifier 评分容器”物理拆开并保存产物快照，就能在不重跑高昂推理（TB 4.1 省下 `$116k`）的前提下安全迭代评分器，并按是否改动 Agent 侧环境决定升 `Major`（重跑）还是 `Minor`（重判）。
+- **验证阶段执行提交代码的进程沙盒化（TB 4.1 RewardKit `Worker`）**：只要评分脚本会 import 或运行 Agent 产出的脚本/二进制，就必须先清理 symlink/权限并用独立非特权子进程运行、验后强杀残留进程，防止读测试或后台守护进程篡改 `reward` 文件。
+- **把超时与算力对齐前置到基准发布（TB 4.0）**：TB 4.0 把全集统一校准到 8 小时后显著减少了模型能力之外的测量噪声，避免出现“慢脚手架被固定短超时误杀成能力差”的伪结论（与 `Benchmarks-as-Software` 的 `32×` 超时消融相互印证）。
+
+---
+
 ## BibTeX
 
 ```bibtex
@@ -212,5 +267,16 @@
   year      = {2026},
   note      = {arXiv:2601.11868v1; OpenReview: a7Qa4CcHak},
   url       = {https://openreview.net/forum?id=a7Qa4CcHak}
+}
+
+@software{terminalbench_science_2026,
+  author  = {{Terminal-Bench-Science Team}},
+  title   = {{Terminal-Bench-Science: Evaluating AI agents on research workflows across scientific domains}},
+  month   = aug,
+  year    = {2026},
+  version = {v0.1.0},
+  doi     = {10.5281/zenodo.22110254},
+  license = {Apache-2.0},
+  url     = {https://github.com/harbor-framework/terminal-bench-science}
 }
 ```
