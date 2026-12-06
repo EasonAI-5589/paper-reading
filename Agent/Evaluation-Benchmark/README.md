@@ -1,19 +1,41 @@
 # Agent 评测与基准（Evaluation & Benchmark）
 
-本目录收录通用 Agent 评测与审计的核心工作（共 40 篇；纯运行时控制/上下文工程归入 [Harness](../Harness/)，CUA/Browser/GUI+CLI 系统方法归入 [Tool-Use](../Tool-Use/)，纯动态指令/技能生成与自进化方法归入 [RSI](../RSI/)，垂直生医/自然科学基准 `NatureBench` 与金融投研基准 `FinEvo-Bench` / `BigFinanceBench` / `ATLAS-Finance` / `FrontierFinance` 已迁入 [Domain-Agent](../Domain-Agent/)）：
-1. **Agent Benchmarks（通用任务、工作流与统一环境基准，26 篇）**：通用研发、终端命令、长程规划、网页/GUI+CLI 混合办公协作、经济沙盒与技能评测基准；
+本目录收录通用 Agent 评测与审计的核心工作（共 43 篇；纯运行时控制/上下文工程归入 [Harness](../Harness/)，CUA/Browser/GUI+CLI 系统方法归入 [Tool-Use](../Tool-Use/)，纯动态指令/技能生成与自进化方法归入 [RSI](../RSI/)，垂直生医/自然科学基准 `NatureBench` / `Terminal-Bench-Science 0.1` 与金融投研基准 `FinEvo-Bench` / `BigFinanceBench` / `ATLAS-Finance` / `FrontierFinance` 归入 [Domain-Agent](../Domain-Agent/)）：
+1. **Agent Benchmarks（通用任务、工作流与统一环境基准，29 篇）**：通用研发、终端命令、长程规划、网页/GUI+CLI 混合办公协作、经济沙盒与技能评测基准；
 2. **Agent Evaluation & Audit（评测协议、失败归因与基准/排行榜审计，14 篇）**：反事实轨迹归因、基准假难/作弊/裁判分歧审计、GUI Harness Tax、技能发现率与排行榜交互效度审计。
 
 ---
 
-## 1. Agent Benchmarks（通用任务、工作流与统一环境基准，26 篇）
+## Terminal-Bench 官方家族全谱系（正代 vs 官方衍生）
+
+> 为避免把 `tbench.ai` / `harbor-framework` 官方发布与第三方跟进/审计混淆，下表完整列出官方正代与官方衍生卡片：
+
+| 谱系分类 | 版本 / 项目 | 发布 / 载体 | 题量与核心定位 | 仓内档案 |
+|---|---|---|---|---|
+| **【官方正代】** | **Terminal-Bench 1.0**（`T-Bench-Core-v0`） | `2025-05-19` · 博客 / GitHub（无独立论文） | 初代 80 题容器终端基准 + 研究预览版 `Terminus` | 归并记于 [TB 2.0 笔记第 1.1 & 7 节](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/) |
+| **【官方正代】** | **Terminal-Bench 2.0** | `2025-11-07` · ICLR 2026（`arXiv:2601.11868`） | 89 题七步审定高难终端集 + **Harbor** + **Terminus 2** | ⭐ [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)（已通读） |
+| **【官方正代修订】** | **Terminal-Bench 2.1**（*Benchmarks as Software*） | `2026-05-06` · `arXiv:2611.08417` | 修补 TB 2.0 中 28/89 题，建立持续维护软件工程范式 | ⭐ [Benchmarks-as-Software](./%5BArxiv%202611.08417%5D%20Benchmarks-as-Software%20%28Stanford-Cornell%29%20%E2%AD%90/) |
+| **【官方正代】** | **Terminal-Bench 3.0** | `2026-07-23` · Harbor TR（`v3.0.0`） | 74 题 / 7 域；开启 Continuous Benchmark + Agent/Verifier 双容器隔离 | ⭐ [Terminal-Bench 3.0](./%5BHarbor%202026%20TR%5D%20Terminal-Bench-3.0%20%28Stanford-Laude%29%20%E2%AD%90/) |
+| **【官方正代】** | **Terminal-Bench 4.0 / 4.1** *(含 `v5.0` 筹备中)* | `2026-08-26` / `2026-11-03` · Harbor TR | 66 题（+ 63 CPU-only）+ 8 小时校准 + RewardKit `Worker` `$0` 重判 | ⭐ [Terminal-Bench 4.0 / 4.1](./%5BHarbor%202026%20TR%5D%20Terminal-Bench-4.0-4.1%20%28Stanford-Laude%29%20%E2%AD%90/) |
+| **【官方衍生】** | **Terminal-Bench Challenges** | `2026-06-18` · Harbor TR | 3 道超长程单任务大工程挑战（数天、`$1k+`、10k–500k LOC） | ⭐ [Terminal-Bench Challenges](./%5BHarbor%202026%20TR%5D%20Terminal-Bench-Challenges%20%28Stanford-Laude%29%20%E2%AD%90/) |
+| **【官方衍生】** | **Terminal-Bench-Science 0.1** | `2026-08-26` · Harbor TR（Zenodo DOI） | 70 题自然科学（生/物/地/数/工）一线科研计算工作流 | ⭐ [TB-Science 0.1](../Domain-Agent/Bio-Science/%5BHarbor%202026%20TR%5D%20Terminal-Bench-Science-0.1%20%28Stanford-Laude%29%20%E2%AD%90/)（归在 `Domain-Agent/Bio-Science/`） |
+| **【官方衍生】** | **Harbor-Index 1.0** | `2026-09` · NeurIPS 2026（`arXiv:2609.04298`） | 93 适配器横评 54 基准，精炼 82 题跨基准元评测集 | ⭐ [Harbor-Index](./%5BNeurIPS%202026%5D%20Harbor-Index%20%28Cornell-%E5%8C%97%E5%A4%A7-Stanford%29%20%E2%9C%85%E2%AD%90/)（已通读） |
+
+> 注：仓内另收录的 `LHTB-2.0`、`Hack-Verifiable-Terminal-Bench`、`Terminal-Hardness-Audit`、`Leaderboard-Harness-Audit` 以及 `Agent/RSI/` 下的 `Terminal-RSI`、`Terminal-Universe` 均属 **【社区衍生 / 第三方审计】**，非 `tbench.ai` 官方发布。
+
+---
+
+## 1. Agent Benchmarks（通用任务、工作流与统一环境基准，29 篇）
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
 | ⭐ [NL2Repo-Bench](./%5BICML%202026%5D%20NL2Repo-Bench%20%28%E5%AD%97%E8%8A%82Seed-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/) | ICML 2026 (`2512.12730`) | **ByteDance Seed** / PKU / M-A-P | 仅给单份 ~18.8K tokens 需求书 `start.md` 从零生成 104 个可运行 Python 仓库（9 域 3 难梯）+ 上游 `pytest` 验真；榜首 `Claude-Sonnet-4.5 (Claude Code)` 仅 `40.2%`（`Pass@1=3`，最高 `5`），拆解 `Qwen3-T` `49.0%` 早停 vs `GPT-5` `84.5%` 未完成停摆，全量暴露测试上界亦仅 `59.4%` | 已通读（含全图与红框图解） |
 | [AgenticRL-Bench](./%5BEigentAI%202026%20TR%5D%20AgenticRL-Bench%20%E2%9C%85/) | Tech Report 2026-11 | Eigent AI (CAMEL-AI) | 跨越 Agentic RL 全栈 8 领域（22 任务：19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，揭露 `91%` 未解尝试仍报完成 | 已通读（含全栈图解） |
-| ⭐ [Harbor-Index](./%5BNeurIPS%202026%5D%20Harbor-Index%20%28Cornell-%E5%8C%97%E5%A4%A7-Stanford%29%20%E2%9C%85%E2%AD%90/) | NeurIPS 2026 (`2609.04298`) | Cornell / PKU / NTU / **Stanford** / **CMU** / **Anthropic** 等 | 统一 93 套适配器横评 54 基准（6,627 题）；模型效应（`0.451`）是 Harness（`0.087`）的 `5.2×`；精炼 82 题 Harbor-Index 1.0 | 已通读（含双红框图解） |
-| ⭐ [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/) | ICLR 2026 (`2601.11868`) | **Stanford** / Laude / **Anthropic** / **MIT** / **UC Berkeley** 等 | 容器化命令行终端评测框架与精审高难数据集 Terminal-Bench 2.0（文末已补齐 `TB 1.0 → 4.1` 持续基准迭代及 `TB Challenges`、`TB-Science 0.1` 官方衍生谱系） | 已通读（含红框图解与版本全谱系） |
+| ⭐ [Harbor-Index](./%5BNeurIPS%202026%5D%20Harbor-Index%20%28Cornell-%E5%8C%97%E5%A4%A7-Stanford%29%20%E2%9C%85%E2%AD%90/) | NeurIPS 2026 (`2609.04298`) | Cornell / PKU / NTU / **Stanford** / **CMU** / **Anthropic** 等 | **【官方衍生】** 统一 93 套适配器横评 54 基准（6,627 题）；模型效应（`0.451`）是 Harness（`0.087`）的 `5.2×`；精炼 82 题 Harbor-Index 1.0 | 已通读（含双红框图解） |
+| ⭐ [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/) | ICLR 2026 (`2601.11868`) | **Stanford** / Laude / **Anthropic** / **MIT** / **UC Berkeley** 等 | **【官方正代 · TB 2.0（含 TB 1.0 归并）】** 容器化命令行终端评测框架、Harbor、Terminus 2 与精审 89 题数据集 | 已通读（含红框图解与版本全谱系） |
+| ⭐ [Terminal-Bench 3.0](./%5BHarbor%202026%20TR%5D%20Terminal-Bench-3.0%20%28Stanford-Laude%29%20%E2%AD%90/) | Harbor TR 2026-07 (`v3.0.0`) | **Stanford** / Laude / Harbor | **【官方正代 · TB 3.0】** 74 题 / 7 域；开启 Continuous Benchmark 与 Agent/Verifier 双容器隔离（`GPT-5.6 Sol` `34.4%`） | 基础收录 |
+| ⭐ [Terminal-Bench 4.0 / 4.1](./%5BHarbor%202026%20TR%5D%20Terminal-Bench-4.0-4.1%20%28Stanford-Laude%29%20%E2%AD%90/) | Harbor TR 2026-08 / 11 (`v4.0`–`v4.1`) | **Stanford** / Laude / Harbor | **【官方正代 · TB 4.x】** 66 题（+ 63 CPU-only）+ 8 小时超时校准 + RewardKit `Worker` 防作弊 `$0` 重判（`Opus 5.5` `65.76%`）；`v5.0` 筹备中 | 基础收录 |
+| ⭐ [Terminal-Bench Challenges](./%5BHarbor%202026%20TR%5D%20Terminal-Bench-Challenges%20%28Stanford-Laude%29%20%E2%AD%90/) | Harbor TR 2026-06 | **Stanford** / Laude / Harbor | **【官方衍生】** 3 道超长程单任务大工程挑战（数天、`$1k+`、10k–500k LOC，无资源/超时上限） | 基础收录 |
 | [EcoGym](./%5BNeurIPS%202026%5D%20EcoGym%20%28OPPO%29%20%E2%9C%85/) | NeurIPS 2026 (`2602.09514`) | OPPO AI Agent Team | 统一 POMDP 接口下 3 套可连续运行 365 天（1,000+ 步）长程交互经济环境 + 8 维诊断消融 | 已通读（含红框图解） |
 | ⭐ [WideSearch](./%5BArxiv%202508.07999%5D%20WideSearch%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) | arXiv 2508.07999 | **ByteDance Seed** | 200 道中英双语宽规模原子信息收集与整表验真基准（15+ 域）；Item F1 ~58% 但整表零漏成功率 SOTA 仅 `0–5%` vs 人类近 `100%` | 基础收录 |
 | ⭐ [CL-bench](./%5BArxiv%202602.03587%5D%20CL-bench%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E5%A4%8D%E6%97%A6%29%20%E2%AD%90/) | arXiv 2602.03587 | **Tencent Hunyuan** × 复旦 NLP（姚顺雨参与） | 500 陌生上下文 / 1,899 题 / 31,607 Rubric 剥离预训练记忆测 Context Learning（均值 17.2%）；内附姊妹篇 `CL-bench Life`（`2604.27043`，仅 13.8%） | 基础收录 |
@@ -52,7 +74,7 @@
 | [Aegis](./%5BICLR%202026%5D%20Aegis%20%28%E5%8C%97%E5%A4%A7-%E6%B8%85%E5%8D%8E-NUS%29/) | ICLR 2026 (`2509.14295`) | PKU / BIGAI / THU / NUS | 多智能体 `MAST` 14 类错因规模化自动错误生成与归因基准 | 基础收录 |
 | [AgentAuditor](./%5BNeurIPS%202025%5D%20AgentAuditor%20%28NTU%29/) | NeurIPS 2025 (`2506.00641`) | NYUAD / NTU / USyd / MBZUAI | 语义结构标签 + 无参层次聚类（FINCH）+ RAG-CoT 记忆构建人类水平安全评估器 | 基础收录 |
 | [Terminal-Hardness-Audit](./%5BArxiv%202609.26826%5D%20Terminal-Hardness-Audit/) | arXiv 2609.26826 | XJTLU / UCSB | 把 Terminal-Bench 全败 0 分集按证据拆解为五类可审计状态，区分「真难」与「假难（坏 Oracle/基建故障）」 | 基础收录 |
-| ⭐ [Benchmarks-as-Software](./%5BArxiv%202611.08417%5D%20Benchmarks-as-Software%20%28Stanford-Cornell%29%20%E2%AD%90/) | arXiv 2611.08417 | **Stanford** / Cornell | 确立持续维护的基准工程观，拆穿固定超时下慢 Harness 的速度劣势被误读为能力劣势 | 基础收录 |
+| ⭐ [Benchmarks-as-Software](./%5BArxiv%202611.08417%5D%20Benchmarks-as-Software%20%28Stanford-Cornell%29%20%E2%AD%90/) | arXiv 2611.08417 | **Stanford** / Cornell | **【官方正代修订 · TB 2.1】** 确立持续维护的基准工程观，修补 TB 2.0 中 28/89 题，拆穿固定超时下慢 Harness 的速度劣势被误读为能力劣势 | 基础收录 |
 | [tau2-Evaluator-Disagreement](./%5BArxiv%202611.14581%5D%20tau2-Evaluator-Disagreement/) | arXiv 2611.14581 | aSSIST / AIM Intelligence | 实证 LLM 裁判与离线状态真值 Oracle 的测量效度分歧，提出低成本 CI 边界校验 | 基础收录 |
 | ⭐ [Harness Tax for GUI Agents](./%5BArxiv%202611.36377%5D%20GUI-Harness-Tax%20%28%E4%B8%8A%E6%B5%B7AI%20Lab%29%20%E2%AD%90/) | arXiv 2611.36377 | Shanghai AI Lab | 通过 126 种正交组合 `$Harness^2$` 框架定量审计 GUI Harness Tax：换一套动作/提示协议可差出 50+ pp 甚至排名反转 | 基础收录 |
 
@@ -60,7 +82,7 @@
 
 ## 跨子方向关联
 
-- 与 [Domain-Agent](../Domain-Agent/) 强相关：垂直生物医学与自然科学发现基准 [NatureBench](../Domain-Agent/Bio-Science/%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/) 归入 [Domain-Agent/Bio-Science](../Domain-Agent/Bio-Science/)，金融投研与自进化基准 [FinEvo-Bench](../Domain-Agent/Finance/%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%28%E5%8C%97%E8%88%AA-%E9%98%BF%E9%87%8CQwen%29%20%E2%9C%85%E2%AD%90/)、[BigFinanceBench](../Domain-Agent/Finance/%5BArxiv%202606.03829%5D%20BigFinanceBench%20%28OpenAI%29%20%E2%AD%90/)、[ATLAS-Finance](../Domain-Agent/Finance/%5BArxiv%202611.22085%5D%20ATLAS-Finance%20%E2%9C%85/) 与 [FrontierFinance](../Domain-Agent/Finance/%5BArxiv%202608.11683%20TR%5D%20FrontierFinance/) 归入 [Domain-Agent/Finance](../Domain-Agent/Finance/)（全景评测时间线 [TIMELINE.md](./TIMELINE.md) 仍保留跨目录对比）。
+- 与 [Domain-Agent](../Domain-Agent/) 强相关：垂直生物医学与自然科学发现基准 [NatureBench](../Domain-Agent/Bio-Science/%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/) 与 Terminal-Bench 官方自然科学分支 [Terminal-Bench-Science 0.1](../Domain-Agent/Bio-Science/%5BHarbor%202026%20TR%5D%20Terminal-Bench-Science-0.1%20%28Stanford-Laude%29%20%E2%AD%90/) 归入 [Domain-Agent/Bio-Science](../Domain-Agent/Bio-Science/)，金融投研与自进化基准 [FinEvo-Bench](../Domain-Agent/Finance/%5BArxiv%202608.06144%5D%20FinEvo-Bench%20%28%E5%8C%97%E8%88%AA-%E9%98%BF%E9%87%8CQwen%29%20%E2%9C%85%E2%AD%90/)、[BigFinanceBench](../Domain-Agent/Finance/%5BArxiv%202606.03829%5D%20BigFinanceBench%20%28OpenAI%29%20%E2%AD%90/)、[ATLAS-Finance](../Domain-Agent/Finance/%5BArxiv%202611.22085%5D%20ATLAS-Finance%20%E2%9C%85/) 与 [FrontierFinance](../Domain-Agent/Finance/%5BArxiv%202608.11683%20TR%5D%20FrontierFinance/) 归入 [Domain-Agent/Finance](../Domain-Agent/Finance/)（全景评测时间线 [TIMELINE.md](./TIMELINE.md) 仍保留跨目录对比）。
 - 与 [Harness](../Harness/) 强相关：[RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/) 审计 `DS-STAR` 580 条零分运行发现 `69.8%` 为静默错误；`AgenticRL-Bench` 与 `Harbor-Index` 定量拆解了模型效应与 Harness 效应。
 - 与 [Tool-Use](../Tool-Use/) 强相关：`WebArena-Pro`、`WeaveBench` 与 `GUI-Harness-Tax` 分别从网页多模态观测、GUI+CLI 混合编排与脚手架税三个维度，定量呼应 [GUI vs. CLI](../Tool-Use/%5BArxiv%202606.24551%5D%20GUI-vs-CLI%20%28Yale%29%20%E2%AD%90/)、[Unbrowse](../Tool-Use/%5BArxiv%202604.00694%5D%20Unbrowse-Shadow-APIs%20%28NUS%29%20%E2%AD%90/) 与 [CUAWright](../Tool-Use/%5BArxiv%202610.04116%5D%20CUAWright%20%28Microsoft%29%20%E2%AD%90/)。
 - 与 [RSI](../RSI/) 强相关：[HSAD](../RSI/%5BArxiv%202610.13000%20TR%5D%20HSAD%20%E2%9C%85/)、`Skill-Uptake-Audit` 与 `SkillsBench-Audit` 从正反两面揭示了经验/技能注入的真实增益边界（对照 [RRSI](../RSI/%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/)、[GUARD](../RSI/%5BArxiv%202611.23476%5D%20GUARD%20%28Google%20Cloud%29%20%E2%AD%90/)、[When Skills Fail to Compose](../RSI/%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/)）。

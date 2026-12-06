@@ -2,17 +2,18 @@
 
 本目录统一收录 **面向特定专业垂直领域的 Agent 系统及其专属领域评测基准**（2026-12-05 按垂直领域拆分为 `./Bio-Science/` 与 `./Finance/` 两个二级子目录；通用 AI 科研文献上下文浓缩工作流 `InsightPro` 已迁入 [Harness](../Harness/)）：
 
-- **[Bio-Science](./Bio-Science/)（生物医学与自然科学，4 篇）**：通用生物医学 Agent、生物图像助手，以及以生医/分子发现为主体的自然科学评测基准 `NatureBench`；
+- **[Bio-Science](./Bio-Science/)（生物医学与自然科学，5 篇）**：通用生物医学 Agent、生物图像助手，以及自然科学科研评测基准 `NatureBench` 与 `Terminal-Bench-Science 0.1`；
 - **[Finance](./Finance/)（金融投研与链上操作，8 篇）**：金融交易决策 Agent、链上 Web3 操作框架与投研/金融自进化专属评测基准。
 
 > 通用跨领域评测基准与归因审计见 [Evaluation-Benchmark](../Evaluation-Benchmark/)；多智能体社会/宏观/金融市场仿真见 [Economic-World-Model](../Economic-World-Model/)；通用运行框架与上下文工程（含 `InsightPro`）见 [Harness](../Harness/)。
 
-## 1. Bio-Science：生物医学与自然科学（4 篇，目录 `./Bio-Science/`）
+## 1. Bio-Science：生物医学与自然科学（5 篇，目录 `./Bio-Science/`）
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
 | ⭐ [Biomni](./Bio-Science/%5BScience%202026%5D%20Biomni%20%28Stanford-Harvard%29%20%E2%9C%85%E2%AD%90/) | Science 2026（bioRxiv 2025-06，88 页手稿） | **Stanford** / **Harvard** / Arc Institute 等 | 通用生物医学 Agent：`Biomni-E1`（`150` 工具、`105` 软件、`59` 库［附表实列 `31` 库查询 + `63` 数据湖］）+ `Biomni-A1`（LLM 索引检索 + `[ ]` 清单规划 + Python/R/Bash `CodeAct`）；LAB-Bench DbQA `74.4%`、SeqQA `81.9%`、HLE `17.3%`，含湿实验 `B2M` 克隆验证及附表口径审计 | 已通读（含全图与红框图解） |
 | ⭐ [NatureBench](./Bio-Science/%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/) | arXiv 2606.24530 | 清华 / Frontis.AI / PKU / **Harvard** | **自然科学与生医发现基准**：`NatureGym` 从 ~5,500 篇 *Nature* 子刊提炼 90 道容器化 SOTA 超越题（333 实例：80% 为生医+分子、20% 物理/关系推理；去源方法防火墙 + `Reproduce` 双模校准）；最强 `Claude Opus 4.7` 仅 `17.8%` Surpass-SOTA、`47.8%` Match-SOTA | 已通读（含全图与红框图解） |
+| ⭐ [Terminal-Bench-Science 0.1](./Bio-Science/%5BHarbor%202026%20TR%5D%20Terminal-Bench-Science-0.1%20%28Stanford-Laude%29%20%E2%AD%90/) | Harbor TR 2026-08 (`v0.1.0`) | **Stanford** / Laude / Allen Institute / Ai2 等 | **【官方衍生 · 自然科学科研工作流基准】**：从 920 提案严选 70 题（生/物/地/数/工 5 域）；`Claude Opus 5` `30.0%`、`GPT-5.6 Sol` `22.4%`、`Claude Fable 5` `21.4%`、开源最强 `GLM 5.3` `8.1%` | 基础收录 |
 | [Agentic-J](./Bio-Science/%5BArxiv%202606.02080%5D%20Agentic-J/) | arXiv 2606.02080 (2026-06) | ISAS Dortmund (AMBIOM) 等 | 面向 ImageJ/Fiji 的容器化多智能体助手，子智能体分管插件、代码、调试、质检和统计，产出可复现的项目结构 | 基础收录（只读摘要） |
 | [CopilotJ](./Bio-Science/%5BNature%20Methods%202026%5D%20CopilotJ%20%28%E6%B8%AF%E7%90%86%E5%B7%A5%29/) | Nature Methods 2026 | PolyU / GDIIST 等 | 对话式多智能体生物图像分析系统，代码 `neurogeom/CopilotJ` | 基础收录（只有元数据） |
 
@@ -32,5 +33,5 @@
 ## 跨子方向关联
 
 - 与 [Harness](../Harness/) 相关：Biomni 的资源清单、大模型检索与代码执行是一套典型垂直领域 Harness；通用 AI 科研文献上下文浓缩与构想框架 [InsightPro](../Harness/%5BArxiv%202611.40962%5D%20InsightPro%20%28%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/) 已归入 `Harness/`。
-- 与 [Evaluation-Benchmark](../Evaluation-Benchmark/) 相关：通用软件工程、终端命令与技能/记忆评测基准留在 `Evaluation-Benchmark/`，本目录则将垂直领域专属的 `NatureBench` 与 4 篇金融基准同系统并置对照。
+- 与 [Evaluation-Benchmark](../Evaluation-Benchmark/) 相关：通用软件工程、终端命令与技能/记忆评测基准留在 `Evaluation-Benchmark/`，本目录则将垂直领域专属的 `NatureBench`、Terminal-Bench 官方科研分支 [Terminal-Bench-Science 0.1](./Bio-Science/%5BHarbor%202026%20TR%5D%20Terminal-Bench-Science-0.1%20%28Stanford-Laude%29%20%E2%AD%90/)（归属 [Terminal-Bench 官方家族](../Evaluation-Benchmark/README.md)）与 4 篇金融基准同系统并置对照。
 - 与 [RSI](../RSI/) 相关：[Google-ERA](../RSI/%5BNature%202026%5D%20Google-ERA%20%28DeepMind-Harvard-MIT%29%20%E2%9C%85%E2%AD%90/)（*Nature* 2026）与 [TTT-Discover](../RSI/%5BArxiv%202601.16175%5D%20TTT-Discover%20%28Stanford-Berkeley%29%20%E2%9C%85%E2%AD%90/)（`arXiv:2601.16175`）将“自动写科研代码 + 文献思路重组 / 单题测试时强化学习”落地到单细胞批整合/去噪、流行病学预测、全脑神经建模、GPU 算子等垂直科学问题，与 `Bio-Science/` 的 `Biomni` / `NatureBench` 形成互补。

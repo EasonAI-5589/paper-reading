@@ -3,6 +3,7 @@
 | 元信息 | |
 |---|---|
 | **标题** | Harbor Adapters and Harbor-Index: Infrastructure and a Curated Meta-Dataset for Large-Scale Agentic Evaluation |
+| **家族定位** | **【官方衍生 · Harbor 统一元基准】**（Terminal-Bench / Harbor 官方团队打造；官方正代 [TB 2.0](../%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/) → [TB 2.1](../%5BArxiv%202611.08417%5D%20Benchmarks-as-Software%20%28Stanford-Cornell%29%20%E2%AD%90/) → [TB 3.0](../%5BHarbor%202026%20TR%5D%20Terminal-Bench-3.0%20%28Stanford-Laude%29%20%E2%AD%90/) → [TB 4.0 / 4.1](../%5BHarbor%202026%20TR%5D%20Terminal-Bench-4.0-4.1%20%28Stanford-Laude%29%20%E2%AD%90/)；同系列衍生 [TB Challenges](../%5BHarbor%202026%20TR%5D%20Terminal-Bench-Challenges%20%28Stanford-Laude%29%20%E2%AD%90/) · [TB-Science 0.1](../../Domain-Agent/Bio-Science/%5BHarbor%202026%20TR%5D%20Terminal-Bench-Science-0.1%20%28Stanford-Laude%29%20%E2%AD%90/)） |
 | **作者** | Lin Shi♠, Haowei Lin♠, Zixuan Zhu♦, Xiaoyue Zhou♦, Xiang Li♦, Xiangning Lin♦, Yaxuan Deng♦, Han Xu♦, Yuangang Li♦, Shanda Li♦, Zizhao Chen♦, Hanwen Xing♦ 等 31 位组织与核心执行成员，以及 78 位 Adapter 贡献者与 13 位顾问委员会成员（含 Andy Konwinski、Nicholas Carlini、Alex Dimakis、Sanmi Koyejo、Di He、Mike Merrill♠、Ludwig Schmidt♠、Alex Shaw♠ 等，完整名单见 Appendix A） |
 | **机构** | Cornell Tech、Peking University、Nanyang Technological University、Stanford University、CMU、Anthropic、Laude Institute 等 61 家学术与产业机构 |
 | **发表** | NeurIPS 2026 Evaluations & Datasets Track Poster（OpenReview: [`x9XghoOfwL`](https://openreview.net/forum?id=x9XghoOfwL)；arXiv 预印本 v3 更新于 2026-09-10，84 页） |
