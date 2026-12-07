@@ -3,7 +3,7 @@
 本目录系统收录 **Agent 递归自我改进（RSI）、代码/算法演化、Harness/Skill 自进化、权重×Harness 共演化、验证器共演化与 RSI 综述/元审计** 的核心论文与全景文献时间线（2026-12-03 由原 `Skill-Evolution/` 升级重构，彻底理清边界：**静态运行时框架与上下文/组件工程进 [Harness](../Harness/)，所有动态递归自改进与演化闭环进本目录 `RSI/`**）。
 
 - **全景文献时间线（242 篇，2023–2026-12-04，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
-- **已收录重点卡片（62 篇）**：6 篇综述与元审计 + 5 大 RSI 方向共 56 篇重点论文（其中 `AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`BaseRSI`、`Survey-RSI-Experience-Structure` 已完成通读与红框图解）。
+- **已收录重点卡片（66 篇）**：6 篇综述与元审计 + 5 大 RSI 方向共 60 篇重点论文（其中 `AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`BaseRSI`、`Survey-RSI-Experience-Structure` 已完成通读与红框图解）。
 
 > Zotero 同步状态（2026-12-03）：待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 统一补建 `Agent/RSI` collection 与条目。
 
@@ -39,7 +39,7 @@
 
 ---
 
-## 重点论文收录（62 篇）
+## 重点论文收录（66 篇）
 
 ### 0. 综述与元审计（6 篇）
 
@@ -142,3 +142,12 @@
 3. **冻结权重 Harness / Skill 自改进**：`GEPA` → `Meta-Harness` → `RRSI` → `Harness²` → `MaD-RSI` → `RSIAgent` → `MESH`。
 4. **Harness × 权重协同演化与测试时 RL**：`TTT-Discover` → `Harness Evolution Hits a Ceiling` → `Self-HPO` → `CoEvo-RSI` → `Evo²` → `HarnessRL` → `BaseRSI`。
 5. **验证器与组合防退化**：`UCoE` → `GUARD` → `Self-Regression-Test` → `When Skills Fail to Compose`。
+
+### 新增基础收录（2026-12-07）
+
+| 论文 | 发表 / ID | 机构 | 核心机制 | 状态 |
+| --- | --- | --- | --- | --- |
+| [ClawLoop](./%5BArxiv%202610.14118%5D%20ClawLoop/) | arXiv 2610.14118 | 美团等 | 无外部教师的 Harness-Native 训练闭环（任务合成 → SFT/RL → 诊断回流） | 基础收录 |
+| [FrogNano](./%5BArxiv%202609.07925%5D%20FrogNano%20%28Microsoft%29/) | arXiv 2609.07925 | **Microsoft Research** | 用当前策略 rollout 动态校准合成任务难度 + DPPO RL 训 4B Coding Agent | 基础收录 |
+| [Harness-Delta Attribution](./%5BArxiv%202610.22466%5D%20Harness-Delta-Attribution%20%28Amazon-NYU%29/) | arXiv 2610.22466 | **Amazon** / NYU | 拆解 Harness 演化涨点：过拟合（平均 54%）、test-time scaling 与真实泛化 | 基础收录 |
+| [Dream-RSI](./%5BArxiv%202609.14858%5D%20Dream-RSI/) | arXiv 2609.14858 | UMD 等 | 利用历史搜索经验持续改进探索策略 | 基础收录 |

@@ -1,6 +1,6 @@
 # Robotic / Embodied-Agent（具身 Agent：底座、Harness、RSI 与评测）
 
-本目录收录 **具身 Agent** 方向的论文：不再只看「训一个 VLA 输出动作」，而是看**基础模型 + Harness** 怎样在物理世界里规划、调用工具、写代码控制机器人、自我改进，以及这些系统怎样被评测（2026-12-06 新建，共 57 篇，全部为基础收录卡片）。
+本目录收录 **具身 Agent** 方向的论文：不再只看「训一个 VLA 输出动作」，而是看**基础模型 + Harness** 怎样在物理世界里规划、调用工具、写代码控制机器人、自我改进，以及这些系统怎样被评测（2026-12-06 新建，共 59 篇，全部为基础收录卡片）。
 
 **为什么单开一个子方向**：2026-09 GPT-6 Astra 发布后，「前沿模型 + 具身 Harness」（Robot-Use Agent，RUA）在 RoboDojo 等榜单上迅速超过 VLA / WAM；同期字节、腾讯、阿里、小米、理想、Google DeepMind 都发布了面向物理世界 Agent 的「具身大脑」。这些工作既不是 VLA 策略本身（[VLA-WM](../VLA-WM/)），也不是推理加速（[VLA-RTC](../VLA-RTC/)），所以单独归档。
 
@@ -147,3 +147,10 @@ agentic robots 的地图式综述和从 computer-use 到 robot-use 的统一框�
 ## 来源
 
 2026-12-05 / 12-06 用 `opencli arxiv search` 检索 27 组关键词，`opencli hf paper` 取 HF 热度，arXiv HTML 首页核对机构；RoboDojo 榜单见上文说明。首批 34 篇为精选，2026-12-06 按 Eason 要求补收其余 21 篇备选（另 3 篇大厂 VLA 进 VLA-WM）；同日第三批补收刘卓洋（Zhuoyang Liu）一作的 [Agentic-WAM](./%5BArxiv%202610.30136%5D%20Agentic-WAM%20%28Berkeley-NVIDIA-UPenn%29%20%E2%AD%90/) 与 [Survey-Agentic-Robotics-Functional](./%5BArxiv%202611.39572%5D%20Survey-Agentic-Robotics-Functional%20%28%E6%B8%AF%E7%A7%91%E5%A4%A7-MIT-%E5%93%88%E4%BD%9B-Stanford%29%20%E2%AD%90/)（他的其余 VLA / 世界建模论文与 SuperMimic 可微世界模型人形控制系列见 [Robotic/README.md](../README.md) 1b / 1c 节）。
+
+### 新增基础收录（2026-12-07）
+
+| 论文 | 发表 / ID | 机构 | 核心机制 | 状态 |
+| --- | --- | --- | --- | --- |
+| [HarnessVLN](./%5BArxiv%202609.15195%5D%20HarnessVLN%20%28AgiBot%29/) | arXiv 2609.15195 | **AgiBot（智元机器人）** / 南大 | 具身导航 Agent Harness：统一工具接口 + 提案校验层 + 持久时空图 | 基础收录 |
+| [RSI-Anything](./%5BArxiv%202610.13912%5D%20RSI-Anything/) | arXiv 2610.13912 | 上海 AI Lab / CUHK | 基于 JEPA-Anything 预测性世界模型指导动作与学习数据生成 | 基础收录 |
