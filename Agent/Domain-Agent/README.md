@@ -3,7 +3,7 @@
 本目录统一收录 **面向特定专业垂直领域的 Agent 系统及其专属领域评测基准**（2026-12-05 按垂直领域拆分为 `./Bio-Science/` 与 `./Finance/` 两个二级子目录；通用 AI 科研文献上下文浓缩工作流 `InsightPro` 已迁入 [Harness](../Harness/)）：
 
 - **[Bio-Science](./Bio-Science/)（生物医学与自然科学，5 篇）**：通用生物医学 Agent、生物图像助手，以及自然科学科研评测基准 `NatureBench` 与 `Terminal-Bench-Science 0.1`；
-- **[Finance](./Finance/)（金融投研与链上操作，8 篇）**：金融交易决策 Agent、链上 Web3 操作框架与投研/金融自进化专属评测基准。
+- **[Finance](./Finance/)（金融投研与链上操作，9 篇）**：金融交易决策 Agent、链上 Web3 操作框架与投研/金融自进化专属评测基准。
 
 > 通用跨领域评测基准与归因审计见 [Evaluation-Benchmark](../Evaluation-Benchmark/)；多智能体社会/宏观/金融市场仿真见 [Economic-World-Model](../Economic-World-Model/)；通用运行框架与上下文工程（含 `InsightPro`）见 [Harness](../Harness/)。
 
@@ -17,7 +17,7 @@
 | [Agentic-J](./Bio-Science/%5BArxiv%202606.02080%5D%20Agentic-J/) | arXiv 2606.02080 (2026-06) | ISAS Dortmund (AMBIOM) 等 | 面向 ImageJ/Fiji 的容器化多智能体助手，子智能体分管插件、代码、调试、质检和统计，产出可复现的项目结构 | 基础收录（只读摘要） |
 | [CopilotJ](./Bio-Science/%5BNature%20Methods%202026%5D%20CopilotJ%20%28%E6%B8%AF%E7%90%86%E5%B7%A5%29/) | Nature Methods 2026 | PolyU / GDIIST 等 | 对话式多智能体生物图像分析系统，代码 `neurogeom/CopilotJ` | 基础收录（只有元数据） |
 
-## 2. Finance：金融投研与链上操作（8 篇，目录 `./Finance/`）
+## 2. Finance：金融投研与链上操作（9 篇，目录 `./Finance/`）
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
@@ -29,9 +29,10 @@
 | ⭐ [BigFinanceBench](./Finance/%5BArxiv%202606.03829%5D%20BigFinanceBench%20%28OpenAI%29%20%E2%AD%90/) | arXiv 2606.03829 | Rogo / **OpenAI** | **从业者金融研究基准**：928 道投行/买方研究题（15,656 条 Rubric）；榜首仅 `58.8%`，差距主要在检索与口径定义 | 基础收录 |
 | [ATLAS-Finance](./Finance/%5BArxiv%202611.22085%5D%20ATLAS-Finance%20%E2%9C%85/) | arXiv 2611.22085 | Handshake AI | **模拟投行长程建模基准**：13 模拟投行工作区 100 道长程建模题 + 14,280 条 Rubric；最强 `Pass@1` 仅 `10.7%`，`53.8%` 为金融逻辑错误；信息一次给全可涨 +7.5～+11.8 分，Python 影子模型与 Excel 同错致 13/13 自检全过 | 已通读 |
 | [FrontierFinance](./Finance/%5BArxiv%202608.11683%20TR%5D%20FrontierFinance/) | arXiv 2608.11683 | Samaya AI | **公开开放域投研基准**：220 题 / 11,543 条溯源 Rubric 的全公开开放域投研工作流基准 | 基础收录 |
+| [Finance-Last-Exam](./Finance/%5BArxiv%202612.10511%20TR%5D%20Finance-Last-Exam%20%28MiniMax%29/) | arXiv 2612.10511 (TR) | **MiniMax** | **MD 级硬门禁长程金融工作流基准**：5 垂类 28 题（至多 587 污染文件）+ 1,346 细则含 89 条硬红线门禁；Brief 无门禁 `49.8` → 硬门禁 `27.6`（`0/8 ≥ 40`），Mechanical vs. Judgment 剪刀差 `+10.5 pp`；三家族裁判净自偏好压至 `≤ 0.41 pp` | 基础收录 |
 
 ## 跨子方向关联
 
 - 与 [Harness](../Harness/) 相关：Biomni 的资源清单、大模型检索与代码执行是一套典型垂直领域 Harness；通用 AI 科研文献上下文浓缩与构想框架 [InsightPro](../Harness/%5BArxiv%202611.40962%5D%20InsightPro%20%28%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/) 已归入 `Harness/`。
-- 与 [Evaluation-Benchmark](../Evaluation-Benchmark/) 相关：通用软件工程、终端命令与技能/记忆评测基准留在 `Evaluation-Benchmark/`，本目录则将垂直领域专属的 `NatureBench`、Terminal-Bench 官方科研分支 [Terminal-Bench-Science 0.1](./Bio-Science/%5BHarbor%202026%20TR%5D%20Terminal-Bench-Science-0.1%20%28Stanford-Laude%29%20%E2%AD%90/)（归属 [Terminal-Bench 官方家族](../Evaluation-Benchmark/README.md)）与 4 篇金融基准同系统并置对照。
+- 与 [Evaluation-Benchmark](../Evaluation-Benchmark/) 相关：通用软件工程、终端命令与技能/记忆评测基准留在 `Evaluation-Benchmark/`，本目录则将垂直领域专属的 `NatureBench`、Terminal-Bench 官方科研分支 [Terminal-Bench-Science 0.1](./Bio-Science/%5BHarbor%202026%20TR%5D%20Terminal-Bench-Science-0.1%20%28Stanford-Laude%29%20%E2%AD%90/)（归属 [Terminal-Bench 官方家族](../Evaluation-Benchmark/README.md)）与 5 篇金融基准同系统并置对照。
 - 与 [RSI](../RSI/) 相关：[Google-ERA](../RSI/%5BNature%202026%5D%20Google-ERA%20%28DeepMind-Harvard-MIT%29%20%E2%9C%85%E2%AD%90/)（*Nature* 2026）与 [TTT-Discover](../RSI/%5BArxiv%202601.16175%5D%20TTT-Discover%20%28Stanford-Berkeley%29%20%E2%9C%85%E2%AD%90/)（`arXiv:2601.16175`）将“自动写科研代码 + 文献思路重组 / 单题测试时强化学习”落地到单细胞批整合/去噪、流行病学预测、全脑神经建模、GPU 算子等垂直科学问题，与 `Bio-Science/` 的 `Biomni` / `NatureBench` 形成互补。
