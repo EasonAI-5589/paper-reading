@@ -156,6 +156,7 @@
 | CoEvoSkills | 针对单个任务的多文件 Skill 包 | 生成器和一个信息隔离的代理验证器共同演化；验证器不看标准答案，自己写测试，真实判分只回传通过与否 | 代理验证器改成写自然语言断言、由模型判断而不是执行代码；外层 3 轮、内层 2 轮 |
 
 - 对比时四个基线都被压成「每个基准–模型对一份 Markdown」，SkillX 的检索、EvoSkill 的多 Skill 文件夹、CoEvoSkills 的可执行测试和多文件包都没有用上；最接近本文设定的是 Trace2Skill。
+- 反方向的复现也存在：Trace2Skill 第五版（2026-06-04）附录 G 在自己的设定下复现了 SkillGen（同一个开源模型 Qwen3.5-122B-A10B，SpreadsheetBench-Verified 前 200 题进化、后 200 题留出）。结果是不带 Skill 27.7、SkillGen 27.5、Trace2Skill 65.8 到 69.8。对方记录的过程是：训练片上第 1 轮净增益 0、第 2 轮 −4、第 3 轮 +1 后被接受（门槛被调低到 1，上游默认是 3），到留出片上没有收益，对方归因于训练片和留出片的题型构成不同，并说明这组数不代表被复现方法的上限。两篇论文里对方的方法都表现很差，这个方向目前没有可以直接采信的横向比较。
 - 单看每一组，SkillGen 并不总是最高：ALFWorld OOD 的 Grok-4-Fast 上 CoEvoSkills 约 +28，高于 SkillGen 的 +15.29；ScienceWorld 的 Gemma 上 CoEvoSkills 约 +32，高于 SkillGen 的 +16.00（基线数值为读图估计）。SkillGen 的优势在于没有负值。
 
 #### RQ3：哪些部件是必要的
