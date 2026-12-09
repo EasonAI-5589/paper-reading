@@ -1,6 +1,6 @@
-# Agent RSI 与自进化文献时间线（242 篇）
+# Agent RSI 与自进化文献时间线（243 篇）
 
-整理日期：2026-11-25 基础版 + 2026-12-02 补录至 2026-11-30 + 2026-12-03 补录 4 篇核心 RSI + AlphaEvolve 二代谱系 3 篇 + 2026-12-04 标定大厂掌门人机构归属并补录字节 Seed / 腾讯混元 / 微软 Freehand / NexAU-AHE 等 12 篇（脱敏归档，共 242 篇，其中 `⭐` 标注顶级机构、大厂掌门人与代表大佬工作 54 篇）。
+整理日期：2026-11-25 基础版 + 2026-12-02 补录至 2026-11-30 + 2026-12-03 补录 4 篇核心 RSI + AlphaEvolve 二代谱系 3 篇 + 2026-12-04 标定大厂掌门人机构归属并补录字节 Seed / 腾讯混元 / 微软 Freehand / NexAU-AHE 等 12 篇 + 2026-12-09 补录 SkillGen（脱敏归档，共 243 篇，其中 `⭐` 标注顶级机构、大厂掌门人与代表大佬工作 54 篇）。
 
 - 路线图与 57 篇重点论文卡片见 [README.md](./README.md)；大厂掌门人与实验室追踪见 [../../WATCHLIST.md](../../WATCHLIST.md)。
 
@@ -92,7 +92,7 @@
 | 综述 | 9 | 综述文章 |
 | 其他 | 1 | 不属于以上几类 |
 
-## 全部文献时间线（共 242 篇）
+## 全部文献时间线（共 243 篇）
 
 
 ### 2023 年及以前（5 篇）
@@ -186,6 +186,7 @@
 | 2026-05-05 | [CASCADE](https://arxiv.org/abs/2605.06702) | Jilin U.、KCL、UCL、Alan Turing Inst. | 记忆与技能 | 部署时在线学习的案例推理方法，只保留成功的案例，用上下文 bandit 重排检索结果；16 个任务上宏平均成功率比零样本高 20.9%。 |
 | 2026-05-07 | [From Storage to Experience](https://arxiv.org/abs/2605.06716) | Jinghao Luo 等 | 综述 | Agent 记忆综述，把发展分为存储、反思、经验三个阶段。 |
 | 2026-05-07 | [SkillOS](https://arxiv.org/abs/2605.06614) | Siru Ouyang 等 | 记忆与技能 | 用强化学习训练一个技能管理员，从任务流的经验里维护外部技能库，执行任务的模型不动。 |
+| 2026-05-09 | [SkillGen](https://arxiv.org/abs/2605.10999)（NeurIPS 2026，[通读笔记](./%5BNeurIPS%202026%5D%20SkillGen%20%28LMU-Notre%20Dame-Microsoft%29%20%E2%9C%85/)） | Yuchen Ma 等（LMU、Notre Dame、Microsoft Research） | 记忆与技能 | 对比成功与失败轨迹归纳出一份 Skill，逐题配对比较带与不带 Skill 的结果，按修复数减回归数挑选并决定是否上线；8 个模型留出集平均高 3.27 到 10.08 个点。 |
 | 2026-05-11 | [Remember the Decision, Not the Description（DeMem）](https://arxiv.org/abs/2605.10870) | Mingxi Zou 等 | 记忆与技能 | 主张记忆应该保存对决策有影响的区分，而不是描述本身，并从率失真角度提出 DeMem。 |
 | 2026-05-11 | [RubricEM](https://arxiv.org/abs/2605.10899) | Gaotang Li 等 | 同时改权重 | 在没有标准答案的深度研究任务上，用评分细则当分阶段的强化学习信号，并把轨迹蒸馏成可复用的指导。 |
 | 2026-05-14 | [CAST](https://arxiv.org/abs/2605.15041) | Renning Pang 等 | 记忆与技能 | 把历史工具调用轨迹当结构化案例，用于强化学习奖励设计；BFCLv2 和 ToolBench 上执行准确率最多高 5.85 个点。 |

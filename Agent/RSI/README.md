@@ -2,8 +2,8 @@
 
 本目录系统收录 **Agent 递归自我改进（RSI）、代码/算法演化、Harness/Skill 自进化、权重×Harness 共演化、验证器共演化与 RSI 综述/元审计** 的核心论文与全景文献时间线（2026-12-03 由原 `Skill-Evolution/` 升级重构，彻底理清边界：**静态运行时框架与上下文/组件工程进 [Harness](../Harness/)，所有动态递归自改进与演化闭环进本目录 `RSI/`**）。
 
-- **全景文献时间线（242 篇，2023–2026-12-04，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
-- **已收录重点卡片（66 篇）**：6 篇综述与元审计 + 5 大 RSI 方向共 60 篇重点论文（其中 `AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`BaseRSI`、`Survey-RSI-Experience-Structure` 已完成通读与红框图解）。
+- **全景文献时间线（243 篇，2023–2026-12-04，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
+- **已收录重点卡片（67 篇）**：6 篇综述与元审计 + 5 大 RSI 方向共 61 篇重点论文（其中 `AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`BaseRSI`、`SkillGen`、`Survey-RSI-Experience-Structure` 已完成通读与红框图解）。
 
 > Zotero 同步状态（2026-12-03）：待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 统一补建 `Agent/RSI` collection 与条目。
 
@@ -39,7 +39,7 @@
 
 ---
 
-## 重点论文收录（66 篇）
+## 重点论文收录（67 篇）
 
 ### 0. 综述与元审计（6 篇）
 
@@ -72,12 +72,13 @@
 | [RSI-Opt](./%5BArxiv%202610.32026%5D%20RSI-Opt/) | arXiv 2610.32026 | Purdue 等 | 面向模型训练的 RSI 优化器 Agent，演化 Prompt/手册/代码库/决策节拍，PDE 误差降 `2.7×–8.8×` | 基础收录 |
 | ⭐ [SIM](./%5BArxiv%202611.18856%5D%20SIM%20%28Google%20Cloud-DeepMind%29%20%E2%9C%85%E2%AD%90/) | arXiv 2611.18856 | **Google Cloud AI** / **Google DeepMind** | 面向优化器的按根因结构化自改进记忆，跨数据与跨模型续跑全胜 | 已通读（含红框图解） |
 
-### 3. 冻结权重 Harness / Skill 自改进（25 篇）
+### 3. 冻结权重 Harness / Skill 自改进（26 篇）
 
 | 论文 | 发表 / ID | 机构 / 作者 | 核心机制 | 状态 |
 | --- | --- | --- | --- | --- |
 | ⭐ [GEPA](./%5BICLR%202026%20Oral%5D%20GEPA%20%28Berkeley-Stanford-MIT%29%20%E2%AD%90/) | ICLR 2026 Oral (`2507.19457`) | **UC Berkeley** / **Stanford** / **MIT** | 读完整执行轨迹做自然语言反思变异 + 逐题帕累托采样，几百次 rollout 胜过数万次 GRPO | 基础收录 |
 | ⭐ [ReasoningBank](./%5BICLR%202026%5D%20ReasoningBank%20%28Google%20Cloud%29%20%E2%AD%90/) | ICLR 2026 (`2509.25140`) | **Google Cloud AI Research** | 测试题流自评成败并提炼通用策略记忆，固定检索框架对照四种经验载体 | 基础收录 |
+| [SkillGen](./%5BNeurIPS%202026%5D%20SkillGen%20%28LMU-Notre%20Dame-Microsoft%29%20%E2%9C%85/) | NeurIPS 2026 (`2605.10999`) | LMU Munich / Notre Dame / **Microsoft Research** | 成败轨迹对比归纳出单份 Skill，逐题配对数修复与回归，取验证净增益最大的一轮并过门槛才上线；8 模型留出集平均 `+3.27~+10.08` pp | 已通读（含红框图解） |
 | ⭐ [AutoHarness](./%5BArxiv%202603.03329%5D%20AutoHarness%20%28DeepMind%29%20%E2%9C%85%E2%AD%90/) | arXiv 2603.03329 | **Google DeepMind** | 汤普森采样树搜索合成代码护栏/纯代码策略，145 题自测 100% 合法，Flash 反超 Pro | 已通读（含红框图解） |
 | ⭐ [Meta-Harness](./%5BArxiv%202603.28052%5D%20Meta-Harness%20%28Stanford%29%20%E2%AD%90/) | arXiv 2603.28052 | **Stanford** / KRAFTON | 保留全量历史源码与原始轨迹，由编码 Agent 自主翻日志端到端改写 Harness | 基础收录 |
 | [AHE (NexAU-AHE)](./%5BArxiv%202604.25850%5D%20AHE%20%28%E5%A4%8D%E6%97%A6-%E5%8C%97%E5%A4%A7%29/) | arXiv 2604.25850 | Fudan / PKU / 奇绩智峰 | 组件文件化 + 分层轨迹语料 + 可证伪预测决策三层可观测闭环，TB2 `69.7%→77.0%` 且跨家族迁移 | 基础收录 |
