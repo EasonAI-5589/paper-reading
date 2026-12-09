@@ -10,7 +10,7 @@
 
 Video Rebirth、NUS、NTU 等的报告（HF 77 赞），从 **Agent Harness**（构建上下文、暴露工具、维护状态、路由反馈、管理预算的可执行运行时）的角度研究视频生成与 Agent 的交集，分三个方向：① **Agentic 视频生成**：Harness 协调脚本、分镜、素材管理、制作与剪辑，以及这类系统的评测难题；② **Agentic 世界建模**：Harness 居中处理观测、控制、执行与状态，讨论由游戏引擎或 Agent 写的程序维护世界状态、视频模型负责渲染观测的混合设计，以及 Agent 与世界模型互相评估和改进；③ **视频模型开发中的 RSI**：区分输出修订、Harness 状态更新、生成器参数更新、评估器更新和改进过程本身的变化。最后总结音视频感知、长程规划、记忆、代码交互、反馈控制、技能复用与多 Agent 协作等关键能力，以及自主视频制作、终身记忆、可编程混合控制、来源追踪、成本核算和评测等挑战。
 
-**与主题的关系**: 连接本目录与 [Agent/Foundation-Models/Video-Generation](../../../Agent/Foundation-Models/README.md)；「Agentic 世界建模」一节与 [VLA-WM](../../VLA-WM/) 中的世界模型论文对读。
+**与主题的关系**: 连接本目录与 [Agent/Foundation-Models/Video-Generation](../../../Foundation-Models/README.md)；「Agentic 世界建模」一节与 [VLA-WM](../../VLA-WM/) 中的世界模型论文对读。
 
 ## 对我们的用处
 

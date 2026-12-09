@@ -117,7 +117,7 @@ AlphaEvolve 是一套由**外部程序验证器驱动的演化型 Coding Agent �
 
 - **定位**：位于 `Agent/RSI/` 演化谱系中段，上承单函数程序搜索奠基作 [FunSearch](../%5BNature%202024%5D%20FunSearch%20%28DeepMind%29%20%E2%AD%90/)（Nature 2024），下启面向有限 Token 预算的高样本效率开源演化框架 [ShinkaEvolve](../%5BICLR%202026%5D%20ShinkaEvolve%20%28Sakana%20AI%29%20%E2%9C%85%E2%AD%90/)（ICLR 2026）；并与代码级自我改写 [DGM](../%5BArxiv%202505.22954%5D%20DGM%20%28Sakana%20AI%29%20%E2%AD%90/)、轨迹反思型 Prompt/Skill 演化 [GEPA](../%5BICLR%202026%20Oral%5D%20GEPA%20%28Berkeley-Stanford-MIT%29%20%E2%AD%90/)（ICLR 2026 Oral）以及治 Harness 自进化过拟合的正则化框架 [RRSI](../%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/) 共同构成「程序/技能自进化」路线图（见 [Agent/RSI/README.md](../README.md)）。
 - **与其他 Agent 子方向的联系**：
-  - 在 `Memory` 子方向里，[MemSkill](../../Memory/%5BArxiv%202602.02474%5D%20MemSkill%20%28NTU%29%20%E2%9C%85/)（arXiv 2602.02474）直接将 AlphaEvolve 与 ADAS 归为「自动发现与演化改进 Agent 设计」代表工作；[MemEvolve](../../Memory/%5BArxiv%202512.18746%5D%20MemEvolve%20%28OPPO-NUS%29%20%E2%9C%85%E2%AD%90/)（arXiv 2512.18746）把类似演化思路迁移到 Agent 记忆架构搜索。
+  - 在 `Memory` 子方向里，[MemSkill](../../Memory/%5BNeurIPS%202026%5D%20MemSkill%20%28NTU%29%20%E2%9C%85/)（arXiv 2602.02474）直接将 AlphaEvolve 与 ADAS 归为「自动发现与演化改进 Agent 设计」代表工作；[MemEvolve](../../Memory/%5BArxiv%202512.18746%5D%20MemEvolve%20%28OPPO-NUS%29%20%E2%9C%85%E2%AD%90/)（arXiv 2512.18746）把类似演化思路迁移到 Agent 记忆架构搜索。
   - 与 `Harness` 子方向的 [Letting Models Manage Their Own Context](../../Harness/%5BArxiv%202611.34147%20TR%5D%20Letting%20Models%20Manage%20Their%20Own%20Context%20%28NVIDIA%29%20%E2%9C%85%E2%AD%90/)（arXiv 2611.34147）形成互补：前者关注**单条轨迹内**模型与框架的上下文分工，AlphaEvolve 关注**跨多代轨迹**如何靠外部演化 Harness 与验证器持续放大 test-time compute。
 
 ## 2026 官方演进与二代谱系导航

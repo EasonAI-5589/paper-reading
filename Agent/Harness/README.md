@@ -2,7 +2,7 @@
 
 本目录收录 **Agent 静态/运行时架构、上下文工程、组件解剖与可执行反馈控制（Agent Harness）** 的代表性研究，重点关注「如何不改大模型权重，通过运行时上下文管理、类型化算子、组件设计与执行期校验拦截静默失效并优化算力–精度前沿」。
 
-> 边界说明：凡是通过闭环迭代、反思或演化**自动改写** Harness/Skill/权重的递归自改进工作统一归入 [Agent/RSI](../RSI/)；本目录聚焦**运行框架本身的设计、上下文管理与受控组件解剖**。
+> 边界说明：凡是通过闭环迭代、反思或演化**自动改写** Harness/权重的递归自改进工作统一归入 [Agent/RSI](../RSI/)；围绕 `SKILL.md` / 可复用过程知识包的优化、检索与 Subagent 隔离对比归入 [Agent/Skills](../Skills/)；本目录聚焦**运行框架本身的设计、上下文管理与受控组件解剖**。
 
 ## 已收录论文（7 篇）
 
@@ -20,3 +20,4 @@
 
 - 与 [Evaluation-Benchmark](../Evaluation-Benchmark/) 强相关：`AgenticRL-Bench` 对比 `Terminus-2` 与 `mini-swe-agent` 在开放式 RL 任务上的单步效率剪刀差（`743s` vs `223s`）；`Harbor-Index` 定量拆分模型与 Harness 方差占比（`0.451` vs `0.087`，`5.2×`）并揭示开源权重模型在统一 `Terminus-2` 下反而打败高定价 `Claude Code`。
 - 与 [RSI](../RSI/) 强相关：`RADAR` 通过运行时硬校验让错误“响亮失败”，对应了无机械门控的自进化/记忆环容易因未报错或误报完成而吸收坏改动的痛点（对照 [GUARD](../RSI/%5BArxiv%202611.23476%5D%20GUARD%20%28Google%20Cloud%29%20%E2%AD%90/)、[RRSI](../RSI/%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/)、[UCoE](../RSI/%5BArxiv%202610.17609%5D%20UCoE/)）。
+- 与 [Skills](../Skills/) 强相关：[Subagents vs Agent Skills](../Skills/%5BNeurIPS%202026%5D%20Subagents-vs-Agent-Skills%20%28Microsoft-Cornell%29%20%E2%9C%85/) 定量对比了同套技能放在主上下文还是独立子代理窗口执行时的峰值上下文、总 Token 与层级导航崩溃机制，并与 [MetaSkill](../Skills/%5BNeurIPS%202026%5D%20MetaSkill%20%28TokenRhythm-%E8%A5%BF%E7%94%B5%29/) 的运行时形式化 DAG 形成互补。

@@ -1,19 +1,19 @@
 # Agent 主线地图
 
-Agent 是本仓库与 [Robotic](../Robotic/) 并列的两大长期主线之一：凡是和 Agent 及底层大模型架构相关的论文都收在这里，按 8 个清晰子方向归类。各子方向的篇数和批读深度跑 `python3 scripts/repo_status.py` 现查。
+Agent 是本仓库的核心长期主线之一，与顶层的 [Foundation-Models](../Foundation-Models/)（4 子方向：大厂 LLM/Agentic 底座技术报告及视频/物理世界生成模型）和 [Robotic](../Robotic/) 并列，按 8 个清晰子方向归类。各子方向的篇数和批读深度跑 `python3 scripts/repo_status.py` 现查。
 
 ## 子方向（8 个）
 
 | 子方向 | 收什么 | 不收什么 |
 |---|---|---|
-| [Foundation-Models](./Foundation-Models/) | 近一年大厂旗舰底座的技术报告与底层架构，二级分为 `./LLM/`（语言/全模态底座与注意力/MoE/残差组件）与 `./Video-Generation/`（NVIDIA Cosmos/Lyra/Causal-rCM、阿里 Qwen-RobotWorld/Wan、Seedance、Kling、Vidu 等原生视频与物理世界生成底座） | 纯外置记忆或测试时权重记忆进 Memory；纯运行时框架进 Harness；真机机械臂 VLA 策略进 [Robotic/VLA-WM](../Robotic/VLA-WM/)；具身大脑、具身 Harness / Robot-Use Agent、具身 RSI 与具身 Agent 评测进 [Robotic/Embodied-Agent](../Robotic/Embodied-Agent/) |
-| [RSI](./RSI/) | 递归自我改进（RSI）全谱系：综述与元审计、代码/算法演化（AlphaEvolve 系）、自指元改进、冻结权重 Harness/Skill 自改进、Harness×权重协同演化（含可验证环境/轨迹重建）、验证器共演化与防退化门控 | 静态/运行时 Harness 设计与上下文工程进 Harness；纯记忆存取进 Memory |
-| [Harness](./Harness/) | Agent 静态/运行时框架、上下文工程（压缩、KV 复用，含通用 AI 科研文献压缩 `InsightPro`）、组件解剖与执行期防静默错误校验 | 动态闭环改写 Harness/Skill/权重的递归自改进进 RSI；CUA/浏览器/Shadow API 动作接口专题进 Tool-Use；纯记忆存储检索进 Memory |
-| [Memory](./Memory/) | Agent 记忆系统全谱系：外置/架构记忆、参数化记忆与 TTT（Fast Weights）、隐式空间（Latent）记忆与推理 | 大厂通用底座架构技术报告进 Foundation-Models |
+| [Skills](./Skills/) | Agent Skills（`SKILL.md` / 过程知识包）的文本优化、RL 协同演化、生命周期退化治理、超图/分组检索、Subagent 执行对比、组合编排及消费实证审计 | 以“记忆写入/检索”为主体的认知记忆技能进 `Memory/`；纯评测基准本体与审计（`SkillsBench` / 审计）进 `Evaluation-Benchmark/`；跨全仓源码级自改进进 `RSI/` |
+| [RSI](./RSI/) | 递归自我改进（RSI）全谱系：综述与元审计、代码/算法演化（AlphaEvolve 系）、自指元改进、冻结权重 Harness 自改进、Harness×权重协同演化（含可验证环境/轨迹重建）、验证器共演化与防退化门控 | 以 `SKILL.md` 等外部可组合技能包为主角的工作进 `Skills/`；静态/运行时 Harness 设计与上下文工程进 `Harness/`；纯记忆存取进 `Memory/` |
+| [Harness](./Harness/) | Agent 静态/运行时框架、上下文工程（压缩、KV 复用，含通用 AI 科研文献压缩 `InsightPro`）、组件解剖与执行期防静默错误校验 | 动态闭环改写 Harness/权重的递归自改进进 `RSI/`；`SKILL.md` 优化/检索/子代理对照进 `Skills/`；CUA/浏览器/Shadow API 动作接口专题进 `Tool-Use/`；纯记忆存储检索进 `Memory/` |
+| [Memory](./Memory/) | Agent 记忆系统全谱系：外置/架构记忆（含将记忆读写操作技能化的 `MemSkill`、`AutoMem`）、参数化记忆与 TTT（Fast Weights）、隐式空间（Latent）记忆与推理 | 大厂通用底座架构技术报告进顶层 [Foundation-Models](../Foundation-Models/)；通用工作流/可执行技能包进化与检索进 `Skills/` |
 | [Tool-Use](./Tool-Use/) | Computer-Use Agent（CUA）、Browser Agent、GUI vs CLI / Shadow API 接口选型、混合接口协同与写边界事务/投机加速 | 通用 Web/CUA 排行榜与混合任务评测进 Evaluation-Benchmark；通用终端/移动端运行时控制流进 Harness |
-| [Evaluation-Benchmark](./Evaluation-Benchmark/) | 通用 Agent 任务与模拟环境基准（Benchmark，含网页/GUI+CLI 混合长程）、评测协议、失败归因与技能转化/Harness Tax 审计（Evaluation） | 垂直生医/金融专属基准进 Domain-Agent 对应子目录；纯上下文与运行时框架进 Harness；纯技能自改进进 RSI |
+| [Evaluation-Benchmark](./Evaluation-Benchmark/) | 通用 Agent 任务与模拟环境基准（Benchmark，含 `SkillsBench`、`SkillsBench-Audit`、`Skill-Uptake-Audit` 与网页/GUI+CLI 混合长程）、评测协议、失败归因与 Harness Tax 审计 | 垂直生医/金融专属基准进 Domain-Agent 对应子目录；纯上下文与运行时框架进 Harness；技能演化/优化/检索系统进 Skills |
 | [Domain-Agent](./Domain-Agent/) | 垂直专业领域 Agent 系统及其专属评测基准，按 `./Bio-Science/`（生医与自然科学发现，含 `NatureBench`）与 `./Finance/`（金融投研决策、Web3 与金融专属基准）二级组织 | 通用 AI 科研文献压缩/工作流进 Harness；通用 Agent 基准进 Evaluation-Benchmark；多智能体市场仿真进 Economic-World-Model |
-| [Economic-World-Model](./Economic-World-Model/) | 经济世界模型（EWM）、多智能体社会/宏观/金融市场仿真、机制共演化与 Sim-to-Real 经济数字孪生 | 单 Agent 金融决策与交易进 Domain-Agent；具身物理世界模型进 [Robotic/VLA-WM](../Robotic/VLA-WM/) |
+| [Economic-World-Model](./Economic-World-Model/) | 经济世界模型（EWM）、多智能体社会/宏观/金融市场仿真、机制共演化与 Sim-to-Real 经济数字孪生 | 单 Agent 金融决策与交易进 Domain-Agent；具身物理世界模型进 [Robotic/VLA-WM](../Robotic/VLA-WM/) 与顶层 [Foundation-Models/World-Model](../Foundation-Models/World-Model/) |
 
 一篇论文跨两个子方向时，放进它主要贡献所在的那个，在另一个子方向相关论文的笔记里互相链接。
 
@@ -26,6 +26,11 @@ Agent 是本仓库与 [Robotic](../Robotic/) 并列的两大长期主线之一�
 | `Multi-Agent/` | 通用多智能体协作、分工和通信（面向经济与社会仿真的在 [Economic-World-Model](./Economic-World-Model/)） |
 
 ## 迁移记录
+
+### 2026-12-10 顶层拆分 `Foundation-Models/` 与新建 `Agent/Skills/`
+
+- 将原 `Agent/Foundation-Models/` 升格至仓库顶层 [Foundation-Models/](../Foundation-Models/)，并细分为 `LLM/`（16 篇）、`Agent/`（6 篇，含 `Seed2.0`、`Seed1.8`、`Kimi K3`、`Kimi K2.5`、`GLM-5`、`MiniMax-M2`）、`Video-Generation/`（9 篇）与 `World-Model/`（5 篇，`Cosmos 3`、`Cosmos Interactive Sim`、`Lyra 2.0`、`Qwen-RobotWorld`、`VideoWorld 2`）。
+- 新建第 8 个 Agent 子方向 [Skills/](./Skills/)（共 16 篇）：从 `RSI/` 迁出 5 篇纯 Skill 论文（`SkillGen ✅`、`Skill-Infinity`、`AGL-SKILL ⭐`、`SKILLTIDE ⭐`、`When-Skills-Fail-to-Compose`），并批量入库 8 篇 NeurIPS 2026 / arXiv 基础卡片 + 3 篇全景精读（`SkillOpt ✅`、`HyperSkill ✅`、`Subagents-vs-Agent-Skills ✅`）；`SkillsBench` 与 Skill 审计留存 `Evaluation-Benchmark/`、`MemSkill` / `AutoMem` 留存 `Memory/` 并建立双向互链。
 
 ### 2026-12-05（下午）`Foundation-Models` 二级拆分与 `Tool-Use` 正式启用
 

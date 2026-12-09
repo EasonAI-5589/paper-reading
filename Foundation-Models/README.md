@@ -1,0 +1,89 @@
+# 大厂旗舰底座与底层架构（Foundation Models & Architecture）
+
+本目录集中收录 **近一年（2025-12 – 2026-12）** 大厂旗舰底座模型的技术报告与底层架构突破，按 **`LLM/`（语言与全模态底座 + 注意力/MoE/残差架构，16 篇）**、**`Agent/`（旗舰 Agentic 模型技术报告，6 篇）**、**`Video-Generation/`（原生视频与音画交互底座，9 篇）** 与 **`World-Model/`（物理世界模型与交互仿真引擎，5 篇）** 四个二级子目录组织（共 **36 篇**）：
+
+- **旗舰语言/全模态底座与底层架构（`./LLM/`）**：百万上下文 MoE、快/慢双模式推理、原生无编码器多模态，以及 `mHC`、`Engram`、`AttnRes`、`KDA+`、`ID Balancing`、`HiLS-Attention`、`FlashQLA` 等注意力/MoE/残差/后训练架构突破；
+- **旗舰 Agentic 底座技术报告（`./Agent/`）**：字节跳动 `Seed2.0` / `Seed1.8`、月之暗面 `Kimi K3` / `Kimi K2.5`、智谱-清华 `GLM-5`、MiniMax `MiniMax-M2` 等面向长程工具、Swarm 并行编排与异步 Agent RL 的旗舰底座；
+- **原生视频与音画生成底座（`./Video-Generation/`）**：`Seedance 2.0` / `1.5 Pro`、快手 `Kling-Omni`、阿里 `Wan-Streamer` / `Wan-Move` / `Wan-Weaver`、NVIDIA-清华 `Causal-rCM`、生数-清华 `Vidu S3` 与 `LTX-2`；
+- **物理世界模型与交互仿真引擎（`./World-Model/`）**：NVIDIA `Cosmos 3` / `Cosmos Interactive Sim` / `Lyra 2.0`、阿里 `Qwen-RobotWorld` 与腾讯 `VideoWorld 2`。
+
+> 纯外部记忆与测试时参数化记忆（TTT / Fast Weights）见 [Agent/Memory](../Agent/Memory/)；运行时上下文框架见 [Agent/Harness](../Agent/Harness/)；Agent Skill 演进与调度见 [Agent/Skills](../Agent/Skills/)；CUA / 浏览器 / 混合工具接口见 [Agent/Tool-Use](../Agent/Tool-Use/)；Harness/权重递归自改进见 [Agent/RSI](../Agent/RSI/)；通用评测基准见 [Agent/Evaluation-Benchmark](../Agent/Evaluation-Benchmark/)；具身 VLA 策略与具身世界模型见 [Robotic/VLA-WM](../Robotic/VLA-WM/)。
+
+## 已收录论文（36 篇，2025-12 – 2026-12）
+
+### 1. 语言、全模态底座与底层架构 LLM（`./LLM/`，16 篇）
+
+#### 1.1 旗舰语言与全模态底座技术报告（6 篇）
+
+| 标题 | 发布 | 机构 | 核心架构 / 技术亮点 | 状态 |
+|---|---|---|---|---|
+| ⭐ [DeepSeek-V4.1-Flash](LLM/%5BArxiv%202609.19969%20TR%5D%20DeepSeek-V4.1-Flash%20%28DeepSeek%29%20%E2%AD%90/) | arXiv 2609.19969 (2026-09) | **DeepSeek** | **552B MoE + CED（Prefill 8B / Decode 16B）**：`CSA2` 跨层复用 + FP4 KV 将 HBM KV 压至 **890 B/token**（1/4），SWA Bounded Replay 压至 SSD 1/8 | 基础收录 |
+| ⭐ [DeepSeek-V4](LLM/%5BArxiv%202606.19348%20TR%5D%20DeepSeek-V4%20%28DeepSeek%29%20%E2%AD%90/) | arXiv 2606.19348 (2026-04) | **DeepSeek** | **1.6T-A49B Pro / 284B-A13B Flash**：`CSA+HCA` + `mHC` + `Muon` + 32T 语料；1M 窗比 V3.2 仅需 **27% FLOPs** 与 **10% KV Cache** | 基础收录 |
+| ⭐ [DeepSeek-V3.2](LLM/%5BArxiv%202512.02556%20TR%5D%20DeepSeek-V3.2%20%28DeepSeek%29%20%E2%AD%90/) | arXiv 2512.02556 (2025-12) | **DeepSeek** | **DSA 稀疏注意力 + 可扩展 RL + 大规模 Agentic 任务合成**；`Speciale` 夺 2025 IMO 与 IOI 金牌 | 基础收录 |
+| ⭐ [Hunyuan-A13B](LLM/%5BArxiv%202609.27284%20TR%5D%20Hunyuan-A13B%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) | arXiv 2609.27284 (2026-09) | **Tencent Hunyuan** | **80B-A13B 开源 MoE**：20T STEM 强化语料 + SFT/RL + **快/慢双模式思维链**，低激活延迟逼近超大模型能力 | 基础收录 |
+| ⭐ [Qwen3.8-Omni](LLM/%5BArxiv%202609.25611%20TR%5D%20Qwen3.8-Omni%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) | arXiv 2609.25611 (2026-09) | **Alibaba Qwen** | **1M 窗原生全模态 Agent**（`Qwen3.8-Omni-Flash`）：承接 `Qwen3.8-Next` MoE，文本 Agency 迁移至音视频，配套开源 `Qwen-Live-Harness` & `Qwen-MM-Plugins` | 基础收录 |
+| ⭐ [Gemma 4](LLM/%5BArxiv%202607.02770%20TR%5D%20Gemma-4%20%28DeepMind%29%20%E2%AD%90/) | arXiv 2607.02770 (2026-07) | **Google DeepMind** | **2.3B–31B Dense + MoE 原生多模态家族**：12B 采用统一**无编码器（encoder-free）**原始音画 patch 输入，全系集成 thinking mode | 基础收录 |
+
+#### 1.2 注意力、MoE、残差与后训练底层架构（10 篇）
+
+| 标题 | 发布 | 机构 | 核心架构 / 技术亮点 | 状态 |
+|---|---|---|---|---|
+| ⭐ [Qwen3.8-Next Architecture](LLM/%5BArxiv%202608.30320%5D%20Qwen3.8-Next-Arch%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) | arXiv 2608.30320 (2026-08) | **Alibaba Qwen** | **125B-A6B MoE + 51B 主机 n-gram 表**：3:1 `GDN`+`QSA` 微块稀疏 + 四分支 `Gated Residual` + `Muon`，约 **1/9 FLOPs** 逼近 397B-A17B | 基础收录 |
+| ⭐ [mHC](LLM/%5BArxiv%202512.24880%5D%20mHC%20%28DeepSeek%29%20%E2%AD%90/) | arXiv 2512.24880 (2025-12) | **DeepSeek** | **流形约束超连接**：将 Hyper-Connections 连接空间投影到流形上恢复恒等映射属性，解决大规模训练不稳（已落地 `DeepSeek-V4`） | 基础收录 |
+| ⭐ [Conditional Memory (Engram)](LLM/%5BArxiv%202601.07372%5D%20Conditional-Memory-Engram%20%28DeepSeek-%E5%8C%97%E5%A4%A7%29%20%E2%AD%90/) | arXiv 2601.07372 (2026-01) | **DeepSeek** / **PKU** | **条件记忆第二稀疏轴**：O(1) $N$-gram 查表扩至 27B + MoE×Engram **U 型缩放律** + 主机内存预取，NIAH `84.2→97.0`、BBH `+5.0` | 基础收录 |
+| [DSpark](LLM/%5BArxiv%202607.05147%5D%20DSpark%20%28DeepSeek-%E5%8C%97%E5%A4%A7%29/) | arXiv 2607.05147 (2026-07) | **DeepSeek** / **PKU** | **半自回归草稿 + 置信度调度校验**：在 `DeepSeek-V4` 线上高并发流量下相对 `MTP-1` 提速 **60%–85%** | 基础收录 |
+| ⭐ [Attention Residuals](LLM/%5BArxiv%202603.15031%20TR%5D%20Attention-Residuals%20%28Kimi%29%20%E2%AD%90/) | arXiv 2603.15031 (2026-03) | **Moonshot AI (Kimi)** | **AttnRes & Block AttnRes**：用跨深度层 outputs 上的内容相关 softmax 注意力替代 PreNorm 固定累加（已落地 `Kimi K3`） | 基础收录 |
+| ⭐ [KDA+](LLM/%5BArxiv%202611.34051%5D%20KDA-Plus%20%28Kimi%29%20%E2%AD%90/) | arXiv 2611.34051 (2026-11) | **Moonshot AI (Kimi)** | **根除线性注意力递归状态爆炸**：基于 `KDA` 对称 delta 更新加入独立擦写门控，证明 **$O(\sqrt{T})$ 状态增长上界**，128K RULER `+6.80` | 基础收录 |
+| ⭐ [ID Balancing](LLM/%5BArxiv%202609.39137%5D%20ID-Balancing%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) | arXiv 2609.39137 (2026-09) | **Alibaba Qwen** | **PID 控制视角统一极稀疏 MoE 均衡**：整合 DeepSeek (I) 与 Kimi K3 (P) 为积分-微分控制器，Top-3-of-768 MaxVio 降 **>50%** | 基础收录 |
+| [FlashQLA](LLM/%5BArxiv%202611.32039%5D%20FlashQLA%20%28%E9%98%BF%E9%87%8CQwen%29/) | arXiv 2611.32039 (2026-11) | **Alibaba Qwen** | **Gated DeltaNet 百万窗序列并行**（已开源）：衰减感知预处理 + Dual CP + Auto CP，8 卡 1M 窗比 FLA KCP 提速 **4.8×** | 基础收录 |
+| ⭐ [T⁵ Twin-Critic](LLM/%5BArxiv%202609.32791%5D%20T5-Twin-Critic%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) | arXiv 2609.32791 (2026-09) | **Tencent Hunyuan** / **Tsinghua** | **强化中训练单轨 Token 级信用分配**：双评论家条件矩鞍点混合校准，相对无评论家方法均值 **`+7.8%`**、步耗时降 **`-63.4%`** | 基础收录 |
+| ⭐ [HiLS-Attention](LLM/%5BArxiv%202607.02980%5D%20HiLS-Attention%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) | arXiv 2607.02980 (2026-07) | **Tencent Hunyuan** | **LM loss 端到端学习分层分块检索**：检索得分直接参与前向融合，实现 **>64× 长度外推**（90% 召回），支持旧模型轻量续训改造 | 基础收录 |
+
+---
+
+### 2. 旗舰 Agentic 模型技术报告（`./Agent/`，6 篇）
+
+| 标题 | 发布 | 机构 | 核心架构 / 技术亮点 | 状态 |
+|---|---|---|---|---|
+| ⭐ [Seed2.0 Model Card](Agent/%5BArxiv%202607.00248%20TR%5D%20Seed2.0%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) | arXiv 2607.00248 (2026-06) | **ByteDance Seed** | **前瞻性评测牵引的旗舰底座**：聚焦真实复杂场景，重点攻克**长尾知识**与**复杂指令遵循**，统筹推理、视觉与搜索能力 | 基础收录 |
+| ⭐ [Seed1.8 Model Card](Agent/%5BArxiv%202603.20633%20TR%5D%20Seed1.8%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) | arXiv 2603.20633 (2026-03) | **ByteDance Seed** | **面向通用真实世界 Agency**：统一搜索、代码生成执行与 GUI 交互接口，支持延迟/成本感知推理与可配置思考模式 | 基础收录 |
+| ⭐ [Kimi K3](Agent/%5BArxiv%202607.24653%20TR%5D%20Kimi-K3%20%28Kimi%29%20%E2%AD%90/) | arXiv 2607.24653 (2026-07) | **Moonshot AI (Kimi)** | **2.8T-A104B MoE / 1M 窗 / 原生视觉**：`KDA` + `Attention Residuals` + `Stable LatentMoE`（16/896 专家），缩放效率较 K2 提 **~2.5×** | 基础收录 |
+| ⭐ [Kimi K2.5](Agent/%5BArxiv%202602.02276%20TR%5D%20Kimi-K2.5%20%28Kimi%29%20%E2%AD%90/) | arXiv 2602.02276 (2026-02) | **Moonshot AI (Kimi)** | **Visual Agentic Intelligence**：联合图文预训练/RL + 模型自主导向 **Agent Swarm** 并行编排，最高降低 **4.5×** 延迟 | 基础收录 |
+| ⭐ [GLM-5](Agent/%5BArxiv%202602.15763%20TR%5D%20GLM-5%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/) | arXiv 2602.15763 (2026-02) | **Zhipu AI / Tsinghua** | **从 Vibe Coding 到 Agentic Engineering**：`DSA` 长窗架构 + 生成/训练完全解耦的**异步 Agent RL 基础设施与算法** | 基础收录 |
+| ⭐ [MiniMax-M2 Series](Agent/%5BArxiv%202605.26494%20TR%5D%20MiniMax-M2%20%28MiniMax%29%20%E2%AD%90/) | arXiv 2605.26494 (2026-05) | **MiniMax** | **229.9B-A9.8B 极小激活**：可执行工作区轨迹 + `Forge`（FIFO/前缀树合并/三层解耦）+ `M2.7` 自主改训练与改脚手架 | 基础收录 |
+
+---
+
+### 3. 原生视频与音画交互生成底座（`./Video-Generation/`，9 篇）
+
+| 标题 | 发布 | 机构 | 核心架构 / 技术亮点 | 状态 |
+|---|---|---|---|---|
+| ⭐ [Causal-rCM](Video-Generation/%5BArxiv%202606.25473%20TR%5D%20Causal-rCM%20%28NVIDIA-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) | arXiv 2606.25473 (2026-06) | **NVIDIA** / **Tsinghua** | **流式自回归视频少步蒸馏开源配方**：统一 Teacher-Forcing sCM 与 Self-Forcing DMD，实现实时 **1–2 步**交互流生成 | 基础收录 |
+| ⭐ [Wan-Streamer](Video-Generation/%5BArxiv%202606.25041%5D%20Wan-Streamer%20%28%E9%98%BF%E9%87%8C%29%20%E2%AD%90/) | arXiv 2606.25041 / 2607.04443 | **Alibaba Wan** | **端到端实时全双工音视频交互底座**：`v0.1` 抛弃级联、`v0.2` 用 `Thinker-Performer + Ulysses` 推理扩至 **4× 分辨率 + 30 FPS** | 基础收录 |
+| ⭐ [Wan-Move](Video-Generation/%5BNeurIPS%202025%5D%20Wan-Move%20%28%E9%98%BF%E9%87%8C-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) | NeurIPS 2025 (`2512.08765`) | **Alibaba Wan** / **Tsinghua** | **零架构改动潜空间轨迹引导**：稠密点轨迹传播首帧特征注入 `Wan-I2V-14B`，已从待读清单正式入库 | 基础收录 |
+| ⭐ [Wan-Weaver](Video-Generation/%5BCVPR%202026%5D%20Wan-Weaver%20%28%E9%98%BF%E9%87%8C-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) | CVPR 2026 (`2603.25706`) | **Alibaba Wan** / **Tsinghua** | **图文交错长程生成解耦训练**：`Planner`（文本代理规划）× `Visualizer`（参考图渲染），摆脱原生交错语料依赖 | 基础收录 |
+| ⭐ [Seedance 2.0](Video-Generation/%5BArxiv%202604.14148%20TR%5D%20Seedance-2.0%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) | arXiv 2604.14148 (2026-04) | **ByteDance Seed** | **四模态输入原生音视频联合生成**：支持文本/图像/音频/视频联合参考与编辑（最多 3 视频+9 图+3 音频），4–15s 原生 480p/720p + `Fast` | 基础收录 |
+| ⭐ [Seedance 1.5 pro](Video-Generation/%5BArxiv%202512.13507%20TR%5D%20Seedance-1.5-Pro%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) | arXiv 2512.13507 (2025-12) | **ByteDance Seed** | **双分支 DiT + 跨模态联合模块**：多阶段 SFT + 多维奖励 RLHF + **>10× 推理加速**，强化方言口型同步与电影级运镜 | 基础收录 |
+| ⭐ [Kling-Omni](Video-Generation/%5BArxiv%202512.16776%20TR%5D%20Kling-Omni%20%28%E5%BF%AB%E6%89%8B%29%20%E2%AD%90/) | arXiv 2512.16776 / 2611.04916 | **Kuaishou Kling** | **生成/编辑/推理统一架构 + 理解栈洞察**：`2611.04916` 揭示瓶颈在语义控制而非像素，`Reference-Grounded Captioning` + PE-RL | 基础收录 |
+| ⭐ [Vidu S3](Video-Generation/%5BArxiv%202612.05429%5D%20Vidu-S3%20%28%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) | arXiv 2612.05429 (2026-12) | **Shengshu** / **Tsinghua** | **开源消费级 GPU 1080p 实时双目交互家族**：含 `S3-Avatar` / `S3-Editing` / `S3-Game`（Agent 写规则代码 + 视频流实时渲染） | 基础收录 |
+| ⭐ [LTX-2](Video-Generation/%5BArxiv%202601.03233%5D%20LTX-2%20%E2%AD%90/) | arXiv 2601.03233 (2026-01) | Lightricks | **19B 非对称双流开源音画联合模型**：14B 视频流 + 5B 音频流双向交叉注意力 + 跨模态 AdaLN + 多尺度推理加速 | 基础收录 |
+
+---
+
+### 4. 物理世界模型与交互仿真引擎（`./World-Model/`，5 篇）
+
+| 标题 | 发布 | 机构 | 核心架构 / 技术亮点 | 状态 |
+|---|---|---|---|---|
+| ⭐ [Cosmos 3](World-Model/%5BArxiv%202606.02800%20TR%5D%20Cosmos-3%20%28NVIDIA%29%20%E2%AD%90/) | arXiv 2606.02800 (2026-06) | **NVIDIA** | **全模态物理世界底座**：统一 **Mixture-of-Transformers（MoT）** 融合视觉/音频/动作预测与世界模拟，全开源代码权重 | 基础收录 |
+| ⭐ [Cosmos Interactive Sim](World-Model/%5BArxiv%202611.06627%5D%20Cosmos-Interactive-Sim%20%28NVIDIA%29%20%E2%AD%90/) | arXiv 2611.06627 (2026-11) | **NVIDIA** | **实时动作条件交互仿真引擎**：支持纯神经渲染与外部物理状态神经渲染双轨闭环（相机漫游/机器人/自动驾驶） | 基础收录 |
+| ⭐ [Lyra 2.0](World-Model/%5BArxiv%202604.13036%5D%20Lyra-2.0%20%28NVIDIA%29%20%E2%AD%90/) | arXiv 2604.13036 (2026-04) | **NVIDIA** | **持久可探索 3D 世界生成**：3D 几何仅做空间帧路由 + 退化历史抗漂移训练，根治长程漫游空间遗忘 | 基础收录 |
+| ⭐ [Qwen-RobotWorld](World-Model/%5BArxiv%202606.17030%20TR%5D%20Qwen-RobotWorld%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) | arXiv 2606.17030 (2026-06) | **Alibaba Qwen** | **60 层双流 MMDiT + 语言统一动作界面**：冻结 VLM 耦合视频 VAE + 8.6M 动作-视频语料，兼做合成增强与策略虚拟评估器 | 基础收录 |
+| ⭐ [VideoWorld 2](World-Model/%5BArxiv%202602.10102%5D%20VideoWorld-2%20%28%E8%85%BE%E8%AE%AF%29%20%E2%AD%90/) | arXiv 2602.10102 (2026-02) | **Tencent** | **动作动力学与视觉外观解耦（dLDM）**：预训练扩散管像素细节，潜动力学潜码专注因果动作迁移与长程规划（已开源） | 基础收录 |
+
+---
+
+## 跨子方向关联
+
+- **与 [Agent/Memory](../Agent/Memory/) 对读**：`DeepSeek Engram`（$O(1)$ 主机查表条件记忆）与 `Qwen3.8-Next` 51B 主机 n-gram 表代表「预训练静态稀疏记忆」，而 [Titans](../Agent/Memory/%5BArxiv%202501.00663%5D%20Titans%20%28Google%29%20%E2%9C%85%E2%AD%90/) 与 [In-Place TTT](../Agent/Memory/%5BICLR%202026%5D%20In-Place%20TTT%20%28%E5%AD%97%E8%8A%82Seed-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/) 代表「推理期动态测试时写入」。
+- **与 [Agent/Harness](../Agent/Harness/)、[Agent/Skills](../Agent/Skills/)、[Agent/Tool-Use](../Agent/Tool-Use/) & [Agent/RSI](../Agent/RSI/) 对读**：`Seed1.8` / `Seed2.0` 与 [Context-Folding](../Agent/Harness/%5BArxiv%202510.11967%5D%20Context-Folding%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) 构成 ByteDance Seed 上下联动；`Qwen3.8-Omni` 配套开源 `Qwen-Live-Harness`；`MiniMax-M2.7`、`GLM-5` 的异步 Agent RL 对接 [Terminal-RSI](../Agent/RSI/%5BArxiv%202610.22192%5D%20Terminal-RSI%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-NUS%29%20%E2%9C%85%E2%AD%90/) 与 [HarnessRL](../Agent/RSI/%5BArxiv%202610.26426%5D%20HarnessRL%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)；而 `Seed1.8`、`Qwen-CUA` 等通用桌面操作能力进一步在 [Agent/Tool-Use](../Agent/Tool-Use/) 展开。
+- **与 [Robotic/VLA-WM](../Robotic/VLA-WM/) 对读**：`World-Model/` 与 `Video-Generation/` 下的通用物理世界底座（`Cosmos 3`、`Cosmos Interactive Sim`、`Qwen-RobotWorld`、`VideoWorld 2`、`Wan-Move`、`Seedance 2.0`），与 `Robotic/VLA-WM/` 中面向机械臂动作预测与真机操控的具身 VLA / 动作世界模型（[Cosmos Policy](../Robotic/VLA-WM/%5BArxiv%202601.16163%5D%20Cosmos-Policy%20%28NVIDIA-Stanford%29%20%E2%9C%85%E2%AD%90/)、[Ctrl-World](../Robotic/VLA-WM/%5BICLR%202026%5D%20Ctrl-World%20%28Stanford-%E6%B8%85%E5%8D%8E%29%20%E2%9C%85%E2%AD%90/)、[Motus](../Robotic/VLA-WM/%5BArxiv%202512.13030%5D%20Motus%20%28%E6%B8%85%E5%8D%8E-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/)）形成从底座世界生成到真机策略执行的完整链路。

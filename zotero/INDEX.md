@@ -14,7 +14,7 @@
 | [Agent/Memory/[Arxiv 2512.18746] MemEvolve (OPPO-NUS) ✅⭐](../Agent/Memory/%5BArxiv%202512.18746%5D%20MemEvolve%20%28OPPO-NUS%29%20%E2%9C%85%E2%AD%90) | Agent-Memory | `W6I2YGK5` | arXiv 2512.18746 | 有 |
 | [Agent/Memory/[Arxiv 2601.01885] AgeMem (阿里-武大) ✅⭐](../Agent/Memory/%5BArxiv%202601.01885%5D%20AgeMem%20%28%E9%98%BF%E9%87%8C-%E6%AD%A6%E5%A4%A7%29%20%E2%9C%85%E2%AD%90) | Agent-Memory | `QZLM24Z8` | arXiv 2601.01885 | 有 |
 | [Agent/Memory/[Arxiv 2601.23014] Mem-T (北大-NUS-NTU) ✅](../Agent/Memory/%5BArxiv%202601.23014%5D%20Mem-T%20%28%E5%8C%97%E5%A4%A7-NUS-NTU%29%20%E2%9C%85) | Agent-Memory | `Y2K66HQZ` | arXiv 2601.23014 | 有 |
-| [Agent/Memory/[Arxiv 2602.02474] MemSkill (NTU) ✅](../Agent/Memory/%5BArxiv%202602.02474%5D%20MemSkill%20%28NTU%29%20%E2%9C%85) | Agent-Memory | `4AHTRNKI` | arXiv 2602.02474 | 有 |
+| [Agent/Memory/[NeurIPS 2026] MemSkill (NTU) ✅](../Agent/Memory/%5BNeurIPS%202026%5D%20MemSkill%20%28NTU%29%20%E2%9C%85) | Agent-Memory | `4AHTRNKI` | arXiv 2602.02474 | 有 |
 | [Agent/Memory/[Arxiv 2602.03036] LatentMem (同济-上海AI Lab-NUS) ✅](../Agent/Memory/%5BArxiv%202602.03036%5D%20LatentMem%20%28%E5%90%8C%E6%B5%8E-%E4%B8%8A%E6%B5%B7AI%20Lab-NUS%29%20%E2%9C%85) | Agent-Memory | `X7QYABYZ` | arXiv 2602.03036 | 有 |
 | [Agent/Memory/[CVPR 2024] MA-LMM (Meta) ✅⭐](../Agent/Memory/%5BCVPR%202024%5D%20MA-LMM%20%28Meta%29%20%E2%9C%85%E2%AD%90) | Agent-Memory | `EZYUBAUC` | arXiv 2404.05726 | 有 |
 | [Agent/Memory/[ICLR 2025] Coconut (Meta) ✅⭐](../Agent/Memory/%5BICLR%202025%5D%20Coconut%20%28Meta%29%20%E2%9C%85%E2%AD%90) | Agent-Memory | `K4Q8FELJ` | arXiv 2412.06769 | 有 |

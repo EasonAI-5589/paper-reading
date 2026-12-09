@@ -56,7 +56,7 @@
 - **2026-10** [Self-HPO](https://arxiv.org/abs/2610.22791)（Microsoft Research & UVA）— 结合自进化的超参数与策略协同优化
 - **2026-11** [Demystifying the Autoresearch Harness](https://arxiv.org/abs/2611.28244)（HKUST、U. Tokyo、NTU、NVIDIA）— 量化上下文与 Skill 对科研自进化 Agent 的独立作用
 - **2026-11** [HyperHarness](https://arxiv.org/abs/2611.29062)（Notre Dame、UCSB、Microsoft）— 从用户历史按人生成个性化 Agent Harness
-- **2026-11** [AGL-SKILL](https://arxiv.org/abs/2611.31794)（Microsoft Research Asia）— 把编码 Harness 作为 Agentic 优化器自动迭代 Skill
+- **2026-11** [AGL-SKILL](https://arxiv.org/abs/2611.31794)（[本地卡片](../Skills/%5BArxiv%202611.31794%5D%20AGL-SKILL%20%28Microsoft%29%20%E2%AD%90/)，Microsoft Research Asia）— 把编码 Harness 作为 Agentic 优化器自动迭代 Skill
 - **2026-11** [Failure Broadens, Success Sharpens](https://arxiv.org/abs/2611.33612)（UW & Microsoft）— 双极性程序记忆用于工具 Agent 持续适应
 - **2026-11** [Multi-Agent Harness Optimization](https://arxiv.org/abs/2611.38998)（NUS、USTC、CMU、PolyU）— 节点/边/图三层联合优化多智能体 Harness
 - **2026-12** [Freehand](https://arxiv.org/abs/2612.02442)（[本地卡片](../Harness/%5BArxiv%202612.02442%5D%20Freehand%20%28Microsoft%29%20%E2%AD%90/)，Microsoft Research × XJTU / ZJU / Fudan，交叉归属 [Agent/Harness](../Harness/)）— 把 Bitter Lesson 搬到 Agent Harness：200 词 + 单 Bash + 自编辑记忆 + Meter 在 11 个测试全胜三大原生 CLI（+5.1 分、省 49% 成本）
@@ -72,7 +72,7 @@
 - **2026-10** [Cortex](https://arxiv.org/abs/2610.20399)（[本地卡片](../Memory/%5BArxiv%202610.20399%20TR%5D%20Cortex%20%28%E5%AD%97%E8%8A%82Seed-%E6%B5%99%E5%A4%A7%29%20%E2%AD%90/)，ByteDance Seed）— 生物记忆巩固启发：把上下文推理增益内化进参数记忆
 - **2026-10** [More Memory, Worse Agents](https://arxiv.org/abs/2610.27406)（[本地卡片](./%5BArxiv%202610.27406%5D%20More-Memory-Worse-Agents%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/)，Indiana U. & Tencent HY）— 揭示抽象记忆错误复现环，提只存原始轨迹按需生成的 Anti-Persistence
 - **2026-10** [RiseHarness](https://arxiv.org/abs/2610.27435)（[本地卡片](./%5BArxiv%202610.27435%5D%20RiseHarness%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/)，Tencent HY LLM Frontier）— 专抓时成时败临界题对照，跨开源 Harness 框架借实现演化
-- **2026-12** [SKILLTIDE](https://arxiv.org/abs/2612.04441)（[本地卡片](./%5BArxiv%202612.04441%5D%20SKILLTIDE%20%28%E6%AD%A6%E5%A4%A7-%E8%85%BE%E8%AE%AF%29%20%E2%AD%90/)，Wuhan U. × Tencent TEG × CUHK）— 面向百万卡级平台 Agent 的无标注生产反馈技能持续演化
+- **2026-12** [SKILLTIDE](https://arxiv.org/abs/2612.04441)（[本地卡片](../Skills/%5BArxiv%202612.04441%5D%20SKILLTIDE%20%28%E6%AD%A6%E5%A4%A7-%E8%85%BE%E8%AE%AF%29%20%E2%AD%90/)，Wuhan U. × Tencent TEG × CUHK）— 面向百万卡级平台 Agent 的无标注生产反馈技能持续演化
 
 ### 7. 其他核心开源 Harness 基线（1 篇）
 - **2026-04** [AHE / NexAU-AHE](https://arxiv.org/abs/2604.25850)（[本地卡片](./%5BArxiv%202604.25850%5D%20AHE%20%28%E5%A4%8D%E6%97%A6-%E5%8C%97%E5%A4%A7%29/)，Fudan / PKU / 奇绩智峰）— 7 组件文件级解耦 + 三层可观测性演化，Terminal-Bench 2.0 公开榜首（`84.7%`）与 `RRSI` / `Harness²` 头号基线
@@ -186,7 +186,7 @@
 | 2026-05-05 | [CASCADE](https://arxiv.org/abs/2605.06702) | Jilin U.、KCL、UCL、Alan Turing Inst. | 记忆与技能 | 部署时在线学习的案例推理方法，只保留成功的案例，用上下文 bandit 重排检索结果；16 个任务上宏平均成功率比零样本高 20.9%。 |
 | 2026-05-07 | [From Storage to Experience](https://arxiv.org/abs/2605.06716) | Jinghao Luo 等 | 综述 | Agent 记忆综述，把发展分为存储、反思、经验三个阶段。 |
 | 2026-05-07 | [SkillOS](https://arxiv.org/abs/2605.06614) | Siru Ouyang 等 | 记忆与技能 | 用强化学习训练一个技能管理员，从任务流的经验里维护外部技能库，执行任务的模型不动。 |
-| 2026-05-09 | [SkillGen](https://arxiv.org/abs/2605.10999)（NeurIPS 2026，[通读笔记](./%5BNeurIPS%202026%5D%20SkillGen%20%28LMU-Notre%20Dame-Microsoft%29%20%E2%9C%85/)） | Yuchen Ma 等（LMU、Notre Dame、Microsoft Research） | 记忆与技能 | 对比成功与失败轨迹归纳出一份 Skill，逐题配对比较带与不带 Skill 的结果，按修复数减回归数挑选并决定是否上线；8 个模型留出集平均高 3.27 到 10.08 个点。 |
+| 2026-05-09 | [SkillGen](https://arxiv.org/abs/2605.10999)（NeurIPS 2026，[通读笔记](../Skills/%5BNeurIPS%202026%5D%20SkillGen%20%28LMU-Notre%20Dame-Microsoft%29%20%E2%9C%85/)） | Yuchen Ma 等（LMU、Notre Dame、Microsoft Research） | 记忆与技能 | 对比成功与失败轨迹归纳出一份 Skill，逐题配对比较带与不带 Skill 的结果，按修复数减回归数挑选并决定是否上线；8 个模型留出集平均高 3.27 到 10.08 个点。 |
 | 2026-05-11 | [Remember the Decision, Not the Description（DeMem）](https://arxiv.org/abs/2605.10870) | Mingxi Zou 等 | 记忆与技能 | 主张记忆应该保存对决策有影响的区分，而不是描述本身，并从率失真角度提出 DeMem。 |
 | 2026-05-11 | [RubricEM](https://arxiv.org/abs/2605.10899) | Gaotang Li 等 | 同时改权重 | 在没有标准答案的深度研究任务上，用评分细则当分阶段的强化学习信号，并把轨迹蒸馏成可复用的指导。 |
 | 2026-05-14 | [CAST](https://arxiv.org/abs/2605.15041) | Renning Pang 等 | 记忆与技能 | 把历史工具调用轨迹当结构化案例，用于强化学习奖励设计；BFCLv2 和 ToolBench 上执行准确率最多高 5.85 个点。 |
@@ -360,14 +360,14 @@
 | 2026-11-22 | [DoppelVet](https://arxiv.org/abs/2611.29306) | UNSW Sydney 等 | 评分与验证 | 面向自进化 Agent 的对比式安全校验，防止误批的记忆/技能更新污染后续所有行为 |
 | 2026-11-22 | [Fin-RSI](https://arxiv.org/abs/2611.29716) | Wanghao Ye 等 | 领域应用 | 面向金融 LLM Agent 的统一技能库、核验检查与递归自改进闭环 |
 | 2026-11-23 | [Beyond Self-Consistency: RSI at Test Time](https://arxiv.org/abs/2611.30965) | Shanghai Jiao Tong University、Shanghai AI Lab | 改 Harness | 在无标签测试题上用测试时递归自改进替代独立多路采样（Self-Consistency） |
-| 2026-11-24 | ⭐ [AGL-SKILL: Coding Harnesses as Agentic Optimizers](https://arxiv.org/abs/2611.31794) | Microsoft Research Asia（Ryan Tsui / Yuge Zhang / Yuqing Yang） | 改 Harness | 把编码 Harness 本身当作 Agentic 优化器来自动迭代可复用 Skill（工作流、代码与提示词） |
+| 2026-11-24 | ⭐ [AGL-SKILL: Coding Harnesses as Agentic Optimizers](https://arxiv.org/abs/2611.31794)（[本地卡片](../Skills/%5BArxiv%202611.31794%5D%20AGL-SKILL%20%28Microsoft%29%20%E2%AD%90/)） | Microsoft Research Asia（Ryan Tsui / Yuge Zhang / Yuqing Yang） | 改 Harness | 把编码 Harness 本身当作 Agentic 优化器来自动迭代可复用 Skill（工作流、代码与提示词） |
 | 2026-11-24 | [Evolve to Learn](https://arxiv.org/abs/2611.32390) | USTC、Alibaba、NUS | 同时改权重 | 梯度对齐的经验演化，通过 On-Policy 自蒸馏把测试时演化经验稳定写回模型权重 |
 | 2026-11-24 | [VISE](https://arxiv.org/abs/2611.32480) | HKUST、HIT 等 | 记忆与技能 | 无任务判分器下的 Skill 自进化，直接利用工具实现本身返回的反馈修正技能工作流 |
 | 2026-11-24 | [RecurSciBench](https://arxiv.org/abs/2611.32508) | Wenxi Xu 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 面向数据驱动科研自动化的递归自改进（RSI）评测基准 |
 | 2026-11-25 | ⭐ [Failure Broadens, Success Sharpens](https://arxiv.org/abs/2611.33612) | University of Washington、Microsoft | 记忆与技能 | 双极性程序记忆用于工具 Agent 持续适应：失败轨迹拓宽探索边界，成功轨迹收敛执行精度 |
 | 2026-11-25 | [RegHarness](https://arxiv.org/abs/2611.33739) | Xiamen University Malaysia 等 | 改 Harness | 为 Code-as-Policy Agent 规范「步级动作 → 跨轮技能」的持久化留存门控 |
 | 2026-11-25 | [TransHarness](https://arxiv.org/abs/2611.33757) | HUST、China Unicom 等 | 改 Harness | 直面基准过拟合问题，探索可跨任务迁移的 Harness 演化机制 |
-| 2026-11-25 | [When Skills Fail to Compose](https://arxiv.org/abs/2611.34398) | Yan Lin 等 | 检验 | 研究独立学到的多个技能在组合时的兼容性冲突与遗忘问题 |
+| 2026-11-25 | [When Skills Fail to Compose](https://arxiv.org/abs/2611.34398)（[本地卡片](../Skills/%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/)） | Yan Lin 等 | 检验 | 研究独立学到的多个技能在组合时的兼容性冲突与遗忘问题 |
 | 2026-11-25 | [EvoLink-Bench](https://arxiv.org/abs/2611.34400) | Wei Chen 等 | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/README.md)） | 评估自进化 Agent 在长程相互依赖任务流中持续学习能力的评测基准 |
 | 2026-11-26 | [EvoMoSkill](https://arxiv.org/abs/2611.35621) | Zhejiang University（Huajun Chen 等） | 记忆与技能 | 把 Agent Skill 视为可训练外部参数，演化混合技能库（Mixture-of-Skills） |
 | 2026-11-26 | [MemRSI](https://arxiv.org/abs/2611.36706) | Litong Liu 等 | 同时改权重 | 通过策略—Harness 递归协同演化训练自改进记忆 Agent |
@@ -407,4 +407,4 @@
 | 2026-10-14 | ⭐ [Cortex](https://arxiv.org/abs/2610.20399)（[本地卡片](../Memory/%5BArxiv%202610.20399%20TR%5D%20Cortex%20%28%E5%AD%97%E8%8A%82Seed-%E6%B5%99%E5%A4%A7%29%20%E2%AD%90/)） | ByteDance Seed（Jintian Zhang 等） | 同时改权重 | 仿生物系统巩固提出 Memory Consolidation，把上下文推理收益稳定内化进参数记忆。 |
 | 2026-10-15 | ⭐ [Hy-Memory-30B-A3B](https://arxiv.org/abs/2610.22196)（[本地卡片](../Memory/%5BArxiv%202610.22196%5D%20Hy-Memory-30B-A3B%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/)） | Tencent Hunyuan（Tianxiang Fei / Xiang Yu 等） | 记忆与技能 | Memory On-Policy Distillation + Attributed RL 专训 30B-A3B MoE 执行 Mem0/MemOS 等外部记忆写入路径。 |
 | 2026-12-01 | ⭐ [Freehand](https://arxiv.org/abs/2612.02442)（[本地卡片](../Harness/%5BArxiv%202612.02442%5D%20Freehand%20%28Microsoft%29%20%E2%AD%90/)） | Microsoft Research × XJTU / ZJU / Fudan（交叉：[Agent/Harness](../Harness/)） | 改 Harness | 把 Bitter Lesson 带入 Harness：200 词 + 单 Bash + 自编辑记忆 + Meter 在 11 测试全胜三大原生 CLI（+5.1 分、省 49% 成本）。 |
-| 2026-12-02 | ⭐ [SKILLTIDE](https://arxiv.org/abs/2612.04441)（[本地卡片](./%5BArxiv%202612.04441%5D%20SKILLTIDE%20%28%E6%AD%A6%E5%A4%A7-%E8%85%BE%E8%AE%AF%29%20%E2%AD%90/)） | Wuhan University、Tencent TEG、CUHK | 领域应用 | 从无标注生产反馈持续演化腾讯百万卡级机器学习平台 Agent 的结构化技能工作流。 |
+| 2026-12-02 | ⭐ [SKILLTIDE](https://arxiv.org/abs/2612.04441)（[本地卡片](../Skills/%5BArxiv%202612.04441%5D%20SKILLTIDE%20%28%E6%AD%A6%E5%A4%A7-%E8%85%BE%E8%AE%AF%29%20%E2%AD%90/)） | Wuhan University、Tencent TEG、CUHK | 领域应用 | 从无标注生产反馈持续演化腾讯百万卡级机器学习平台 Agent 的结构化技能工作流。 |

@@ -10,7 +10,7 @@
 
 阿里 Qwen 团队（白帅等）于 `2026-08` 发布的原生桌面通用 Computer-Use 底座技术报告（主干 **397B-A17B MoE** + 超万亿参数 `Qwen-CUA-Max`）。模型不依赖 DOM 树或无障碍树、纯靠屏幕截图 + 键鼠完成几乎一切通用软件操作；在脚手架上保留最多 20 张近期截图并**按固定块折叠更早视觉历史以保住 Prompt Prefix KV 缓存**。训练侧搭设近 **10 万 vCPU 并发云端调度集群**、构建约 **40,000 个可验证真实任务**并做整轨可验证 RL + 轨迹切片，在 `OSWorld-Verified` 达 **`86.2%`（Max `87.6%`）**、`OSWorld 2.0` 部分完成 **`53.3%`**，且使 `RedTeamCUA` 攻击成功率从 `36.6` 降至 **`16.4`**。
 
-**与主题的关系**: 代表纯像素端到端 RL 训出来的 CUA 模型上限，与 [GUI vs. CLI](../%5BArxiv%202606.24551%5D%20GUI-vs-CLI%20%28Yale%29%20%E2%AD%90/)、[CUAWright](../%5BArxiv%202610.04116%5D%20CUAWright%20%28Microsoft%29%20%E2%AD%90/)（纯 CLI 终端流派）以及 [Qwen3.8-Omni](../../Foundation-Models/LLM/%5BArxiv%202609.25611%20TR%5D%20Qwen3.8-Omni%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) 共同划清开源原生视觉接地与接口抽象的边界。
+**与主题的关系**: 代表纯像素端到端 RL 训出来的 CUA 模型上限，与 [GUI vs. CLI](../%5BArxiv%202606.24551%5D%20GUI-vs-CLI%20%28Yale%29%20%E2%AD%90/)、[CUAWright](../%5BArxiv%202610.04116%5D%20CUAWright%20%28Microsoft%29%20%E2%AD%90/)（纯 CLI 终端流派）以及 [Qwen3.8-Omni](../../../Foundation-Models/LLM/%5BArxiv%202609.25611%20TR%5D%20Qwen3.8-Omni%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) 共同划清开源原生视觉接地与接口抽象的边界。
 
 ## 对我们的用处
 
