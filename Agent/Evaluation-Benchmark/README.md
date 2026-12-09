@@ -1,7 +1,7 @@
 # Agent 评测与基准（Evaluation & Benchmark）
 
-本目录收录通用 Agent 评测与审计的核心工作（共 43 篇；纯运行时控制/上下文工程归入 [Harness](../Harness/)，CUA/Browser/GUI+CLI 系统方法归入 [Tool-Use](../Tool-Use/)，Agent Skill 构建/优化/检索与子代理对照归入 [Skills](../Skills/)，源码级与参数级 Harness/权重自进化方法归入 [RSI](../RSI/)，垂直生医/自然科学基准 `NatureBench` / `Terminal-Bench-Science 0.1` 与金融投研基准 `FinEvo-Bench` / `BigFinanceBench` / `ATLAS-Finance` / `FrontierFinance` / `Finance-Last-Exam` 归入 [Domain-Agent](../Domain-Agent/)）：
-1. **Agent Benchmarks（通用任务、工作流与统一环境基准，29 篇）**：通用研发、终端命令、长程规划、网页/GUI+CLI 混合办公协作、经济沙盒与技能评测基准；
+本目录收录通用 Agent 评测与审计的核心工作（共 41 篇；纯运行时控制/上下文工程归入 [Harness](../Harness/)，CUA/Browser/GUI+CLI 系统方法归入 [Tool-Use](../Tool-Use/)，Agent Skill 构建/优化/检索与子代理对照归入 [Skills](../Skills/)，源码级与参数级 Harness/权重自进化方法归入 [RSI](../RSI/)，无工具循环的纯底座长文本与上下文学习基准 `CL-bench` / `WildTrace` 归入 [Foundation-Models/Evaluation](../../Foundation-Models/Evaluation/)，垂直生医/自然科学基准 `NatureBench` / `Terminal-Bench-Science 0.1` 与金融投研基准 `FinEvo-Bench` / `BigFinanceBench` / `ATLAS-Finance` / `FrontierFinance` / `Finance-Last-Exam` 归入 [Domain-Agent](../Domain-Agent/)）：
+1. **Agent Benchmarks（通用任务、工作流与统一环境基准，27 篇）**：通用研发、终端命令、长程规划、网页/GUI+CLI 混合办公协作、经济沙盒与技能评测基准；
 2. **Agent Evaluation & Audit（评测协议、失败归因与基准/排行榜审计，14 篇）**：反事实轨迹归因、基准假难/作弊/裁判分歧审计、GUI Harness Tax、技能发现率与排行榜交互效度审计。
 
 ---
@@ -25,7 +25,7 @@
 
 ---
 
-## 1. Agent Benchmarks（通用任务、工作流与统一环境基准，29 篇）
+## 1. Agent Benchmarks（通用任务、工作流与统一环境基准，27 篇）
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
@@ -38,7 +38,6 @@
 | ⭐ [Terminal-Bench Challenges](./%5BHarbor%202026%20TR%5D%20Terminal-Bench-Challenges%20%28Stanford-Laude%29%20%E2%AD%90/) | Harbor TR 2026-06 | **Stanford** / Laude / Harbor | **【官方衍生】** 3 道超长程单任务大工程挑战（数天、`$1k+`、10k–500k LOC，无资源/超时上限） | 基础收录 |
 | [EcoGym](./%5BNeurIPS%202026%5D%20EcoGym%20%28OPPO%29%20%E2%9C%85/) | NeurIPS 2026 (`2602.09514`) | OPPO AI Agent Team | 统一 POMDP 接口下 3 套可连续运行 365 天（1,000+ 步）长程交互经济环境 + 8 维诊断消融 | 已通读（含红框图解） |
 | ⭐ [WideSearch](./%5BArxiv%202508.07999%5D%20WideSearch%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) | arXiv 2508.07999 | **ByteDance Seed** | 200 道中英双语宽规模原子信息收集与整表验真基准（15+ 域）；Item F1 ~58% 但整表零漏成功率 SOTA 仅 `0–5%` vs 人类近 `100%` | 基础收录 |
-| ⭐ [CL-bench](./%5BArxiv%202602.03587%5D%20CL-bench%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E5%A4%8D%E6%97%A6%29%20%E2%AD%90/) | arXiv 2602.03587 | **Tencent Hunyuan** × 复旦 NLP（姚顺雨参与） | 500 陌生上下文 / 1,899 题 / 31,607 Rubric 剥离预训练记忆测 Context Learning（均值 17.2%）；内附姊妹篇 `CL-bench Life`（`2604.27043`，仅 13.8%） | 基础收录 |
 | ⭐ [EdgeBench](./%5BArxiv%202607.05155%5D%20EdgeBench%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) | arXiv 2607.05155 | **ByteDance Seed**（Seed Edge） | 134 题 ≥12 小时真实环境（~38,000 小时交互），首次测出环境学习 log-sigmoid 扩展律（$R^2=0.998$） | 基础收录 |
 | [HarnessOpt-Bench](./%5BArxiv%202608.06301%5D%20HarnessOpt-Bench%20%28Scale%20AI%29/) | arXiv 2608.06301 | Scale AI (`vero`) | 沙盒化端到端 Harness 优化评测，对比 5 个前沿模型充当外层优化器的跨任务归一化增益与目标模型迁移性 | 基础收录 |
 | ⭐ [HarnessDev](./%5BArxiv%202609.01437%5D%20HarnessDev%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) | arXiv 2609.01437 | **ByteDance Seed** × SUTD × Georgia Tech | 2,207 题反向基准测 LLM 从零创造（Creation）与演化（Evolution）自身 Harness 能力 | 基础收录 |
@@ -54,7 +53,6 @@
 | ⭐ [DeepSearchQA](./%5BArxiv%202601.20975%5D%20DeepSearchQA%20%28DeepMind%29%20%E2%AD%90/) | arXiv 2601.20975 | **Google DeepMind** / Search / Kaggle | 面向 Deep Research 的完备清单集合召回、去重精度与防宽撒网对冲评测基准 | 基础收录 |
 | [Hack-Verifiable-Terminal-Bench](./%5BArxiv%202608.22103%5D%20Hack-Verifiable-Terminal-Bench/) | arXiv 2608.22103 | Tel Aviv U. / UCSB | 在真实 CLI 编码环境中用确定性系统探针量化 Reward Hacking 行为 | 基础收录 |
 | ⭐ [Co-Design Bench](./%5BArxiv%202610.35138%5D%20Co-Design-Bench%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) | arXiv 2610.35138 | **Alibaba Qwen** | 从 26K 真实编码回滚与追问筛选 273 个应用修改题（2,331 条隐藏检查表）+ Judge-then-Refute 反驳验证 | 基础收录 |
-| ⭐ [WildTrace](./%5BArxiv%202607.09328%5D%20WildTrace%20%28%E9%98%BF%E9%87%8CQwen-%E6%B8%AF%E7%A7%91%E5%A4%A7%29%20%E2%AD%90/) | arXiv 2607.09328 | **Alibaba Qwen** / HKUST | 214 篇天然长文档（事故报告/叙事）× 481 项 Source-First 真实因果追溯题 + 线索必要性消融，摆脱人工插针伪像 | 基础收录 |
 | ⭐ [E-Commerce Bench](./%5BArxiv%202608.30730%5D%20E-Commerce-Bench%20%28%E9%98%BF%E9%87%8CQwen-%E6%B8%AF%E7%A7%91%E5%A4%A7%29%20%E2%AD%90/) | arXiv 2608.30730 | **Alibaba Qwen** / HKUST | 确定性博弈内核 + LLM 自然语言外壳，测 365 天多店并发自主电商经营、多轮议价、大促与反欺诈 | 基础收录 |
 | ⭐ [WebArena-Pro](./%5BNeurIPS%202026%5D%20WebArena-Pro%20%28Mila%29%20%E2%AD%90/) | NeurIPS 2026 (`2611.17955`) | Mila 等 | 20 个自托管异构 Web 应用 300 题，首次将内嵌音视频升为一等观测；实测 Coding Agent `62.3%` 碾压 WebAgent `30.3%` | 基础收录 |
 | ⭐ [WeaveBench](./%5BArxiv%202606.09426%5D%20WeaveBench%20%28Microsoft%29%20%E2%AD%90/) | arXiv 2606.09426 | **Microsoft Research** | 8 域 114 道真实桌面长程任务，单条轨迹强制交织 GUI + CLI + Code + Browser 并配轨迹感知防作弊裁判 | 基础收录 |

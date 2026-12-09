@@ -42,7 +42,7 @@ python3 scripts/radar_arxiv.py --org all --days 14 --uncollected-only   # 全池
 | **2. Microsoft Research (MSRA / MSR)** | **极简 Harness 与科研代理**<br/>L1：Peter Lee / Lidong Zhou | • **MSRA AgentOpt / 极简 Harness**：**`Chong Luo` & `Yuqing Yang`** 🟢（10/10 极高纯度）→ `Freehand`、`EvalOpt`、`AGL-SKILL`、`Unsupervised Tool Evolution`、`Self-HPO`、`EnvOpt`<br/>• **MSR 自主科研**：**`Jianfeng Gao`**（`Épi` 持久科研记忆代理） | Bitter Lesson 极简 Harness、代码级 Skill/工具自动演化、持久研究树 | [Harness](./Agent/Harness/)、[RSI](./Agent/RSI/)、[Domain-Agent](./Agent/Domain-Agent/) |
 | **3. Meta FAIR** | **元自修改与 RLVR**<br/>L1：Joelle Pineau | • **`Jakob Foerster`** 🟢 → `Hyperagents (DGM-H)`、零样本协同 Coding Agent<br/>• **`Yuandong Tian`** 🟢 → `TreeFlex`（Agent 自主管理搜索树）、`ISO`（RLVR）<br/>• **`Jason Weston`** / **`Bailin Wang`** → 连续记忆与自修正（`ReHarness`） | 元认知自修改、Agentic 搜索/记忆协同、RLVR 算法栈 | [RSI](./Agent/RSI/)、[Harness](./Agent/Harness/)、[Foundation-Models](./Foundation-Models/) |
 | **4. Sakana AI** | **开放式 RSI 先驱**<br/>L1：David Ha / Llion Jones | • **`Robert Tjarko Lange`** / **`Jeff Clune`** / **`David Ha`**（常联手 UBC）→ `ADAS`、`DGM`、`ShinkaEvolve`、`RHI`、`MASS`、`The Agentic Scientist` | 开放式踏脚石演化、低预算自适应递归改写 | [RSI](./Agent/RSI/)、[Domain-Agent](./Agent/Domain-Agent/) |
-| **5. NVIDIA Research** | **TTT / 推理加速 / 具身**<br/>L1：Bill Dally / Sanja Fidler | • **TTT 与效率基础设施**：**`Yu Sun`** 🟡（`LaCT`、`TTT-E2E`、`TTT-Discover`）、**`Song Han`**、**`Yejin Choi`**、NOOA 上下文组（`2611.34147`）<br/>• **Physical AI / 具身 Harness**：**`Jim Fan (Linxi Fan)`**、**`Marco Pavone`**（`Cosmos`、`ATLAS`） | 大块 Test-Time Training、测试时 RL、自主上下文管理、具身世界模型 | [Memory](./Agent/Memory/)、[Harness](./Agent/Harness/)、[MLLM-Token-Compression](./MLLM-Token-Compression/)、[Robotic/VLA-WM](./Robotic/VLA-WM/) |
+| **5. NVIDIA Research** | **TTT / 推理加速 / 具身**<br/>L1：Bill Dally / Sanja Fidler | • **TTT 与效率基础设施**：**`Yu Sun`** 🟡（`LaCT`、`TTT-E2E`、`TTT-Discover`）、**`Song Han`**、**`Yejin Choi`**、NOOA 上下文组（`2611.34147`）<br/>• **Physical AI / 具身 Harness**：**`Jim Fan (Linxi Fan)`**、**`Marco Pavone`**（`Cosmos`、`ATLAS`） | 大块 Test-Time Training、测试时 RL、自主上下文管理、具身世界模型 | [Memory](./Agent/Memory/)、[Harness](./Agent/Harness/)、[Foundation-Models/Infra](./Foundation-Models/Infra/)（含 [Token-Compression](./Foundation-Models/Infra/Token-Compression/)）、[Embodied-AI/VLA-WM](./Embodied-AI/VLA-WM/) |
 | **6. OpenAI** | **闭源 · 主追博客与基准**<br/>L1：Jakub Pachocki / Mark Chen | **不靠高管名扫 arXiv**：直接追 [OpenAI Research](https://openai.com/research/) 与 `au:"OpenAI"` 集体号（仅公开发表重点基准：`SWE-Lancer`、`GDPval`、`PaperBench`、`BrowseComp`、`MLE-bench`） | 长程真实经济与科研基准、Research Interns、Codex 系统边界 | [Evaluation-Benchmark](./Agent/Evaluation-Benchmark/)、[Foundation-Models](./Foundation-Models/) |
 | **7. Anthropic** | **闭源 · 主追工程博客与标准**<br/>L1：Jared Kaplan / Sam McCandlish | **主要看工程博客与长文**：[Anthropic Engineering](https://www.anthropic.com/engineering) + **`Boris Cherny`**（`Claude Code`）、**`Barry Zhang`**（`Agent Skills`）、**`Addy Osmani`**（`Claude Code` 团队 · Agentic Engineering / Verification / Skill Decay 系列长文，`addyosmani.com` / `@addyosmani`）、**`Felix Rieseberg`**（`Claude` / `Cowork` / `Claude Code Desktop` 工程负责人，`felixrieseberg.com`）；arXiv 仅抓 `au:"Anthropic"` / `Ethan Perez` / `Evan Hubinger` 对齐与可解释性文 | `Claude Code` 极简原生 Harness 范式、`Agent Skills` 开放契约与安全门控、Agentic Verification / Anti-Slop Harness | [Harness](./Agent/Harness/)、[Evaluation-Benchmark](./Agent/Evaluation-Benchmark/) |
 
@@ -92,28 +92,28 @@ python3 scripts/radar_arxiv.py --org all --days 14 --uncollected-only   # 全池
 
 | 学者 / 团队 | 机构与实验室 | 代表方向与生态 | 与本仓库对应目录 |
 |---|---|---|---|
-| **韩松（Song Han，锚点）** | MIT · **HAN Lab** / NVIDIA | `AWQ`、`SVDQuant`、`StreamingLLM`、高效多模态与视觉推理加速 | [MLLM-Token-Compression](./MLLM-Token-Compression/)、[Agent/Harness](./Agent/Harness/) |
+| **韩松（Song Han，锚点）** | MIT · **HAN Lab** / NVIDIA | `AWQ`、`SVDQuant`、`StreamingLLM`、高效多模态与视觉推理加速 | [Foundation-Models/Infra](./Foundation-Models/Infra/)（含 [Token-Compression](./Foundation-Models/Infra/Token-Compression/)）、[Agent/Harness](./Agent/Harness/) |
 | **Ion Stoica & Matei Zaharia & Joseph Gonzalez** | UC Berkeley · **Sky Computing Lab** *(与 BAIR 打通)* | 推理/Agentic RL 调度、**ADRS（AI 自动优化系统）**、跨硬件算子加速 | [Agent/RSI](./Agent/RSI/)、[Agent/Evaluation](./Agent/Evaluation-Benchmark/) |
-| **Tri Dao** | Princeton · **Dao AI Lab** / Together AI | `FlashAttention`、`Mamba` 状态空间架构与 GPU 低延迟内核 | [MLLM-Token-Compression](./MLLM-Token-Compression/) |
+| **Tri Dao** | Princeton · **Dao AI Lab** / Together AI | `FlashAttention`、`Mamba` 状态空间架构与 GPU 低延迟内核 | [Foundation-Models/Infra](./Foundation-Models/Infra/)（含 [Token-Compression](./Foundation-Models/Infra/Token-Compression/)） |
 | **Christopher Ré** | Stanford · **Hazy Research** | `ThunderKittens` GPU 内核原语、后自回归新架构 | [Agent/Harness](./Agent/Harness/) |
-| **Tianqi Chen（陈天奇）** | CMU · **Catalyst Group** / NVIDIA | `TVM`、`MLC-LLM`、量化编译与异构后端部署 | [MLLM-Token-Compression](./MLLM-Token-Compression/) |
+| **Tianqi Chen（陈天奇）** | CMU · **Catalyst Group** / NVIDIA | `TVM`、`MLC-LLM`、量化编译与异构后端部署 | [Foundation-Models/Infra](./Foundation-Models/Infra/)（含 [Token-Compression](./Foundation-Models/Infra/Token-Compression/)） |
 
 ## 3. Model 领域（World Model、4D 空间智能、具身 VLA 与底层表征）
 
 | 学者 / 团队 | 机构与实验室 | 代表方向与生态 | 与本仓库对应目录 |
 |---|---|---|---|
-| **Fei-Fei Li（李飞飞）& Jiajun Wu（吴佳俊）** *(含 Guibas / Wetzstein 等)* | Stanford · **SVL** *(& World Labs)* | 空间智能、3D 物理推理、场景生成与具身仿真 | [Robotic/VLA-WM](./Robotic/VLA-WM/)、[Robotic/VLA-RTC](./Robotic/VLA-RTC/) |
-| **Sergey Levine & Pieter Abbeel** | UC Berkeley · **BAIR / RAIL** *(& Physical Intelligence)* | 具身基础模型、深度强化学习与真机控制 | [Robotic/VLA-WM](./Robotic/VLA-WM/)、[Agent/Foundation-Models](./Foundation-Models/) |
-| **Angjoo Kanazawa & Alexei Efros & Trevor Darrell** | UC Berkeley · **BAIR** | 4D 动态重建、视觉自监督与 Test-Time Training 源头 | [Robotic/VLA-WM](./Robotic/VLA-WM/)、[Agent/Memory](./Agent/Memory/) |
-| **Chelsea Finn & Shuran Song（宋舒然）** | Stanford · **IRIS Lab** *(PI)* / **REALab** | 真机多模态 VLA、`Diffusion Policy` 与操作泛化 | [Robotic/VLA-WM](./Robotic/VLA-WM/)、[Robotic/VLA-RTC](./Robotic/VLA-RTC/) |
-| **Yilun Du（杜一伦）** | Harvard · **Embodied Minds Lab / Kempner** | 可组合生成、`UniPi` 视频世界模型与规划决策 | [Robotic/VLA-WM](./Robotic/VLA-WM/) |
-| **Kaiming He（何恺明）& Saining Xie（谢赛宁）** | MIT **CSAIL** *(GDM)* & NYU *(**AMI Labs**)* | 基础视觉表征、扩散/自监督架构风向标 | [Robotic/VLA-WM](./Robotic/VLA-WM/) |
-| **Qianqian Wang（王倩倩）** *(新锐 PI)* | Harvard · **SEAS / Kempner** *(出自 BAIR)* | 动态 **4D 场景重建**（*Shape of Motion* 一系） | [Robotic/VLA-WM](./Robotic/VLA-WM/) |
-| **Paul Pu Liang（梁朴）** *(新锐 PI)* | MIT · **Media Lab / EECS** *(Multisensory Intelligence)* | 多感官与多模态融合理论 | [MLLM-Token-Compression](./MLLM-Token-Compression/) |
+| **Fei-Fei Li（李飞飞）& Jiajun Wu（吴佳俊）** *(含 Guibas / Wetzstein 等)* | Stanford · **SVL** *(& World Labs)* | 空间智能、3D 物理推理、场景生成与具身仿真 | [Embodied-AI/VLA-WM](./Embodied-AI/VLA-WM/)、[Embodied-AI/VLA-RTC](./Embodied-AI/VLA-RTC/) |
+| **Sergey Levine & Pieter Abbeel** | UC Berkeley · **BAIR / RAIL** *(& Physical Intelligence)* | 具身基础模型、深度强化学习与真机控制 | [Embodied-AI/VLA-WM](./Embodied-AI/VLA-WM/)、[Foundation-Models](./Foundation-Models/) |
+| **Angjoo Kanazawa & Alexei Efros & Trevor Darrell** | UC Berkeley · **BAIR** | 4D 动态重建、视觉自监督与 Test-Time Training 源头 | [Embodied-AI/VLA-WM](./Embodied-AI/VLA-WM/)、[Agent/Memory](./Agent/Memory/) |
+| **Chelsea Finn & Shuran Song（宋舒然）** | Stanford · **IRIS Lab** *(PI)* / **REALab** | 真机多模态 VLA、`Diffusion Policy` 与操作泛化 | [Embodied-AI/VLA-WM](./Embodied-AI/VLA-WM/)、[Embodied-AI/VLA-RTC](./Embodied-AI/VLA-RTC/) |
+| **Yilun Du（杜一伦）** | Harvard · **Embodied Minds Lab / Kempner** | 可组合生成、`UniPi` 视频世界模型与规划决策 | [Embodied-AI/VLA-WM](./Embodied-AI/VLA-WM/) |
+| **Kaiming He（何恺明）& Saining Xie（谢赛宁）** | MIT **CSAIL** *(GDM)* & NYU *(**AMI Labs**)* | 基础视觉表征、扩散/自监督架构风向标 | [Embodied-AI/VLA-WM](./Embodied-AI/VLA-WM/) |
+| **Qianqian Wang（王倩倩）** *(新锐 PI)* | Harvard · **SEAS / Kempner** *(出自 BAIR)* | 动态 **4D 场景重建**（*Shape of Motion* 一系） | [Embodied-AI/VLA-WM](./Embodied-AI/VLA-WM/) |
+| **Paul Pu Liang（梁朴）** *(新锐 PI)* | MIT · **Media Lab / EECS** *(Multisensory Intelligence)* | 多感官与多模态融合理论 | [Foundation-Models/Infra](./Foundation-Models/Infra/)（含 [Token-Compression](./Foundation-Models/Infra/Token-Compression/)） |
 
 ## 4. Post-Training / RL 配方补盲
 
 | 学者 / 团队 | 机构与实验室 | 代表方向与生态 | 与本仓库对应目录 |
 |---|---|---|---|
-| **Aviral Kumar** | CMU | 离线/在线 RL 理论、测试时自我纠错（`SCoRe` 一系） | [Agent/Foundation-Models](./Foundation-Models/)、[Agent/Evaluation](./Agent/Evaluation-Benchmark/) |
+| **Aviral Kumar** | CMU | 离线/在线 RL 理论、测试时自我纠错（`SCoRe` 一系） | [Foundation-Models](./Foundation-Models/)、[Agent/Evaluation](./Agent/Evaluation-Benchmark/) |
 | **Danqi Chen（陈丹琪）** | Princeton · **Princeton NLP** *(Thinking Machines Lab)* | 长上下文检索、推理数据配比 | [Agent/Memory](./Agent/Memory/) |

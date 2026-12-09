@@ -14,7 +14,7 @@
 
 ## 对我们的用处
 
-- **具身专家与数字 Agent 专家分开 RL、再蒸馏合一**：想让一个模型同时会 CUA 和具身任务时可直接参考；端侧视觉 Token 压缩部分可与 [MLLM-Token-Compression](../../../MLLM-Token-Compression/) 主题对读。
+- **具身专家与数字 Agent 专家分开 RL、再蒸馏合一**：想让一个模型同时会 CUA 和具身任务时可直接参考；端侧视觉 Token 压缩部分可与 [Foundation-Models/Infra/Token-Compression](../../../Foundation-Models/Infra/Token-Compression/) 主题对读。
 
 ## BibTeX
 

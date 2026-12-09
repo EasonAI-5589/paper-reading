@@ -1,6 +1,6 @@
-# Robotic 主线地图（具身智能与机器人控制）
+# Embodied-AI 主线地图（具身智能与机器人控制）
 
-Robotic 是本仓库与 [Agent](../Agent/) 并列的第二条长期主线，集中收录 **具身 VLA（Vision-Language-Action）、物理世界模型（World Models）、实时动作分块推理加速（Real-Time Chunking）与具身 Agent（底座、Harness、RSI 与评测）** 相关论文。
+`Embodied-AI`（2026-12-10 由 `Robotic/` 重命名）是本仓库三大主线之一，与底层的 [Foundation-Models](../Foundation-Models/)（含物理世界模型与视频生成底座）和数字环境 [Agent](../Agent/) 并列，集中收录 **具身 VLA（Vision-Language-Action）、物理世界模型（World Models）、实时动作分块推理加速（Real-Time Chunking）与具身 Agent（底座、Harness、RSI 与评测）** 相关论文。
 
 ## 子方向
 
@@ -71,9 +71,9 @@ Robotic 是本仓库与 [Agent](../Agent/) 并列的第二条长期主线，集�
 | ⭐ [VLASH](./VLA-RTC/%5BArxiv%202512.01031%5D%20VLASH%20%28MIT-NVIDIA%29%20%E2%9C%85%E2%AD%90/) | arXiv 2512.01031 | **MIT Han Lab** / NVIDIA | Future-State-Aware 异步推理，2.03× 加速 / 17.4× 反应延迟降低 |
 | [A2C2](./VLA-RTC/%5BArxiv%202509.23224%5D%20A2C2%20Leave-No-Observation-Behind%20%28UTokyo%29%20%E2%9C%85/) | arXiv 2509.23224 | The University of Tokyo | 轻量校正头，per-step correction，Kinetix 超 RTC +23%，plug-in |
 
-## 3. Embodied Agent（57 篇）
+## 3. Embodied Agent（59 篇）
 
-按功能分 6 节；完整表格、RoboDojo 官方榜快照（2026-12-05）与推荐阅读顺序见 [Embodied-Agent/README.md](./Embodied-Agent/README.md)。
+按功能分 6 节（另于 2026-12-07 增收 [HarnessVLN](./Embodied-Agent/%5BArxiv%202609.15195%5D%20HarnessVLN%20%28AgiBot%29/) 与 [RSI-Anything](./Embodied-Agent/%5BArxiv%202610.13912%5D%20RSI-Anything/)）；完整表格、RoboDojo 官方榜快照（2026-12-05）与推荐阅读顺序见 [Embodied-Agent/README.md](./Embodied-Agent/README.md)。
 
 | 小节 | 篇数 | 论文 |
 |---|---|---|
@@ -86,6 +86,9 @@ Robotic 是本仓库与 [Agent](../Agent/) 并列的第二条长期主线，集�
 
 ## 迁移记录
 
+2026-12-10 顶层目录重命名（论文目录名与子结构均未变）：
+- `Robotic/` → `Embodied-AI/`（共 100 篇 = `VLA-WM/` 37 + `VLA-RTC/` 4 + `Embodied-Agent/` 59）
+
 2026-12-03 由仓库根目录收拢迁入（论文目录名未变）：
-- `VLA-WM/` → `Robotic/VLA-WM/`
-- `VLA-RTC/` → `Robotic/VLA-RTC/`
+- `VLA-WM/` → `Embodied-AI/VLA-WM/`（原 `Robotic/VLA-WM/`）
+- `VLA-RTC/` → `Embodied-AI/VLA-RTC/`（原 `Robotic/VLA-RTC/`）

@@ -10,7 +10,7 @@
 
 NVIDIA 于 `2026-06` 开源发布的面向物理 AI 的**全模态世界模型家族 `Cosmos 3`** 技术报告（OpenMDW-1.1 协议开放代码、权重、合成数据集与基准）。基于统一的 **Mixture-of-Transformers（MoT）** 架构，将语言、图像、视频、音频与动作序列的联合理解与生成收进同一底座，单一框架同时覆盖 VLM、视频生成、物理世界仿真与 World-Action Model（WAM）。后训练模型在公布时登顶 Artificial Analysis 开源 Text-to-Image / Image-to-Video 榜首，并在 RoboArena 取得策略模型最佳开源表现。
 
-**与主题的关系**: NVIDIA 2026 年物理世界与视频生成的总纲底座：直接支撑同门 [Cosmos Interactive Sim](../%5BArxiv%202611.06627%5D%20Cosmos-Interactive-Sim%20%28NVIDIA%29%20%E2%AD%90/) 与 [Causal-rCM](../../Video-Generation/%5BArxiv%202606.25473%20TR%5D%20Causal-rCM%20%28NVIDIA-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/)（2 步蒸馏交互仿真），并与 [Cosmos Policy](../../../Robotic/VLA-WM/%5BArxiv%202601.16163%5D%20Cosmos-Policy%20%28NVIDIA-Stanford%29%20%E2%9C%85%E2%AD%90/) 构成物理 AI 上下游闭环。
+**与主题的关系**: NVIDIA 2026 年物理世界与视频生成的总纲底座：直接支撑同门 [Cosmos Interactive Sim](../%5BArxiv%202611.06627%5D%20Cosmos-Interactive-Sim%20%28NVIDIA%29%20%E2%AD%90/) 与 [Causal-rCM](../../Video-Generation/%5BArxiv%202606.25473%20TR%5D%20Causal-rCM%20%28NVIDIA-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/)（2 步蒸馏交互仿真），并与 [Cosmos Policy](../../../Embodied-AI/VLA-WM/%5BArxiv%202601.16163%5D%20Cosmos-Policy%20%28NVIDIA-Stanford%29%20%E2%9C%85%E2%AD%90/) 构成物理 AI 上下游闭环。
 
 ## 对我们的用处
 

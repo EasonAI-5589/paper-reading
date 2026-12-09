@@ -15,7 +15,7 @@
 
 面向 `OpenClaw` 等日常个人助手需要处理杂乱多方群聊、个人归档与碎片化行为记录的场景，同一核心团队进一步发布全人工构造的 **CL-bench Life**（405 个上下文—任务对、5,348 条验证 Rubric）。在杂乱生活上下文上评测 10 个前沿模型，表现进一步骤降：**平均解决率仅 13.8%**，榜首模型也仅有 **19.3%**，凸显前沿大模型在非结构化日常实时上下文学习上的巨大短板。
 
-**与主题的关系**: 在 [Agent/Evaluation-Benchmark](../) 中精准填补了「预训练外新规则即时内化」的空白，与测长指令条件遵循的 [AGENTIF](../%5BNeurIPS%202025%20Spotlight%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/) 及测技能注入净收益的 [SkillsBench](../%5BNeurIPS%202026%5D%20SkillsBench%20%28Berkeley-Stanford-CMU%29%20%E2%AD%90/) 形成「规则遵循 × 上下文学习 × 技能复用」三角评测坐标系。
+**与主题的关系**: 在 [Foundation-Models/Evaluation](../) 中衡量**纯底座模型的预训练外新规则即时内化（Context Learning）**能力，与 [Agent/Evaluation-Benchmark](../../../Agent/Evaluation-Benchmark/) 中测长指令条件遵循的 [AGENTIF](../../../Agent/Evaluation-Benchmark/%5BNeurIPS%202025%20Spotlight%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/) 及测技能注入净收益的 [SkillsBench](../../../Agent/Evaluation-Benchmark/%5BNeurIPS%202026%5D%20SkillsBench%20%28Berkeley-Stanford-CMU%29%20%E2%AD%90/) 形成「上下文学习 × 规则遵循 × 技能复用」三层联动坐标系。
 
 ## 对我们的用处
 

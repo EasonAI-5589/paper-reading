@@ -1,10 +1,10 @@
-# Robotic / Embodied-Agent（具身 Agent：底座、Harness、RSI 与评测）
+# Embodied-AI / Embodied-Agent（具身 Agent：底座、Harness、RSI 与评测）
 
 本目录收录 **具身 Agent** 方向的论文：不再只看「训一个 VLA 输出动作」，而是看**基础模型 + Harness** 怎样在物理世界里规划、调用工具、写代码控制机器人、自我改进，以及这些系统怎样被评测（2026-12-06 新建，共 59 篇，全部为基础收录卡片）。
 
 **为什么单开一个子方向**：2026-09 GPT-6 Astra 发布后，「前沿模型 + 具身 Harness」（Robot-Use Agent，RUA）在 RoboDojo 等榜单上迅速超过 VLA / WAM；同期字节、腾讯、阿里、小米、理想、Google DeepMind 都发布了面向物理世界 Agent 的「具身大脑」。这些工作既不是 VLA 策略本身（[VLA-WM](../VLA-WM/)），也不是推理加速（[VLA-RTC](../VLA-RTC/)），所以单独归档。
 
-**边界**：VLA 策略、视频 / 隐空间世界模型、过程奖励与 RL 训练系统仍进 [VLA-WM](../VLA-WM/)（同批补收的大厂 VLA：[Xiaomi-Robotics-1](../VLA-WM/%5BArxiv%202607.15330%20TR%5D%20Xiaomi-Robotics-1%20%28%E5%B0%8F%E7%B1%B3%29%20%E2%AD%90/)、[Meituan-Robotics-0](../VLA-WM/%5BArxiv%202611.08577%20TR%5D%20Meituan-Robotics-0%20%28%E7%BE%8E%E5%9B%A2%29%20%E2%AD%90/)、[Gemini-Veo-Policy-Eval](../VLA-WM/%5BArxiv%202512.10675%20TR%5D%20Gemini-Veo-Policy-Eval%20%28Google%20DeepMind%29%20%E2%AD%90/)）；通用视频生成底座进 [Agent/Foundation-Models/Video-Generation](../../Foundation-Models/Video-Generation/)；纯数字环境（网页 / 桌面 / 终端）的 Agent 进 [Agent/](../../Agent/) 各子方向。本目录与 [Agent/Harness](../../Agent/Harness/)、[Agent/RSI](../../Agent/RSI/)、[Agent/Tool-Use](../../Agent/Tool-Use/)、[Agent/Memory](../../Agent/Memory/) 是「数字版 ↔ 具身版」的对照关系。
+**边界**：VLA 策略、视频 / 隐空间世界模型、过程奖励与 RL 训练系统仍进 [VLA-WM](../VLA-WM/)（同批补收的大厂 VLA：[Xiaomi-Robotics-1](../VLA-WM/%5BArxiv%202607.15330%20TR%5D%20Xiaomi-Robotics-1%20%28%E5%B0%8F%E7%B1%B3%29%20%E2%AD%90/)、[Meituan-Robotics-0](../VLA-WM/%5BArxiv%202611.08577%20TR%5D%20Meituan-Robotics-0%20%28%E7%BE%8E%E5%9B%A2%29%20%E2%AD%90/)、[Gemini-Veo-Policy-Eval](../VLA-WM/%5BArxiv%202512.10675%20TR%5D%20Gemini-Veo-Policy-Eval%20%28Google%20DeepMind%29%20%E2%AD%90/)）；通用视频生成底座进 [Foundation-Models/Video-Generation](../../Foundation-Models/Video-Generation/)；纯数字环境（网页 / 桌面 / 终端）的 Agent 进 [Agent/](../../Agent/) 各子方向。本目录与 [Agent/Harness](../../Agent/Harness/)、[Agent/RSI](../../Agent/RSI/)、[Agent/Tool-Use](../../Agent/Tool-Use/)、[Agent/Memory](../../Agent/Memory/) 是「数字版 ↔ 具身版」的对照关系。
 
 ## RoboDojo 官方榜快照（2026-12-05）
 
@@ -146,7 +146,7 @@ agentic robots 的地图式综述和从 computer-use 到 robot-use 的统一框�
 
 ## 来源
 
-2026-12-05 / 12-06 用 `opencli arxiv search` 检索 27 组关键词，`opencli hf paper` 取 HF 热度，arXiv HTML 首页核对机构；RoboDojo 榜单见上文说明。首批 34 篇为精选，2026-12-06 按 Eason 要求补收其余 21 篇备选（另 3 篇大厂 VLA 进 VLA-WM）；同日第三批补收刘卓洋（Zhuoyang Liu）一作的 [Agentic-WAM](./%5BArxiv%202610.30136%5D%20Agentic-WAM%20%28Berkeley-NVIDIA-UPenn%29%20%E2%AD%90/) 与 [Survey-Agentic-Robotics-Functional](./%5BArxiv%202611.39572%5D%20Survey-Agentic-Robotics-Functional%20%28%E6%B8%AF%E7%A7%91%E5%A4%A7-MIT-%E5%93%88%E4%BD%9B-Stanford%29%20%E2%AD%90/)（他的其余 VLA / 世界建模论文与 SuperMimic 可微世界模型人形控制系列见 [Robotic/README.md](../README.md) 1b / 1c 节）。
+2026-12-05 / 12-06 用 `opencli arxiv search` 检索 27 组关键词，`opencli hf paper` 取 HF 热度，arXiv HTML 首页核对机构；RoboDojo 榜单见上文说明。首批 34 篇为精选，2026-12-06 按 Eason 要求补收其余 21 篇备选（另 3 篇大厂 VLA 进 VLA-WM）；同日第三批补收刘卓洋（Zhuoyang Liu）一作的 [Agentic-WAM](./%5BArxiv%202610.30136%5D%20Agentic-WAM%20%28Berkeley-NVIDIA-UPenn%29%20%E2%AD%90/) 与 [Survey-Agentic-Robotics-Functional](./%5BArxiv%202611.39572%5D%20Survey-Agentic-Robotics-Functional%20%28%E6%B8%AF%E7%A7%91%E5%A4%A7-MIT-%E5%93%88%E4%BD%9B-Stanford%29%20%E2%AD%90/)（他的其余 VLA / 世界建模论文与 SuperMimic 可微世界模型人形控制系列见 [Embodied-AI/README.md](../README.md) 1b / 1c 节）。
 
 ### 新增基础收录（2026-12-07）
 

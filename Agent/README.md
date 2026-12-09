@@ -1,6 +1,6 @@
 # Agent 主线地图
 
-Agent 是本仓库的核心长期主线之一，与顶层的 [Foundation-Models](../Foundation-Models/)（4 子方向：大厂 LLM/Agentic 底座技术报告及视频/物理世界生成模型）和 [Robotic](../Robotic/) 并列，按 8 个清晰子方向归类。各子方向的篇数和批读深度跑 `python3 scripts/repo_status.py` 现查。
+Agent 是本仓库的核心长期主线之一，与顶层的 [Foundation-Models](../Foundation-Models/)（5 子方向：大厂 LLM/Agentic 底座与架构、视频、物理世界模型、Infra 与底座 Evaluation）和 [Embodied-AI](../Embodied-AI/) 并列，按 8 个清晰子方向归类。各子方向的篇数和批读深度跑 `python3 scripts/repo_status.py` 现查。
 
 ## 子方向（8 个）
 
@@ -13,7 +13,7 @@ Agent 是本仓库的核心长期主线之一，与顶层的 [Foundation-Models]
 | [Tool-Use](./Tool-Use/) | Computer-Use Agent（CUA）、Browser Agent、GUI vs CLI / Shadow API 接口选型、混合接口协同与写边界事务/投机加速 | 通用 Web/CUA 排行榜与混合任务评测进 Evaluation-Benchmark；通用终端/移动端运行时控制流进 Harness |
 | [Evaluation-Benchmark](./Evaluation-Benchmark/) | 通用 Agent 任务与模拟环境基准（Benchmark，含 `SkillsBench`、`SkillsBench-Audit`、`Skill-Uptake-Audit` 与网页/GUI+CLI 混合长程）、评测协议、失败归因与 Harness Tax 审计 | 垂直生医/金融专属基准进 Domain-Agent 对应子目录；纯上下文与运行时框架进 Harness；技能演化/优化/检索系统进 Skills |
 | [Domain-Agent](./Domain-Agent/) | 垂直专业领域 Agent 系统及其专属评测基准，按 `./Bio-Science/`（生医与自然科学发现，含 `NatureBench`）与 `./Finance/`（金融投研决策、Web3 与金融专属基准）二级组织 | 通用 AI 科研文献压缩/工作流进 Harness；通用 Agent 基准进 Evaluation-Benchmark；多智能体市场仿真进 Economic-World-Model |
-| [Economic-World-Model](./Economic-World-Model/) | 经济世界模型（EWM）、多智能体社会/宏观/金融市场仿真、机制共演化与 Sim-to-Real 经济数字孪生 | 单 Agent 金融决策与交易进 Domain-Agent；具身物理世界模型进 [Robotic/VLA-WM](../Robotic/VLA-WM/) 与顶层 [Foundation-Models/World-Model](../Foundation-Models/World-Model/) |
+| [Economic-World-Model](./Economic-World-Model/) | 经济世界模型（EWM）、多智能体社会/宏观/金融市场仿真、机制共演化与 Sim-to-Real 经济数字孪生 | 单 Agent 金融决策与交易进 Domain-Agent；具身物理世界模型进 [Embodied-AI/VLA-WM](../Embodied-AI/VLA-WM/) 与顶层 [Foundation-Models/World-Model](../Foundation-Models/World-Model/) |
 
 一篇论文跨两个子方向时，放进它主要贡献所在的那个，在另一个子方向相关论文的笔记里互相链接。
 
@@ -26,6 +26,11 @@ Agent 是本仓库的核心长期主线之一，与顶层的 [Foundation-Models]
 | `Multi-Agent/` | 通用多智能体协作、分工和通信（面向经济与社会仿真的在 [Economic-World-Model](./Economic-World-Model/)） |
 
 ## 迁移记录
+
+### 2026-12-10 三层架构理顺（合并底座 `Agent/`、增设基模 `Infra/` & `Evaluation/`、`Robotic/` → `Embodied-AI/`）
+
+- [Foundation-Models/](../Foundation-Models/) 内合并 `Foundation-Models/Agent/`（6 篇旗舰 TR）→ `LLM/`（20 篇）；新增 `Infra/`（`FlashQLA`、`DSpark` + 原顶层 `MLLM-Token-Compression/` 迁入的 `Token-Compression/`，共 21 篇）与 `Evaluation/`（从 `Evaluation-Benchmark/` 边界切分迁入无工具循环底座基准 `CL-bench`、`WildTrace`，`Evaluation-Benchmark/` 瘦身为 41 篇纯 Agent 闭环基准与审计）。
+- 顶层 `Robotic/` 重命名为 [Embodied-AI/](../Embodied-AI/)（含 `VLA-WM/`、`VLA-RTC/`、`Embodied-Agent/`）。
 
 ### 2026-12-10 顶层拆分 `Foundation-Models/` 与新建 `Agent/Skills/`
 
@@ -51,7 +56,7 @@ Agent 是本仓库的核心长期主线之一，与顶层的 [Foundation-Models]
 | `Economic-World-Model/` | `Agent/Economic-World-Model/` |
 | `Agent/Skill-Evolution/`（拆分重整） | 升级为 `Agent/RSI/`（45 篇，含 4 篇综述/元审计 + 5 大 RSI 方向）；静态组件解剖 `Demystifying-Autoresearch-Harness` 迁入 `Agent/Harness/` |
 | *(新建)* | `Agent/Foundation-Models/`（大厂架构级论文与技术报告） |
-| `VLA-WM/`、`VLA-RTC/` | 迁入顶层 `Robotic/`（`Robotic/VLA-WM/`、`Robotic/VLA-RTC/`） |
+| `VLA-WM/`、`VLA-RTC/` | 迁入顶层 `Robotic/`（`Robotic/VLA-WM/`、`Robotic/VLA-RTC/`，现 `Embodied-AI/`） |
 
 ### 2026-12-02 首批迁入
 

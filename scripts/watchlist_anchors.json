@@ -2,16 +2,55 @@
   "version": "2026-12-06",
   "description": "L1+L2 arXiv radar anchor config for paper-reading (Domestic 5+1 + Foreign 7 labs + cross-institution teams)",
   "groups": {
-    "domestic": ["tencent", "bytedance-seed", "alibaba", "kimi", "deepseek", "ant"],
-    "foreign": ["google", "microsoft", "meta", "sakana", "nvidia", "openai", "anthropic"],
-    "arxiv-core": [
-      "google", "microsoft", "meta", "sakana", "nvidia",
-      "tencent", "bytedance-seed", "alibaba", "kimi", "deepseek", "ant"
+    "domestic": [
+      "tencent",
+      "bytedance-seed",
+      "alibaba",
+      "kimi",
+      "deepseek",
+      "ant"
     ],
-    "teams": ["tencent/tencent-hy-frontier", "bytedance-seed/seed-l2-agent-rl", "terminal-bench"],
+    "foreign": [
+      "google",
+      "microsoft",
+      "meta",
+      "sakana",
+      "nvidia",
+      "openai",
+      "anthropic"
+    ],
+    "arxiv-core": [
+      "google",
+      "microsoft",
+      "meta",
+      "sakana",
+      "nvidia",
+      "tencent",
+      "bytedance-seed",
+      "alibaba",
+      "kimi",
+      "deepseek",
+      "ant"
+    ],
+    "teams": [
+      "tencent/tencent-hy-frontier",
+      "bytedance-seed/seed-l2-agent-rl",
+      "terminal-bench"
+    ],
     "all": [
-      "google", "microsoft", "meta", "sakana", "nvidia", "openai", "anthropic",
-      "tencent", "bytedance-seed", "alibaba", "kimi", "deepseek", "ant",
+      "google",
+      "microsoft",
+      "meta",
+      "sakana",
+      "nvidia",
+      "openai",
+      "anthropic",
+      "tencent",
+      "bytedance-seed",
+      "alibaba",
+      "kimi",
+      "deepseek",
+      "ant",
       "terminal-bench"
     ]
   },
@@ -42,9 +81,17 @@
         {
           "id": "google-cloud-harness",
           "label": "Google Cloud AI (Harness / RSI / Skills)",
-          "repo_dirs": ["Agent/RSI", "Agent/Harness"],
+          "repo_dirs": [
+            "Agent/RSI",
+            "Agent/Harness"
+          ],
           "query": "(au:\"Chen-Yu Lee\" OR au:\"Tomas Pfister\" OR au:\"Yanfei Chen\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG)",
-          "author_match_any": ["Chen-Yu Lee", "Tomas Pfister", "Yanfei Chen", "Rujun Han"],
+          "author_match_any": [
+            "Chen-Yu Lee",
+            "Tomas Pfister",
+            "Yanfei Chen",
+            "Rujun Han"
+          ],
           "exclude_any_keywords": [
             "waveguide",
             "atomic mirror",
@@ -57,9 +104,15 @@
         {
           "id": "google-research-memory",
           "label": "Google Research (Memory / Titans / TTT)",
-          "repo_dirs": ["Agent/Memory", "Agent/Foundation-Models"],
+          "repo_dirs": [
+            "Agent/Memory",
+            "Foundation-Models"
+          ],
           "query": "(au:\"Ali Behrouz\" OR au:\"Vahab Mirrokni\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG)",
-          "author_match_any": ["Ali Behrouz", "Vahab Mirrokni"],
+          "author_match_any": [
+            "Ali Behrouz",
+            "Vahab Mirrokni"
+          ],
           "require_any_keywords": [
             "memory",
             "titan",
@@ -87,16 +140,31 @@
         {
           "id": "gdm-code-evolve",
           "label": "Google DeepMind (Code & Algorithm Evolution)",
-          "repo_dirs": ["Agent/RSI", "Agent/Evaluation-Benchmark"],
+          "repo_dirs": [
+            "Agent/RSI",
+            "Agent/Evaluation-Benchmark"
+          ],
           "query": "(au:\"Matej Balog\" OR au:\"Bernardino Romera-Paredes\" OR au:\"Pushmeet Kohli\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.SE OR cat:cs.DS)",
-          "author_match_any": ["Matej Balog", "Bernardino Romera-Paredes", "Pushmeet Kohli"]
+          "author_match_any": [
+            "Matej Balog",
+            "Bernardino Romera-Paredes",
+            "Pushmeet Kohli"
+          ]
         },
         {
           "id": "gdm-bayesian-harness",
           "label": "Google DeepMind (Harness & Bayesian Agents)",
-          "repo_dirs": ["Agent/RSI", "Agent/Harness"],
+          "repo_dirs": [
+            "Agent/RSI",
+            "Agent/Harness"
+          ],
           "query": "(au:\"Kevin P. Murphy\" OR au:\"Kevin Murphy\" OR au:\"Xinghua Lou\" OR au:\"Miguel Lazaro-Gredilla\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.CL)",
-          "author_match_any": ["Kevin P. Murphy", "Kevin Murphy", "Xinghua Lou", "Miguel Lazaro-Gredilla"],
+          "author_match_any": [
+            "Kevin P. Murphy",
+            "Kevin Murphy",
+            "Xinghua Lou",
+            "Miguel Lazaro-Gredilla"
+          ],
           "exclude_any_keywords": [
             "clinical notes",
             "health system",
@@ -107,9 +175,19 @@
         {
           "id": "gdm-reasoning-agent",
           "label": "Google DeepMind (Reasoning / Math / Coding Agents)",
-          "repo_dirs": ["Agent/RSI", "Agent/Foundation-Models", "Agent/Evaluation-Benchmark"],
+          "repo_dirs": [
+            "Agent/RSI",
+            "Foundation-Models",
+            "Agent/Evaluation-Benchmark"
+          ],
           "query": "(au:\"Denny Zhou\" OR au:\"Adams Wei Yu\" OR (au:\"Thang Luong\" AND au:\"Quoc V. Le\") OR (au:\"Xinyun Chen\" AND (all:LLM OR all:Gemini OR all:agent OR all:reasoning))) AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG)",
-          "author_match_any": ["Denny Zhou", "Xinyun Chen", "Adams Wei Yu", "Thang Luong", "Quoc V. Le"],
+          "author_match_any": [
+            "Denny Zhou",
+            "Xinyun Chen",
+            "Adams Wei Yu",
+            "Thang Luong",
+            "Quoc V. Le"
+          ],
           "require_any_keywords": [
             "agent",
             "reason",
@@ -142,7 +220,12 @@
       "name": "Microsoft Research (MSRA / MSR)",
       "region": "foreign",
       "tier": "core",
-      "l1_leaders": ["Peter Lee", "Lidong Zhou", "Chong Luo", "Jianfeng Gao"],
+      "l1_leaders": [
+        "Peter Lee",
+        "Lidong Zhou",
+        "Chong Luo",
+        "Jianfeng Gao"
+      ],
       "non_arxiv_channels": [
         {
           "name": "Microsoft Research Blog",
@@ -153,16 +236,28 @@
         {
           "id": "msr-harness-opt",
           "label": "MSRA (Minimal Harness / AgentOpt)",
-          "repo_dirs": ["Agent/Harness", "Agent/RSI"],
+          "repo_dirs": [
+            "Agent/Harness",
+            "Agent/RSI"
+          ],
           "query": "(au:\"Chong Luo\" OR au:\"Yuqing Yang\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
-          "author_match_any": ["Chong Luo", "Yuqing Yang"]
+          "author_match_any": [
+            "Chong Luo",
+            "Yuqing Yang"
+          ]
         },
         {
           "id": "msr-research-agent",
           "label": "MSR (Persistent Research & Memory Agents)",
-          "repo_dirs": ["Agent/Domain-Agent", "Agent/RSI", "Agent/Memory"],
+          "repo_dirs": [
+            "Agent/Domain-Agent",
+            "Agent/RSI",
+            "Agent/Memory"
+          ],
           "query": "au:\"Jianfeng Gao\" AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG)",
-          "author_match_any": ["Jianfeng Gao"],
+          "author_match_any": [
+            "Jianfeng Gao"
+          ],
           "require_any_keywords": [
             "agent",
             "harness",
@@ -181,7 +276,11 @@
       "name": "Meta FAIR",
       "region": "foreign",
       "tier": "core",
-      "l1_leaders": ["Joelle Pineau", "Jakob Foerster", "Yuandong Tian"],
+      "l1_leaders": [
+        "Joelle Pineau",
+        "Jakob Foerster",
+        "Yuandong Tian"
+      ],
       "non_arxiv_channels": [
         {
           "name": "Meta AI / FAIR Research",
@@ -192,9 +291,18 @@
         {
           "id": "meta-fair-agent-rsi",
           "label": "Meta FAIR (Self-Modifying Agents / RLVR / Continual Harness)",
-          "repo_dirs": ["Agent/RSI", "Agent/Harness", "Agent/Foundation-Models"],
+          "repo_dirs": [
+            "Agent/RSI",
+            "Agent/Harness",
+            "Foundation-Models"
+          ],
           "query": "(au:\"Jakob Foerster\" OR au:\"Yuandong Tian\" OR au:\"Jason Weston\" OR au:\"Bailin Wang\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
-          "author_match_any": ["Jakob Foerster", "Yuandong Tian", "Jason Weston", "Bailin Wang"]
+          "author_match_any": [
+            "Jakob Foerster",
+            "Yuandong Tian",
+            "Jason Weston",
+            "Bailin Wang"
+          ]
         }
       ]
     },
@@ -203,7 +311,11 @@
       "name": "Sakana AI",
       "region": "foreign",
       "tier": "core",
-      "l1_leaders": ["David Ha", "Llion Jones", "Jeff Clune"],
+      "l1_leaders": [
+        "David Ha",
+        "Llion Jones",
+        "Jeff Clune"
+      ],
       "non_arxiv_channels": [
         {
           "name": "Sakana AI Blog",
@@ -214,9 +326,16 @@
         {
           "id": "sakana-rsi",
           "label": "Sakana AI (Open-Ended Evolution / Self-Evolving Agents)",
-          "repo_dirs": ["Agent/RSI", "Agent/Domain-Agent"],
+          "repo_dirs": [
+            "Agent/RSI",
+            "Agent/Domain-Agent"
+          ],
           "query": "(au:\"Robert Tjarko Lange\" OR au:\"Jeff Clune\" OR au:\"David Ha\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.NE OR cat:cs.CL OR cat:cs.SE)",
-          "author_match_any": ["Robert Tjarko Lange", "Jeff Clune", "David Ha"]
+          "author_match_any": [
+            "Robert Tjarko Lange",
+            "Jeff Clune",
+            "David Ha"
+          ]
         }
       ]
     },
@@ -225,7 +344,12 @@
       "name": "NVIDIA Research",
       "region": "foreign",
       "tier": "core",
-      "l1_leaders": ["Bill Dally", "Sanja Fidler", "Song Han", "Yejin Choi"],
+      "l1_leaders": [
+        "Bill Dally",
+        "Sanja Fidler",
+        "Song Han",
+        "Yejin Choi"
+      ],
       "non_arxiv_channels": [
         {
           "name": "NVIDIA Research / GEAR",
@@ -236,9 +360,17 @@
         {
           "id": "nvidia-ttt-infra",
           "label": "NVIDIA (TTT / Context & Efficiency Infra)",
-          "repo_dirs": ["Agent/Memory", "Agent/Harness", "MLLM-Token-Compression"],
+          "repo_dirs": [
+            "Agent/Memory",
+            "Agent/Harness",
+            "Foundation-Models/Infra"
+          ],
           "query": "((au:\"Yu Sun\" AND (all:\"test-time\" OR all:TTT OR all:\"discover\")) OR au:\"Song Han\" OR au:\"Yejin Choi\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.CV)",
-          "author_match_any": ["Yu Sun", "Song Han", "Yejin Choi"],
+          "author_match_any": [
+            "Yu Sun",
+            "Song Han",
+            "Yejin Choi"
+          ],
           "require_any_keywords": [
             "test-time",
             "ttt",
@@ -257,9 +389,16 @@
         {
           "id": "nvidia-physical-ai",
           "label": "NVIDIA (Physical AI / Embodied Harness & World Models)",
-          "repo_dirs": ["Robotic/VLA-WM", "Robotic/VLA-RTC"],
+          "repo_dirs": [
+            "Embodied-AI/VLA-WM",
+            "Embodied-AI/VLA-RTC"
+          ],
           "query": "(au:\"Linxi Fan\" OR au:\"Jim Fan\" OR au:\"Marco Pavone\") AND (cat:cs.RO OR cat:cs.AI OR cat:cs.LG OR cat:cs.CV)",
-          "author_match_any": ["Linxi Fan", "Jim Fan", "Marco Pavone"],
+          "author_match_any": [
+            "Linxi Fan",
+            "Jim Fan",
+            "Marco Pavone"
+          ],
           "require_any_keywords": [
             "agent",
             "harness",
@@ -279,7 +418,10 @@
       "name": "OpenAI",
       "region": "foreign",
       "tier": "blog-eval",
-      "l1_leaders": ["Jakub Pachocki", "Mark Chen"],
+      "l1_leaders": [
+        "Jakub Pachocki",
+        "Mark Chen"
+      ],
       "non_arxiv_channels": [
         {
           "name": "OpenAI Research Index (主看博客与 Benchmarks)",
@@ -294,9 +436,14 @@
         {
           "id": "openai-arxiv",
           "label": "OpenAI (arXiv Collective Releases & Evals)",
-          "repo_dirs": ["Agent/Evaluation-Benchmark", "Agent/Foundation-Models"],
+          "repo_dirs": [
+            "Agent/Evaluation-Benchmark",
+            "Foundation-Models"
+          ],
           "query": "au:\"OpenAI\" AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
-          "author_match_any": ["OpenAI"]
+          "author_match_any": [
+            "OpenAI"
+          ]
         }
       ]
     },
@@ -305,7 +452,12 @@
       "name": "Anthropic",
       "region": "foreign",
       "tier": "blog-eval",
-      "l1_leaders": ["Jared Kaplan", "Sam McCandlish", "Boris Cherny", "Barry Zhang"],
+      "l1_leaders": [
+        "Jared Kaplan",
+        "Sam McCandlish",
+        "Boris Cherny",
+        "Barry Zhang"
+      ],
       "non_arxiv_channels": [
         {
           "name": "Anthropic Engineering Blog (主看 Harness / Claude Code / Skills)",
@@ -320,9 +472,17 @@
         {
           "id": "anthropic-arxiv",
           "label": "Anthropic (arXiv Safety / Alignment / Interpretability)",
-          "repo_dirs": ["Agent/Harness", "Agent/Evaluation-Benchmark", "Agent/Foundation-Models"],
+          "repo_dirs": [
+            "Agent/Harness",
+            "Agent/Evaluation-Benchmark",
+            "Foundation-Models"
+          ],
           "query": "(au:\"Anthropic\" OR au:\"Ethan Perez\" OR au:\"Evan Hubinger\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG)",
-          "author_match_any": ["Anthropic", "Ethan Perez", "Evan Hubinger"]
+          "author_match_any": [
+            "Anthropic",
+            "Ethan Perez",
+            "Evan Hubinger"
+          ]
         }
       ]
     },
@@ -331,7 +491,13 @@
       "name": "Tencent (混元 / HY Frontier / AGI)",
       "region": "domestic",
       "tier": "core",
-      "l1_leaders": ["姚顺雨 (Shunyu Yao)", "田永龙 (Yonglong Tian)", "密海涛 (Haitao Mi)", "Leowei Liang", "冯佳时 (Jiashi Feng)"],
+      "l1_leaders": [
+        "姚顺雨 (Shunyu Yao)",
+        "田永龙 (Yonglong Tian)",
+        "密海涛 (Haitao Mi)",
+        "Leowei Liang",
+        "冯佳时 (Jiashi Feng)"
+      ],
       "non_arxiv_channels": [
         {
           "name": "Tencent Hunyuan GitHub",
@@ -342,9 +508,15 @@
         {
           "id": "tencent-shunyu-yao",
           "label": "Tencent (姚顺雨 Shunyu Yao 亲署)",
-          "repo_dirs": ["Agent/Evaluation-Benchmark", "Agent/Foundation-Models", "Agent/Harness"],
+          "repo_dirs": [
+            "Agent/Evaluation-Benchmark",
+            "Foundation-Models",
+            "Agent/Harness"
+          ],
           "query": "au:\"Shunyu Yao\" AND (cat:cs.CL OR cat:cs.AI OR cat:cs.LG)",
-          "author_match_any": ["Shunyu Yao"],
+          "author_match_any": [
+            "Shunyu Yao"
+          ],
           "require_any_keywords": [
             "context",
             "language model",
@@ -366,16 +538,30 @@
         {
           "id": "tencent-hy-frontier",
           "label": "Tencent HY LLM Frontier (密海涛 & Leowei Liang)",
-          "repo_dirs": ["Agent/RSI", "Agent/Evaluation-Benchmark"],
+          "repo_dirs": [
+            "Agent/RSI",
+            "Agent/Evaluation-Benchmark"
+          ],
           "query": "(au:\"Haitao Mi\" OR au:\"Leowei Liang\" OR au:\"Leoweiliang\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
-          "author_match_any": ["Haitao Mi", "Leowei Liang", "Leoweiliang"]
+          "author_match_any": [
+            "Haitao Mi",
+            "Leowei Liang",
+            "Leoweiliang"
+          ]
         },
         {
           "id": "tencent-multimodal-agi",
           "label": "Tencent Hunyuan / AGI (田永龙 / 冯佳时)",
-          "repo_dirs": ["Agent/Foundation-Models", "Agent/Harness", "Agent/Memory"],
+          "repo_dirs": [
+            "Foundation-Models",
+            "Agent/Harness",
+            "Agent/Memory"
+          ],
           "query": "(au:\"Yonglong Tian\" OR au:\"Jiashi Feng\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.CV OR cat:cs.LG)",
-          "author_match_any": ["Yonglong Tian", "Jiashi Feng"],
+          "author_match_any": [
+            "Yonglong Tian",
+            "Jiashi Feng"
+          ],
           "require_any_keywords": [
             "multimodal",
             "vlm",
@@ -398,7 +584,14 @@
       "name": "ByteDance Seed (Seed / Seed Edge)",
       "region": "domestic",
       "tier": "core",
-      "l1_leaders": ["吴永辉 (Yonghui Wu)", "朱文佳", "郭达雅 (Daya Guo)", "唐晟宇", "秦禹嘉 (Yujia Qin)", "王明轩"],
+      "l1_leaders": [
+        "吴永辉 (Yonghui Wu)",
+        "朱文佳",
+        "郭达雅 (Daya Guo)",
+        "唐晟宇",
+        "秦禹嘉 (Yujia Qin)",
+        "王明轩"
+      ],
       "non_arxiv_channels": [
         {
           "name": "ByteDance Seed Official",
@@ -409,16 +602,33 @@
         {
           "id": "seed-corporate",
           "label": "ByteDance Seed & Seedance (Model Cards & Flagship Reports)",
-          "repo_dirs": ["Agent/Foundation-Models"],
+          "repo_dirs": [
+            "Foundation-Models"
+          ],
           "query": "au:\"Bytedance Seed\" OR au:\"ByteDance Seed\" OR au:\"Team Seedance\"",
-          "author_match_any": ["Bytedance Seed", "ByteDance Seed", "Team Seedance"]
+          "author_match_any": [
+            "Bytedance Seed",
+            "ByteDance Seed",
+            "Team Seedance"
+          ]
         },
         {
           "id": "seed-l2-agent-rl",
           "label": "ByteDance Seed L2 (Agent / RL / Memory / Benchmarks)",
-          "repo_dirs": ["Agent/Evaluation-Benchmark", "Agent/Harness", "Agent/Memory", "Agent/RSI"],
+          "repo_dirs": [
+            "Agent/Evaluation-Benchmark",
+            "Agent/Harness",
+            "Agent/Memory",
+            "Agent/RSI"
+          ],
           "query": "(au:\"Daya Guo\" OR au:\"Yujia Qin\" OR au:\"Jiecao Chen\" OR au:\"Ge Zhang\" OR au:\"Mingxuan Wang\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
-          "author_match_any": ["Daya Guo", "Yujia Qin", "Jiecao Chen", "Ge Zhang", "Mingxuan Wang"],
+          "author_match_any": [
+            "Daya Guo",
+            "Yujia Qin",
+            "Jiecao Chen",
+            "Ge Zhang",
+            "Mingxuan Wang"
+          ],
           "require_any_keywords": [
             "agent",
             "harness",
@@ -444,7 +654,12 @@
       "name": "Alibaba (Qwen / 通义实验室)",
       "region": "domestic",
       "tier": "core",
-      "l1_leaders": ["周靖人 (Jingren Zhou)", "刘大一恒 (Dayiheng Liu)", "蒋勇 (Yong Jiang)", "Fei Huang"],
+      "l1_leaders": [
+        "周靖人 (Jingren Zhou)",
+        "刘大一恒 (Dayiheng Liu)",
+        "蒋勇 (Yong Jiang)",
+        "Fei Huang"
+      ],
       "non_arxiv_channels": [
         {
           "name": "Qwen Blog & GitHub",
@@ -455,16 +670,33 @@
         {
           "id": "alibaba-qwen",
           "label": "Qwen LLM & Post-Training (刘大一恒 / Bowen Yu)",
-          "repo_dirs": ["Agent/Foundation-Models", "Agent/RSI"],
+          "repo_dirs": [
+            "Foundation-Models",
+            "Agent/RSI"
+          ],
           "query": "(au:\"Dayiheng Liu\" OR au:\"Bowen Yu\" OR au:\"Binyuan Hui\" OR au:\"Qwen Team\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG)",
-          "author_match_any": ["Dayiheng Liu", "Bowen Yu", "Binyuan Hui", "Qwen Team"]
+          "author_match_any": [
+            "Dayiheng Liu",
+            "Bowen Yu",
+            "Binyuan Hui",
+            "Qwen Team"
+          ]
         },
         {
           "id": "alibaba-tongyi-agent",
           "label": "Tongyi Lab (DeepResearch / Memory / HarnessRL)",
-          "repo_dirs": ["Agent/RSI", "Agent/Evaluation-Benchmark", "Agent/Memory"],
+          "repo_dirs": [
+            "Agent/RSI",
+            "Agent/Evaluation-Benchmark",
+            "Agent/Memory"
+          ],
           "query": "((au:\"Yong Jiang\" AND (au:\"Fei Huang\" OR au:\"Pengjun Xie\")) OR all:\"Tongyi DeepResearch\" OR all:\"Alibaba Token Hub\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG)",
-          "exclude_any_keywords": ["chlorophyll", "lake", "ocean", "marine"]
+          "exclude_any_keywords": [
+            "chlorophyll",
+            "lake",
+            "ocean",
+            "marine"
+          ]
         }
       ]
     },
@@ -473,7 +705,11 @@
       "name": "Kimi (Moonshot AI)",
       "region": "domestic",
       "tier": "core",
-      "l1_leaders": ["杨植麟 (Zhilin Yang)", "苏剑林 (Jianlin Su)", "周昕宇"],
+      "l1_leaders": [
+        "杨植麟 (Zhilin Yang)",
+        "苏剑林 (Jianlin Su)",
+        "周昕宇"
+      ],
       "non_arxiv_channels": [
         {
           "name": "Moonshot AI / Kimi GitHub",
@@ -484,9 +720,16 @@
         {
           "id": "kimi-core",
           "label": "Kimi Team (Model Architecture / Agent Swarm / Attention)",
-          "repo_dirs": ["Agent/Foundation-Models", "Agent/Harness"],
+          "repo_dirs": [
+            "Foundation-Models",
+            "Agent/Harness"
+          ],
           "query": "au:\"Kimi Team\" OR ((au:\"Jianlin Su\" OR au:\"Zhilin Yang\") AND (cat:cs.CL OR cat:cs.LG OR cat:cs.AI))",
-          "author_match_any": ["Kimi Team", "Jianlin Su", "Zhilin Yang"]
+          "author_match_any": [
+            "Kimi Team",
+            "Jianlin Su",
+            "Zhilin Yang"
+          ]
         }
       ]
     },
@@ -495,7 +738,12 @@
       "name": "DeepSeek (深度求索)",
       "region": "domestic",
       "tier": "core",
-      "l1_leaders": ["梁文锋 (Wenfeng Liang)", "Damai Dai", "Zhenda Xie", "Huazuo Gao"],
+      "l1_leaders": [
+        "梁文锋 (Wenfeng Liang)",
+        "Damai Dai",
+        "Zhenda Xie",
+        "Huazuo Gao"
+      ],
       "non_arxiv_channels": [
         {
           "name": "DeepSeek GitHub",
@@ -506,9 +754,17 @@
         {
           "id": "deepseek-core",
           "label": "DeepSeek-AI (Architecture / Sparse Attention / RL Infra)",
-          "repo_dirs": ["Agent/Foundation-Models", "Agent/RSI"],
+          "repo_dirs": [
+            "Foundation-Models",
+            "Agent/RSI"
+          ],
           "query": "au:\"DeepSeek-AI\" OR ((au:\"Damai Dai\" OR au:\"Zhenda Xie\" OR au:\"Huazuo Gao\") AND (cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND (all:DeepSeek OR all:MoE OR all:KV OR all:hyper-connections))",
-          "author_match_any": ["DeepSeek-AI", "Damai Dai", "Zhenda Xie", "Huazuo Gao"]
+          "author_match_any": [
+            "DeepSeek-AI",
+            "Damai Dai",
+            "Zhenda Xie",
+            "Huazuo Gao"
+          ]
         }
       ]
     },
@@ -517,7 +773,11 @@
       "name": "Ant Group (蚂蚁 InclusionAI · 观察)",
       "region": "domestic",
       "tier": "watch",
-      "l1_leaders": ["InclusionAI", "吴翼 (Yi Wu · AReaL)", "庄晨毅 (Chenyi Zhuang · AWorld)"],
+      "l1_leaders": [
+        "InclusionAI",
+        "吴翼 (Yi Wu · AReaL)",
+        "庄晨毅 (Chenyi Zhuang · AWorld)"
+      ],
       "non_arxiv_channels": [
         {
           "name": "InclusionAI & AReaL GitHub",
@@ -532,15 +792,23 @@
         {
           "id": "ant-ling-aworld",
           "label": "Ant InclusionAI (Ling / Ring / AWorld)",
-          "repo_dirs": ["Agent/Foundation-Models", "Agent/RSI"],
+          "repo_dirs": [
+            "Foundation-Models",
+            "Agent/RSI"
+          ],
           "query": "au:\"Ling Team\" OR all:\"InclusionAI\" OR (au:\"Chenyi Zhuang\" AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG))"
         },
         {
           "id": "ant-areal",
           "label": "Ant RL Lab (AReaL / Agentic RL Infra)",
-          "repo_dirs": ["Agent/RSI", "Agent/Harness"],
+          "repo_dirs": [
+            "Agent/RSI",
+            "Agent/Harness"
+          ],
           "query": "au:\"Yi Wu\" AND (all:\"AReaL\" OR all:\"InclusionAI\" OR all:\"Code-to-Harness\" OR all:\"agentic\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.CL)",
-          "author_match_any": ["Yi Wu"]
+          "author_match_any": [
+            "Yi Wu"
+          ]
         }
       ]
     },
@@ -549,7 +817,13 @@
       "name": "Terminal-Bench / Harbor 团队 (Stanford × Laude Institute)",
       "region": "foreign",
       "tier": "team",
-      "l1_leaders": ["Mike A. Merrill", "Alexander G. Shaw", "Ryan Marten", "Ludwig Schmidt", "Andy Konwinski"],
+      "l1_leaders": [
+        "Mike A. Merrill",
+        "Alexander G. Shaw",
+        "Ryan Marten",
+        "Ludwig Schmidt",
+        "Andy Konwinski"
+      ],
       "non_arxiv_channels": [
         {
           "name": "Harbor GitHub (harbor-framework)",
@@ -564,18 +838,46 @@
         {
           "id": "tb-core",
           "label": "Terminal-Bench 核心作者 (Merrill & Shaw & Marten)",
-          "repo_dirs": ["Agent/Evaluation-Benchmark", "Agent/Harness"],
+          "repo_dirs": [
+            "Agent/Evaluation-Benchmark",
+            "Agent/Harness"
+          ],
           "query": "(au:\"Mike A. Merrill\" OR au:\"Mike Merrill\" OR au:\"Alexander G. Shaw\" OR au:\"Alex Shaw\" OR au:\"Ryan Marten\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
-          "author_match_any": ["Mike A. Merrill", "Mike Merrill", "Alexander G. Shaw", "Alex Shaw", "Ryan Marten"],
-          "require_any_keywords": ["agent", "benchmark", "terminal", "harbor", "terminus", "evaluation", "environment"]
+          "author_match_any": [
+            "Mike A. Merrill",
+            "Mike Merrill",
+            "Alexander G. Shaw",
+            "Alex Shaw",
+            "Ryan Marten"
+          ],
+          "require_any_keywords": [
+            "agent",
+            "benchmark",
+            "terminal",
+            "harbor",
+            "terminus",
+            "evaluation",
+            "environment"
+          ]
         },
         {
           "id": "tb-advisors",
           "label": "Terminal-Bench 带队与 Laude (Ludwig Schmidt & Andy Konwinski)",
-          "repo_dirs": ["Agent/Evaluation-Benchmark", "Agent/RSI"],
+          "repo_dirs": [
+            "Agent/Evaluation-Benchmark",
+            "Agent/RSI"
+          ],
           "query": "(au:\"Ludwig Schmidt\" OR au:\"Andy Konwinski\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE) AND (all:agent OR all:agents OR all:agentic OR all:terminal OR all:harbor)",
-          "author_match_any": ["Ludwig Schmidt", "Andy Konwinski"],
-          "require_any_keywords": ["agent", "terminal", "harbor", "terminus"]
+          "author_match_any": [
+            "Ludwig Schmidt",
+            "Andy Konwinski"
+          ],
+          "require_any_keywords": [
+            "agent",
+            "terminal",
+            "harbor",
+            "terminus"
+          ]
         }
       ]
     }

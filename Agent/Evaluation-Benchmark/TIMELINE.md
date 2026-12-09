@@ -61,7 +61,7 @@
 ### 6. 字节跳动 Seed & 腾讯混元前沿基准（8 篇）
 - **2025-08** [WideSearch](./%5BArxiv%202508.07999%5D%20WideSearch%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/)（**ByteDance Seed**，`arXiv:2508.07999`）— 200 道中英双语宽规模原子信息收集与整表验真基准（SOTA 整表成功率仅 `0–5%` vs 人类近 `100%`）
 - **2025-12** [NL2Repo-Bench](./%5BICML%202026%5D%20NL2Repo-Bench%20%28%E5%AD%97%E8%8A%82Seed-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/)（**ByteDance Seed** / PKU / M-A-P，ICML 2026，`arXiv:2512.12730`）— 单份 ~18.8K tokens 需求文档从零生成 104 个可运行 Python 仓库（榜首仅 `40.2%`，暴露测试上界仅 `59.4%`）
-- **2026-02** [CL-bench](./%5BArxiv%202602.03587%5D%20CL-bench%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E5%A4%8D%E6%97%A6%29%20%E2%AD%90/)（**Tencent Hunyuan** × 复旦 NLP，姚顺雨参与，`arXiv:2602.03587`，续作 `CL-bench Life` `2604.27043`）— 剥离预训练记忆评测从上下文即时学习新规则/新知识的能力（1,899 题 / 31,607 Rubric，前沿均值仅 `17.2%`）
+- **2026-02** [CL-bench](../../Foundation-Models/Evaluation/%5BArxiv%202602.03587%5D%20CL-bench%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E5%A4%8D%E6%97%A6%29%20%E2%AD%90/)（**Tencent Hunyuan** × 复旦 NLP，姚顺雨参与，`arXiv:2602.03587`，续作 `CL-bench Life` `2604.27043`）— 剥离预训练记忆评测从上下文即时学习新规则/新知识的能力（1,899 题 / 31,607 Rubric，前沿均值仅 `17.2%`）
 - **2026-06** [PhoneHarness](../Harness/%5BArxiv%202606.14832%5D%20PhoneHarness%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/)（**Tencent Hunyuan**，胡瀚主导，`arXiv:2606.14832`）— 移动端 GUI + 设备端 CLI + MCP 工具混合动作 Harness 与副作用可审计基准
 - **2026-07** [EdgeBench](./%5BArxiv%202607.05155%5D%20EdgeBench%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/)（**ByteDance Seed**，`arXiv:2607.05155`）— 134 题 $\ge 12$ 小时真实科研/SWE/数学/游戏环境持续学习基准（~38,000 小时交互测出 log-sigmoid 扩展律）
 - **2026-09** [HarnessDev](./%5BArxiv%202609.01437%5D%20HarnessDev%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/)（**ByteDance Seed** × SUTD × Georgia Tech，`arXiv:2609.01437`）— 反向评测模型从极简种子自建（Creation）与迭代演化（Evolution）自身可运行 Harness 的能力（2,207 题）
@@ -84,7 +84,7 @@
 
 ## 全部文献时间线（共 77 篇）
 
-> 说明：凡本仓库 `Agent/Evaluation-Benchmark/`（含跨目录归入 `Domain-Agent/` 与 `Harness/`）已建档并收入本时间线的全部 **44 篇**带本地档案条目均在标题后附本地相对链接（`本地通读` = 11 篇全文/全图精读；`本地卡片` = 33 篇结构化收录卡片）。
+> 说明：凡本仓库 `Agent/Evaluation-Benchmark/`（含跨目录归入 `Domain-Agent/`、`Harness/` 与 `Foundation-Models/Evaluation/`）已建档并收入本时间线的全部 **44 篇**带本地档案条目均在标题后附本地相对链接（`本地通读` = 11 篇全文/全图精读；`本地卡片` = 33 篇结构化收录卡片）。
 
 ### 2023–2024 年（7 篇）
 
@@ -129,7 +129,7 @@
 | 2026-01-26 | ⭐ [DeepPlanning](./%5BArxiv%202601.18137%5D%20DeepPlanning%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)（[本地卡片](./%5BArxiv%202601.18137%5D%20DeepPlanning%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)） | Qwen Team, Alibaba | 办公、金融与长程任务 | 离线数据库沙盒评测主动取数、隐式环境约束与全局预算/时空优化（240 题）；榜首 `GPT-5.2-high` 局部 85 分但整案通过仅 `44.6%`。 |
 | 2026-01-28 | [AgentIF-OneDay](https://arxiv.org/abs/2601.20613)（交叉：收录于 [AgentIF](./%5BNeurIPS%202025%20Spotlight%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/)） | xbench 团队 | 办公、金融与长程任务 | 104 道日常多附件任务与 767 条正负 Rubric；`Manus 0.645 / Genspark 0.635 / ChatGPT-Agent 0.626` 持平，共同卡在从附件反推隐式规则。 |
 | 2026-01-28 | ⭐ [DeepSearchQA](./%5BArxiv%202601.20975%5D%20DeepSearchQA%20%28DeepMind%29%20%E2%AD%90/)（[本地卡片](./%5BArxiv%202601.20975%5D%20DeepSearchQA%20%28DeepMind%29%20%E2%AD%90/)） | Google DeepMind / Search / Kaggle | 办公、金融与长程任务 | 900 道 17 领域多跳集合召回题，设“夹带冗余（对冲）”独立分桶；榜首 F1 `81.9` 但严格全对仅 `66.1%`，受困 Excel 盲区与停搜准度。 |
-| 2026-02-03 | ⭐ [CL-bench](./%5BArxiv%202602.03587%5D%20CL-bench%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E5%A4%8D%E6%97%A6%29%20%E2%AD%90/)（另见 [CL-bench Life](https://arxiv.org/abs/2604.27043)，[本地卡片](./%5BArxiv%202602.03587%5D%20CL-bench%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E5%A4%8D%E6%97%A6%29%20%E2%AD%90/)） | Tencent Hunyuan × 复旦 NLP（Shihan Dou ... 姚顺雨等） | 技能与持续学习基准 | 剥离预训练记忆测从陌生复杂上下文当场学新规则/新知识（500 上下文、1,899 题、31,607 Rubric），前沿模型平均仅 `17.2%`（最高 `23.7%`）。 |
+| 2026-02-03 | ⭐ [CL-bench](../../Foundation-Models/Evaluation/%5BArxiv%202602.03587%5D%20CL-bench%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E5%A4%8D%E6%97%A6%29%20%E2%AD%90/)（另见 [CL-bench Life](https://arxiv.org/abs/2604.27043)，[本地卡片](../../Foundation-Models/Evaluation/%5BArxiv%202602.03587%5D%20CL-bench%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E5%A4%8D%E6%97%A6%29%20%E2%AD%90/)） | Tencent Hunyuan × 复旦 NLP（Shihan Dou ... 姚顺雨等） | 技能与持续学习基准 | 剥离预训练记忆测从陌生复杂上下文当场学新规则/新知识（500 上下文、1,899 题、31,607 Rubric），前沿模型平均仅 `17.2%`（最高 `23.7%`）。 |
 | 2026-02-10 | ⭐ [EcoGym](./%5BNeurIPS%202026%5D%20EcoGym%20%28OPPO%29%20%E2%9C%85/)（NeurIPS 2026，[本地通读](./%5BNeurIPS%202026%5D%20EcoGym%20%28OPPO%29%20%E2%9C%85/)） | OPPO AI Agent Team | 办公、金融与长程任务 | 统一 POMDP 三经济沙盒（Vending/Freelance/Operation）365 天千步连续决策；`Gemini-3-Pro` 赢前两项而 `Claude-Sonnet-4.5` 统治 Operation（超人类 1,404）。 |
 | 2026-02-13 | ⭐ [SkillsBench](./%5BNeurIPS%202026%5D%20SkillsBench%20%28Berkeley-Stanford-CMU%29%20%E2%AD%90/)（NeurIPS 2026，[本地卡片](./%5BNeurIPS%202026%5D%20SkillsBench%20%28Berkeley-Stanford-CMU%29%20%E2%AD%90/)） | UC Berkeley / Stanford / CMU / OSU 等 | 技能与持续学习基准 | 87 题 × 18 配置 `No Skills vs Curated Skills`（`33.9%→50.5%`, `+16.6 pp`）；自写 Skill 全线跌分 `-8.1~-11.5 pp`，`1–3` 个聚焦简短 Skill 最优。 |
 | 2026-03-16 | [SWE-Skills-Bench](https://arxiv.org/abs/2603.15401) | Tingxu Han 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 把 98 个公开技能配到固定代码仓跑 3,920 组配对实验；92 个无显著效应，总通过率仅从 `76.6% → 76.9%`。 |

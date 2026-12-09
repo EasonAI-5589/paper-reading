@@ -1,6 +1,6 @@
-# MLLM Token Compression 📦
+# Token Compression（视觉与多模态推理压缩基础设施） 📦
 
-多模态大语言模型 (MLLM) 的视觉 Token 压缩技术研究。
+> 本目录归属 [Foundation-Models/Infra](../README.md)（原顶层 `MLLM-Token-Compression/` 于 `2026-12-10` 迁入），聚焦多模态大语言模型（MLLM）的视觉 Token 剪枝、融合与压缩推理加速研究。
 
 ## 📂 目录结构（19 篇）
 
