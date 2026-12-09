@@ -146,6 +146,16 @@
 *Figure 2（原文 p.7）：三个面板分别是 ALFWorld IOD、ALFWorld OOD、ScienceWorld；每个面板 3 个模型，每组 5 根柱是 CoEvoSkills、EvoSkill、SkillX、Trace2Skill、SkillGen 的准确率变化；右上角的「★ n/3」是 SkillGen 在该面板拿到第一的次数。关键信息：SkillGen 在 9 组里 9 组为正，拿到 5 次第一（3/3、1/3、1/3）；基线的柱子有正有负，负的可以低到 −20 以下。*
 
 - 所有基线都被改造成「每个基准–模型对只输出一份 Markdown 格式 Skill」的统一接口，并且这组对比关闭了脚本和参考文档（Appendix C.6）。作者说明：这是对各基线的受控单 Skill 改造，不代表它们原生的多 Skill 库加检索的全部能力。
+- 四个基线的原生设定和本文里的改造差别不小（原生设定核对自各自论文：Trace2Skill arXiv 2603.25158v5、SkillX 2604.04804v2、EvoSkill 2603.02766v2、CoEvoSkills 2604.01687v3；改造方式见本文 Appendix C.6）：
+
+| 基线 | 原生产物 | 原生的学习信号与挑选方式 | 本文里的改造 |
+|---|---|---|---|
+| Trace2Skill | 一个 Skill 目录（`SKILL.md` 加脚本和参考文件），从已有 Skill 或模型凭记忆写的草稿出发打补丁 | 成功和失败轨迹各由一个分析员逐条提补丁，失败分析员可对照标准答案验证修法；补丁分层合并，偏向反复出现的模式；不在验证集上挑选 | 不带 Skill 跑一遍训练池，两路分析并行，分层合并；只输出一份 Markdown |
+| SkillX | 三层条目的 Skill 库（规划、功能、原子），推理时按题检索 | 强模型从成功轨迹里抽条目，多轮合并与过滤，再主动探索扩充；库建好后给弱模型用 | 改写 2 轮，条目按余弦相似度 0.80 聚类合并，质量分低于 3/5 的滤掉，最多留 12 条，再压成一份 Skill；没有检索 |
+| EvoSkill | 编码 Agent 用的 Skill 文件夹，可累积多份 Skill | 提案 Agent 对照标准答案分析训练失败，生成 Agent 写 Skill；候选在留出验证集上打分，比前沿里最弱的好才替换，最后取最高分 | 前沿容量 3，迭代 4 次，同一份验证子集；压成一份 Markdown |
+| CoEvoSkills | 针对单个任务的多文件 Skill 包 | 生成器和一个信息隔离的代理验证器共同演化；验证器不看标准答案，自己写测试，真实判分只回传通过与否 | 代理验证器改成写自然语言断言、由模型判断而不是执行代码；外层 3 轮、内层 2 轮 |
+
+- 对比时四个基线都被压成「每个基准–模型对一份 Markdown」，SkillX 的检索、EvoSkill 的多 Skill 文件夹、CoEvoSkills 的可执行测试和多文件包都没有用上；最接近本文设定的是 Trace2Skill。
 - 单看每一组，SkillGen 并不总是最高：ALFWorld OOD 的 Grok-4-Fast 上 CoEvoSkills 约 +28，高于 SkillGen 的 +15.29；ScienceWorld 的 Gemma 上 CoEvoSkills 约 +32，高于 SkillGen 的 +16.00（基线数值为读图估计）。SkillGen 的优势在于没有负值。
 
 #### RQ3：哪些部件是必要的
