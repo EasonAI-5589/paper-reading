@@ -1,8 +1,8 @@
 # 基础模型与底层基础设施（Foundation Models & Infra）
 
-本主线为整个仓库的最底层底座，集中收录 **近一年（2025-12 – 2026-12）** 大厂旗舰底座模型技术报告、核心模型架构创新、训推效率基础设施（Infra）及纯底座能力评测（Evaluation），按 **5 个正交二级子目录**组织（共 **89 篇**）：
+本主线为整个仓库的最底层底座，集中收录 **近一年（2025-12 – 2026-12）** 大厂旗舰底座模型技术报告、核心模型架构创新、训推效率基础设施（Infra）及纯底座能力评测（Evaluation），按 **5 个正交二级子目录**组织（共 **90 篇**）：
 
-- **语言、全模态与旗舰 Agentic 底座 + 架构（`./LLM/`，21 篇）**：合并原 `LLM/` 与 `Agent/` 底座子目录，统一收齐 DeepSeek、ByteDance Seed、Moonshot Kimi、Alibaba Qwen、Tencent Hunyuan、Zhipu GLM、MiniMax、Google DeepMind `Gemma 4` 等旗舰技术报告（13 篇），以及 `mHC`、`Engram`、`AttnRes`、`KDA+`、`ID Balancing`、`HiLS-Attention`、`T⁵ Twin-Critic` 等注意力/MoE/残差/后训练架构（8 篇）；
+- **语言、全模态与旗舰 Agentic 底座 + 架构（`./LLM/`，22 篇）**：合并原 `LLM/` 与 `Agent/` 底座子目录，统一收齐 DeepSeek、ByteDance Seed、Moonshot Kimi、Alibaba Qwen、Tencent Hunyuan、Zhipu GLM、MiniMax、Google DeepMind `Gemma 4` 等旗舰技术报告（14 篇），以及 `mHC`、`Engram`、`AttnRes`、`KDA+`、`ID Balancing`、`HiLS-Attention`、`T⁵ Twin-Critic` 等注意力/MoE/残差/后训练架构（8 篇）；
 - **原生视频与音画交互生成底座（`./Video-Generation/`，9 篇）**：`Seedance 2.0` / `1.5 Pro`、快手 `Kling-Omni`、阿里 `Wan-Streamer` / `Wan-Move` / `Wan-Weaver`、NVIDIA-清华 `Causal-rCM`、生数-清华 `Vidu S3` 与 `LTX-2`；
 - **物理世界模型与交互仿真引擎（`./World-Model/`，6 篇）**：World Labs（李飞飞）`Atlas`、NVIDIA `Cosmos 3` / `Cosmos Interactive Sim` / `Lyra 2.0`、阿里 `Qwen-RobotWorld` 与腾讯 `VideoWorld 2`；
 - **底座训练并行内核与推理加速基础设施（[`./Infra/`](./Infra/README.md)，51 篇，22 篇 `✅`）**：按 `Kernels-Compilation/`（8，含精读 [`µSmith ✅`](./Infra/Kernels-Compilation/%5BArxiv%202612.02898%5D%20muSmith%20%28NVIDIA-UToronto%29%20%E2%9C%85/)、`CAKE`、`FlashQLA`、`CODA`、`ParallelKittens`、`FlashInfer`、`ThunderKittens`、`FlashAttention-3`）、`Serving-KV/`（9，含精读 [`Evolving Infra ✅`](./Infra/Serving-KV/%5BArxiv%202611.12304%5D%20Evolving-Infra%20%28GIT-UIUC-Berkeley-MIT%29%20%E2%9C%85/)、`TideCache`、`Agency`、`DSpark`、`PrfaaS`、`DualPath`、`MegaScale-Infer`、`Mooncake`、`SGLang`）、`Training-RL-Infra/`（9，含精读 [`DSec ✅`](./Infra/Training-RL-Infra/%5BArxiv%202609.22978%5D%20DSec%20%28DeepSeek-%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/)、`TideSand`、`Prorsa`、`Full-Pipeline-FP8-RL`、`MegaScale-Omni`、`Laminar`、`AReaL`、`MegaScale-MoE`、`veRL`）、`Quantization/`（6，`SealKV`、`VR-SparseQuant`、`QDA`、`H-Scale`、`SAW-INT4`、`SVDQuant`）与视觉 Token 压缩专题 [`./Infra/Token-Compression/`](./Infra/Token-Compression/README.md)（19 篇全精读 `✅`）五大子方向组织；
@@ -10,11 +10,11 @@
 
 > **三层技术栈导航**：底座之上是数字/软环境 Agent 系统与方法主线 [`Agent/`](../Agent/)（Skills / RSI / Harness / Memory / Tool-Use / Evaluation-Benchmark / Domain-Agent / Economic-World-Model），以及物理世界具身智能主线 [`Embodied-AI/`](../Embodied-AI/)（VLA-WM / VLA-RTC / Embodied-Agent）。各子目录收什么、不收什么及跨层关联见对应目录 `README.md`。
 
-## 已收录论文（89 篇，2025-12 – 2026-12 主力 + Infra 51 篇全谱系）
+## 已收录论文（90 篇，2025-12 – 2026-12 主力 + Infra 51 篇全谱系）
 
-### 1. 语言、全模态底座与底层架构 LLM（`./LLM/`，21 篇）
+### 1. 语言、全模态底座与底层架构 LLM（`./LLM/`，22 篇）
 
-#### 1.1 旗舰语言、全模态与 Agentic 底座技术报告（13 篇）
+#### 1.1 旗舰语言、全模态与 Agentic 底座技术报告（14 篇）
 
 | 标题 | 发布 | 机构 | 核心架构 / 技术亮点 | 状态 |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@
 | ⭐ [Kimi K2.5](./LLM/%5BArxiv%202602.02276%20TR%5D%20Kimi-K2.5%20%28Kimi%29%20%E2%AD%90/) | arXiv 2602.02276 (2026-02) | **Moonshot AI (Kimi)** | **Visual Agentic Intelligence**：联合图文预训练/RL + 模型自主导向 **Agent Swarm** 并行编排，最高降低 **4.5×** 延迟 | 基础收录 |
 | ⭐ [Qwen3.8-Omni](./LLM/%5BArxiv%202609.25611%20TR%5D%20Qwen3.8-Omni%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) | arXiv 2609.25611 (2026-09) | **Alibaba Qwen** | **1M 窗原生全模态 Agent**（`Qwen3.8-Omni-Flash`）：承接 `Qwen3.8-Next` MoE，文本 Agency 迁移至音视频，配套开源 `Qwen-Live-Harness` & `Qwen-MM-Plugins` | 基础收录 |
 | ⭐ [Hunyuan-A13B](./LLM/%5BArxiv%202609.27284%20TR%5D%20Hunyuan-A13B%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) | arXiv 2609.27284 (2026-09) | **Tencent Hunyuan** | **80B-A13B 开源 MoE**：20T STEM 强化语料 + SFT/RL + **快/慢双模式思维链**，低激活延迟逼近超大模型能力 | 基础收录 |
+| [GLM-5.4 ✅](./LLM/%5BZ.ai%202026%20TR%5D%20GLM-5.4%20%28%E6%99%BA%E8%B0%B1%29%20%E2%9C%85/) | Z.ai 博客/TR (2026-11) | **Zhipu AI (Z.ai)** | **~750B Loop Transformer（`78→106` 等效深度）**：`GLM-5` 续训循环中间 28 层 ×2 轮 + 逐 token `Damp Gate` + `Two-Bank Sparse MLA`（`128-tok` 滑窗）+ Pass 2 零 Indexer 复用（30B `AIME25 +11.3` / 输出 `-14.9%`），迈向「泛 Coding」 | **精读 `✅`（3图+3红框）** |
 | ⭐ [GLM-5](./LLM/%5BArxiv%202602.15763%20TR%5D%20GLM-5%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/) | arXiv 2602.15763 (2026-02) | **Zhipu AI / Tsinghua** | **从 Vibe Coding 到 Agentic Engineering**：`DSA` 长窗架构 + 生成/训练完全解耦的**异步 Agent RL 基础设施与算法** | 基础收录 |
 | [MiniMax-M4 ✅](./LLM/%5BArxiv%202612.11484%20TR%5D%20MiniMax-M4%20%28MiniMax%29%20%E2%9C%85/) | arXiv 2612.11484 (2026-12) | **MiniMax** | **2.74T-A66B / 1M 原生多模态 MoE**：`MSA2`（128Q/1KV 共享无旋转 V + `B_k=16` 两层前瞻索引）+ `MFlashKV` SSD 卸载（昇腾 950DT **1,589 tps/chip**）+ `MSynth/Mill` + 28 域专家 → `MOPD`（27/30 开源 SOTA） | **精读 `✅`（31图+4红框）** |
 | ⭐ [MiniMax-M2 Series](./LLM/%5BArxiv%202605.26494%20TR%5D%20MiniMax-M2%20%28MiniMax%29%20%E2%AD%90/) | arXiv 2605.26494 (2026-05) | **MiniMax** | **229.9B-A9.8B 极小激活**：可执行工作区轨迹 + `Forge`（FIFO/前缀树合并/三层解耦）+ `M2.7` 自主改训练与改脚手架 | 基础收录 |

@@ -72,7 +72,7 @@ python3 scripts/radar_arxiv.py --org all --days 14 --uncollected-only   # 全池
 
 | 机构 / 团队 | 定位 | 关注点 / 代表人物 |
 |---|---|---|
-| **智谱（Zhipu / Z.AI）** & **MiniMax** | 国内第二梯队前沿基座与长程 Agent | 唐杰 / 闫俊杰；GLM Coding Plan、`AgentIF`、极致稀疏 MoE（含 [MiniMax-M4 ✅](./Foundation-Models/LLM/%5BArxiv%202612.11484%20TR%5D%20MiniMax-M4%20%28MiniMax%29%20%E2%9C%85/) / [MiniMax-M2](./Foundation-Models/LLM/%5BArxiv%202605.26494%20TR%5D%20MiniMax-M2%20%28MiniMax%29%20%E2%AD%90/)） |
+| **智谱（Zhipu / Z.AI）** & **MiniMax** | 国内第二梯队前沿基座与长程 Agent | 唐杰 / 闫俊杰；GLM Coding Plan、`AgentIF`、Loop Transformer 与极致稀疏 MoE（含 [GLM-5.4 ✅](./Foundation-Models/LLM/%5BZ.ai%202026%20TR%5D%20GLM-5.4%20%28%E6%99%BA%E8%B0%B1%29%20%E2%9C%85/) / [GLM-5](./Foundation-Models/LLM/%5BArxiv%202602.15763%20TR%5D%20GLM-5%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/) / [MiniMax-M4 ✅](./Foundation-Models/LLM/%5BArxiv%202612.11484%20TR%5D%20MiniMax-M4%20%28MiniMax%29%20%E2%9C%85/) / [MiniMax-M2](./Foundation-Models/LLM/%5BArxiv%202605.26494%20TR%5D%20MiniMax-M2%20%28MiniMax%29%20%E2%AD%90/)） |
 | **Scale AI** | 专门评测 Agent / Harness 优化器元能力 | `HarnessOpt-Bench`（`vero`、`2608.06301`） |
 | **Together AI** & **Thinking Machines Lab** | 测试时 RL 与开源前沿训练 | `TTT-Discover`、`Danqi Chen` / John Schulman 等 |
 | **Physical Intelligence** | 具身 VLA 旗舰风向标 | `π0` / `π0.5` / `π0.6-RECAP` / `π0.6-MEM` / `RTC`（Sergey Levine / Chelsea Finn 等） |
