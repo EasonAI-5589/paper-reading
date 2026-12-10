@@ -10,7 +10,7 @@
 
 MiniMax 于 `2026-05` 发布的 `MiniMax-M2` 系列 MoE 底座技术报告（至 `M2.7`）：遵循「极小激活释放最大真实智能」原则，旗舰 `M2` **总参数 229.9B、单 token 仅激活 9.8B**。端到端面向 Agentic 部署打造三大支柱：（1）**可执行工作区数据管道**：在真实代码库与办公协作环境里大规模产出可验证、以产出物对齐奖励（artifact-aligned reward）校准的 Agent 轨迹；（2）**Forge 可扩展 Agent 原生 RL 系统**：内置 windowed-FIFO 调度、前缀树合并（prefix-tree merging）与训练-推理-Agent 三层解耦，同时支持白盒与黑盒 Agent；（3）**早期自进化能力（M2.7）**：模型已能自主调试自身训练任务并修改脚手架代码（scaffold），以不足 10B 激活算力跻身编码、深搜、办公与推理前沿。
 
-**与主题的关系**: 底座定位上与 [GLM-5](../%5BArxiv%202602.15763%20TR%5D%20GLM-5%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/)、[Hunyuan-A13B](../../LLM/%5BArxiv%202609.27284%20TR%5D%20Hunyuan-A13B%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) 同处轻量高性价比 Agentic MoE 赛道；其中 `M2.7`「模型自主改训练与改脚手架」直接跨界打通了 [Agent/RSI](../../../Agent/RSI/) 的自指与 Harness×权重协同演化。
+**与主题的关系**: 底座定位上与 [GLM-5](../%5BArxiv%202602.15763%20TR%5D%20GLM-5%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/)、[Hunyuan-A13B](../../LLM/%5BArxiv%202609.27284%20TR%5D%20Hunyuan-A13B%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) 同处轻量高性价比 Agentic MoE 赛道，也是后续百万窗原生多模态旗舰 [MiniMax-M4](../%5BArxiv%202612.11484%20TR%5D%20MiniMax-M4%20%28MiniMax%29%20%E2%9C%85/)（沿用并演化出 `Forge+AFlow`、`CISPO`、`DSpark` 与全自动任务合成）的前代奠基；其中 `M2.7`「模型自主改训练与改脚手架」直接跨界打通了 [Agent/RSI](../../../Agent/RSI/) 的自指与 Harness×权重协同演化。
 
 ## 对我们的用处
 

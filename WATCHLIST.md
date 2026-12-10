@@ -72,7 +72,7 @@ python3 scripts/radar_arxiv.py --org all --days 14 --uncollected-only   # 全池
 
 | 机构 / 团队 | 定位 | 关注点 / 代表人物 |
 |---|---|---|
-| **智谱（Zhipu / Z.AI）** & **MiniMax** | 国内第二梯队前沿基座与长程 Agent | 唐杰 / 闫俊杰；GLM Coding Plan、`AgentIF`、极致稀疏 MoE |
+| **智谱（Zhipu / Z.AI）** & **MiniMax** | 国内第二梯队前沿基座与长程 Agent | 唐杰 / 闫俊杰；GLM Coding Plan、`AgentIF`、极致稀疏 MoE（含 [MiniMax-M4 ✅](./Foundation-Models/LLM/%5BArxiv%202612.11484%20TR%5D%20MiniMax-M4%20%28MiniMax%29%20%E2%9C%85/) / [MiniMax-M2](./Foundation-Models/LLM/%5BArxiv%202605.26494%20TR%5D%20MiniMax-M2%20%28MiniMax%29%20%E2%AD%90/)） |
 | **Scale AI** | 专门评测 Agent / Harness 优化器元能力 | `HarnessOpt-Bench`（`vero`、`2608.06301`） |
 | **Together AI** & **Thinking Machines Lab** | 测试时 RL 与开源前沿训练 | `TTT-Discover`、`Danqi Chen` / John Schulman 等 |
 | **Physical Intelligence** | 具身 VLA 旗舰风向标 | `π0` / `π0.5` / `π0.6-RECAP` / `π0.6-MEM` / `RTC`（Sergey Levine / Chelsea Finn 等） |
@@ -102,7 +102,7 @@ python3 scripts/radar_arxiv.py --org all --days 14 --uncollected-only   # 全池
 
 | 学者 / 团队 | 机构与实验室 | 代表方向与生态 | 与本仓库对应目录 |
 |---|---|---|---|
-| **Fei-Fei Li（李飞飞）& Jiajun Wu（吴佳俊）** *(含 Guibas / Wetzstein 等)* | Stanford · **SVL** *(& World Labs)* | 空间智能、3D 物理推理、场景生成与具身仿真 | [Embodied-AI/VLA-WM](./Embodied-AI/VLA-WM/)、[Embodied-AI/VLA-RTC](./Embodied-AI/VLA-RTC/) |
+| **Fei-Fei Li（李飞飞）& Jiajun Wu（吴佳俊）** *(含 Guibas / Wetzstein 等)* | Stanford · **SVL** *(& World Labs)* | 空间智能、3D 物理推理、场景生成与具身仿真 | [Foundation-Models/World-Model](./Foundation-Models/World-Model/)（含 [Atlas ✅](./Foundation-Models/World-Model/%5BArxiv%202612.12474%20TR%5D%20Atlas%20%28World%20Labs%29%20%E2%9C%85/)）、[Embodied-AI/VLA-WM](./Embodied-AI/VLA-WM/)、[Embodied-AI/VLA-RTC](./Embodied-AI/VLA-RTC/) |
 | **Sergey Levine & Pieter Abbeel** | UC Berkeley · **BAIR / RAIL** *(& Physical Intelligence)* | 具身基础模型、深度强化学习与真机控制 | [Embodied-AI/VLA-WM](./Embodied-AI/VLA-WM/)、[Foundation-Models](./Foundation-Models/) |
 | **Angjoo Kanazawa & Alexei Efros & Trevor Darrell** | UC Berkeley · **BAIR** | 4D 动态重建、视觉自监督与 Test-Time Training 源头 | [Embodied-AI/VLA-WM](./Embodied-AI/VLA-WM/)、[Agent/Memory](./Agent/Memory/) |
 | **Chelsea Finn & Shuran Song（宋舒然）** | Stanford · **IRIS Lab** *(PI)* / **REALab** | 真机多模态 VLA、`Diffusion Policy` 与操作泛化 | [Embodied-AI/VLA-WM](./Embodied-AI/VLA-WM/)、[Embodied-AI/VLA-RTC](./Embodied-AI/VLA-RTC/) |
