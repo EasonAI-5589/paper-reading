@@ -1,8 +1,8 @@
-# Agent RSI 与自进化文献时间线（243 篇）
+# Agent RSI 与自进化文献时间线（245 篇）
 
-整理日期：2026-11-25 基础版 + 2026-12-02 补录至 2026-11-30 + 2026-12-03 补录 4 篇核心 RSI + AlphaEvolve 二代谱系 3 篇 + 2026-12-04 标定大厂掌门人机构归属并补录字节 Seed / 腾讯混元 / 微软 Freehand / NexAU-AHE 等 12 篇 + 2026-12-09 补录 SkillGen（脱敏归档，共 243 篇，其中 `⭐` 标注顶级机构、大厂掌门人与代表大佬工作 54 篇）。
+整理日期：2026-11-25 基础版 + 2026-12-02 补录至 2026-11-30 + 2026-12-03 补录 4 篇核心 RSI + AlphaEvolve 二代谱系 3 篇 + 2026-12-04 标定大厂掌门人机构归属并补录字节 Seed / 腾讯混元 / 微软 Freehand / NexAU-AHE 等 12 篇 + 2026-12-09 补录 SkillGen + 2026-12-11 补录 ASSAY 与 Trace Evolution Bench 交叉条目（脱敏归档，共 245 篇，其中 `⭐` 标注顶级机构、大厂掌门人与代表大佬工作 54 篇）。
 
-- 路线图与 57 篇重点论文卡片见 [README.md](./README.md)；大厂掌门人与实验室追踪见 [../../WATCHLIST.md](../../WATCHLIST.md)。
+- 路线图与 63 篇重点论文卡片见 [README.md](./README.md)；大厂掌门人与实验室追踪见 [../../WATCHLIST.md](../../WATCHLIST.md)。
 
 
 ## ⭐ 顶级机构与代表大佬精选索引（共 54 篇）
@@ -408,3 +408,10 @@
 | 2026-10-15 | ⭐ [Hy-Memory-30B-A3B](https://arxiv.org/abs/2610.22196)（[本地卡片](../Memory/%5BArxiv%202610.22196%5D%20Hy-Memory-30B-A3B%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/)） | Tencent Hunyuan（Tianxiang Fei / Xiang Yu 等） | 记忆与技能 | Memory On-Policy Distillation + Attributed RL 专训 30B-A3B MoE 执行 Mem0/MemOS 等外部记忆写入路径。 |
 | 2026-12-01 | ⭐ [Freehand](https://arxiv.org/abs/2612.02442)（[本地卡片](../Harness/%5BArxiv%202612.02442%5D%20Freehand%20%28Microsoft%29%20%E2%AD%90/)） | Microsoft Research × XJTU / ZJU / Fudan（交叉：[Agent/Harness](../Harness/)） | 改 Harness | 把 Bitter Lesson 带入 Harness：200 词 + 单 Bash + 自编辑记忆 + Meter 在 11 测试全胜三大原生 CLI（+5.1 分、省 49% 成本）。 |
 | 2026-12-02 | ⭐ [SKILLTIDE](https://arxiv.org/abs/2612.04441)（[本地卡片](../Skills/%5BArxiv%202612.04441%5D%20SKILLTIDE%20%28%E6%AD%A6%E5%A4%A7-%E8%85%BE%E8%AE%AF%29%20%E2%AD%90/)） | Wuhan University、Tencent TEG、CUHK | 领域应用 | 从无标注生产反馈持续演化腾讯百万卡级机器学习平台 Agent 的结构化技能工作流。 |
+
+### 2026 年 12 月 11 日补录（2 篇）
+
+| 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 |
+|---|---|---|---|---|
+| 2026-10-10 | [Trace Evolution Bench](https://arxiv.org/abs/2610.15055)（[本地卡片](../Evaluation-Benchmark/%5BArxiv%202610.15055%5D%20Trace-Evolution-Bench/)） | MatrixOrigin（Fangfei Li / Lv Guo 等） | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/TIMELINE.md)） | 归因优先自进化评测协议（锁定留出 ID + 验证门控 + 四遍 `no_evolve` 噪声带 + 配对超额），揭露 `GEPA/ACE/ExpeL` 跨模型均无法稳超噪声带且退步达 `0.21–0.48`。 |
+| 2026-12-10 | [ASSAY](https://arxiv.org/abs/2612.17171)（[本地卡片](./%5BArxiv%202612.17171%5D%20ASSAY%20%28UChicago-MIT-Stanford%29/)） | UChicago、MIT、Stanford | 改 Harness | 前缀树定位成败分叉状态 + 离线触发筛查 + 激活点配对 ON/OFF 反事实续写 + 留出序贯准入，4 基准 × 2 模型 `8/8` 全胜（均超最强基线 `+5.6` 分）。 |

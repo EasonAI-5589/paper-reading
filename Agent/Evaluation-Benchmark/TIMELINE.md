@@ -1,8 +1,8 @@
-# Agent 评测与基准文献时间线（77 篇）
+# Agent 评测与基准文献时间线（81 篇）
 
-整理日期：2026-12-07（共 **77 篇**：含本目录纳入时间线 **37 篇**通用基准/审计卡片 + **6 篇**已迁入或归入 [Domain-Agent](../Domain-Agent/)（`Bio-Science / Finance`）的垂直领域基准卡片（合计 **43 篇**本地目录，另注本目录全量共 43 篇本地目录）+ **19 篇**源自 [RSI 时间线](../RSI/TIMELINE.md) 的自进化/记忆基准交叉条目 + **15 篇**支柱与衍生工作对照条目；其中 `⭐` 标注代表性谱系、大厂掌门人主导与高影响工作 **47 篇**）。
+整理日期：2026-12-11（共 **81 篇**：含本目录纳入时间线 **42 篇**通用基准/审计卡片 + **8 篇**跨列或迁入 [Domain-Agent](../Domain-Agent/) / [Harness](../Harness/) / [Foundation-Models/Evaluation](../../Foundation-Models/Evaluation/) 的带档案条目 + **20 篇**源自 [RSI 时间线](../RSI/TIMELINE.md) 的交叉条目 + 其余支柱与衍生工作对照条目；本目录全量共 **45 篇**本地目录，其中 `⭐` 标注代表性谱系、大厂掌门人主导与高影响工作 **47 篇**）。
 
-- 本目录导览与 34 篇逐篇通用卡片见 [README.md](./README.md)（另有 5 篇垂直领域基准归入 [../Domain-Agent/README.md](../Domain-Agent/README.md)）；大厂掌门人追踪见 [../../WATCHLIST.md](../../WATCHLIST.md)；自进化方法侧全景见 [RSI/TIMELINE.md](../RSI/TIMELINE.md)；强关联跨子方向代表作参见 [RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/)（Harness 运行时静默错误审计）与 [HSAD](../RSI/%5BArxiv%202610.13000%20TR%5D%20HSAD%20%E2%9C%85/)（结构化建议蒸馏回归对照）。
+- 本目录导览与 45 篇逐篇通用卡片见 [README.md](./README.md)（另有垂直领域基准归入 [../Domain-Agent/README.md](../Domain-Agent/README.md)）；大厂掌门人追踪见 [../../WATCHLIST.md](../../WATCHLIST.md)；自进化方法侧全景见 [RSI/TIMELINE.md](../RSI/TIMELINE.md)；强关联跨子方向代表作参见 [RADAR](../Harness/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/)（Harness 运行时静默错误审计）与 [HSAD](../RSI/%5BArxiv%202610.13000%20TR%5D%20HSAD%20%E2%9C%85/)（结构化建议蒸馏回归对照）。
 
 ---
 
@@ -70,21 +70,21 @@
 
 ---
 
-## 分类统计（共 77 篇）
+## 分类统计（共 81 篇）
 
 | 类别 | 篇数 | 说明 |
 |---|---|---|
 | 环境与支柱基准 | 22 | 通用代码/从零建仓/科研超 SOTA、OS/终端/移动端混合容器、对话双控制与多基准统一适配基础设施（含环境扩展立场文献及 Terminal-Bench 官方家族全版本） |
-| 办公、金融与长程任务 | 16 | 长程经济工作、投资研究/投行建模、办公协同、宽/深搜、动态需求演进编码、指令遵循与规划基准 |
-| 技能与持续学习基准 | 25 | 技能/Context 学习增益、记忆/自进化流、Harness 创造与优化评测基准（含 19 篇交叉自进化线基准） |
+| 办公、金融与长程任务 | 17 | 长程经济与实证研究工作、投资研究/投行建模、办公协同、宽/深搜、动态需求演进编码、指令遵循与规划基准 |
+| 技能与持续学习基准 | 26 | 技能/Context 学习增益、记忆/自进化流、归因优先轨迹演化协议、Harness 创造与优化评测基准（含 20 篇交叉自进化线基准） |
 | 失败归因、裁判与安全审计 | 7 | 多/单智能体决定性错误定位、反事实因果修复与安全裁判基准 |
-| 榜单、难度与转换审计 | 7 | 揭示榜单不可辨识、真假难混杂、维护债务、奖励投机、评估器分歧与技能发现转化漏斗的实证审计 |
+| 榜单、难度与转换审计 | 9 | 揭示榜单不可辨识、真假难混杂、维护债务、奖励投机、评估器分歧、Harness Tax、计量决策分叉与技能发现转化漏斗的实证审计 |
 
 ---
 
-## 全部文献时间线（共 77 篇）
+## 全部文献时间线（共 81 篇）
 
-> 说明：凡本仓库 `Agent/Evaluation-Benchmark/`（含跨目录归入 `Domain-Agent/`、`Harness/` 与 `Foundation-Models/Evaluation/`）已建档并收入本时间线的全部 **44 篇**带本地档案条目均在标题后附本地相对链接（`本地通读` = 11 篇全文/全图精读；`本地卡片` = 33 篇结构化收录卡片）。
+> 说明：凡本仓库 `Agent/Evaluation-Benchmark/`（含跨目录归入 `Domain-Agent/`、`Harness/` 与 `Foundation-Models/Evaluation/`）已建档并收入本时间线的全部 **50 篇**带本地档案条目均在标题后附本地相对链接（`本地通读` = 12 篇全文/全图精读；`本地卡片` = 38 篇结构化收录卡片）。
 
 ### 2023–2024 年（7 篇）
 
@@ -156,7 +156,7 @@
 | 2026-08-26 | ⭐ [Terminal-Bench-Science 0.1](../Domain-Agent/Bio-Science/%5BHarbor%202026%20TR%5D%20Terminal-Bench-Science-0.1%20%28Stanford-Laude%29%20%E2%AD%90/)（**【官方衍生】**，Harbor TR `v0.1.0`，[本地卡片](../Domain-Agent/Bio-Science/%5BHarbor%202026%20TR%5D%20Terminal-Bench-Science-0.1%20%28Stanford-Laude%29%20%E2%AD%90/)） | Stanford / Laude / Allen Institute / Ai2 等 | 环境与支柱基准 | 从 920 提案严选 70 题（生/物/地/数/工 5 域科研计算工作流）；`Opus 5` `30.0%`、`GPT-5.6 Sol` `22.4%`、`Fable 5` `21.4%`、开源最强 `GLM 5.3` `8.1%`。 |
 | 2026-08-26 | ⭐ [Terminal-Bench 4.0 / 4.1](./%5BHarbor%202026%20TR%5D%20Terminal-Bench-4.0-4.1%20%28Stanford-Laude%29%20%E2%AD%90/)（**【官方正代 · TB 4.0 / 4.1】**，Harbor TR `v4.0`–`v4.1`［v4.1 发布 `2026-11-03`］，[本地卡片](./%5BHarbor%202026%20TR%5D%20Terminal-Bench-4.0-4.1%20%28Stanford-Laude%29%20%E2%AD%90/)） | Stanford / Laude / Harbor（Ryan Marten / Walker Hughes） | 环境与支柱基准 | 4.0 删 8 修 19 至 66 题并校准 8h 超时；4.1 用 RewardKit `Worker` 隔离防作弊并 `$0` 重判 `11,550` 轨（`Opus 5.5` `65.76%`），附 63 题 CPU-only 子集。 |
 
-### 2026 年 9–12 月（22 篇）
+### 2026 年 9–12 月（26 篇）
 
 | 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 / 核心发现 |
 |---|---|---|---|---|
@@ -165,6 +165,7 @@
 | 2026-09-20 | ⭐ [Terminal-Hardness-Audit](./%5BArxiv%202609.26826%5D%20Terminal-Hardness-Audit/)（[本地卡片](./%5BArxiv%202609.26826%5D%20Terminal-Hardness-Audit/)） | Edward Lue Chee Lip 等 | 榜单、难度与转换审计 | 审计 TB3/Frontier-Bench 28,801 试跑与 555 个被拒 PR：125 道全败题仅 `78 (62.4%)` 有效（47 道坏 Oracle/基建故障/作弊/未证实），首通输出 token 可分层难度（`AUC=0.750`）。 |
 | 2026-09-24 | ⭐ [AgenTracer-v2](./%5BNeurIPS%202026%5D%20AgenTracer-v2%20%28NUS-NTU-%E5%AD%97%E8%8A%82%29%20%E2%9C%85%E2%AD%90/)（NeurIPS 2026，[本地通读](./%5BNeurIPS%202026%5D%20AgenTracer-v2%20%28NUS-NTU-%E5%AD%97%E8%8A%82%29%20%E2%9C%85%E2%AD%90/)） | NUS / OPPO / NTU / **ByteDance**（Guibin Zhang 等） | 失败归因、裁判与安全审计 | 确定性系统回滚 `Tracer-Flywheel` 合成 8K 轨迹，将归因器做成全局摘要+定向钻取的主动多跳工具智能体（`>300K` 超 `GPT-5.2` `+17.0 pp`，赋能自修复最高 `+21.2%`）。 |
 | 2026-10-09 | ⭐ [LHTB 2.0 (Long-Horizon-Terminal-Bench 2.0)](./%5BArxiv%202610.14146%5D%20LHTB-2.0%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/)（[本地卡片](./%5BArxiv%202610.14146%5D%20LHTB-2.0%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/)） | Tencent HY LLM Frontier（Zongxia Li / Haitao Mi / Leowei Liang 等） | 环境与支柱基准 | 扩至 77 题 / 13 域并引入 3 小时进程检查点与密集进度阶梯（重建任务二元终态 `0.221` vs 过程梯 `0.653`），剥离纯终态遮蔽的中间进展。 |
+| 2026-10-10 | [Trace Evolution Bench (TEB)](./%5BArxiv%202610.15055%5D%20Trace-Evolution-Bench/)（交叉：[RSI 线](../RSI/TIMELINE.md)，[本地卡片](./%5BArxiv%202610.15055%5D%20Trace-Evolution-Bench/)） | MatrixOrigin（Fangfei Li / Lv Guo 等） | 技能与持续学习基准 | 归因优先自进化评测协议：3 套冻结 80/20/40 包 + 四遍 `no_evolve` 噪声带（Office 最宽 `17.5 pp`）+ 配对超额；`GEPA/ACE/ExpeL` 无一跨模型跨种子稳超噪声带且退步常达 `0.21–0.48`。 |
 | 2026-10-10 | [EvoCowork](https://arxiv.org/abs/2610.14828) | PKU / SYSU 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 240 题真实办公流基准，专门评测 Harness 级工作流与上下文自进化收益。 |
 | 2026-10-13 | [LifeSearch](https://arxiv.org/abs/2610.18092) | Tencent Hunyuan（Yibo Wang 等） | 办公、金融与长程任务 | 面向真实生活与日常生产力而非纯学术问答的 Deep Research 长程深搜与证据综合基准。 |
 | 2026-10-25 | [Continual Learning Exam](https://arxiv.org/abs/2610.33956) | Haoyu Zhao 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 120 道专业工作题覆盖 89 个岗位，每题分 5 级逐级通关测试持续迁移。 |
@@ -182,3 +183,6 @@
 | 2026-11-29 | [Agent Skills Under Change](https://arxiv.org/abs/2611.39662) | Alibaba / SUSTech 等（交叉：[RSI 线](../RSI/TIMELINE.md)） | 技能与持续学习基准 | 面向事实、工具接口与业务规则动态漂移的 Skill 生命周期管理与定位更新基准。 |
 | 2026-12-01 | ⭐ [Leaderboard-Harness-Audit](./%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit%20%28UW%29%20%E2%9C%85/)（[本地通读](./%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit%20%28UW%29%20%E2%9C%85/)） | UW 等 | 榜单、难度与转换审计 | 二部图 2×2 方阵审计 TB 2.0（`9/17`）与 SWE-bench（`8/13`）Top-20：限 30 天+版本一致后归 **`0/17` 与 `0/13`**；MILP 最小干净设计需 `28 / 20` 次重跑，任务抽样下界致 MDE 高达 `9.5 / 5–6 pp`。 |
 | 2026-12-01 | [Skill-Uptake-Audit](./%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit%20%E2%9C%85/)（[本地通读](./%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit%20%E2%9C%85/)） | UNSW / Macquarie | 榜单、难度与转换审计 | 348 对洁净 `NS/WS` 实验拆解技能“可用≠有用”：自然仅 `43.4%` 读 `SKILL.md`，显式阅读比只给包高 `+18.4 pp`；读后恢复 `84.6%` 仅靠 L2 文档，读后失败 `90.7%` 源自语义/输出契约错配。 |
+| 2026-12-03 | [HarnessTax](./%5BArxiv%202612.05657%5D%20HarnessTax%20%28Berkeley%29/)（[本地卡片](./%5BArxiv%202612.05657%5D%20HarnessTax%20%28Berkeley%29/)） | UC Berkeley（Ion Stoica / Matei Zaharia 等） | 榜单、难度与转换审计 | 8 模型 × 3 生产 Harness × 4 基准（`11,887` 轨）及 5 组件消融：Harness 成功率 SD 仅 `1.8 pp`（模型 `15.9 pp` 的 `1/9`），但费用税中位 `1.33×`（最高 `5.1×`），极简 4 工具 `Pi` 全基准居帕累托前沿。 |
+| 2026-12-08 | [FrontierEcon](./%5BArxiv%202612.12909%5D%20FrontierEcon%20%28%E4%BA%BA%E5%A4%A7%29/)（[本地卡片](./%5BArxiv%202612.12909%5D%20FrontierEcon%20%28%E4%BA%BA%E5%A4%A7%29/)） | 中国人民大学（Yi Duan / Bing Su 等） | 办公、金融与长程任务 | 30 篇 2026 经济学五大顶刊实证研究 ERT 树（`1,603` 检查点 + `232` 致命计量门控）；`GPT-6.2 Astra` Rigor `80.67%` 但 `Top-5 Mastery` 仅 `18.70%`、诊断节点 `7.2%`、`Terminus-2` 均 `<3%`。 |
+| 2026-12-10 | [Econometric Decisions](./%5BArxiv%202612.16805%5D%20Econometric-Decisions%20%28Baylor-Amazon%29/)（[本地卡片](./%5BArxiv%202612.16805%5D%20Econometric-Decisions%20%28Baylor-Amazon%29/)） | Baylor University / Amazon（Scott Cunningham 等） | 榜单、难度与转换审计 | `Claude Code`（Opus 4.6/5）3,200 跑 $2^5$ 因子审计：Opus 5 同输入同值率仅 `1%`（平均 `80.6` 异值），DiD 指南压 TWFE 至 `3–13%` 但叠加上下文线索反弹至 `85–97%`，揭露高披露缺口。 |
