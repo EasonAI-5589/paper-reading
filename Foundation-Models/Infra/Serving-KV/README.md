@@ -19,4 +19,4 @@
 ## 演化脉络
 
 - **前缀树与静态 PD 分离 → 存储旁路与混合状态 → 语义感知 Agent 服务**：从 `SGLang`、`Mooncake` 与 `MegaScale-Infer` 解决单轮前缀共享、KVCache 分离与 MoE 异构瓶颈，发展到 `DualPath`（破解多轮 ≥95% 命中存储带宽墙）、`Prefill-as-a-Service` 与 `TideCache`（顺应混合线性注意力模型特征），直至 `Evolving Infra` 与 `Agency` 直接围绕多分支、Sub-agent 挂起与 Compaction 上下文生命周期重构整机数据面与控制面。
-- **关联主线**：与 [Training-RL-Infra](../Training-RL-Infra/README.md) 中的 RL 采样端 PD 动态切换（`Prorsa`）以及 [Agent/Harness](../../../Agent/Harness/) 上下文管理直接衔接。
+- **关联主线**：与 [Training-RL-Infra](../Training-RL-Infra/README.md) 中的 RL 采样端 PD 动态切换（`Prorsa`）以及 [Agent/Harness](../../../Agent/Harness-RSI/) 上下文管理直接衔接。

@@ -1,11 +1,11 @@
 # 垂直领域智能体（Domain Agent）
 
-本目录统一收录 **面向特定专业垂直领域的 Agent 系统及其专属领域评测基准**（2026-12-05 按垂直领域拆分为 `./Bio-Science/` 与 `./Finance/` 两个二级子目录；通用 AI 科研文献上下文浓缩工作流 `InsightPro` 已迁入 [Harness](../Harness/)）：
+本目录统一收录 **面向特定专业垂直领域的 Agent 系统及其专属领域评测基准**（2026-12-05 按垂直领域拆分为 `./Bio-Science/` 与 `./Finance/` 两个二级子目录；通用 AI 科研文献上下文浓缩工作流 `InsightPro` 已迁入 [Harness](../Harness-RSI/)）：
 
 - **[Bio-Science](./Bio-Science/)（生物医学与自然科学，5 篇）**：通用生物医学 Agent、生物图像助手，以及自然科学科研评测基准 `NatureBench` 与 `Terminal-Bench-Science 0.1`；
 - **[Finance](./Finance/)（金融投研与链上操作，9 篇）**：金融交易决策 Agent、链上 Web3 操作框架与投研/金融自进化专属评测基准。
 
-> 通用跨领域评测基准与归因审计见 [Evaluation-Benchmark](../Evaluation-Benchmark/)；多智能体社会/宏观/金融市场仿真见 [Economic-World-Model](../Economic-World-Model/)；通用运行框架与上下文工程（含 `InsightPro`）见 [Harness](../Harness/)。
+> 通用跨领域评测基准与归因审计见 [Evaluation-Benchmark](../Evaluation-Benchmark/)；多智能体社会/宏观/金融市场仿真见 [Economic-World-Model](../Economic-World-Model/)；通用运行框架与上下文工程（含 `InsightPro`）见 [Harness](../Harness-RSI/)。
 
 ## 1. Bio-Science：生物医学与自然科学（5 篇，目录 `./Bio-Science/`）
 
@@ -33,6 +33,6 @@
 
 ## 跨子方向关联
 
-- 与 [Harness](../Harness/) 相关：Biomni 的资源清单、大模型检索与代码执行是一套典型垂直领域 Harness；通用 AI 科研文献上下文浓缩与构想框架 [InsightPro](../Harness/%5BArxiv%202611.40962%5D%20InsightPro%20%28%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/) 已归入 `Harness/`。
+- 与 [Harness](../Harness-RSI/) 相关：Biomni 的资源清单、大模型检索与代码执行是一套典型垂直领域 Harness；通用 AI 科研文献上下文浓缩与构想框架 [InsightPro](../Harness-RSI/%5BArxiv%202611.40962%5D%20InsightPro%20%28%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/) 已归入 `Harness/`。
 - 与 [Evaluation-Benchmark](../Evaluation-Benchmark/) 相关：通用软件工程、终端命令与技能/记忆评测基准留在 `Evaluation-Benchmark/`，本目录则将垂直领域专属的 `NatureBench`、Terminal-Bench 官方科研分支 [Terminal-Bench-Science 0.1](./Bio-Science/%5BHarbor%202026%20TR%5D%20Terminal-Bench-Science-0.1%20%28Stanford-Laude%29%20%E2%AD%90/)（归属 [Terminal-Bench 官方家族](../Evaluation-Benchmark/README.md)）与 5 篇金融基准同系统并置对照。
-- 与 [RSI](../RSI/) 相关：[Google-ERA](../RSI/%5BNature%202026%5D%20Google-ERA%20%28DeepMind-Harvard-MIT%29%20%E2%9C%85%E2%AD%90/)（*Nature* 2026）与 [TTT-Discover](../RSI/%5BArxiv%202601.16175%5D%20TTT-Discover%20%28Stanford-Berkeley%29%20%E2%9C%85%E2%AD%90/)（`arXiv:2601.16175`）将“自动写科研代码 + 文献思路重组 / 单题测试时强化学习”落地到单细胞批整合/去噪、流行病学预测、全脑神经建模、GPU 算子等垂直科学问题，与 `Bio-Science/` 的 `Biomni` / `NatureBench` 形成互补。
+- 与 [RSI](../Harness-RSI/) 相关：[Google-ERA](../Harness-RSI/%5BNature%202026%5D%20Google-ERA%20%28DeepMind-Harvard-MIT%29%20%E2%9C%85%E2%AD%90/)（*Nature* 2026）与 [TTT-Discover](../Harness-RSI/%5BArxiv%202601.16175%5D%20TTT-Discover%20%28Stanford-Berkeley%29%20%E2%9C%85%E2%AD%90/)（`arXiv:2601.16175`）将“自动写科研代码 + 文献思路重组 / 单题测试时强化学习”落地到单细胞批整合/去噪、流行病学预测、全脑神经建模、GPU 算子等垂直科学问题，与 `Bio-Science/` 的 `Biomni` / `NatureBench` 形成互补。

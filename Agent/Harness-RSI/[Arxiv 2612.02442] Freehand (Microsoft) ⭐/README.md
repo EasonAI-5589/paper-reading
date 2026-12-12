@@ -10,7 +10,7 @@
 
 主流 Agent Harness 习惯在模型看题之前替其做好大量预设决策——用系统提示规定解题步骤、用固定工具套件与硬超时限定行动边界、用固定阈值触发上下文压缩；然而对前沿大模型而言，这些曾服务于弱模型的拐杖正变成限制能力上限的牢笼。**Freehand** 将 Rich Sutton 的「Bitter Lesson」直接贯彻到 Agent Harness 设计，仅立一条核心原则：**只给模型一个受控 Shell、一块自主管理的记忆与一个用量计量器（Meter），其余决策全部交还给模型**。跨 **5 个领域 × 3 个前沿模型家族共 11 组评测设置**，Freehand 全线击败各家官方一等原生 Harness（Codex、Claude Code、Gemini CLI）：均分高出 **+5.1 分**、平均成本降低 **49%**，同条件并排重跑速度最快（其他 Harness 多耗 **17%–62%** 时间）；同时还超越 OpenCode、Pi、DeepSeek Harness 及依然固定工作流和超时的纯 Bash 基线。控制实验同时揭示能力分界线：当底座换成较弱梯队模型时，带预设约束的原生 Harness 反而重新占优，印证「**模型越强，最好的 Harness 就是替模型做决定最少的那个**」。
 
-**与主题的关系**: 在 [Agent/Harness](../) 中确立「极简主义与模型自主控制权」一极，与主张由模型自己调用折叠接口的 [Letting Models Manage Their Own Context](../%5BArxiv%202611.34147%20TR%5D%20Letting%20Models%20Manage%20Their%20Own%20Context%20%28NVIDIA%29%20%E2%9C%85%E2%AD%90/) 相互印证，并为 [RSI](../../RSI/) 中所有做加法的自动演化 Harness 提供最强「极简对照底线」。
+**与主题的关系**: 在 [Agent/Harness](../) 中确立「极简主义与模型自主控制权」一极，与主张由模型自己调用折叠接口的 [Letting Models Manage Their Own Context](../%5BArxiv%202611.34147%20TR%5D%20Letting%20Models%20Manage%20Their%20Own%20Context%20%28NVIDIA%29%20%E2%9C%85%E2%AD%90/) 相互印证，并为 [RSI](../) 中所有做加法的自动演化 Harness 提供最强「极简对照底线」。
 
 ## 对我们的用处
 

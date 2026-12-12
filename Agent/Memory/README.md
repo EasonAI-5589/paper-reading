@@ -6,7 +6,7 @@
 2. **参数化记忆与测试时训练（Parametric Memory & TTT）**：把知识、反思或长上下文写进模型权重 / Fast Weights / 记忆池；
 3. **隐式空间记忆与推理（Latent Memory & Reasoning）**：在连续 latent 空间中维护记忆或思考状态，不落成自然语言。
 
-> 纯上下文压缩与运行框架见 [Harness](../Harness/)；大厂旗舰模型底层架构与注意力机制见 [Foundation-Models](../../Foundation-Models/)；Agent Skill 构造、优化与检索见 [Skills](../Skills/)；Harness/权重递归自改进见 [RSI](../RSI/)。
+> 纯上下文压缩与运行框架见 [Harness](../Harness-RSI/)；大厂旗舰模型底层架构与注意力机制见 [Foundation-Models](../../Foundation-Models/)；Agent Skill 构造、优化与检索见 [Skills](../Skills/)；Harness/权重递归自改进见 [RSI](../Harness-RSI/)。
 
 ## 1. 外置与架构记忆（15 篇）
 
@@ -51,4 +51,4 @@
 ## 跨子方向关联
 
 - **结构化技能超图对照**：[Agent/Skills](../Skills/) 的 [HyperSkill (NeurIPS 2026)](../Skills/%5BNeurIPS%202026%5D%20HyperSkill%20%28Northwestern-USC%29%20%E2%9C%85/) 用 $n$-元超图同时建模子任务节点与正/负技能节点并周期剪枝合并，直接与本目录图记忆（[G-Memory](./%5BNeurIPS%202025%20Spotlight%5D%20G-Memory%20%28NUS-%E5%90%8C%E6%B5%8E-NTU%29%20%E2%9C%85/)、`HippoRAG`、`PlugMem`）和 [MemSkill](./%5BNeurIPS%202026%5D%20MemSkill%20%28NTU%29%20%E2%9C%85/) 构成跨方向对照。
-- **测试时强化学习极值搜索 vs 序列自监督 TTT**：本目录第 2 节（[LaCT](./%5BArxiv%202505.23884%5D%20TTT-Done-Right%20%28MIT%29%20%E2%9C%85%E2%AD%90/)、[TTT-E2E](./%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext%20%28NVIDIA-Stanford-Berkeley%29%20%E2%9C%85%E2%AD%90/)、[In-Place TTT](./%5BICLR%202026%5D%20In-Place%20TTT%20%28%E5%AD%97%E8%8A%82Seed-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/)）通过自监督 Next-Token Prediction / KV 绑定损失在推理期更新 fast weights 以处理长上下文记忆；而 [RSI/TTT-Discover](../RSI/%5BArxiv%202601.16175%5D%20TTT-Discover%20%28Stanford-Berkeley%29%20%E2%9C%85%E2%AD%90/)（Yu Sun 等同门团队新作）则不改架构与预训练，直接在测试时以**外部可验证连续奖励**和自适应熵效用目标 $J_\beta$ 对单题做在线 `LoRA` 强化学习 + `max`-`PUCT` 状态复用，专门冲刺单次最优解而非平均泛化。
+- **测试时强化学习极值搜索 vs 序列自监督 TTT**：本目录第 2 节（[LaCT](./%5BArxiv%202505.23884%5D%20TTT-Done-Right%20%28MIT%29%20%E2%9C%85%E2%AD%90/)、[TTT-E2E](./%5BArxiv%202512.23675%5D%20E2E-TTT-LongContext%20%28NVIDIA-Stanford-Berkeley%29%20%E2%9C%85%E2%AD%90/)、[In-Place TTT](./%5BICLR%202026%5D%20In-Place%20TTT%20%28%E5%AD%97%E8%8A%82Seed-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/)）通过自监督 Next-Token Prediction / KV 绑定损失在推理期更新 fast weights 以处理长上下文记忆；而 [RSI/TTT-Discover](../Harness-RSI/%5BArxiv%202601.16175%5D%20TTT-Discover%20%28Stanford-Berkeley%29%20%E2%9C%85%E2%AD%90/)（Yu Sun 等同门团队新作）则不改架构与预训练，直接在测试时以**外部可验证连续奖励**和自适应熵效用目标 $J_\beta$ 对单题做在线 `LoRA` 强化学习 + `max`-`PUCT` 状态复用，专门冲刺单次最优解而非平均泛化。

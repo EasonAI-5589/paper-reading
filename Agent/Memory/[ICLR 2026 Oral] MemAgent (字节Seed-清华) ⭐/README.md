@@ -10,7 +10,7 @@
 
 传统长上下文方案要么在注意力层做长度外推与稀疏近似，要么依赖外部检索而缺少端到端任务目标优化，在超长文档外推时仍受限于计算复杂度与精度衰减。ByteDance Seed 与清华 AIR 联合团队将长文本处理重塑为**端到端可训的 Agent 工作流（MemAgent）**：将任意长文档切分为固定块流式读入，维护一个**固定长度的工作记忆槽位并采用覆写更新策略（overwrite strategy）**，以严格的 $O(N)$ 线性复杂度、恒定窗口开销读取超长输入；训练期进一步扩展 **DAPO** 算法为多独立上下文对话生成（independent-context multi-conversation RL），让模型端到端学会在受限记忆槽内保留决定答案的关键事实并丢弃冗余。实验证明，仅在 **32K** 长度上用 **8K 上下文窗口**训练的模型，可直接线性外推至 **3.5M tokens** QA 任务且性能衰减 **< 5%**，并在 **512K RULER** 测试中取得 **95%+** 的准确率。
 
-**与主题的关系**: 归属 [Agent/Memory](../) 第 1 节「外置与架构记忆」（与字节同门的 [Context-Folding](../../Harness/%5BArxiv%202510.11967%5D%20Context-Folding%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) 共同代表吴永辉旗下 **ByteDance Seed** 用端到端 RL 训“有界上下文状态管理”的双支柱，且已被本仓精读作 [Mem-T](../%5BArxiv%202601.23014%5D%20Mem-T%20%28%E5%8C%97%E5%A4%A7-NUS-NTU%29%20%E2%9C%85/) 和综述 [Memory in the Age of AI Agents](../%5BArxiv%202512.13564%5D%20Memory%20in%20the%20Age%20of%20AI%20Agents%20%28NUS-%E4%BA%BA%E5%A4%A7-%E5%A4%8D%E6%97%A6%29%20%E2%9C%85/) 列为核心基线）。
+**与主题的关系**: 归属 [Agent/Memory](../) 第 1 节「外置与架构记忆」（与字节同门的 [Context-Folding](../../Harness-RSI/%5BArxiv%202510.11967%5D%20Context-Folding%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) 共同代表吴永辉旗下 **ByteDance Seed** 用端到端 RL 训“有界上下文状态管理”的双支柱，且已被本仓精读作 [Mem-T](../%5BArxiv%202601.23014%5D%20Mem-T%20%28%E5%8C%97%E5%A4%A7-NUS-NTU%29%20%E2%9C%85/) 和综述 [Memory in the Age of AI Agents](../%5BArxiv%202512.13564%5D%20Memory%20in%20the%20Age%20of%20AI%20Agents%20%28NUS-%E4%BA%BA%E5%A4%A7-%E5%A4%8D%E6%97%A6%29%20%E2%9C%85/) 列为核心基线）。
 
 ## 对我们的用处
 

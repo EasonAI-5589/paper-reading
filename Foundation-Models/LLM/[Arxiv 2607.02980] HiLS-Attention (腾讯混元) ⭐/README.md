@@ -10,7 +10,7 @@
 
 腾讯 `Tencent HY LLM Frontier`（密海涛 / Leowei Liang 组）针对分块稀疏注意力选块不准痛点提出的端到端方案 **Hierarchical Landmark Sparse（HiLS）Attention**（`2026-07`）。`HiLS` 将注意力分层解耦：每个查询独立在召回的各分块内计算局部注意力，再按**分块检索得分直接融合各块输出**；因检索得分直接进入前向注意力公式，从而能够**在语言建模损失（LM loss）下端到端联合训练检索器与稀疏注意力**。实测域内持平或反超全注意力，更实现**超过训练长度 64× 的超长外推（90% 检索准确率）**，且现有全注意力底座经轻量续训即可低成本无缝转接为 `HiLS-Attention`。
 
-**与主题的关系**: 腾讯混元提交的稀疏注意力答卷，与 DeepSeek `DSA/CSA2`（[V4.1-Flash](../%5BArxiv%202609.19969%20TR%5D%20DeepSeek-V4.1-Flash%20%28DeepSeek%29%20%E2%AD%90/)）、阿里 `QSA`（[Qwen3.8-Next](../%5BArxiv%202608.30320%5D%20Qwen3.8-Next-Arch%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)）并列比较，并直接支撑其团队在 [Agent/RSI](../../../Agent/RSI/) 的长程终端任务闭环。
+**与主题的关系**: 腾讯混元提交的稀疏注意力答卷，与 DeepSeek `DSA/CSA2`（[V4.1-Flash](../%5BArxiv%202609.19969%20TR%5D%20DeepSeek-V4.1-Flash%20%28DeepSeek%29%20%E2%AD%90/)）、阿里 `QSA`（[Qwen3.8-Next](../%5BArxiv%202608.30320%5D%20Qwen3.8-Next-Arch%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)）并列比较，并直接支撑其团队在 [Agent/RSI](../../../Agent/Harness-RSI/) 的长程终端任务闭环。
 
 ## 对我们的用处
 

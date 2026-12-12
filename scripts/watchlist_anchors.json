@@ -82,8 +82,7 @@
           "id": "google-cloud-harness",
           "label": "Google Cloud AI (Harness / RSI / Skills)",
           "repo_dirs": [
-            "Agent/RSI",
-            "Agent/Harness"
+            "Agent/Harness-RSI"
           ],
           "query": "(au:\"Chen-Yu Lee\" OR au:\"Tomas Pfister\" OR au:\"Yanfei Chen\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG)",
           "author_match_any": [
@@ -141,7 +140,7 @@
           "id": "gdm-code-evolve",
           "label": "Google DeepMind (Code & Algorithm Evolution)",
           "repo_dirs": [
-            "Agent/RSI",
+            "Agent/Harness-RSI",
             "Agent/Evaluation-Benchmark"
           ],
           "query": "(au:\"Matej Balog\" OR au:\"Bernardino Romera-Paredes\" OR au:\"Pushmeet Kohli\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.SE OR cat:cs.DS)",
@@ -155,8 +154,7 @@
           "id": "gdm-bayesian-harness",
           "label": "Google DeepMind (Harness & Bayesian Agents)",
           "repo_dirs": [
-            "Agent/RSI",
-            "Agent/Harness"
+            "Agent/Harness-RSI"
           ],
           "query": "(au:\"Kevin P. Murphy\" OR au:\"Kevin Murphy\" OR au:\"Xinghua Lou\" OR au:\"Miguel Lazaro-Gredilla\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.CL)",
           "author_match_any": [
@@ -176,7 +174,7 @@
           "id": "gdm-reasoning-agent",
           "label": "Google DeepMind (Reasoning / Math / Coding Agents)",
           "repo_dirs": [
-            "Agent/RSI",
+            "Agent/Harness-RSI",
             "Foundation-Models",
             "Agent/Evaluation-Benchmark"
           ],
@@ -237,8 +235,7 @@
           "id": "msr-harness-opt",
           "label": "MSRA (Minimal Harness / AgentOpt)",
           "repo_dirs": [
-            "Agent/Harness",
-            "Agent/RSI"
+            "Agent/Harness-RSI"
           ],
           "query": "(au:\"Chong Luo\" OR au:\"Yuqing Yang\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
           "author_match_any": [
@@ -251,7 +248,7 @@
           "label": "MSR (Persistent Research & Memory Agents)",
           "repo_dirs": [
             "Agent/Domain-Agent",
-            "Agent/RSI",
+            "Agent/Harness-RSI",
             "Agent/Memory"
           ],
           "query": "au:\"Jianfeng Gao\" AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG)",
@@ -292,8 +289,7 @@
           "id": "meta-fair-agent-rsi",
           "label": "Meta FAIR (Self-Modifying Agents / RLVR / Continual Harness)",
           "repo_dirs": [
-            "Agent/RSI",
-            "Agent/Harness",
+            "Agent/Harness-RSI",
             "Foundation-Models"
           ],
           "query": "(au:\"Jakob Foerster\" OR au:\"Yuandong Tian\" OR au:\"Jason Weston\" OR au:\"Bailin Wang\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
@@ -327,7 +323,7 @@
           "id": "sakana-rsi",
           "label": "Sakana AI (Open-Ended Evolution / Self-Evolving Agents)",
           "repo_dirs": [
-            "Agent/RSI",
+            "Agent/Harness-RSI",
             "Agent/Domain-Agent"
           ],
           "query": "(au:\"Robert Tjarko Lange\" OR au:\"Jeff Clune\" OR au:\"David Ha\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.NE OR cat:cs.CL OR cat:cs.SE)",
@@ -362,7 +358,7 @@
           "label": "NVIDIA (TTT / Context & Efficiency Infra)",
           "repo_dirs": [
             "Agent/Memory",
-            "Agent/Harness",
+            "Agent/Harness-RSI",
             "Foundation-Models/Infra"
           ],
           "query": "((au:\"Yu Sun\" AND (all:\"test-time\" OR all:TTT OR all:\"discover\")) OR au:\"Song Han\" OR au:\"Yejin Choi\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.CV)",
@@ -473,7 +469,7 @@
           "id": "anthropic-arxiv",
           "label": "Anthropic (arXiv Safety / Alignment / Interpretability)",
           "repo_dirs": [
-            "Agent/Harness",
+            "Agent/Harness-RSI",
             "Agent/Evaluation-Benchmark",
             "Foundation-Models"
           ],
@@ -511,7 +507,7 @@
           "repo_dirs": [
             "Agent/Evaluation-Benchmark",
             "Foundation-Models",
-            "Agent/Harness"
+            "Agent/Harness-RSI"
           ],
           "query": "au:\"Shunyu Yao\" AND (cat:cs.CL OR cat:cs.AI OR cat:cs.LG)",
           "author_match_any": [
@@ -539,7 +535,7 @@
           "id": "tencent-hy-frontier",
           "label": "Tencent HY LLM Frontier (密海涛 & Leowei Liang)",
           "repo_dirs": [
-            "Agent/RSI",
+            "Agent/Harness-RSI",
             "Agent/Evaluation-Benchmark"
           ],
           "query": "(au:\"Haitao Mi\" OR au:\"Leowei Liang\" OR au:\"Leoweiliang\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
@@ -554,7 +550,7 @@
           "label": "Tencent Hunyuan / AGI (田永龙 / 冯佳时)",
           "repo_dirs": [
             "Foundation-Models",
-            "Agent/Harness",
+            "Agent/Harness-RSI",
             "Agent/Memory"
           ],
           "query": "(au:\"Yonglong Tian\" OR au:\"Jiashi Feng\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.CV OR cat:cs.LG)",
@@ -617,9 +613,8 @@
           "label": "ByteDance Seed L2 (Agent / RL / Memory / Benchmarks)",
           "repo_dirs": [
             "Agent/Evaluation-Benchmark",
-            "Agent/Harness",
-            "Agent/Memory",
-            "Agent/RSI"
+            "Agent/Harness-RSI",
+            "Agent/Memory"
           ],
           "query": "(au:\"Daya Guo\" OR au:\"Yujia Qin\" OR au:\"Jiecao Chen\" OR au:\"Ge Zhang\" OR au:\"Mingxuan Wang\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
           "author_match_any": [
@@ -672,7 +667,7 @@
           "label": "Qwen LLM & Post-Training (刘大一恒 / Bowen Yu)",
           "repo_dirs": [
             "Foundation-Models",
-            "Agent/RSI"
+            "Agent/Harness-RSI"
           ],
           "query": "(au:\"Dayiheng Liu\" OR au:\"Bowen Yu\" OR au:\"Binyuan Hui\" OR au:\"Qwen Team\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG)",
           "author_match_any": [
@@ -686,7 +681,7 @@
           "id": "alibaba-tongyi-agent",
           "label": "Tongyi Lab (DeepResearch / Memory / HarnessRL)",
           "repo_dirs": [
-            "Agent/RSI",
+            "Agent/Harness-RSI",
             "Agent/Evaluation-Benchmark",
             "Agent/Memory"
           ],
@@ -722,7 +717,7 @@
           "label": "Kimi Team (Model Architecture / Agent Swarm / Attention)",
           "repo_dirs": [
             "Foundation-Models",
-            "Agent/Harness"
+            "Agent/Harness-RSI"
           ],
           "query": "au:\"Kimi Team\" OR ((au:\"Jianlin Su\" OR au:\"Zhilin Yang\") AND (cat:cs.CL OR cat:cs.LG OR cat:cs.AI))",
           "author_match_any": [
@@ -756,7 +751,7 @@
           "label": "DeepSeek-AI (Architecture / Sparse Attention / RL Infra)",
           "repo_dirs": [
             "Foundation-Models",
-            "Agent/RSI"
+            "Agent/Harness-RSI"
           ],
           "query": "au:\"DeepSeek-AI\" OR ((au:\"Damai Dai\" OR au:\"Zhenda Xie\" OR au:\"Huazuo Gao\") AND (cat:cs.CL OR cat:cs.LG OR cat:cs.AI) AND (all:DeepSeek OR all:MoE OR all:KV OR all:hyper-connections))",
           "author_match_any": [
@@ -794,7 +789,7 @@
           "label": "Ant InclusionAI (Ling / Ring / AWorld)",
           "repo_dirs": [
             "Foundation-Models",
-            "Agent/RSI"
+            "Agent/Harness-RSI"
           ],
           "query": "au:\"Ling Team\" OR all:\"InclusionAI\" OR (au:\"Chenyi Zhuang\" AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG))"
         },
@@ -802,8 +797,7 @@
           "id": "ant-areal",
           "label": "Ant RL Lab (AReaL / Agentic RL Infra)",
           "repo_dirs": [
-            "Agent/RSI",
-            "Agent/Harness"
+            "Agent/Harness-RSI"
           ],
           "query": "au:\"Yi Wu\" AND (all:\"AReaL\" OR all:\"InclusionAI\" OR all:\"Code-to-Harness\" OR all:\"agentic\") AND (cat:cs.AI OR cat:cs.LG OR cat:cs.CL)",
           "author_match_any": [
@@ -840,7 +834,7 @@
           "label": "Terminal-Bench 核心作者 (Merrill & Shaw & Marten)",
           "repo_dirs": [
             "Agent/Evaluation-Benchmark",
-            "Agent/Harness"
+            "Agent/Harness-RSI"
           ],
           "query": "(au:\"Mike A. Merrill\" OR au:\"Mike Merrill\" OR au:\"Alexander G. Shaw\" OR au:\"Alex Shaw\" OR au:\"Ryan Marten\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE)",
           "author_match_any": [
@@ -865,7 +859,7 @@
           "label": "Terminal-Bench 带队与 Laude (Ludwig Schmidt & Andy Konwinski)",
           "repo_dirs": [
             "Agent/Evaluation-Benchmark",
-            "Agent/RSI"
+            "Agent/Harness-RSI"
           ],
           "query": "(au:\"Ludwig Schmidt\" OR au:\"Andy Konwinski\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE) AND (all:agent OR all:agents OR all:agentic OR all:terminal OR all:harbor)",
           "author_match_any": [

@@ -87,7 +87,7 @@
 | MemoryLLM (Wang et al., 2024) | 另一种在 Transformer 内嵌入可更新参数记忆的方案 |
 | GLA (Yang et al., 2024b) | 对比方法：Gated Linear Attention 作为高效注意力替代 |
 | Geva et al. (2020) | 理论基础：MLP 层 = key-value memory |
-| [BaseRSI](../../RSI/%5BArxiv%202611.24578%5D%20BaseRSI%20%28%E6%B8%AF%E4%B8%AD%E6%B7%B1-NUS%29%20%E2%9C%85/)（arXiv 2611.24578） | 同样改 MLP 权重，但离线用岭回归把 Harness 规则写进少量神经元，部署后固定 |
+| [BaseRSI](../../Harness-RSI/%5BArxiv%202611.24578%5D%20BaseRSI%20%28%E6%B8%AF%E4%B8%AD%E6%B7%B1-NUS%29%20%E2%9C%85/)（arXiv 2611.24578） | 同样改 MLP 权重，但离线用岭回归把 Harness 规则写进少量神经元，部署后固定 |
 
 ---
 

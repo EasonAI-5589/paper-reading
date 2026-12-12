@@ -5,8 +5,8 @@
 > 与周边子方向的边界：
 > - 以“记忆读写与认知记忆技能”为核心（如 `MemSkill`、`AutoMem`）保留在 [Agent/Memory](../Memory/)；
 > - 专门评测 Agent Skills 增益与抽样审计的纯基准工作（`SkillsBench`、`SkillsBench-Audit`、`Skill-Uptake-Audit`）保留在 [Agent/Evaluation-Benchmark](../Evaluation-Benchmark/)；
-> - 泛化到代码库整仓改造或通用执行器代码的递归演化保留在 [Agent/RSI](../RSI/)；
-> - 纯运行时上下文与不带自进化闭环的执行底座见 [Agent/Harness](../Harness/)。
+> - 泛化到代码库整仓改造或通用执行器代码的递归演化保留在 [Agent/RSI](../Harness-RSI/)；
+> - 纯运行时上下文与不带自进化闭环的执行底座见 [Agent/Harness](../Harness-RSI/)。
 
 ---
 
@@ -58,4 +58,4 @@
 
 - **Memory 中的「认知技能化」姊妹篇**：[Agent/Memory](../Memory/) 收录的 [MemSkill (NeurIPS 2026)](../Memory/%5BNeurIPS%202026%5D%20MemSkill%20%28NTU%29%20%E2%9C%85/) 与 [AutoMem (NeurIPS 2026)](../Memory/%5BNeurIPS%202026%5D%20AutoMem%20%28Stanford%29/) 把记忆写入/检索操作本身建模为可学习技能，与本目录高度互补。
 - **Evaluation-Benchmark 中的 Skill 基准与审计**：[SkillsBench ⭐](../Evaluation-Benchmark/%5BNeurIPS%202026%5D%20SkillsBench%20%28Berkeley-Stanford-CMU%29%20%E2%AD%90/)、[SkillsBench-Audit ✅](../Evaluation-Benchmark/%5BArxiv%202611.33943%5D%20SkillsBench-Audit%20%28NUS%29%20%E2%9C%85/) 与 [Skill-Uptake-Audit ✅](../Evaluation-Benchmark/%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit%20%E2%9C%85/) 构成技能有效性与读取率的评测锚点。
-- **Harness / RSI 边界对照**：在运行时何时保留在主窗口还是派生给 Subagent 可与 [Agent/Harness](../Harness/) 对读；跨文件源码级自我重写仍保留在 [Agent/RSI](../RSI/)（如 `RRSI`、`Harness²`、`Self-Regression-Test`、`Which Failure Does an Intervention Repair?`）。
+- **Harness / RSI 边界对照**：在运行时何时保留在主窗口还是派生给 Subagent 可与 [Agent/Harness](../Harness-RSI/) 对读；跨文件源码级自我重写仍保留在 [Agent/RSI](../Harness-RSI/)（如 `RRSI`、`Harness²`、`Self-Regression-Test`、`Which Failure Does an Intervention Repair?`）。

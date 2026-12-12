@@ -10,7 +10,7 @@
 
 月之暗面于 `2026-02` 发布的开源多模态 Agentic 底座模型 `Kimi K2.5` 技术报告，核心理念是让**文本与视觉能力双向联合增强**而非单向拼接。训练端包含联合图文预训练（joint text-vision pre-training）、零视觉监督微调（zero-vision SFT）与联合图文强化学习；在多智能体运行时范式上，创新性提出 **Agent Swarm**——一种由模型自主导向的并行 Agent 编排框架，将复杂任务动态拆解为异构子问题并发执行，在代码、视觉、推理与 Agentic 任务取得 SOTA 的同时，相比单 Agent 基线最高可降低 **4.5×** 端到端延迟。
 
-**与主题的关系**: 处于 Kimi 从纯文本走向全模态并行 Agent 的承上启下代次（后接 [Kimi K3](../%5BArxiv%202607.24653%20TR%5D%20Kimi-K3%20%28Kimi%29%20%E2%AD%90/)），其核心 **Agent Swarm** 并行调度思路与 [Context-Folding](../../../Agent/Harness/%5BArxiv%202510.11967%5D%20Context-Folding%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) 的派生子轨迹思想高度相关。
+**与主题的关系**: 处于 Kimi 从纯文本走向全模态并行 Agent 的承上启下代次（后接 [Kimi K3](../%5BArxiv%202607.24653%20TR%5D%20Kimi-K3%20%28Kimi%29%20%E2%AD%90/)），其核心 **Agent Swarm** 并行调度思路与 [Context-Folding](../../../Agent/Harness-RSI/%5BArxiv%202510.11967%5D%20Context-Folding%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/) 的派生子轨迹思想高度相关。
 
 ## 对我们的用处
 

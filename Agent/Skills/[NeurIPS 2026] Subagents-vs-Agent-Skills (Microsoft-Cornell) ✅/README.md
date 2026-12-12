@@ -8,7 +8,7 @@
 > | 单位 | Cornell University, Microsoft Research Cambridge |
 > | 发表 | NeurIPS 2026 Poster |
 > | arXiv | [2609.09233](https://arxiv.org/abs/2609.09233) |
-> | 主方向 | [Agent / Skills](../README.md)（关联 [Agent / Harness](../../Harness/README.md) 与 [SkillsBench](../../Evaluation-Benchmark/%5BNeurIPS%202026%5D%20SkillsBench%20%28Berkeley-Stanford-CMU%29%20%E2%AD%90/)） |
+> | 主方向 | [Agent / Skills](../README.md)（关联 [Agent / Harness](../../Harness-RSI/README.md) 与 [SkillsBench](../../Evaluation-Benchmark/%5BNeurIPS%202026%5D%20SkillsBench%20%28Berkeley-Stanford-CMU%29%20%E2%AD%90/)） |
 > | 状态 | `✅` 已完成全文精读与红框图表解析 |
 
 ---

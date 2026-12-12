@@ -1,19 +1,18 @@
 # Agent 主线地图
 
-Agent 是本仓库的核心长期主线之一，与顶层的 [Foundation-Models](../Foundation-Models/)（5 子方向：大厂 LLM/Agentic 底座与架构、视频、物理世界模型、Infra 与底座 Evaluation）和 [Embodied-AI](../Embodied-AI/) 并列，按 8 个清晰子方向归类。各子方向的篇数和批读深度跑 `python3 scripts/repo_status.py` 现查。
+Agent 是本仓库的核心长期主线之一，与顶层的 [Foundation-Models](../Foundation-Models/)（5 子方向：大厂 LLM/Agentic 底座与架构、视频、物理世界模型、Infra 与底座 Evaluation）和 [Embodied-AI](../Embodied-AI/) 并列，按 7 个清晰子方向归类。各子方向的篇数和批读深度跑 `python3 scripts/repo_status.py` 现查。
 
-## 子方向（8 个）
+## 子方向（7 个）
 
 | 子方向 | 收什么 | 不收什么 |
 |---|---|---|
-| [Skills](./Skills/) | Agent Skills（`SKILL.md` / 过程知识包）的文本优化、RL 协同演化、生命周期退化治理、超图/分组检索、Subagent 执行对比、组合编排及消费实证审计 | 以“记忆写入/检索”为主体的认知记忆技能进 `Memory/`；纯评测基准本体与审计（`SkillsBench` / 审计）进 `Evaluation-Benchmark/`；跨全仓源码级自改进进 `RSI/` |
-| [RSI](./RSI/) | 递归自我改进（RSI）全谱系：综述与元审计、代码/算法演化（AlphaEvolve 系）、自指元改进、冻结权重 Harness 自改进、Harness×权重协同演化（含可验证环境/轨迹重建）、验证器共演化与防退化门控 | 以 `SKILL.md` 等外部可组合技能包为主角的工作进 `Skills/`；静态/运行时 Harness 设计与上下文工程进 `Harness/`；纯记忆存取进 `Memory/` |
-| [Harness](./Harness/) | Agent 静态/运行时框架、上下文工程（压缩、KV 复用，含通用 AI 科研文献压缩 `InsightPro`）、组件解剖与执行期防静默错误校验 | 动态闭环改写 Harness/权重的递归自改进进 `RSI/`；`SKILL.md` 优化/检索/子代理对照进 `Skills/`；CUA/浏览器/Shadow API 动作接口专题进 `Tool-Use/`；纯记忆存储检索进 `Memory/` |
+| [Skills](./Skills/) | Agent Skills（`SKILL.md` / 过程知识包）的文本优化、RL 协同演化、生命周期退化治理、超图/分组检索、Subagent 执行对比、组合编排及消费实证审计 | 以“记忆写入/检索”为主体的认知记忆技能进 `Memory/`；纯评测基准本体与审计（`SkillsBench` / 审计）进 `Evaluation-Benchmark/`；跨全仓源码级自改进与运行时框架进 `Harness-RSI/` |
+| [Harness-RSI](./Harness-RSI/) | **Harness & RSI** 全谱系：静态/运行时 Harness 设计、上下文工程（折叠/压缩、KV 复用，含 `InsightPro`）、组件解剖与执行期防静默错误校验；以及递归自我改进（RSI）综述与元审计、代码/算法演化（AlphaEvolve 系）、自指元改进、冻结权重 Harness 自改进、Harness×权重协同演化与验证器共演化/防退化门控 | 以 `SKILL.md` 等外部可组合技能包为主角的工作进 `Skills/`；CUA/浏览器/Shadow API 动作接口专题进 `Tool-Use/`；纯记忆存取进 `Memory/` |
 | [Memory](./Memory/) | Agent 记忆系统全谱系：外置/架构记忆（含将记忆读写操作技能化的 `MemSkill`、`AutoMem`）、参数化记忆与 TTT（Fast Weights）、隐式空间（Latent）记忆与推理 | 大厂通用底座架构技术报告进顶层 [Foundation-Models](../Foundation-Models/)；通用工作流/可执行技能包进化与检索进 `Skills/` |
-| [Tool-Use](./Tool-Use/) | Computer-Use Agent（CUA）、Browser Agent、GUI vs CLI / Shadow API 接口选型、混合接口协同与写边界事务/投机加速 | 通用 Web/CUA 排行榜与混合任务评测进 Evaluation-Benchmark；通用终端/移动端运行时控制流进 Harness |
-| [Evaluation-Benchmark](./Evaluation-Benchmark/) | 通用 Agent 任务与模拟环境基准（Benchmark，含 `SkillsBench`、`SkillsBench-Audit`、`Skill-Uptake-Audit` 与网页/GUI+CLI 混合长程）、评测协议、失败归因与 Harness Tax 审计 | 垂直生医/金融专属基准进 Domain-Agent 对应子目录；纯上下文与运行时框架进 Harness；技能演化/优化/检索系统进 Skills |
-| [Domain-Agent](./Domain-Agent/) | 垂直专业领域 Agent 系统及其专属评测基准，按 `./Bio-Science/`（生医与自然科学发现，含 `NatureBench`）与 `./Finance/`（金融投研决策、Web3 与金融专属基准）二级组织 | 通用 AI 科研文献压缩/工作流进 Harness；通用 Agent 基准进 Evaluation-Benchmark；多智能体市场仿真进 Economic-World-Model |
-| [Economic-World-Model](./Economic-World-Model/) | 经济世界模型（EWM）、多智能体社会/宏观/金融市场仿真、机制共演化与 Sim-to-Real 经济数字孪生 | 单 Agent 金融决策与交易进 Domain-Agent；具身物理世界模型进 [Embodied-AI/VLA-WM](../Embodied-AI/VLA-WM/) 与顶层 [Foundation-Models/World-Model](../Foundation-Models/World-Model/) |
+| [Tool-Use](./Tool-Use/) | Computer-Use Agent（CUA）、Browser Agent、GUI vs CLI / Shadow API 接口选型、混合接口协同与写边界事务/投机加速 | 通用 Web/CUA 排行榜与混合任务评测进 `Evaluation-Benchmark/`；通用终端/移动端运行时控制流与 Harness 自演化进 `Harness-RSI/` |
+| [Evaluation-Benchmark](./Evaluation-Benchmark/) | 通用 Agent 任务与模拟环境基准（Benchmark，含 `SkillsBench`、`SkillsBench-Audit`、`Skill-Uptake-Audit` 与网页/GUI+CLI 混合长程）、评测协议、失败归因与 Harness Tax 审计 | 垂直生医/金融专属基准进 `Domain-Agent/` 对应子目录；上下文工程、运行时框架与自演化系统进 `Harness-RSI/`；技能演化/优化/检索系统进 `Skills/` |
+| [Domain-Agent](./Domain-Agent/) | 垂直专业领域 Agent 系统及其专属评测基准，按 `./Bio-Science/`（生医与自然科学发现，含 `NatureBench`）与 `./Finance/`（金融投研决策、Web3 与金融专属基准）二级组织 | 通用 AI 科研文献压缩/工作流进 `Harness-RSI/`；通用 Agent 基准进 `Evaluation-Benchmark/`；多智能体市场仿真进 `Economic-World-Model/` |
+| [Economic-World-Model](./Economic-World-Model/) | 经济世界模型（EWM）、多智能体社会/宏观/金融市场仿真、机制共演化与 Sim-to-Real 经济数字孪生 | 单 Agent 金融决策与交易进 `Domain-Agent/`；具身物理世界模型进 [Embodied-AI/VLA-WM](../Embodied-AI/VLA-WM/) 与顶层 [Foundation-Models/World-Model](../Foundation-Models/World-Model/) |
 
 一篇论文跨两个子方向时，放进它主要贡献所在的那个，在另一个子方向相关论文的笔记里互相链接。
 
@@ -26,6 +25,10 @@ Agent 是本仓库的核心长期主线之一，与顶层的 [Foundation-Models]
 | `Multi-Agent/` | 通用多智能体协作、分工和通信（面向经济与社会仿真的在 [Economic-World-Model](./Economic-World-Model/)） |
 
 ## 迁移记录
+
+### 2026-12-12 合并 `Agent/Harness/` 与 `Agent/RSI/` → `Agent/Harness-RSI/`（展示名 `Harness & RSI`）
+
+- 将 `Agent/Harness/`（7 篇静态/运行时 Harness 与上下文工程基线）与 `Agent/RSI/`（63 篇 RSI 与自演化，含 `TIMELINE.md`）平铺合并至 [Agent/Harness-RSI/](./Harness-RSI/)（共 70 篇），在总览 `README.md` 按分节组织，让极简对照底线、组件解剖与动态自改进闭环同处对读；`Agent/` 顶层子方向收紧为 7 个。
 
 ### 2026-12-10 三层架构理顺（合并底座 `Agent/`、增设基模 `Infra/` & `Evaluation/`、`Robotic/` → `Embodied-AI/`）
 

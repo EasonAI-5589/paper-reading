@@ -10,7 +10,7 @@
 
 高丽大学与 UW–Madison 提出 **EMHO（EMbodied Agent Harness Optimization）**：冻结具身模型，在稀疏环境反馈下，通过分析执行轨迹和历史 Harness 版本反复修订 Harness。优化的不只是技能或恢复提示，而是 Agent 怎样监控进度、使用视觉工具、落地观测、应对失败。为了用一个共享 Harness 覆盖多个子任务，提出 `EMHO-Merge`：用回合级的得失来指导有证据支撑的修订，决定修订后的行为何时、如何生效，缓解多子任务联合优化时的取舍。在 EmbodiedBench 的导航与操作任务上，EMHO 稳定提升 Qwen 9B 和 27B 的成功率；定性分析显示它不只是修复失败和无效动作，还会改变 Agent 理解和交互环境的方式。
 
-**与主题的关系**: 与 [SHAPER](../%5BArxiv%202608.11350%5D%20SHAPER%20%28Microsoft-%E4%B8%9C%E5%8C%97%E5%A4%A7%E5%AD%A6%29%20%E2%AD%90/) 同属冻结权重的具身 Harness 自演化，是 [Agent/RSI](../../../Agent/RSI/) 第③类方法的具身版本。
+**与主题的关系**: 与 [SHAPER](../%5BArxiv%202608.11350%5D%20SHAPER%20%28Microsoft-%E4%B8%9C%E5%8C%97%E5%A4%A7%E5%AD%A6%29%20%E2%AD%90/) 同属冻结权重的具身 Harness 自演化，是 [Agent/RSI](../../../Agent/Harness-RSI/) 第③类方法的具身版本。
 
 ## 对我们的用处
 

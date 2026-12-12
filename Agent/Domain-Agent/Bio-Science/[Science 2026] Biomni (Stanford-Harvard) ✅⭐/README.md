@@ -202,7 +202,7 @@
    - `Supp. Fig 1` 暴露出 `o1` 在裸模型阶段强于 `Sonnet 3.7`（`8.65%` vs `6.41%`），套入 `Biomni-A1` 后反而跌到 `4.81%`（掉分过半），提示长系统提示与严格 XML 标签约束对不同推理模型范式的迁移脆性。
    - 全文未系统汇报单题 API 费用、Token 消耗及运行时长分布（仅因 API 成本把 `LAB-Bench` 截缩至 12.5% 抽样并用 `45` 题做接口调试）。
 6. **跨文献横向定位**：
-   - 相比 [InsightPro](../../../Harness/%5BArxiv%202611.40962%5D%20InsightPro%20%28%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/)（离线将 25.6 万篇文献蒸馏为跨论文 `insights`/`problems` 图谱驱动科研构想）和 [Google-ERA](../../../RSI/%5BNature%202026%5D%20Google-ERA%20%28DeepMind-Harvard-MIT%29%20%E2%9C%85%E2%AD%90/)（`Flat UCB` 树搜索 + 思路两两重组演化科学软件），`Biomni` 主攻“离线把文献拆成可调用函数库 + 在线单一检索规划写代码执行”，缺乏跨任务经验自我演化闭环与如 [NatureBench](../%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/) 那样的防泄漏/等算力隔离校准。
+   - 相比 [InsightPro](../../../Harness-RSI/%5BArxiv%202611.40962%5D%20InsightPro%20%28%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/)（离线将 25.6 万篇文献蒸馏为跨论文 `insights`/`problems` 图谱驱动科研构想）和 [Google-ERA](../../../Harness-RSI/%5BNature%202026%5D%20Google-ERA%20%28DeepMind-Harvard-MIT%29%20%E2%9C%85%E2%AD%90/)（`Flat UCB` 树搜索 + 思路两两重组演化科学软件），`Biomni` 主攻“离线把文献拆成可调用函数库 + 在线单一检索规划写代码执行”，缺乏跨任务经验自我演化闭环与如 [NatureBench](../%5BArxiv%202606.24530%5D%20NatureBench%20%28%E6%B8%85%E5%8D%8E-Harvard%29%20%E2%9C%85%E2%AD%90/) 那样的防泄漏/等算力隔离校准。
 
 ---
 

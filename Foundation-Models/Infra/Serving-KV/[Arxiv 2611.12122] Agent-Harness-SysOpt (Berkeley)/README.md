@@ -4,7 +4,7 @@
 - **代码 / 项目主页**: 暂未在论文首页披露代码链接（提出了跨 Claude Code / Codex 的统一插桩平台 `Agency`）
 - **发布日期 / 机构**: 2026-11，UC Berkeley / Northwestern University / UIUC
 - **Zotero 状态**: 本机未启用 / 不依赖（详见 [../../../../zotero/README.md](../../../../zotero/README.md)）
-- **与主题的关系**: 属于 [Foundation-Models / Infra / Serving-KV](../README.md) 中**位于 Harness 与推理 API 之间的跨框架成本系统优化层（`Agency`）**，从「请求形态与上下文生命周期」侧面与 [Agent/Harness](../../../../Agent/Harness/) 互为上下游。
+- **与主题的关系**: 属于 [Foundation-Models / Infra / Serving-KV](../README.md) 中**位于 Harness 与推理 API 之间的跨框架成本系统优化层（`Agency`）**，从「请求形态与上下文生命周期」侧面与 [Agent/Harness](../../../../Agent/Harness-RSI/) 互为上下游。
 
 > [!NOTE]
 > 当前为基础收录卡片：核心机制与论文主页/正文实测指标已核对原 PDF；如需按全套逐节批读模板深挖（含原文图件裁剪与红框精讲），可随时指定本文继续精读。

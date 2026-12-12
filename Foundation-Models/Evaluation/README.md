@@ -24,5 +24,5 @@
 
 ## 跨层关联
 
-- `CL-bench` 测出的底座现场学习上限（~14%–24%）解释了为什么上层必须配合 [Agent/Skills](../../Agent/Skills/)、[Agent/Harness](../../Agent/Harness/) 与 [AgentIF](../../Agent/Evaluation-Benchmark/%5BNeurIPS%202025%20Spotlight%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/) 的硬契约校验；
+- `CL-bench` 测出的底座现场学习上限（~14%–24%）解释了为什么上层必须配合 [Agent/Skills](../../Agent/Skills/)、[Agent/Harness](../../Agent/Harness-RSI/) 与 [AgentIF](../../Agent/Evaluation-Benchmark/%5BNeurIPS%202025%20Spotlight%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/) 的硬契约校验；
 - `WildTrace` 为 [Qwen3.8-Next-Arch](../LLM/%5BArxiv%202608.30320%5D%20Qwen3.8-Next-Arch%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)、[DeepSeek-V4](../LLM/%5BArxiv%202606.19348%20TR%5D%20DeepSeek-V4%20%28DeepSeek%29%20%E2%AD%90/) 等百万窗底座及 [Agent/Memory](../../Agent/Memory/) 提供真实阅读能力标尺。

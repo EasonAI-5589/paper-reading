@@ -10,7 +10,7 @@
 
 OSU 与微软研究院提出的颠覆重型 GUI Harness 的极简终端数字代理框架 `CUAWright`（仅约 **3,000 行代码**）：放弃人类预先写死的重型桌面/浏览器专属动作集，**仅以 `bash` 命令作唯一动作接口、以文件系统作为可自建工具与管理上下文的可演化空间**，允许编码能力强的模型直接按需编写小工具操控系统底层状态。在 `OSWorld 2.0` 上相对 `GPT-5.5` 基线部分奖励提升 **`33.2%` 且估算成本下降 `37.5%`**；在 `Online-Mind2Web` 与长程 `Odysseys` 分别胜纯 GUI Harness `4.7%` 与 `44.0%`，并在高精度 `CAD` 任务同样胜出其它 CLI 框架。
 
-**与主题的关系**: 极简主义思想与 [Freehand](../../Harness/%5BArxiv%202612.02442%5D%20Freehand%20%28Microsoft%29%20%E2%AD%90/)（MSRA Bitter Lesson 极简终端 Harness）完全同频，也是对 [Harness Tax for GUI Agents](../../Evaluation-Benchmark/%5BArxiv%202611.36377%5D%20GUI-Harness-Tax%20%28%E4%B8%8A%E6%B5%B7AI%20Lab%29%20%E2%AD%90/) 中重型 GUI Harness 负担的正面回答。
+**与主题的关系**: 极简主义思想与 [Freehand](../../Harness-RSI/%5BArxiv%202612.02442%5D%20Freehand%20%28Microsoft%29%20%E2%AD%90/)（MSRA Bitter Lesson 极简终端 Harness）完全同频，也是对 [Harness Tax for GUI Agents](../../Evaluation-Benchmark/%5BArxiv%202611.36377%5D%20GUI-Harness-Tax%20%28%E4%B8%8A%E6%B5%B7AI%20Lab%29%20%E2%AD%90/) 中重型 GUI Harness 负担的正面回答。
 
 ## 对我们的用处
 

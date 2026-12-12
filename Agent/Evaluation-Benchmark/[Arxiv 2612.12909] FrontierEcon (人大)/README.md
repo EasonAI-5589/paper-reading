@@ -15,7 +15,7 @@
 2. **结构估计题两极分化与工程收尾失败**：在结构估计/定量反事实（190 检查点）上原生系统保持 `61.6%–79.9%` 条件 rigor，而 `Terminus-2` 系统因 Bellman 迭代或嵌套似然不收敛跌破 `9%`；`MiniMax M4` 有 `22/30` 次因单一 21–78 KB heredoc 组装失败/超时未能交卷（条件 rigor `31.08%` vs 端到端 `8.29%`）。
 3. **四类高频致命计量错误（`775` 次门控触发 / `600` 系统-检查点）**：① **叙述与计算表自相矛盾**（`364` 次，连 Astra 唯一致命违规也是正文反转了回归表符号）；② **未检验子组差异 / Gelman–Stern 谬误**（`Gemini 4 Neon` 占其自身触发的 `45.8%`，直接用一组 $p<0.05$ 另一组不显著宣称异质性）；③ **估计目标与风险集分母错配**（`114` 次，如农村净水补贴实验内连接交易日志把零消费样本丢掉，把 ITT 悄悄变成选择样本）；④ **设计-推断聚类标准误错配**（`GLM 5.4` 占 `41` 次）。文章明确指出局限：原生 Harness 与模型绑定难以独立解耦、仅覆盖经济学领域、未做 Harness/权重进化干预实验，且未报告裁判与人工专家的直接一致率。
 
-**与主题的关系**: 与 [Terminal-Bench](../%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)、[Harbor-Index](../%5BNeurIPS%202026%5D%20Harbor-Index%20%28Cornell-%E5%8C%97%E5%A4%A7-Stanford%29%20%E2%9C%85%E2%AD%90/)、[Econometric-Decisions](../%5BArxiv%202612.16805%5D%20Econometric-Decisions%20%28Baylor-Amazon%29/)、[ATLAS-Finance](../../Domain-Agent/Finance/%5BArxiv%202611.22085%5D%20ATLAS-Finance%20%E2%9C%85/) 及 [RADAR](../../Harness/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/) 同属“代码跑通≠研究正确”的高难实证分析评测与诊断审计谱系。
+**与主题的关系**: 与 [Terminal-Bench](../%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)、[Harbor-Index](../%5BNeurIPS%202026%5D%20Harbor-Index%20%28Cornell-%E5%8C%97%E5%A4%A7-Stanford%29%20%E2%9C%85%E2%AD%90/)、[Econometric-Decisions](../%5BArxiv%202612.16805%5D%20Econometric-Decisions%20%28Baylor-Amazon%29/)、[ATLAS-Finance](../../Domain-Agent/Finance/%5BArxiv%202611.22085%5D%20ATLAS-Finance%20%E2%9C%85/) 及 [RADAR](../../Harness-RSI/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/) 同属“代码跑通≠研究正确”的高难实证分析评测与诊断审计谱系。
 
 ## 对我们的用处
 

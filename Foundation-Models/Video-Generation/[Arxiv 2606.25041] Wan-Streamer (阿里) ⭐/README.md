@@ -10,7 +10,7 @@
 
 阿里 `Wan` 团队打造的原生流式端到端全双工音视频交互基座（统一跟踪 `v0.1` `2606.25041` 与 `v0.2` `2607.04443`）：彻底抛弃 VAD→ASR→LLM→TTS→数字人级联流水线，用单一 Transformer 以交错的文本/音频/视频 Token + **分块因果注意力（block-causal attention）**联合学习感知、思考、插话打断与音画同步，流式单元短至 **160 ms @ 25 FPS**，端侧模型延迟约 **200 ms**。`v0.2` 进一步拆清 **单卡低延迟 Thinker + 多卡 Ulysses 序列并行 Performer** 架构，将实时视频流从 `192×336` 跃升至 **`640×368` 且仍死守 ~200 ms 模型响应**（加网络总交互 ~550 ms）。
 
-**与主题的关系**: 与字节 [Seedance 2.0](../%5BArxiv%202604.14148%20TR%5D%20Seedance-2.0%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/)（离线高画质音视频创作）互补：阿里用 Thinker-Performer + Ulysses 并行打出了实时全双工视频流路线，可与 [Agent/Harness](../../../Agent/Harness/) 的实时多模态编排对读。
+**与主题的关系**: 与字节 [Seedance 2.0](../%5BArxiv%202604.14148%20TR%5D%20Seedance-2.0%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/)（离线高画质音视频创作）互补：阿里用 Thinker-Performer + Ulysses 并行打出了实时全双工视频流路线，可与 [Agent/Harness](../../../Agent/Harness-RSI/) 的实时多模态编排对读。
 
 ## 对我们的用处
 

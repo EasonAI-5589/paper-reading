@@ -59,10 +59,10 @@
 - **2026-11** [AGL-SKILL](https://arxiv.org/abs/2611.31794)（[本地卡片](../Skills/%5BArxiv%202611.31794%5D%20AGL-SKILL%20%28Microsoft%29%20%E2%AD%90/)，Microsoft Research Asia）— 把编码 Harness 作为 Agentic 优化器自动迭代 Skill
 - **2026-11** [Failure Broadens, Success Sharpens](https://arxiv.org/abs/2611.33612)（UW & Microsoft）— 双极性程序记忆用于工具 Agent 持续适应
 - **2026-11** [Multi-Agent Harness Optimization](https://arxiv.org/abs/2611.38998)（NUS、USTC、CMU、PolyU）— 节点/边/图三层联合优化多智能体 Harness
-- **2026-12** [Freehand](https://arxiv.org/abs/2612.02442)（[本地卡片](../Harness/%5BArxiv%202612.02442%5D%20Freehand%20%28Microsoft%29%20%E2%AD%90/)，Microsoft Research × XJTU / ZJU / Fudan，交叉归属 [Agent/Harness](../Harness/)）— 把 Bitter Lesson 搬到 Agent Harness：200 词 + 单 Bash + 自编辑记忆 + Meter 在 11 个测试全胜三大原生 CLI（+5.1 分、省 49% 成本）
+- **2026-12** [Freehand](https://arxiv.org/abs/2612.02442)（[本地卡片](./%5BArxiv%202612.02442%5D%20Freehand%20%28Microsoft%29%20%E2%AD%90/)，Microsoft Research × XJTU / ZJU / Fudan，交叉归属 [Agent/Harness](./)）— 把 Bitter Lesson 搬到 Agent Harness：200 词 + 单 Bash + 自编辑记忆 + Meter 在 11 个测试全胜三大原生 CLI（+5.1 分、省 49% 成本）
 
 ### 6. 字节跳动 Seed & 腾讯混元（Tencent Hunyuan / HY Frontier）（11 篇）
-- **2025-10** [Context-Folding (FoldAgent)](https://arxiv.org/abs/2510.11967)（[本地卡片](../Harness/%5BArxiv%202510.11967%5D%20Context-Folding%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/)，ByteDance Seed）— 主动子分支折叠上下文 + 端到端 RL 控制长程上下文预算
+- **2025-10** [Context-Folding (FoldAgent)](https://arxiv.org/abs/2510.11967)（[本地卡片](./%5BArxiv%202510.11967%5D%20Context-Folding%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/)，ByteDance Seed）— 主动子分支折叠上下文 + 端到端 RL 控制长程上下文预算
 - **2026-07** [EdgeBench](https://arxiv.org/abs/2607.05155)（[本地卡片](../Evaluation-Benchmark/%5BArxiv%202607.05155%5D%20EdgeBench%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/)，ByteDance Seed）— 134 题 $\ge 12$ 小时（~38,000 小时交互）测出环境学习 log-sigmoid 扩展律（$R^2=0.998$）
 - **2026-09** [HarnessDev](https://arxiv.org/abs/2609.01437)（[本地卡片](../Evaluation-Benchmark/%5BArxiv%202609.01437%5D%20HarnessDev%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/)，ByteDance Seed × SUTD × Georgia Tech）— 反向评测模型从零创建（Creation）与迭代演化（Evolution）自身可运行 Harness 的能力
 - **2026-09** [Environment Evolution for Terminal Agents](https://arxiv.org/abs/2609.04128)（[本地卡片](./%5BArxiv%202609.04128%5D%20Environment-Evolution%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/)，Tencent Hunyuan Team）— 沿三维难度用 loop-engineered 多智能体 Harness 离线进化更难环境喂给长程 GRPO
@@ -396,7 +396,7 @@
 
 | 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 |
 |---|---|---|---|---|
-| 2025-10-13 | ⭐ [Context-Folding (FoldAgent)](https://arxiv.org/abs/2510.11967)（[本地卡片](../Harness/%5BArxiv%202510.11967%5D%20Context-Folding%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/)） | ByteDance Seed（Weiwei Sun 等） | 同时改权重 | 主动在工作流中切出子分支并在返回时折叠过程轨迹为摘要，端到端 RL 学何时折叠以扩展长程预算。 |
+| 2025-10-13 | ⭐ [Context-Folding (FoldAgent)](https://arxiv.org/abs/2510.11967)（[本地卡片](./%5BArxiv%202510.11967%5D%20Context-Folding%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/)） | ByteDance Seed（Weiwei Sun 等） | 同时改权重 | 主动在工作流中切出子分支并在返回时折叠过程轨迹为摘要，端到端 RL 学何时折叠以扩展长程预算。 |
 | 2026-04-28 | ⭐ [AHE / NexAU-AHE](https://arxiv.org/abs/2604.25850)（[本地卡片](./%5BArxiv%202604.25850%5D%20AHE%20%28%E5%A4%8D%E6%97%A6-%E5%8C%97%E5%A4%A7%29/)） | Fudan University、Peking University、Shanghai Qiji Zhifeng | 改 Harness | 7 组件文件级解耦 + 组件/经验/决策三层可观测性闭环演化，`Terminal-Bench 2.0` 公开榜首（`84.7%`）。 |
 | 2026-06-12 | [HarnessX](https://arxiv.org/abs/2606.14249)（[本地卡片](./%5BArxiv%202606.14249%5D%20HarnessX/)） | Darwin Agent Team | 改 Harness | 9 维类型化原语代数合成 + AEGIS 轨迹演化工坊，并把轨迹反哺底座模型微调（`RRSI` 四先驱基线之一）。 |
 | 2026-07-06 | ⭐ [EdgeBench](https://arxiv.org/abs/2607.05155)（[本地卡片](../Evaluation-Benchmark/%5BArxiv%202607.05155%5D%20EdgeBench%20%28%E5%AD%97%E8%8A%82Seed%29%20%E2%AD%90/)） | ByteDance Seed（Deyao Zhu / Guang Shi 等 47 人） | 评测基准 （交叉：[Bench 时间线](../Evaluation-Benchmark/TIMELINE.md)） | 134 题连续运行 $\ge 12$ 小时（~38,000 小时交互），测出 Agent 环境学习 log-sigmoid 扩展律（$R^2=0.998$）。 |
@@ -406,7 +406,7 @@
 | 2026-10-02 | ⭐ [Scaling Trajectories through Recursive Self-Rewrite](https://arxiv.org/abs/2610.02826)（[本地卡片](./%5BArxiv%202610.02826%5D%20Recursive-Self-Rewrite%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/)） | Tencent HY LLM Frontier × UMD / NUS / NTU | 同时改权重 | 多样特化 Harness 搜出难题解后，经 Planner–Critic 提炼 Runbook 引导通用 Harness 重写为可部署监督轨迹。 |
 | 2026-10-14 | ⭐ [Cortex](https://arxiv.org/abs/2610.20399)（[本地卡片](../Memory/%5BArxiv%202610.20399%20TR%5D%20Cortex%20%28%E5%AD%97%E8%8A%82Seed-%E6%B5%99%E5%A4%A7%29%20%E2%AD%90/)） | ByteDance Seed（Jintian Zhang 等） | 同时改权重 | 仿生物系统巩固提出 Memory Consolidation，把上下文推理收益稳定内化进参数记忆。 |
 | 2026-10-15 | ⭐ [Hy-Memory-30B-A3B](https://arxiv.org/abs/2610.22196)（[本地卡片](../Memory/%5BArxiv%202610.22196%5D%20Hy-Memory-30B-A3B%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/)） | Tencent Hunyuan（Tianxiang Fei / Xiang Yu 等） | 记忆与技能 | Memory On-Policy Distillation + Attributed RL 专训 30B-A3B MoE 执行 Mem0/MemOS 等外部记忆写入路径。 |
-| 2026-12-01 | ⭐ [Freehand](https://arxiv.org/abs/2612.02442)（[本地卡片](../Harness/%5BArxiv%202612.02442%5D%20Freehand%20%28Microsoft%29%20%E2%AD%90/)） | Microsoft Research × XJTU / ZJU / Fudan（交叉：[Agent/Harness](../Harness/)） | 改 Harness | 把 Bitter Lesson 带入 Harness：200 词 + 单 Bash + 自编辑记忆 + Meter 在 11 测试全胜三大原生 CLI（+5.1 分、省 49% 成本）。 |
+| 2026-12-01 | ⭐ [Freehand](https://arxiv.org/abs/2612.02442)（[本地卡片](./%5BArxiv%202612.02442%5D%20Freehand%20%28Microsoft%29%20%E2%AD%90/)） | Microsoft Research × XJTU / ZJU / Fudan（交叉：[Agent/Harness](./)） | 改 Harness | 把 Bitter Lesson 带入 Harness：200 词 + 单 Bash + 自编辑记忆 + Meter 在 11 测试全胜三大原生 CLI（+5.1 分、省 49% 成本）。 |
 | 2026-12-02 | ⭐ [SKILLTIDE](https://arxiv.org/abs/2612.04441)（[本地卡片](../Skills/%5BArxiv%202612.04441%5D%20SKILLTIDE%20%28%E6%AD%A6%E5%A4%A7-%E8%85%BE%E8%AE%AF%29%20%E2%AD%90/)） | Wuhan University、Tencent TEG、CUHK | 领域应用 | 从无标注生产反馈持续演化腾讯百万卡级机器学习平台 Agent 的结构化技能工作流。 |
 
 ### 2026 年 12 月 11 日补录（2 篇）

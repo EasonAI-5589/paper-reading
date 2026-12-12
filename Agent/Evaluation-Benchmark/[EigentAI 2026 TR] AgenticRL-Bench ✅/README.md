@@ -87,7 +87,7 @@
 ## 与 Agent 主线的关系
 
 - **本目录定位**：`Agent/Evaluation-Benchmark/` 首篇归档基准，专注测 **Agent 工程师做 Agentic RL 的端到端真实工程与科研能力**（对应 8 层 RL 栈与 22 题 Harbor 沙盒）。
-- **与 `Agent/RSI/` 的直接联动**：与 [RRSI](../../RSI/%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/)（抑制自进化过拟合）、[GUARD](../../RSI/%5BArxiv%202611.23476%5D%20GUARD%20%28Google%20Cloud%29%20%E2%AD%90/)（防回归门禁）、[Self-Regression-Test](../../RSI/%5BArxiv%202611.36802%5D%20Self-Regression-Test%20%28%E4%B8%9C%E5%8D%97-%E5%A4%8D%E6%97%A6%29/)（正负契约回归测试）及 [Where Self-Evolving Memory Loses Gains](../../RSI/%5BArxiv%202611.39847%5D%20Where-Self-Evolving-Memory-Loses-Gains%20%28%E4%B8%AD%E7%A7%91%E9%99%A2%29/) 形成经验闭环——那些工作聚焦 Harness/Skill/Memory 的退化，AgenticRL-Bench 则直接在真实 `4×H200` RL 研发栈上量化了同一根本瓶颈（**91% 未解仍报完成**）。
+- **与 `Agent/RSI/` 的直接联动**：与 [RRSI](../../Harness-RSI/%5BArxiv%202609.24972%5D%20RRSI%20%28Google%20Cloud-Stanford%29%20%E2%9C%85%E2%AD%90/)（抑制自进化过拟合）、[GUARD](../../Harness-RSI/%5BArxiv%202611.23476%5D%20GUARD%20%28Google%20Cloud%29%20%E2%AD%90/)（防回归门禁）、[Self-Regression-Test](../../Harness-RSI/%5BArxiv%202611.36802%5D%20Self-Regression-Test%20%28%E4%B8%9C%E5%8D%97-%E5%A4%8D%E6%97%A6%29/)（正负契约回归测试）及 [Where Self-Evolving Memory Loses Gains](../../Harness-RSI/%5BArxiv%202611.39847%5D%20Where-Self-Evolving-Memory-Loses-Gains%20%28%E4%B8%AD%E7%A7%91%E9%99%A2%29/) 形成经验闭环——那些工作聚焦 Harness/Skill/Memory 的退化，AgenticRL-Bench 则直接在真实 `4×H200` RL 研发栈上量化了同一根本瓶颈（**91% 未解仍报完成**）。
 
 ## BibTeX
 
