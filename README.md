@@ -21,7 +21,7 @@ Eason 的文献阅读仓库，按 **Foundation Models**（底座模型与架构 
 
 1. **三大长期主线（自底向上正交分层）：Foundation Models、Agent 与 Embodied AI。**
    - [`Foundation-Models/`](./Foundation-Models/)（5 个正交子方向：`LLM/`、`Video-Generation/`、`World-Model/`、`Infra/`、`Evaluation/`）：近一年大厂旗舰底座与底层架构、算子并行与视觉 Token 压缩基础设施，以及无工具循环的纯底座评测；
-   - [`Agent/`](./Agent/)（7 个子方向：`Skills/`、`Harness-RSI/`、`Memory/`、`Tool-Use/`、`Evaluation-Benchmark/`、`Domain-Agent/`、`Economic-World-Model/`）：数字环境智能体系统、方法与闭环评测；
+   - [`Agent/`](./Agent/)（8 个子方向：`Multi-Agent/`、`Skills/`、`Harness-RSI/`、`Memory/`、`Tool-Use/`、`Evaluation-Benchmark/`、`Domain-Agent/`、`Economic-World-Model/`）：数字环境智能体系统、方法与闭环评测；
    - [`Embodied-AI/`](./Embodied-AI/)（3 个子方向：`VLA-WM/`、`VLA-RTC/`、`Embodied-Agent/`）：物理世界具身策略、动作世界模型、实时分块与机器人 Agent。
 2. **一个课题读到啃透为止。** 同一课题的论文在同一个会话里接着读，上下文一直攒着，不读一篇收一篇。
 3. **这是后续工作的语料库。** 全文、批读和图解都按固定结构留痕，写论文、做实验、让 agent 检索时直接拿来用。
@@ -62,7 +62,20 @@ Eason 的文献阅读仓库，按 **Foundation Models**（底座模型与架构 
 | ⭐ [CL-bench](Foundation-Models/Evaluation/%5BArxiv%202602.03587%5D%20CL-bench%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83-%E5%A4%8D%E6%97%A6%29%20%E2%AD%90/) · ⭐ [WildTrace](Foundation-Models/Evaluation/%5BArxiv%202607.09328%5D%20WildTrace%20%28%E9%98%BF%E9%87%8CQwen-%E6%B8%AF%E7%A7%91%E5%A4%A7%29%20%E2%AD%90/) | 2602 / 2607 | **Tencent Hunyuan** / **Alibaba Qwen** / Fudan / HKUST | **纯底座能力评测（2 篇）** - 剥离预训练记忆测上下文现场学习（均值 `17.2%` / 生活版 `13.8%`）× 反人工插针 Source-First 长文档证据追踪（[Evaluation/README.md](Foundation-Models/Evaluation/README.md)） |
 
 ### 🤖 Agent（长期主线）
-聚焦 Agent 系统、技能体系、运行框架与自进化及评估方法，统一收在 [`Agent/`](./Agent/) 下，按 7 个子方向归类；收什么/不收什么见 [Agent/README.md](./Agent/README.md)。
+聚焦 Agent 系统、技能体系、运行框架与自进化及评估方法，统一收在 [`Agent/`](./Agent/) 下，按 8 个子方向归类；收什么/不收什么见 [Agent/README.md](./Agent/README.md)。
+
+#### 🤝 Multi-Agent（多智能体编排、派发、动态拓扑与协作，7 篇）
+集中收录通用多智能体编排、任务派发、动态通信拓扑、异构路由、缩放规律与工作流搜索标杆；完整清单与周边互链见 [Agent/Multi-Agent/README.md](./Agent/Multi-Agent/README.md)。
+
+| 论文 | 发表 / ID | 机构 | 核心特点 |
+|---|---|---|---|
+| [MAS-Orchestra](./Agent/Multi-Agent/%5BICML%202026%5D%20MAS-Orchestra%20%28Salesforce-MIT%29/) | **ICML 2026** (`2601.14652`) | **Salesforce** / **MIT** / UW-Madison | `Qwen-7B` GRPO 开环单步函数调用图 + 人工 `DoM` + `MASBench` |
+| ⭐ [Scaling-Agent-Systems](./Agent/Multi-Agent/%5BNature%20Machine%20Intelligence%202026%5D%20Scaling-Agent-Systems%20%28Google-MIT%29/) | ***Nature Machine Intelligence* 2026** (`2512.08296`) | **Google Research** / **DeepMind** / **MIT** | 6 基准 × 260 配置：单代理 `>~45%` 饱和、协调税 `58%–515%`、朴素异构 `-12.6 pp` |
+| [Puppeteer](./Agent/Multi-Agent/%5BNeurIPS%202025%5D%20Puppeteer%20%28%E6%B8%85%E5%8D%8E-%E4%B8%8A%E4%BA%A4%29/) | **NeurIPS 2025** (`2505.19591`) | 清华 / 上交 / 北邮 / 西门子 / Tencent | REINFORCE 逐轮序列激活单节点 + `Terminator` 早停 |
+| [MaAS](./Agent/Multi-Agent/%5BICML%202025%20Oral%5D%20MaAS%20%28NUS-%E5%90%8C%E6%B5%8E-NTU%29/) | **ICML 2025 Oral** (`2502.04180`) | **NUS** / 同济 / **NTU** / 上海 AI Lab / 中科大 | 概率超网按单题采样算子 DAG + `Early-Exit`，唯一拆全训练/推理 Token 与 USD |
+| [AFlow](./Agent/Multi-Agent/%5BICLR%202025%20Oral%5D%20AFlow%20%28DeepWisdom-%E6%B8%AF%E7%A7%91%E5%B9%BF%29/) | **ICLR 2025 Oral** (`2410.10762`) | DeepWisdom / 港科广 / 人大 / 南大 / 复旦等 | MCTS 离线搜索代码工作流（主表未计搜索费用） |
+| [DyTopo](./Agent/Multi-Agent/%5BArxiv%202602.06039%5D%20DyTopo%20%28%E5%8C%97%E5%A4%A7-Gatech-%E4%B8%9C%E5%8D%97-%E6%B8%85%E5%8D%8E%29/) | arXiv 2602.06039 | 北大 / Georgia Tech / 东南 / 清华 | 零训练 `Query/Key` 语义匹配每轮动态稀疏路由 |
+| [AgentConductor](./Agent/Multi-Agent/%5BICML%202026%5D%20AgentConductor%20%28%E4%B8%8A%E4%BA%A4-%E7%BE%8E%E5%9B%A2%29/) | **ICML 2026** (`2602.17100`) | 上海交通大学 / 美团 | SFT + GRPO 分层 YAML DAG + 沙盒报错反馈演化（$K=2$ 轮上限） |
 
 #### 🧩 Skills（Agent Skill 优化、超图检索、子代理隔离与 RL 共演化，16 篇）
 集中收录围绕 `SKILL.md` / 可复用过程知识包展开的 NeurIPS 2026 与前沿工作（含 4 篇全文红框精读 `✅`）；完整四类总表见 [Agent/Skills/README.md](./Agent/Skills/README.md)。
@@ -273,6 +286,7 @@ paper-reading/
 │
 ├── Agent/                           # 主线 2（数字环境）：Agent 系统、技能与自进化（8 个子方向）
 │   ├── README.md                    # Agent 主线地图：子方向怎么分、新论文放哪
+│   ├── Multi-Agent/                 # 通用多智能体编排、派发、动态拓扑、异构路由与跨会话/记忆协同
 │   ├── Skills/                      # Agent Skill（SKILL.md）文本优化、超图检索、子代理对照与 RL 共演化
 │   ├── RSI/                         # 递归自我改进（RSI）全谱系：综述/代码演化/自指/Harness×权重共演化
 │   ├── Harness/                     # 静态/运行时框架、上下文工程（含 InsightPro）与防静默错误校验

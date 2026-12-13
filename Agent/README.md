@@ -1,11 +1,12 @@
 # Agent 主线地图
 
-Agent 是本仓库的核心长期主线之一，与顶层的 [Foundation-Models](../Foundation-Models/)（5 子方向：大厂 LLM/Agentic 底座与架构、视频、物理世界模型、Infra 与底座 Evaluation）和 [Embodied-AI](../Embodied-AI/) 并列，按 7 个清晰子方向归类。各子方向的篇数和批读深度跑 `python3 scripts/repo_status.py` 现查。
+Agent 是本仓库的核心长期主线之一，与顶层的 [Foundation-Models](../Foundation-Models/)（5 子方向：大厂 LLM/Agentic 底座与架构、视频、物理世界模型、Infra 与底座 Evaluation）和 [Embodied-AI](../Embodied-AI/) 并列，按 8 个清晰子方向归类。各子方向的篇数和批读深度跑 `python3 scripts/repo_status.py` 现查。
 
-## 子方向（7 个）
+## 子方向（8 个）
 
 | 子方向 | 收什么 | 不收什么 |
 |---|---|---|
+| [Multi-Agent](./Multi-Agent/) | 通用多智能体编排、任务派发、动态拓扑、异构路由、多轮协同与上下文/跨会话/记忆管理 | 以 `SKILL.md` 为主角的工作进 `Skills/`；单代理 Harness 与全仓 RSI 进 `Harness-RSI/`；纯记忆系统进 `Memory/`；社会经济市场仿真进 `Economic-World-Model/` |
 | [Skills](./Skills/) | Agent Skills（`SKILL.md` / 过程知识包）的文本优化、RL 协同演化、生命周期退化治理、超图/分组检索、Subagent 执行对比、组合编排及消费实证审计 | 以“记忆写入/检索”为主体的认知记忆技能进 `Memory/`；纯评测基准本体与审计（`SkillsBench` / 审计）进 `Evaluation-Benchmark/`；跨全仓源码级自改进与运行时框架进 `Harness-RSI/` |
 | [Harness-RSI](./Harness-RSI/) | **Harness & RSI** 全谱系：静态/运行时 Harness 设计、上下文工程（折叠/压缩、KV 复用，含 `InsightPro`）、组件解剖与执行期防静默错误校验；以及递归自我改进（RSI）综述与元审计、代码/算法演化（AlphaEvolve 系）、自指元改进、冻结权重 Harness 自改进、Harness×权重协同演化与验证器共演化/防退化门控 | 以 `SKILL.md` 等外部可组合技能包为主角的工作进 `Skills/`；CUA/浏览器/Shadow API 动作接口专题进 `Tool-Use/`；纯记忆存取进 `Memory/` |
 | [Memory](./Memory/) | Agent 记忆系统全谱系：外置/架构记忆（含将记忆读写操作技能化的 `MemSkill`、`AutoMem`）、参数化记忆与 TTT（Fast Weights）、隐式空间（Latent）记忆与推理 | 大厂通用底座架构技术报告进顶层 [Foundation-Models](../Foundation-Models/)；通用工作流/可执行技能包进化与检索进 `Skills/` |
@@ -16,15 +17,11 @@ Agent 是本仓库的核心长期主线之一，与顶层的 [Foundation-Models]
 
 一篇论文跨两个子方向时，放进它主要贡献所在的那个，在另一个子方向相关论文的笔记里互相链接。
 
-## 还没建的子方向
-
-有了第一篇论文再建目录，建之前先问 Eason：
-
-| 预留名字 | 收什么 |
-|---|---|
-| `Multi-Agent/` | 通用多智能体协作、分工和通信（面向经济与社会仿真的在 [Economic-World-Model](./Economic-World-Model/)） |
-
 ## 迁移记录
+
+### 2026-12-14 正式启用 `Agent/Multi-Agent/`
+
+- 经 Eason 确认正式启用第 8 个 Agent 子方向 [Agent/Multi-Agent/](./Multi-Agent/)，系统收录多智能体编排、派发、动态拓扑、异构路由、多轮交互与跨会话/上下文/记忆协同相关文献；首批次完成 7 篇多智能体编排核心标杆基础收录（`MAS-Orchestra`、`Scaling-Agent-Systems`、`Puppeteer`、`MaAS`、`AFlow`、`DyTopo`、`AgentConductor`）。
 
 ### 2026-12-12 合并 `Agent/Harness/` 与 `Agent/RSI/` → `Agent/Harness-RSI/`（展示名 `Harness & RSI`）
 
