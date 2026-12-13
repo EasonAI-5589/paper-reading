@@ -27,15 +27,15 @@
 | [AOrchestra](./%5BICML%202026%5D%20AOrchestra%20%28DeepWisdom-%E6%B8%AF%E7%A7%91%E5%B9%BF%29/) | **ICML 2026 Poster** (`2602.03786`) | DeepWisdom / 港科广 / 人大 / 华东师大 / Mila | 将子代理抽象为动态四元组 $\langle \text{Instruction, Context, Tools, Model} \rangle$ 按步派生执行（`FoundationAgents/AOrchestra`） | 基础收录 |
 | [DyTopo](./%5BArxiv%202602.06039%5D%20DyTopo%20%28%E5%8C%97%E5%A4%A7-Gatech-%E4%B8%9C%E5%8D%97-%E6%B8%85%E5%8D%8E%29/) | arXiv 2602.06039 | 北大 / Georgia Tech / 东南 / 清华 | 零训练按轮生成 `Query/Key` 短描述做余弦匹配稀疏路由（16 格均胜；作者官方代码暂未公开） | 基础收录 |
 | [AgentConductor](./%5BICML%202026%5D%20AgentConductor%20%28%E4%B8%8A%E4%BA%A4-%E7%BE%8E%E5%9B%A2%29/) | **ICML 2026 Poster** (`2602.17100`) | 上海交通大学 / 美团 | SFT + GRPO 生成难度校准 YAML 分层 DAG 并结合沙盒报错演化（硬截断 $K=2$ 轮；作者官方代码暂未公开） | 基础收录 |
-| [AgentRouter](./%5BArxiv%202609.22951%5D%20AgentRouter%20%28BostonU-UT%20Austin%29/) | arXiv 2609.22951 (ICML 2026 AgenticUQ) | Boston Univ. / UT Austin | `12M` 参数轻量步级分类器（`<5ms`）按轨迹步复杂度路由 4 档模型，降本 `72%` 且保质 `97.3%` | 基础收录 |
+| [AgentRouter](./%5BArxiv%202609.22951%5D%20AgentRouter%20%28BostonU-UT%20Austin%29/) | arXiv 2609.22951 (ICML 2026 AgenticUQ Workshop, non-archival) | Boston Univ. / UT Austin | `12M` 参数轻量步级分类器（`<5ms`）按轨迹步复杂度路由 4 档模型，降本 `72%` 且保质 `97.3%` | 基础收录 |
 
 ## 2. 共享代码库并发、Worktree 隔离与跨会话交接（8 篇）
 
 | 论文 | 发表 / ID | 机构 | 核心机制与关键发现 | 状态 |
 |---|---|---|---|---|
 | [CodeCRDT](./%5BArxiv%202510.18893%5D%20CodeCRDT/) | arXiv 2510.18893 | Independent | 用 CRDT 强最终一致性实现无锁观测驱动并发编码（0% 语法冲突，仍遗留 `5%–10%` 语义冲突） | 基础收录 |
-| [CAID](./%5BCOLM%202026%5D%20CAID%20%28CMU%29/) | **COLM 2026** (`2603.21489`) | **CMU** (LTI) | 中心依赖规划 + 异步执行 + `git worktree/commit/merge` 测试验证合流（`PaperBench +25.6%`、`Commit0 +14.7%`，`JiayiGeng/CAID`） | 基础收录 |
-| [STORM](./%5BNeurIPS%202026%5D%20STORM%20%28%E4%B8%8A%E4%BA%A4-%E5%8C%97%E5%A4%A7%29/) | **NeurIPS 2026 Poster** (`2605.20563`) | 上交 / Cortices AI / Emory / **北大** | 写时状态导向管理（write-time state management）在编辑期实时消解冲突，`Commit0-Lite` 超常规 worktree `+18.7`（`dreamyang-liu/STORM`） | 基础收录 |
+| [CAID](./%5BCOLM%202026%5D%20CAID%20%28CMU%29/) | **COLM 2026** (`2603.21489`) | **CMU** (LTI) | 中心依赖规划 + 异步执行 + `git worktree/commit/merge` 测试验证合流（`MiniMax 2.5` 在 `PaperBench +25.6%`、`Commit0 +14.7%`，`JiayiGeng/CAID`） | 基础收录 |
+| [STORM](./%5BNeurIPS%202026%5D%20STORM%20%28%E4%B8%8A%E4%BA%A4-%E5%8C%97%E5%A4%A7%29/) | **NeurIPS 2026 Poster** (`2605.20563`) | 上交 / Cortices AI / Emory / **北大** | 写时状态导向管理（write-time state management）在编辑期实时消解冲突，`Claude Sonnet 4.6` 在 `Commit0-Lite` 超常规 worktree `+18.7`（`dreamyang-liu/STORM`） | 基础收录 |
 | [DeLM](./%5BArxiv%202606.10662%5D%20DeLM%20%28Stanford%29/) | arXiv 2606.10662 | **Stanford** | 以异步任务队列 + 全局共享上下文取代阻塞式中心主代理，`TB 4.0`/`DeepSWE`/`SWE-bench` 击败 `AOrchestra`（最高 `+17.5` 分、`2.49×` 加速） | 基础收录 |
 | [CoAgent](./%5BArxiv%202606.15376%5D%20CoAgent%20%28%E4%B8%8A%E4%BA%A4%29/) | arXiv 2606.15376 | 上海交通大学 (IPADS) | MTPO 单调轨迹预序咨询式并发控制 + Saga 逆操作工具库，10 竞争负载达 `1.4×` 加速 | 基础收录 |
 | [ICL-Handover](./%5BArxiv%202608.14528%5D%20ICL-Handover%20%28%E4%B8%9C%E4%BA%AC%E5%A4%A7%E5%AD%A6-RIKEN%29/) | arXiv 2608.14528 | Mizuho-DL / 东京大学 / RIKEN | 跨会话 ICL 交接预测等价理论与最优三元组记录（精确决策约束 + 充分统计量 + 未覆盖原始观测）与有限比特界 | 基础收录 |

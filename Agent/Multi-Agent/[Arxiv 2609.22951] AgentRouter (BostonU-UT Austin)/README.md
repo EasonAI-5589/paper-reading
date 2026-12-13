@@ -3,7 +3,7 @@
 - **论文**: AgentRouter: Heterogeneous Model Routing for Cost-Optimal Multi-Step Agentic Workflows
 - **作者**: Rudrendu Kumar Paul, Sourav Nandy
 - **机构**: Boston University、University of Texas at Austin
-- **发表**: arXiv 2609.22951（ICML 2026 AgenticUQ Workshop Camera-Ready；arXiv 提交于 2026-09-19）
+- **发表**: arXiv 2609.22951（ICML 2026 Workshop on Statistical Frameworks for Uncertainty in Agentic Systems [AgenticUQ], non-archival, Submission #8；arXiv 提交于 2026-09-19）
 - **arXiv / DOI**: [arXiv:2609.22951](https://arxiv.org/abs/2609.22951)
 - **代码**: 暂未见官方开源代码
 - **Zotero**: 待同步（Zotero 启动后 `zot.py add-arxiv 2609.22951`）
@@ -20,13 +20,12 @@
 ## BibTeX
 
 ```bibtex
-@inproceedings{paul2026agentrouter,
+@article{paul2026agentrouter,
   title={AgentRouter: Heterogeneous Model Routing for Cost-Optimal Multi-Step Agentic Workflows},
   author={Paul, Rudrendu Kumar and Nandy, Sourav},
-  booktitle={ICML 2026 Workshop on Uncertainty Quantification for Agentic AI (AgenticUQ)},
+  journal={arXiv preprint arXiv:2609.22951},
   year={2026},
-  eprint={2609.22951},
-  archivePrefix={arXiv}
+  note={ICML 2026 Workshop on Statistical Frameworks for Uncertainty in Agentic Systems (AgenticUQ, non-archival)}
 }
 ```
 
