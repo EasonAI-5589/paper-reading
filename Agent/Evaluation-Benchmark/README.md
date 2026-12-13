@@ -1,8 +1,8 @@
 # Agent 评测与基准（Evaluation & Benchmark）
 
-本目录收录通用 Agent 评测与审计的核心工作（共 51 篇；纯运行时控制/上下文工程归入 [Harness](../Harness-RSI/)，CUA/Browser/GUI+CLI 系统方法归入 [Tool-Use](../Tool-Use/)，Agent Skill 构建/优化/检索与子代理对照归入 [Skills](../Skills/)，源码级与参数级 Harness/权重自进化方法归入 [RSI](../Harness-RSI/)，无工具循环的纯底座长文本与上下文学习基准 `CL-bench` / `WildTrace` 归入 [Foundation-Models/Evaluation](../../Foundation-Models/Evaluation/)，垂直生医/自然科学基准 `NatureBench` / `Terminal-Bench-Science 0.1` 与金融投研基准 `FinEvo-Bench` / `BigFinanceBench` / `ATLAS-Finance` / `FrontierFinance` / `Finance-Last-Exam` 归入 [Domain-Agent](../Domain-Agent/)）：
-1. **Agent Benchmarks（通用任务、工作流与统一环境基准，34 篇）**：通用研发、终端命令、长程规划、网页/GUI+CLI 混合办公协作、实证研究、经济沙盒与技能/轨迹自进化评测基准；
-2. **Agent Evaluation & Audit（评测协议、失败归因与基准/排行榜审计，17 篇）**：反事实轨迹归因、基准假难/作弊/裁判分歧审计、GUI/Coding Harness Tax、计量决策分叉与脆弱性、技能发现率与排行榜交互效度审计。
+本目录收录通用 Agent 评测与审计的核心工作（共 55 篇；纯运行时控制/上下文工程归入 [Harness](../Harness-RSI/)，CUA/Browser/GUI+CLI 系统方法归入 [Tool-Use](../Tool-Use/)，Agent Skill 构建/优化/检索与子代理对照归入 [Skills](../Skills/)，源码级与参数级 Harness/权重自进化方法归入 [RSI](../Harness-RSI/)，无工具循环的纯底座长文本与上下文学习基准 `CL-bench` / `WildTrace` 归入 [Foundation-Models/Evaluation](../../Foundation-Models/Evaluation/)，垂直生医/自然科学基准 `NatureBench` / `Terminal-Bench-Science 0.1` 与金融投研基准 `FinEvo-Bench` / `BigFinanceBench` / `ATLAS-Finance` / `FrontierFinance` / `Finance-Last-Exam` 归入 [Domain-Agent](../Domain-Agent/)）：
+1. **Agent Benchmarks（通用任务、工作流与统一环境基准，36 篇）**：通用研发、终端命令、长程规划、网页/GUI+CLI 混合办公协作、实证研究、经济沙盒与技能/轨迹自进化评测基准；
+2. **Agent Evaluation & Audit（评测协议、失败归因与基准/排行榜审计，19 篇）**：反事实轨迹归因、基准假难/作弊/裁判分歧审计、GUI/Coding Harness Tax、计量决策分叉与脆弱性、技能发现率与排行榜交互效度审计。
 
 ---
 
@@ -25,7 +25,7 @@
 
 ---
 
-## 1. Agent Benchmarks（通用任务、工作流与统一环境基准，34 篇）
+## 1. Agent Benchmarks（通用任务、工作流与统一环境基准，36 篇）
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
@@ -63,8 +63,10 @@
 | ⭐ [WeaveBench](./%5BArxiv%202606.09426%5D%20WeaveBench%20%28Microsoft%29%20%E2%AD%90/) | arXiv 2606.09426 | **Microsoft Research** | 8 域 114 道真实桌面长程任务，单条轨迹强制交织 GUI + CLI + Code + Browser 并配轨迹感知防作弊裁判 | 基础收录 |
 | [FrontierEcon](./%5BArxiv%202612.12909%5D%20FrontierEcon%20%28%E4%BA%BA%E5%A4%A7%29/) | arXiv 2612.12909 | 中国人民大学 | 30 篇 2026 经济学五大顶刊实证研究（`1,603` 主检查点 ERT 树 + `232` 致命计量门控）；`GPT-6.2 Astra` Rigor `80.67%` 但 `Top-5 Mastery` 仅 `18.70%`、诊断节点 `7.2%` | 基础收录 |
 | [Trace-Evolution-Bench](./%5BArxiv%202610.15055%5D%20Trace-Evolution-Bench/) | arXiv 2610.15055 | MatrixOrigin | 归因优先自进化评测协议：3 套冻结 80/20/40 包 + 四遍 `no_evolve` 噪声带 + 配对超额与退步审计；无一文本方法跨模型跨种子稳超噪声带 | 基础收录 |
+| [ChainSWE](./%5BEMNLP%202026%5D%20ChainSWE%20%28NVIDIA-Gatech-Stanford%29/) | **EMNLP 2026** (`2607.02606`) | **NVIDIA** / UCL / NYU / Gatech / **Stanford** | 54 Python 项目 304 道按时间连续依赖维护 Issue 链（不重置仓库）：随链长增大通过率暴跌最高 `70%` | 基础收录 |
+| [MemoryDojo](./%5BArxiv%202611.09721%5D%20MemoryDojo%20%28RPI-Microsoft%29/) | arXiv 2611.09721 | RPI / **Microsoft** | 4 域 155 条跨会话长程轨迹，横向追踪 5 类 Agent 记忆系统中的投毒信息传播与下游行为危害 | 基础收录 |
 
-## 2. Agent Evaluation & Audit（评测协议、失败归因与基准审计，17 篇）
+## 2. Agent Evaluation & Audit（评测协议、失败归因与基准审计，19 篇）
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
@@ -85,6 +87,8 @@
 | ⭐ [Harness Tax for GUI Agents](./%5BArxiv%202611.36377%5D%20GUI-Harness-Tax%20%28%E4%B8%8A%E6%B5%B7AI%20Lab%29%20%E2%AD%90/) | arXiv 2611.36377 | Shanghai AI Lab | 通过 126 种正交组合 `$Harness^2$` 框架定量审计 GUI Harness Tax：换一套动作/提示协议可差出 50+ pp 甚至排名反转 | 基础收录 |
 | [HarnessTax](./%5BArxiv%202612.05657%5D%20HarnessTax%20%28Berkeley%29/) | arXiv 2612.05657 | **UC Berkeley** | 8 模型 × 3 生产编码 Harness × 4 基准（`11,887` 轨）与 5 组件单因素消融：Harness 成功率 SD 仅 `1.8 pp`（模型 `15.9 pp` 的 `1/9`）但费用税中位 `1.33×`（最高 `5.1×`），极简 4 工具 `Pi` 全基准居帕累托前沿 | 基础收录 |
 | [Econometric-Decisions](./%5BArxiv%202612.16805%5D%20Econometric-Decisions%20%28Baylor-Amazon%29/) | arXiv 2612.16805 | Baylor / **Amazon** | `Claude Code`（Opus 4.6/5）3,200 次运行 $2^5$ 因子审计：Opus 5 同输入同值率仅 `1%`（平均 `80.6` 异值），DiD 指南压 TWFE 至 `3–13%` 但叠加上下文线索反弹至 `85–97%`，揭露高披露缺口 | 基础收录 |
+| ⭐ [MAST](./%5BNeurIPS%202025%20Spotlight%5D%20MAST%20%28Berkeley%29/) | **NeurIPS 2025 Spotlight** (`2503.13657`) | **UC Berkeley** | 跨 7 个 MAS 框架标注 `1,600+` 轨迹（`MAST-Data`），建立 3 大类 **14 种多智能体失效分类法**（$\kappa=0.88$） | 基础收录 |
+| [SWE-TaskFlow](./%5BArxiv%202610.09633%5D%20SWE-TaskFlow%20%28JetBrains%29/) | arXiv 2610.09633 | **JetBrains Research** | 统计 `4,782` 条真实 IDE 会话并将静态 SWE 基准重构为多轮混合意图 TaskFlow；多轮交互使成本约翻倍并改变排序 | 基础收录 |
 
 ---
 

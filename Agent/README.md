@@ -21,7 +21,7 @@ Agent 是本仓库的核心长期主线之一，与顶层的 [Foundation-Models]
 
 ### 2026-12-14 正式启用 `Agent/Multi-Agent/`
 
-- 经 Eason 确认正式启用第 8 个 Agent 子方向 [Agent/Multi-Agent/](./Multi-Agent/)，系统收录多智能体编排、派发、动态拓扑、异构路由、多轮交互与跨会话/上下文/记忆协同相关文献；首批次完成 7 篇多智能体编排核心标杆基础收录（`MAS-Orchestra`、`Scaling-Agent-Systems`、`Puppeteer`、`MaAS`、`AFlow`、`DyTopo`、`AgentConductor`）。
+- 经 Eason 确认正式启用第 8 个 Agent 子方向 [Agent/Multi-Agent/](./Multi-Agent/)，系统收录多智能体编排、派发、动态拓扑、异构路由、Worktree 并发与跨会话交接相关文献（当前 `23 篇`，并同步补充 `Harness-RSI/` 2 篇、`Evaluation-Benchmark/` 4 篇、`Memory/` 2 篇周边文献）。
 
 ### 2026-12-12 合并 `Agent/Harness/` 与 `Agent/RSI/` → `Agent/Harness-RSI/`（展示名 `Harness & RSI`）
 

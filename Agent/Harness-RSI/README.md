@@ -3,7 +3,7 @@
 本目录系统收录 **Agent 静态/运行时 Harness 与上下文工程** 及 **递归自我改进（RSI）、代码/算法演化、Harness 自进化、权重×Harness 共演化、验证器共演化与 RSI 综述/元审计** 的核心论文与全景文献时间线（2026-12-03 由原 `Skill-Evolution/` 升级重构；2026-12-10 起将 5 篇聚焦 `SKILL.md` / 技能包构造演化本身的工作迁入独立子方向 [Agent/Skills](../Skills/)；2026-12-12 将原 `Agent/Harness/` 与 `Agent/RSI/` 合并为 `Agent/Harness-RSI/`，实现静态框架基线与动态自进化闭环同处对读）。
 
 - **全景文献时间线（245 篇，2023–2026-12-11，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
-- **已收录重点卡片（71 篇）**：**静态/运行时 Harness 与上下文工程基线（7 篇）** + **RSI 综述与元审计（6 篇）** + **5 大 RSI 方向及 12-07 / 12-11 增补（58 篇）**（其中 `RADAR`、`InsightPro`、`Letting Models Manage Their Own Context`、`AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`HarnessForge`、`BaseRSI`、`Survey-RSI-Experience-Structure` 共 **18 篇**已完成通读与红框图解；`SkillGen ✅` 等纯 Skill 优化条目见 [Agent/Skills](../Skills/)）。
+- **已收录重点卡片（73 篇）**：**静态/运行时 Harness 与上下文工程基线（9 篇）** + **RSI 综述与元审计（6 篇）** + **5 大 RSI 方向及 12-07 / 12-11 增补（58 篇）**（其中 `RADAR`、`InsightPro`、`Letting Models Manage Their Own Context`、`AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`HarnessForge`、`BaseRSI`、`Survey-RSI-Experience-Structure` 共 **18 篇**已完成通读与红框图解；`SkillGen ✅` 等纯 Skill 优化条目见 [Agent/Skills](../Skills/)）。
 
 > Zotero 同步状态（2026-12-12）：待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 统一补建 `Agent/Harness-RSI` collection 与条目。
 
@@ -39,9 +39,9 @@
 
 ---
 
-## 重点论文收录（71 篇）
+## 重点论文收录（73 篇）
 
-### 0a. 静态 / 运行时 Harness 与上下文工程基线（7 篇）
+### 0a. 静态 / 运行时 Harness 与上下文工程基线（9 篇）
 
 > 不改权重或以运行时结构为主角：上下文折叠/压缩、极简 Bitter Lesson 基线、受控组件解剖与防静默错误校验，为下方所有做加法的自动演化 Harness 提供最强对照底线。
 
@@ -54,6 +54,8 @@
 | [Demystifying Autoresearch Harness](./%5BArxiv%202611.28244%5D%20Demystifying-Autoresearch-Harness%20%28%E6%B8%AF%E7%A7%91%E5%A4%A7-NTU-NVIDIA%29/) | arXiv 2611.28244 (2026-11) | HKUST / UTokyo / NTU / NVIDIA | **科研 Harness 组件受控解剖**：量化上下文与技能管理组件的独立作用，证明独立实验记录 + Context Folding 胜过摘要，选择性删旧技能（Skill Deletion）胜过合并 | 基础收录 |
 | ⭐ [Letting Models Manage Their Own Context](./%5BArxiv%202611.34147%20TR%5D%20Letting%20Models%20Manage%20Their%20Own%20Context%20%28NVIDIA%29%20%E2%9C%85%E2%AD%90/) | arXiv 2611.34147 (2026-11) | NVIDIA | **自主上下文压缩实证**：在 NOOA 框架内对照「框架固定规则 vs 模型自己调 `collapse` API」在 `8K–512K` 预算下的表现；`GPT-6.1 Sol` 在 32K 预算从 `21% → 56%`，`Claude Opus 5.5` 几乎不用 API 在紧预算反降，后缀 KV 复用每次请求再省 `4–15%` prefill | 已通读（含红框图解） |
 | ⭐ [Freehand](./%5BArxiv%202612.02442%5D%20Freehand%20%28Microsoft%29%20%E2%AD%90/) | arXiv 2612.02442 (2026-12) | **Microsoft Research Asia** × XJTU / ZJU / Fudan | **Bitter Lesson 极简 Harness**：仅提供 Shell + 自管理记忆 + 用量计量器（Meter），其余决策全交模型；5 域 × 3 前沿家族 11 设置全胜各自官方 CLI（`+5.1` 分、成本 `-49%`、提速 17–62%），而在弱模型上原生预设反胜 | 基础收录 |
+| [OpenHands-SDK](./%5BMLSys%202026%5D%20OpenHands-SDK%20%28OpenHands-CMU%29/) | MLSys 2026 (`2511.03690`) | OpenHands / **CMU** | **事件溯源生产级代理运行时**：不可变 Event Stream + 无状态 `step()` + `AgentDelegateAction` 隔离派生 + 非破坏性 `Condenser` 遮蔽事件（`OpenHands/software-agent-sdk`） | 基础收录 |
+| [Isolation-First-Class](./%5BEMNLP%202026%20Findings%5D%20Isolation-First-Class%20%28%E6%B8%AF%E7%A7%91%E5%A4%A7-NYU%29/) | Findings of EMNLP 2026 (`2607.12406`) | **HKUST** / **NYU** / SWUPL / MODEIO.AI | **五边界安全隔离原则综述**：建立 User-Agent / Agent-Tool / Agent-Execution / Agent-Agent / System-Env 隔离分类学与防跨域污染防御原语 | 基础收录 |
 
 ### 0b. 综述与元审计（6 篇）
 

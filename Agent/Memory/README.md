@@ -8,7 +8,7 @@
 
 > 纯上下文压缩与运行框架见 [Harness](../Harness-RSI/)；大厂旗舰模型底层架构与注意力机制见 [Foundation-Models](../../Foundation-Models/)；Agent Skill 构造、优化与检索见 [Skills](../Skills/)；Harness/权重递归自改进见 [RSI](../Harness-RSI/)。
 
-## 1. 外置与架构记忆（15 篇）
+## 1. 外置与架构记忆（17 篇）
 
 | 论文 | 发表 | 机构 | 核心机制 |
 |---|---|---|---|
@@ -27,6 +27,8 @@
 | [LatentMem](./%5BArxiv%202602.03036%5D%20LatentMem%20%28%E5%90%8C%E6%B5%8E-%E4%B8%8A%E6%B5%B7AI%20Lab-NUS%29%20%E2%9C%85/) | arXiv 2602.03036 | 同济 / Shanghai AI Lab / NUS / CUHK / 南大 / 上交 | 可学习多智能体 latent memory，Memory Composer + LMPO，角色感知 + token 高效 |
 | [MemGen](./%5BICLR%202026%5D%20MemGen%20%28NUS%29%20%E2%9C%85/) | ICLR 2026 | NUS | 生成式隐式记忆，推理-记忆交织，超 ExpeL/AWM 38% |
 | ⭐ [Hy-Memory-30B-A3B](./%5BArxiv%202610.22196%5D%20Hy-Memory-30B-A3B%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) | arXiv 2610.22196 | **Tencent Hunyuan** | （基础收录）Memory OPD + Attributed RL 专训 30B-A3B MoE 记忆写入器，全胜 Mem0/MemOS/EverMemOS（`55.49%` 胜 Opus 5） |
+| [State-Contamination](./%5BArxiv%202605.16746%5D%20State-Contamination%20%28UIUC%29/) | arXiv 2605.16746 | **UIUC** | （基础收录）揭示 **Memory Laundering（记忆洗白）**与亚阈值传播缺口（SPG），证实清洗必须前置在摘要写入前 |
+| [MIMPA](./%5BArxiv%202611.31307%5D%20MIMPA%20%28KoreaU%29/) | arXiv 2611.31307 | Korea University | （基础收录）内部人仅凭普通协作参与权将载荷写入成功经验记录，跨任务持续误导后续良性代理（`ahnji0520/MIMPA-code`） |
 
 ## 2. 参数化记忆与 TTT（9 篇）
 
