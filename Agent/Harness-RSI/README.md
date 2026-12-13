@@ -3,7 +3,7 @@
 本目录系统收录 **Agent 静态/运行时 Harness 与上下文工程** 及 **递归自我改进（RSI）、代码/算法演化、Harness 自进化、权重×Harness 共演化、验证器共演化与 RSI 综述/元审计** 的核心论文与全景文献时间线（2026-12-03 由原 `Skill-Evolution/` 升级重构；2026-12-10 起将 5 篇聚焦 `SKILL.md` / 技能包构造演化本身的工作迁入独立子方向 [Agent/Skills](../Skills/)；2026-12-12 将原 `Agent/Harness/` 与 `Agent/RSI/` 合并为 `Agent/Harness-RSI/`，实现静态框架基线与动态自进化闭环同处对读）。
 
 - **全景文献时间线（245 篇，2023–2026-12-11，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
-- **已收录重点卡片（70 篇）**：**静态/运行时 Harness 与上下文工程基线（7 篇）** + **RSI 综述与元审计（6 篇）** + **5 大 RSI 方向及 12-07 / 12-11 增补（57 篇）**（其中 `RADAR`、`InsightPro`、`Letting Models Manage Their Own Context`、`AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`BaseRSI`、`Survey-RSI-Experience-Structure` 共 **17 篇**已完成通读与红框图解；`SkillGen ✅` 等纯 Skill 优化条目见 [Agent/Skills](../Skills/)）。
+- **已收录重点卡片（71 篇）**：**静态/运行时 Harness 与上下文工程基线（7 篇）** + **RSI 综述与元审计（6 篇）** + **5 大 RSI 方向及 12-07 / 12-11 增补（58 篇）**（其中 `RADAR`、`InsightPro`、`Letting Models Manage Their Own Context`、`AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`HarnessForge`、`BaseRSI`、`Survey-RSI-Experience-Structure` 共 **18 篇**已完成通读与红框图解；`SkillGen ✅` 等纯 Skill 优化条目见 [Agent/Skills](../Skills/)）。
 
 > Zotero 同步状态（2026-12-12）：待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 统一补建 `Agent/Harness-RSI` collection 与条目。
 
@@ -39,7 +39,7 @@
 
 ---
 
-## 重点论文收录（70 篇）
+## 重点论文收录（71 篇）
 
 ### 0a. 静态 / 运行时 Harness 与上下文工程基线（7 篇）
 
@@ -118,11 +118,12 @@
 
 > 注：纯 Skill 演化论文 [AGL-SKILL ⭐](../Skills/%5BArxiv%202611.31794%5D%20AGL-SKILL%20%28Microsoft%29%20%E2%AD%90/) 与 [SKILLTIDE ⭐](../Skills/%5BArxiv%202612.04441%5D%20SKILLTIDE%20%28%E6%AD%A6%E5%A4%A7-%E8%85%BE%E8%AE%AF%29%20%E2%AD%90/)（以及 `SkillOpt ✅`、`SkillForge` 等）已集中收录在 [Agent/Skills](../Skills/)。
 
-### 4. Harness × 模型权重协同演化（14 篇）
+### 4. Harness × 模型权重协同演化（15 篇）
 
 | 论文 | 发表 / ID | 机构 / 作者 | 核心机制 | 状态 |
 | --- | --- | --- | --- | --- |
 | ⭐ [TTT-Discover](./%5BArxiv%202601.16175%5D%20TTT-Discover%20%28Stanford-Berkeley%29%20%E2%9C%85%E2%AD%90/) | arXiv 2601.16175 | **Stanford** / Together AI / **UC Berkeley** 等 | 单题测试时 RL：KL 约束熵目标 $J_\beta(\theta)$ 专冲最大值 + `max`-`PUCT` 复用高分代码状态 + 在线 LoRA 更新，开源权重反超 AlphaEvolve | 已通读（含红框图解） |
+| [HarnessForge](./%5BEMNLP%202026%5D%20HarnessForge%20%28%E5%8C%97%E8%88%AA-NUS-%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/) | **EMNLP 2026 SAC Highlight** (`2606.01779`) | 北航 / BAAI / NUS / 清华 | 五阶段半轮交替共同进化（Fault 归因 → Phase II Harness 进化 / Phase III 优化器无关策略 SFT+RL 微调）解决 Compatibility Gap；4 基准 20 指标均胜最强基线 `+3.56%`（RestBench `+12.0%`），异轮交叉配对直降 5.3–6.1 pp | 已通读（含红框图解） |
 | ⭐ [Environment Evolution](./%5BArxiv%202609.04128%5D%20Environment-Evolution%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) | arXiv 2609.04128 | **Tencent Hunyuan Team** | 从多轮目标推导三维难度 + 多智能体 Harness 离策略进化高难环境供给长程 RL，TB 2.1 提 `+14.4~+18.0 pp` | 基础收录 |
 | ⭐ [Recursive Self-Rewrite](./%5BArxiv%202610.02826%5D%20Recursive-Self-Rewrite%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) | arXiv 2610.02826 | **Tencent HY LLM Frontier** 等 | 特化 Harness 搜出难题解经 Planner–Critic 提炼 Runbook 并在通用 Harness 重走蒸馏 11K 轨，TB2 `57.0%→74.2%` | 基础收录 |
 | ⭐ [Harness Evolution Hits a Ceiling](./%5BArxiv%202610.11655%5D%20Harness-Evolution-Ceiling%20%28Berkeley%29%20%E2%AD%90/) | arXiv 2610.11655 | **UC Berkeley** 等 | 按首触发信号拆分 Process（Harness 修）vs Content（LoRA 修），确立何时从改 Harness 切入训权重 | 基础收录 |
@@ -156,7 +157,7 @@
 1. **先立 RSI 全景与评测底线**：`Two Perspectives (2610.14625)` → `What Improves, Who Drives It (2611.37168)` → `Auditing the Product, Not the Recursion (2610.27610)` → `Rethinking Harness Evolution`。
 2. **代码演化与自指元改进**：`FunSearch` → `AlphaEvolve` → `Google-ERA` → `ShinkaEvolve` → `ArchAgent v2` → `DGM` → `Hyperagents` → [Skill^∞](../Skills/%5BArxiv%202610.35434%5D%20Skill-Infinity%20%28NUS%29/) → `SIM`。
 3. **冻结权重 Harness 自改进**：`GEPA` → `Meta-Harness` → `RRSI` → `Harness²` → `MaD-RSI` → `RSIAgent` → `MESH`（Skill 线见 [Agent/Skills](../Skills/)）。
-4. **Harness × 权重协同演化与测试时 RL**：`TTT-Discover` → `Harness Evolution Hits a Ceiling` → `Self-HPO` → `CoEvo-RSI` → `Evo²` → `HarnessRL` → `BaseRSI`。
+4. **Harness × 权重协同演化与测试时 RL**：`TTT-Discover` → `Harness Evolution Hits a Ceiling` → `Self-HPO` → `CoEvo-RSI` → `Evo²` → `HarnessRL` → `HarnessForge` → `BaseRSI`。
 5. **验证器与组合防退化**：`UCoE` → `GUARD` → `Self-Regression-Test` → [When Skills Fail to Compose](../Skills/%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/)。
 
 ## 跨子方向关联

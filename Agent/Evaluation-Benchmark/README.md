@@ -1,8 +1,8 @@
 # Agent 评测与基准（Evaluation & Benchmark）
 
-本目录收录通用 Agent 评测与审计的核心工作（共 45 篇；纯运行时控制/上下文工程归入 [Harness](../Harness-RSI/)，CUA/Browser/GUI+CLI 系统方法归入 [Tool-Use](../Tool-Use/)，Agent Skill 构建/优化/检索与子代理对照归入 [Skills](../Skills/)，源码级与参数级 Harness/权重自进化方法归入 [RSI](../Harness-RSI/)，无工具循环的纯底座长文本与上下文学习基准 `CL-bench` / `WildTrace` 归入 [Foundation-Models/Evaluation](../../Foundation-Models/Evaluation/)，垂直生医/自然科学基准 `NatureBench` / `Terminal-Bench-Science 0.1` 与金融投研基准 `FinEvo-Bench` / `BigFinanceBench` / `ATLAS-Finance` / `FrontierFinance` / `Finance-Last-Exam` 归入 [Domain-Agent](../Domain-Agent/)）：
-1. **Agent Benchmarks（通用任务、工作流与统一环境基准，29 篇）**：通用研发、终端命令、长程规划、网页/GUI+CLI 混合办公协作、实证研究、经济沙盒与技能/轨迹自进化评测基准；
-2. **Agent Evaluation & Audit（评测协议、失败归因与基准/排行榜审计，16 篇）**：反事实轨迹归因、基准假难/作弊/裁判分歧审计、GUI/Coding Harness Tax、计量决策分叉与脆弱性、技能发现率与排行榜交互效度审计。
+本目录收录通用 Agent 评测与审计的核心工作（共 51 篇；纯运行时控制/上下文工程归入 [Harness](../Harness-RSI/)，CUA/Browser/GUI+CLI 系统方法归入 [Tool-Use](../Tool-Use/)，Agent Skill 构建/优化/检索与子代理对照归入 [Skills](../Skills/)，源码级与参数级 Harness/权重自进化方法归入 [RSI](../Harness-RSI/)，无工具循环的纯底座长文本与上下文学习基准 `CL-bench` / `WildTrace` 归入 [Foundation-Models/Evaluation](../../Foundation-Models/Evaluation/)，垂直生医/自然科学基准 `NatureBench` / `Terminal-Bench-Science 0.1` 与金融投研基准 `FinEvo-Bench` / `BigFinanceBench` / `ATLAS-Finance` / `FrontierFinance` / `Finance-Last-Exam` 归入 [Domain-Agent](../Domain-Agent/)）：
+1. **Agent Benchmarks（通用任务、工作流与统一环境基准，34 篇）**：通用研发、终端命令、长程规划、网页/GUI+CLI 混合办公协作、实证研究、经济沙盒与技能/轨迹自进化评测基准；
+2. **Agent Evaluation & Audit（评测协议、失败归因与基准/排行榜审计，17 篇）**：反事实轨迹归因、基准假难/作弊/裁判分歧审计、GUI/Coding Harness Tax、计量决策分叉与脆弱性、技能发现率与排行榜交互效度审计。
 
 ---
 
@@ -25,10 +25,15 @@
 
 ---
 
-## 1. Agent Benchmarks（通用任务、工作流与统一环境基准，29 篇）
+## 1. Agent Benchmarks（通用任务、工作流与统一环境基准，34 篇）
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
+| [AppWorld](./%5BACL%202024%5D%20AppWorld%20%28StonyBrook-AI2%29%20%E2%9C%85/) | **ACL 2024 Best Resource** (`2407.18901`) | Stony Brook / AI2 / Saarland | 9 个日用应用（457 API / `~370K` 行 DB / 1,780 单元测）+ 250 场景×3 Contrast 变体共 750 题交互编程；`GPT-4o ReAct` `Test-N` 48.8% / `Test-C` 30.2%（SGC 仅 13.0%），Oracle API 仅升至 35.2% | 已通读（含红框图解） |
+| [SUPER](./%5BEMNLP%202024%5D%20SUPER%20%28AI2-UW%29%20%E2%9C%85/) | **EMNLP 2024 Outstanding** (`2409.07440`) | AI2 / UW | 低星真实研究仓环境搭建与复现三层基准（45 Expert / 152 Masked 7 类 / 604 Auto）；`GPT-4o SWE-Agent` 端到端仅 `16.3%`（Landmark `36.8%`），Masked 诊断仅 `46.1%`（Data 类仅 `27%`） | 已通读（含红框图解） |
+| [HSCodeComp](./%5BACL%202026%5D%20HSCodeComp%20%28%E9%98%BF%E9%87%8C%29%20%E2%9C%85/) | **ACL 2026 Best Resource** (`2510.19631`) | Alibaba Group | 632 商品 × 10 位分层规则（HTSUS / CROSS）应用基准；人类专家 `95.0%` vs 最强 Agent `SmolAgents (GPT-5 VLM)` `46.83%`，长 CoT 过度思考与朴素规则注入均反向掉分 | 已通读（含红框图解） |
+| [CAR-bench](./%5BACL%202026%5D%20CAR-bench%20%28BMW-Augsburg%29%20%E2%9C%85/) | **ACL 2026 Outstanding** (`2601.22027`) | BMW / Augsburg U. | 车载 58 工具 × 19 领域策略 240 题（100 Base / 90 Hallucination / 50 Disambiguation）与多轮一致率 `Pass^3`；`Opus 4.6` Overall `Pass^3` 仅 `.58`，揭露 `E1` 抢先执行与隐式编造 | 已通读（含红框图解） |
+| [D3-Gym](./%5BEMNLP%202026%5D%20D3-Gym%20%28OSU%29%20%E2%9C%85/) | **EMNLP 2026 Outstanding** (`2026.emnlp-main.1501`) | OSU / UW-Madison / Cisco | 自动构建 239 仓 565 个真实数据科学可验证环境与银标准评判脚本（Acc `87.5%` / Spec `91.0%`）；RFT-Self 使 `Qwen3-32B` 在 SAB `SR@3` 从 `19.6%→27.4%` 反超 80B/235B | 已通读（含红框图解） |
 | ⭐ [NL2Repo-Bench](./%5BICML%202026%5D%20NL2Repo-Bench%20%28%E5%AD%97%E8%8A%82Seed-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/) | ICML 2026 (`2512.12730`) | **ByteDance Seed** / PKU / M-A-P | 仅给单份 ~18.8K tokens 需求书 `start.md` 从零生成 104 个可运行 Python 仓库（9 域 3 难梯）+ 上游 `pytest` 验真；榜首 `Claude-Sonnet-4.5 (Claude Code)` 仅 `40.2%`（`Pass@1=3`，最高 `5`），拆解 `Qwen3-T` `49.0%` 早停 vs `GPT-5` `84.5%` 未完成停摆，全量暴露测试上界亦仅 `59.4%` | 已通读（含全图与红框图解） |
 | [AgenticRL-Bench](./%5BEigentAI%202026%20TR%5D%20AgenticRL-Bench%20%E2%9C%85/) | Tech Report 2026-11 | Eigent AI (CAMEL-AI) | 跨越 Agentic RL 全栈 8 领域（22 任务：19 可验证 + 3 开放 `4×H200`）；最高 `pass@1` 仅 14%，揭露 `91%` 未解尝试仍报完成 | 已通读（含全栈图解） |
 | ⭐ [Harbor-Index](./%5BNeurIPS%202026%5D%20Harbor-Index%20%28Cornell-%E5%8C%97%E5%A4%A7-Stanford%29%20%E2%9C%85%E2%AD%90/) | NeurIPS 2026 (`2609.04298`) | Cornell / PKU / NTU / **Stanford** / **CMU** / **Anthropic** 等 | **【官方衍生】** 统一 93 套适配器横评 54 基准（6,627 题）；模型效应（`0.451`）是 Harness（`0.087`）的 `5.2×`；精炼 82 题 Harbor-Index 1.0 | 已通读（含双红框图解） |
@@ -59,10 +64,11 @@
 | [FrontierEcon](./%5BArxiv%202612.12909%5D%20FrontierEcon%20%28%E4%BA%BA%E5%A4%A7%29/) | arXiv 2612.12909 | 中国人民大学 | 30 篇 2026 经济学五大顶刊实证研究（`1,603` 主检查点 ERT 树 + `232` 致命计量门控）；`GPT-6.2 Astra` Rigor `80.67%` 但 `Top-5 Mastery` 仅 `18.70%`、诊断节点 `7.2%` | 基础收录 |
 | [Trace-Evolution-Bench](./%5BArxiv%202610.15055%5D%20Trace-Evolution-Bench/) | arXiv 2610.15055 | MatrixOrigin | 归因优先自进化评测协议：3 套冻结 80/20/40 包 + 四遍 `no_evolve` 噪声带 + 配对超额与退步审计；无一文本方法跨模型跨种子稳超噪声带 | 基础收录 |
 
-## 2. Agent Evaluation & Audit（评测协议、失败归因与基准审计，16 篇）
+## 2. Agent Evaluation & Audit（评测协议、失败归因与基准审计，17 篇）
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
+| [Rethink-MAS](./%5BEMNLP%202026%5D%20Rethink-MAS%20%28Rice%29%20%E2%9C%85/) | **EMNLP 2026 Outstanding** (`2609.05933`) | Rice / CWRU | 单轴受控 `MAS` 评测框架（38 格 + 同预算随机剪枝对照）：5 种效率方法 20 主格平均 `ΔAcc −0.77`（vs 随机 `−0.44`），揭露 `AGP` 74% 塌缩、`GPTSwarm` 13/38 角色重排与 `AgentPrune` 全格增费 | 已通读（含红框图解） |
 | [Skill-Uptake-Audit](./%5BArxiv%202612.01715%5D%20Skill-Uptake-Audit%20%E2%9C%85/) | arXiv 2612.01715 | UNSW / Macquarie | 87 题 × 4 模型洁净 `NS/WS` 对照（`32.2% → 42.0%`）；自然仅 `43.4%` 读 `SKILL.md`，读后失败 `90.7%` 为契约错配 | 已通读（含红框图解） |
 | [SkillsBench-Audit](./%5BArxiv%202611.33943%5D%20SkillsBench-Audit%20%28NUS%29%20%E2%9C%85/) | arXiv 2611.33943 | Trine U. / NUS | 对 SkillsBench 做源码级审计与噪声感知重分析，拆解技能增益的真实构成 | 已通读（含红框图解） |
 | [Leaderboard-Harness-Audit](./%5BArxiv%202612.00693%5D%20Leaderboard-Harness-Audit%20%28UW%29%20%E2%9C%85/) | arXiv 2612.00693 | Independent / UW | 从 2×2 双重差分交互对比审计 Terminal-Bench 与 SWE-bench 榜单能否区分模型特异性 Harness 优势 | 已通读（含红框图解） |
