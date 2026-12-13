@@ -40,7 +40,7 @@ Eason 的文献阅读仓库，按 **Foundation Models**（底座模型与架构 
 
 ## 课题列表
 
-### 🏗️ Foundation Models（基础模型、底层架构、Infra 与底座评测，90 篇 = LLM 22 + Video-Generation 9 + World-Model 6 + Infra 51 + Evaluation 2）
+### 🏗 Foundation Models（基础模型、底层架构、Infra 与底座评测，90 篇 = LLM 22 + Video-Generation 9 + World-Model 6 + Infra 51 + Evaluation 2）
 以 **近一年（2025-12 – 2026-12）** 大厂旗舰技术报告与架构论文为骨干，按 5 个正交子目录组织：`./LLM/`（旗舰底座 14 + 注意力/MoE/残差/后训练架构 8）、`./Video-Generation/`（9）、`./World-Model/`（6）、`./Infra/`（`Kernels-Compilation/` 8 + `Serving-KV/` 9 + `Training-RL-Infra/` 9 + `Quantization/` 6 + [`Token-Compression/`](./Foundation-Models/Infra/Token-Compression/README.md) 19 篇全 `✅`，共 51 篇，22 篇 `✅`）与 `./Evaluation/`（纯底座原生能力评测 2）；完整分节总表见 [Foundation-Models/README.md](./Foundation-Models/README.md)。
 
 | 方向 / 代表条目 | 发布 | 机构 | 核心架构与技术亮点 |
@@ -88,7 +88,7 @@ Eason 的文献阅读仓库，按 **Foundation Models**（底座模型与架构 
 | [SkillOS](./Agent/Skills/%5BNeurIPS%202026%5D%20SkillOS%20%28DeepMind-UIUC%29/) · [SkillRL](./Agent/Skills/%5BNeurIPS%202026%5D%20SkillRL%20%28UNC%29/) · [SkillMaster](./Agent/Skills/%5BNeurIPS%202026%5D%20SkillMaster%20%28%E6%B8%85%E5%8D%8E-%E5%B1%B1%E5%A4%A7%29/) · [SkillForge](./Agent/Skills/%5BNeurIPS%202026%5D%20SkillForge%20%28%E4%B8%AD%E7%A7%91%E9%99%A2-%E6%B8%85%E5%8D%8E%29/) | **NeurIPS 2026** (`2605` / `2602` / `2610`) | **DeepMind** / **UIUC** / UNC / **Tsinghua** / 中科院 | **RL 协同演化与生命周期** - 8B 馆长分组流延迟归因 / 分层 `SkillBank`+GRPO / 去外部教师 DualAdv-GRPO（ALFWorld `98.7%`）/ 四态防抖退役解决延迟过时 |
 | [SkillLens](./Agent/Skills/%5BNeurIPS%202026%5D%20SkillLens%20%28%E5%A4%8D%E6%97%A6-Microsoft-%E4%B8%8A%E4%BA%A4%29/) · [HyperSkill-GRPO](./Agent/Skills/%5BArxiv%202611.15178%5D%20HyperSkill-GRPO%20%28NTU%29/) · [Skill^∞](./Agent/Skills/%5BArxiv%202610.35434%5D%20Skill-Infinity%20%28NUS%29/) · ⭐ [AGL-SKILL](./Agent/Skills/%5BArxiv%202611.31794%5D%20AGL-SKILL%20%28Microsoft%29%20%E2%AD%90/) · ⭐ [SKILLTIDE](./Agent/Skills/%5BArxiv%202612.04441%5D%20SKILLTIDE%20%28%E6%AD%A6%E5%A4%A7-%E8%85%BE%E8%AE%AF%29%20%E2%AD%90/) · [When Skills Fail to Compose](./Agent/Skills/%5BArxiv%202611.34398%5D%20When-Skills-Fail-to-Compose/) | NeurIPS 2026 / arXiv 2610–2612 | 复旦 / **Microsoft** / **NTU** / NUS / **Tencent TEG** | **消费实证、元优化与生产运维** - 强提取器≠强消费者与三大 Meta-Skill 先验 / 反事实翻盘准入 / Meta-Skill 自指 / Coding Harness 当优化器 / 百万卡平台半年实证 / 组合兼容率 |
 
-#### 🛠️🧬 Harness & RSI（运行框架、上下文工程与递归自我改进，71 篇）
+#### 🛠🧬 Harness & RSI（运行框架、上下文工程与递归自我改进，71 篇）
 将静态/运行时 Harness 与上下文工程基线（7 篇）和递归自我改进（RSI，64 篇：综述与元审计 6、代码/算法演化 5、自指元改进 4、冻结权重 Harness 自改进 24、Harness×权重协同演化与环境 RL 15、验证器共演化与祛魅门控 6 及增补 4；Skill 专项在上方 `Skills/`）统一收拢至 [`Agent/Harness-RSI/`](./Agent/Harness-RSI/)；完整分节地图、七大可复用机制与推荐阅读顺序见 [Agent/Harness-RSI/README.md](./Agent/Harness-RSI/README.md)，245 篇全景时间线见 [TIMELINE.md](./Agent/Harness-RSI/TIMELINE.md)。
 
 | 论文 | 会议 / ID | 机构 | 方向与核心机制 |
@@ -136,7 +136,7 @@ Eason 的文献阅读仓库，按 **Foundation Models**（底座模型与架构 
 | ⭐ [Hy-Memory-30B-A3B](./Agent/Memory/%5BArxiv%202610.22196%5D%20Hy-Memory-30B-A3B%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) | arXiv 2610.22196 | **Tencent Hunyuan** | **外置**（基础收录）- Memory OPD + Attributed RL 专训 30B-A3B MoE 记忆写入器，全胜 Mem0/MemOS/EverMemOS（`55.49%` 胜 Opus 5） |
 | ⭐ [Cortex](./Agent/Memory/%5BArxiv%202610.20399%20TR%5D%20Cortex%20%28%E5%AD%97%E8%8A%82Seed-%E6%B5%99%E5%A4%A7%29%20%E2%AD%90/) | arXiv 2610.20399 | **ByteDance Seed** × 浙大 | **参数化**（基础收录）- 前瞻性查询蒸馏为结构化 FFN 更新，50 次编辑恢复 `88.9%` 增益并保留 `99.8%` 非目标能力 |
 
-#### 🖱️ Tool-Use（CUA、Browser 与 GUI+CLI 混合工具接口，8 篇）
+#### 🖱 Tool-Use（CUA、Browser 与 GUI+CLI 混合工具接口，8 篇）
 聚焦 Computer-Use Agent、影子 API 发现、极简 bash/CLI vs GUI 边界、混合动作合成、写边界事务校验与可逆投机加速；完整清单见 [Agent/Tool-Use/README.md](./Agent/Tool-Use/README.md)。
 
 | 论文 | 发布 | 机构 | 方法特点 |

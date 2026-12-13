@@ -8,7 +8,7 @@
 - **代码**: [ybkim95/agent-scaling](https://github.com/ybkim95/agent-scaling)
 - **Zotero**: 待同步（Zotero 启动后 `zot.py add-arxiv 2512.08296`）
 
-围绕「多智能体协作何时带来真实收益、何时会因协调税与错误传播反而掉分」这一基础问题，本文在统一工具、提示词与推理 Token 预算（均值 `4,800` tokens/trial）下，跨越 OpenAI、Gemini、Claude 三大模型家族 9+3 款基座与 6 个真正需要多步环境交互的 Agent 基准（`BrowseComp-Plus`、`Finance-Agent`、`PlanCraft`、`Workbench`、`SWE-bench Verified` 20 题子集、`Terminal-Bench` 20 题子集），受控评测了单智能体（SAS）与 4 类经典多智能体拓扑（`Independent`、`Decentralized`、`Centralized`、`Hybrid`）共 260 组配置。研究首次系统量化了三条缩放规律：1）**能力饱和效应**——当单智能体基线超过约 `45%` 时，多智能体协调呈现显著递减甚至负收益（$p=0.004$）；2）**任务结构极化**——在可并行分解的金融推理上最高带来 `+80.8%` 相对增益，而在强串行规划任务 `PlanCraft` 上却跌去 `-39%` 至 `-70.0%`（10 步后世界状态重叠度仅 `34%`），且工具密集型任务受协调开销反噬显著；3）**错误放大与协调税**——无中心核验的 `Independent` 架构将错误放大 `17.2×`，`Centralized` 则收敛到 `4.4×`，同时多智能体协调税高达 `58%–515%`。其拟合的预测模型跨基准选优准确率达 `87%`（留出前沿模型 MAS-only `MAE=0.061`）。
+围绕「多智能体协作何时带来真实收益、何时会因协调税与错误传播反而掉分」这一基础问题，本文在统一工具、提示词与推理 Token 预算（均值 `4,800` tokens/trial）下，跨越 OpenAI、Gemini、Claude 三大模型家族 9+3 款基座与 6 个真正需要多步环境交互的 Agent 基准（`BrowseComp-Plus`、`Finance-Agent`、`PlanCraft`、`Workbench`、`SWE-bench Verified` 20 题子集、`Terminal-Bench` 20 题子集），受控评测了单智能体（SAS）与 4 类经典多智能体拓扑（`Independent`、`Decentralized`、`Centralized`、`Hybrid`）共 260 组配置。研究首次系统量化了三条缩放规律：1）**能力饱和效应**——当单智能体基线超过约 `45%` 时，多智能体协调呈现显著递减甚至负收益（$p=0.004$）；2）**任务结构极化**——在可并行分解的金融推理上最高带来 `+80.8%` 相对增益，而在强串行规划任务 `PlanCraft` 上却跌去 `-39%` 至 `-70.0%`（10 步后世界状态重叠度仅 `34%`），且工具密集型任务受协调开销反噬显著；3）**错误放大与协调税**——无中心核验的 `Independent` 架构将错误放大 `17.2×`，`Centralized` 则收敛到 `4.4×`，同时多智能体协调税高达 `58%–515%`。其拟合的预测模型在**同域留出配置（held-out within-domain configurations）**上的架构选优准确率达 `87%`（未见领域的绝对预测能力仍有限；留出前沿模型 MAS-only `MAE=0.061`）。
 
 **与主题的关系**: 归属 [Agent/Multi-Agent](../README.md) 方向，奠定交互式多智能体架构—任务适配性、能力饱和阈值与错误放大分析的定量基础。
 
