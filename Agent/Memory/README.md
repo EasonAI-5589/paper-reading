@@ -8,7 +8,7 @@
 
 > 纯上下文压缩与运行框架见 [Harness](../Harness-RSI/)；大厂旗舰模型底层架构与注意力机制见 [Foundation-Models](../../Foundation-Models/)；Agent Skill 构造、优化与检索见 [Skills](../Skills/)；Harness/权重递归自改进见 [RSI](../Harness-RSI/)。
 
-## 1. 外置与架构记忆（17 篇）
+## 1. 外置与架构记忆（25 篇）
 
 | 论文 | 发表 | 机构 | 核心机制 |
 |---|---|---|---|
@@ -29,6 +29,14 @@
 | ⭐ [Hy-Memory-30B-A3B](./%5BArxiv%202610.22196%5D%20Hy-Memory-30B-A3B%20%28%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%29%20%E2%AD%90/) | arXiv 2610.22196 | **Tencent Hunyuan** | （基础收录）Memory OPD + Attributed RL 专训 30B-A3B MoE 记忆写入器，全胜 Mem0/MemOS/EverMemOS（`55.49%` 胜 Opus 5） |
 | [State-Contamination](./%5BArxiv%202605.16746%5D%20State-Contamination%20%28UIUC%29/) | arXiv 2605.16746 | **UIUC** | （基础收录）揭示 **Memory Laundering（记忆洗白）**与亚阈值传播缺口（SPG），证实清洗必须前置在摘要写入前 |
 | [MIMPA](./%5BArxiv%202611.31307%5D%20MIMPA%20%28KoreaU%29/) | arXiv 2611.31307 | Korea University | （基础收录）内部人仅凭普通协作参与权将载荷写入成功经验记录，跨任务持续误导后续良性代理（`ahnji0520/MIMPA-code`） |
+| [Repeated-Handoff-Compression](./%5BArxiv%202611.18642%5D%20Repeated-Handoff-Compression%20%28%E5%8C%97%E9%82%AE%29/) | arXiv 2611.18642 | 北邮 | （基础收录）分离换人、压缩和逐轮压缩造成的信息损失 |
+| [Invalidation-Contracts](./%5BArxiv%202609.00243%5D%20Invalidation-Contracts%20%28South%20Dakota%20State%20University-Siemens%29/) | arXiv 2609.00243 | South Dakota State University-Siemens | （基础收录）用服务端版本与依赖范围决定跨轮缓存的修复建议何时失效 |
+| [ERRAND](./%5BArxiv%202609.29545%5D%20ERRAND%20%28South%20Dakota%20State%20University%29/) | arXiv 2609.29545 | South Dakota State University | （基础收录）在固定动作额度中选择最值得复查的旧知识 |
+| [Concord](./%5BArxiv%202610.05281%5D%20Concord%20%28%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%A6%29/) | arXiv 2610.05281 | 香港大学 | （基础收录）把上下文中的工具观察与随后会变化的文件来源连接起来 |
+| [Dependency-Aware-Context-Graphs](./%5BArxiv%202611.19859%5D%20Dependency-Aware-Context-Graphs%20%28Scale%20AI%29/) | arXiv 2611.19859 | Scale AI | （基础收录）依赖图定位受变化影响的输出，再判断哪些决定真的需要重算 |
+| [The-Memory-Trust-Gap](./%5BArxiv%202609.01852%5D%20The-Memory-Trust-Gap%20%28PayPal%20AI%29/) | arXiv 2609.01852 | PayPal AI | （基础收录）在确需记忆与旧记忆冲突两种条件下区分有益使用和盲目信任 |
+| [Learning-to-Share](./%5BICML%202026%5D%20Learning-to-Share%20%28UCF%29/) | [ICML 2026](https://proceedings.mlr.press/v306/fioresi26a.html) | UCF | 学习选择哪些中间结果应写入跨团队共享记忆 |
+| [Grounded-Cache-Routing](./%5BArxiv%202605.27494%5D%20Grounded-Cache-Routing/) | [arXiv 预印本](https://arxiv.org/abs/2605.27494v1) | 未列机构 | 在检索问答中用当前证据判断旧答案是否仍适用 |
 
 ## 2. 参数化记忆与 TTT（9 篇）
 

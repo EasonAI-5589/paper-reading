@@ -1,6 +1,6 @@
-# Multi-Agent 专题地图（23 篇）
+# Multi-Agent 专题地图（31 篇）
 
-> 收录通用**多智能体协作、任务派发（Dispatch）、动态通信拓扑、异构路由、Worktree 并发与状态协同、多轮交互与跨会话交接机制**相关研究工作（当前共 **23 篇**基础收录卡片）。
+> 收录通用**多智能体协作、任务派发（Dispatch）、动态通信拓扑、异构路由、Worktree 并发与状态协同、多轮交互与跨会话交接机制**相关研究工作（共 **31 篇**，其中 3 篇全文精读、28 篇基础收录）。
 >
 > 与周边子方向的边界：
 > - 围绕单份 `SKILL.md` 过程知识包优化、组合与子代理对比的论文保留在 [Agent/Skills](../Skills/)；
@@ -22,9 +22,9 @@
 | [Puppeteer](./%5BNeurIPS%202025%5D%20Puppeteer%20%28%E6%B8%85%E5%8D%8E-%E4%B8%8A%E4%BA%A4%29/) | **NeurIPS 2025 Poster** (`2505.19591`) | 清华 / 上交 / 北邮 / 西门子 / Tencent Robotics X | REINFORCE 逐轮序列激活单个 `(m,r,t)` Agent 并学习 `Terminator` 早停（`OpenBMB/ChatDev` `puppeteer` 分支） | 基础收录 |
 | [MAS-ZERO](./%5BArxiv%202505.14996%5D%20MAS-ZERO%20%28Salesforce-MIT%29/) | arXiv 2505.14996 (SEA@NeurIPS 2025 Oral) | **Salesforce** / **MIT** | 零验证集推理期元反馈自设计并支持退化简化配置（`SalesforceAIResearch/MAS-Zero`） | 基础收录 |
 | [AgentOrchestra](./%5BArxiv%202506.12508%5D%20AgentOrchestra%20%28Skywork-NTU%29/) | arXiv 2506.12508 | Skywork AI / **NTU** | TEA（Tool-Environment-Agent）资源生命周期协议 + 分层规划多代理框架 | 基础收录 |
-| [Scaling-Agent-Systems](./%5BNature%20Machine%20Intelligence%202026%5D%20Scaling-Agent-Systems%20%28Google-MIT%29/) | ***Nature Machine Intelligence* 2026** (`2512.08296`) | **Google Research** / **DeepMind** / **MIT** | *Capable language models can outgrow the benefits of collaboration*：6 基准 × 260 配置实证单代理 `>~45%` 饱和、协调税 `58%–515%`、`BrowseComp-Plus` 朴素中心异构反输强同构 `-12.6 pp`（`ybkim95/agent-scaling`） | 基础收录 |
-| [MAS-Orchestra](./%5BICML%202026%5D%20MAS-Orchestra%20%28Salesforce-MIT%29/) | **ICML 2026 Poster** (`2601.14652`) | **Salesforce Research** / **MIT** / UW-Madison | `Qwen-7B` 经 GRPO 单步开环生成全局函数调用图（配合人工预设 `Low/High DoM`）+ `MASBench`（`SalesforceAIResearch/MAS-Orchestra`） | 基础收录 |
-| [AOrchestra](./%5BICML%202026%5D%20AOrchestra%20%28DeepWisdom-%E6%B8%AF%E7%A7%91%E5%B9%BF%29/) | **ICML 2026 Poster** (`2602.03786`) | DeepWisdom / 港科广 / 人大 / 华东师大 / Mila | 将子代理抽象为动态四元组 $\langle \text{Instruction, Context, Tools, Model} \rangle$ 按步派生执行（`FoundationAgents/AOrchestra`） | 基础收录 |
+| [Scaling-Agent-Systems](./%5BNature%20Machine%20Intelligence%202026%5D%20Scaling-Agent-Systems%20%28Google-MIT%29%20%E2%9C%85/) | ***Nature Machine Intelligence* 2026** (`2512.08296`) | **Google Research** / **DeepMind** / **MIT** | 260 个配置，45% 是域内经验线。BrowseComp-Plus 的 7 个集中式异构配置平均 −12.57 个百分点，去中心化 6 个平均 +2.00 | ✅ 全文精读 |
+| [MAS-Orchestra](./%5BICML%202026%5D%20MAS-Orchestra%20%28Salesforce-MIT%29%20%E2%9C%85/) | **ICML 2026 Poster** (`2601.14652`) | **Salesforce Research** / **MIT** / UW-Madison | 一次生成代理与边，子代理可多轮执行。对照人工指定的协作程度、五轴数据版本及全节点计费范围 | ✅ 全文精读 |
+| [AOrchestra](./%5BICML%202026%5D%20AOrchestra%20%28DeepWisdom-%E6%B8%AF%E7%A7%91%E5%B9%BF%29%20%E2%9C%85/) | **ICML 2026 Poster** (`2602.03786`) | DeepWisdom / 港科广 / 人大 / 华东师大 / Mila | 逐轮选择指令、上下文、工具和模型。比对正式版费用、连续派发时的工作区及统一判分 | ✅ 全文精读 |
 | [DyTopo](./%5BArxiv%202602.06039%5D%20DyTopo%20%28%E5%8C%97%E5%A4%A7-Gatech-%E4%B8%9C%E5%8D%97-%E6%B8%85%E5%8D%8E%29/) | arXiv 2602.06039 | 北大 / Georgia Tech / 东南 / 清华 | 零训练按轮生成 `Query/Key` 短描述做余弦匹配稀疏路由（16 格均胜；作者官方代码暂未公开） | 基础收录 |
 | [AgentConductor](./%5BICML%202026%5D%20AgentConductor%20%28%E4%B8%8A%E4%BA%A4-%E7%BE%8E%E5%9B%A2%29/) | **ICML 2026 Poster** (`2602.17100`) | 上海交通大学 / 美团 | SFT + GRPO 生成难度校准 YAML 分层 DAG 并结合沙盒报错演化（硬截断 $K=2$ 轮；作者官方代码暂未公开） | 基础收录 |
 | [AgentRouter](./%5BArxiv%202609.22951%5D%20AgentRouter%20%28BostonU-UT%20Austin%29/) | arXiv 2609.22951 (ICML 2026 AgenticUQ Workshop, non-archival) | Boston Univ. / UT Austin | `12M` 参数轻量步级分类器（`<5ms`）按轨迹步复杂度路由 4 档模型，降本 `72%` 且保质 `97.3%` | 基础收录 |
@@ -41,6 +41,19 @@
 | [ICL-Handover](./%5BArxiv%202608.14528%5D%20ICL-Handover%20%28%E4%B8%9C%E4%BA%AC%E5%A4%A7%E5%AD%A6-RIKEN%29/) | arXiv 2608.14528 | Mizuho-DL / 东京大学 / RIKEN | 跨会话 ICL 交接预测等价理论与最优三元组记录（精确决策约束 + 充分统计量 + 未覆盖原始观测）与有限比特界 | 基础收录 |
 | [ParallACT](./%5BArxiv%202611.00314%5D%20ParallACT%20%28UT%20Austin-NVIDIA%29/) | arXiv 2611.00314 | UT Austin / **NVIDIA** | 无中心共享仓库并发互补/冲突对基准；冲突任务致 `Claude Code (Opus 4.8)` `62% → 16%` 且自由聊天改善极微 | 基础收录 |
 | [Compose](./%5BArxiv%202612.06202%5D%20Compose%20%28Microsoft%29/) | arXiv 2612.06202 | **Microsoft CoreAI** | 全局迁移契约 + 分布式构建回归证据收集 + 跨 350 座微软仓库的大规模迁移模式聚类协同 | 基础收录 |
+
+## 3. 中断恢复、接手路由与约束传递（8 篇）
+
+| 论文 | 发表 / ID | 机构 | 核心机制与关键发现 | 状态 |
+|---|---|---|---|---|
+| [Handoff-Debt](./%5BEMNLP%202026%5D%20Handoff-Debt%20%28UT%20Knoxville%29/) | EMNLP 2026 | UT Knoxville | 固定中断时刻的工作区，对比四种交接方式以及重复探索的代价 | 基础收录 |
+| [SWE-Router](./%5BArxiv%202607.00053%5D%20SWE-Router%20%28UCL-UNIST%29/) | arXiv 2607.00053 | UCL-UNIST | 观察早期轨迹后再决定继续还是换用另一模型重开 | 基础收录 |
+| [The-Handoff-Tax](./%5BArxiv%202608.24358%5D%20The-Handoff-Tax%20%28AWS%29/) | arXiv 2608.24358 | AWS | 比较升级和降档时，保留、压缩或舍弃推理历史的不同后果 | 基础收录 |
+| [Routed-Graph-Handoff](./%5BFindings%20of%20EMNLP%202026%5D%20Routed-Graph-Handoff%20%28Amazon%29/) | Findings of EMNLP 2026 | Amazon | 按派发选择自然语言或类型化依赖图 | 基础收录 |
+| [Attention-Tax-Handoff-Tax](./%5BArxiv%202610.06069%5D%20Attention-Tax-Handoff-Tax%20%28University%20of%20Amsterdam-Northeastern%20University%29/) | arXiv 2610.06069 | University of Amsterdam-Northeastern University | 用简化模型比较长上下文负担和交接损失 | 基础收录 |
+| [AgentBaton](./%5BArxiv%202610.35959%5D%20AgentBaton%20%28HKUST-UIUC%29/) | arXiv 2610.35959 | HKUST-UIUC | 学习何时把任务从较强模型交给较便宜的模型 | 基础收录 |
+| [Signed-but-Not-Safe](./%5BArxiv%202611.07483%5D%20Signed-but-Not-Safe%20%28UMass%20Amherst-Duke-UIUC%29/) | arXiv 2611.07483 | UMass Amherst-Duke-UIUC | 将用户要求转换成可核对的清单，再验证合并结果 | 基础收录 |
+| [C2-FAIC](./%5BREALM%202026%20Workshop%5D%20C2-FAIC%20%28%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%A6%29/) | REALM 2026 Workshop | 四川大学 | 用上下文之外的契约账本核查多智能体交接 | 基础收录 |
 
 ## 周边子方向互链
 

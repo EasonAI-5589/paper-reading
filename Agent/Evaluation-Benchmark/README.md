@@ -1,8 +1,8 @@
 # Agent 评测与基准（Evaluation & Benchmark）
 
-本目录收录通用 Agent 评测与审计的核心工作（共 55 篇；纯运行时控制/上下文工程归入 [Harness](../Harness-RSI/)，CUA/Browser/GUI+CLI 系统方法归入 [Tool-Use](../Tool-Use/)，Agent Skill 构建/优化/检索与子代理对照归入 [Skills](../Skills/)，源码级与参数级 Harness/权重自进化方法归入 [RSI](../Harness-RSI/)，无工具循环的纯底座长文本与上下文学习基准 `CL-bench` / `WildTrace` 归入 [Foundation-Models/Evaluation](../../Foundation-Models/Evaluation/)，垂直生医/自然科学基准 `NatureBench` / `Terminal-Bench-Science 0.1` 与金融投研基准 `FinEvo-Bench` / `BigFinanceBench` / `ATLAS-Finance` / `FrontierFinance` / `Finance-Last-Exam` 归入 [Domain-Agent](../Domain-Agent/)）：
-1. **Agent Benchmarks（通用任务、工作流与统一环境基准，36 篇）**：通用研发、终端命令、长程规划、网页/GUI+CLI 混合办公协作、实证研究、经济沙盒与技能/轨迹自进化评测基准；
-2. **Agent Evaluation & Audit（评测协议、失败归因与基准/排行榜审计，19 篇）**：反事实轨迹归因、基准假难/作弊/裁判分歧审计、GUI/Coding Harness Tax、计量决策分叉与脆弱性、技能发现率与排行榜交互效度审计。
+本目录收录通用 Agent 评测与审计的核心工作（共 65 篇；纯运行时控制/上下文工程归入 [Harness](../Harness-RSI/)，CUA/Browser/GUI+CLI 系统方法归入 [Tool-Use](../Tool-Use/)，Agent Skill 构建/优化/检索与子代理对照归入 [Skills](../Skills/)，源码级与参数级 Harness/权重自进化方法归入 [RSI](../Harness-RSI/)，无工具循环的纯底座长文本与上下文学习基准 `CL-bench` / `WildTrace` 归入 [Foundation-Models/Evaluation](../../Foundation-Models/Evaluation/)，垂直生医/自然科学基准 `NatureBench` / `Terminal-Bench-Science 0.1` 与金融投研基准 `FinEvo-Bench` / `BigFinanceBench` / `ATLAS-Finance` / `FrontierFinance` / `Finance-Last-Exam` 归入 [Domain-Agent](../Domain-Agent/)）：
+1. **Agent Benchmarks（通用任务、工作流与统一环境基准，41 篇）**：通用研发、终端命令、长程规划、网页/GUI+CLI 混合办公协作、实证研究、经济沙盒与技能/轨迹自进化评测基准；
+2. **Agent Evaluation & Audit（评测协议、失败归因与基准/排行榜审计，24 篇）**：反事实轨迹归因、基准假难/作弊/裁判分歧审计、GUI/Coding Harness Tax、计量决策分叉与脆弱性、技能发现率与排行榜交互效度审计。
 
 ---
 
@@ -25,7 +25,7 @@
 
 ---
 
-## 1. Agent Benchmarks（通用任务、工作流与统一环境基准，36 篇）
+## 1. Agent Benchmarks（通用任务、工作流与统一环境基准，41 篇）
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
@@ -65,8 +65,13 @@
 | [Trace-Evolution-Bench](./%5BArxiv%202610.15055%5D%20Trace-Evolution-Bench/) | arXiv 2610.15055 | MatrixOrigin | 归因优先自进化评测协议：3 套冻结 80/20/40 包 + 四遍 `no_evolve` 噪声带 + 配对超额与退步审计；无一文本方法跨模型跨种子稳超噪声带 | 基础收录 |
 | [ChainSWE](./%5BEMNLP%202026%5D%20ChainSWE%20%28NVIDIA-Gatech-Stanford%29/) | **EMNLP 2026** (`2607.02606`) | **NVIDIA** / UCL / NYU / Gatech / **Stanford** | 54 Python 项目 304 道按时间连续依赖维护 Issue 链（不重置仓库）：随链长增大通过率暴跌最高 `70%` | 基础收录 |
 | [MemoryDojo](./%5BArxiv%202611.09721%5D%20MemoryDojo%20%28RPI-Microsoft%29/) | arXiv 2611.09721 | RPI / **Microsoft** | 4 域 155 条跨会话长程轨迹，横向追踪 5 类 Agent 记忆系统中的投毒信息传播与下游行为危害 | 基础收录 |
+| [MasDrift](./%5BArxiv%202608.07556%5D%20MasDrift%20%28NYU-%E6%B8%AF%E7%90%86%E5%B7%A5-%E6%B8%85%E5%8D%8E%29/) | arXiv 2608.07556 | NYU-港理工-清华 | 用多轮生产力任务检验委派后是否仍遵守用户授权 | 基础收录 |
+| [CoMemBench](./%5BArxiv%202609.32192%5D%20CoMemBench%20%28%E9%87%8D%E5%BA%86%E9%82%AE%E7%94%B5%29/) | arXiv 2609.32192 | 重庆邮电 | 同一工作流对照正常记忆和多出一条失效候选的情形 | 基础收录 |
+| [MS-Eval](./%5BArxiv%202610.22869%5D%20MS-Eval%20%28%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6-%E6%B5%99%E5%A4%A7%29/) | arXiv 2610.22869 | 西湖大学-浙大 | 测量是否值得派发、派给谁以及派发得到的收益 | 基础收录 |
+| [HSC-Bench](./%5BArxiv%202610.36523%5D%20HSC-Bench%20%28%E5%8C%97%E6%B5%B7%E9%81%93%E5%A4%A7%E5%AD%A6-%E4%B8%9C%E4%BA%AC%E5%A4%A7%E5%AD%A6%29/) | arXiv 2610.36523 | 北海道大学-东京大学 | 把找回代码证据与继续推进未完成任务分开测量 | 基础收录 |
+| [SWE-Shift](./%5BArxiv%202610.32196%5D%20SWE-Shift%20%28%E6%B8%AF%E4%B8%AD%E6%96%87-%E5%A4%8D%E6%97%A6-%E6%B8%AF%E7%A7%91%E5%A4%A7-%E5%8C%97%E5%A4%A7%29/) | arXiv 2610.32196 | 港中文-复旦-港科大-北大 | 同一任务快照分出正常续做和中途变更两支，检验既有工作能否保留 | 基础收录 |
 
-## 2. Agent Evaluation & Audit（评测协议、失败归因与基准审计，19 篇）
+## 2. Agent Evaluation & Audit（评测协议、失败归因与基准审计，24 篇）
 
 | 标题 | 发布 | 机构 | 核心关注 | 状态 |
 |---|---|---|---|---|
@@ -89,6 +94,11 @@
 | [Econometric-Decisions](./%5BArxiv%202612.16805%5D%20Econometric-Decisions%20%28Baylor-Amazon%29/) | arXiv 2612.16805 | Baylor / **Amazon** | `Claude Code`（Opus 4.6/5）3,200 次运行 $2^5$ 因子审计：Opus 5 同输入同值率仅 `1%`（平均 `80.6` 异值），DiD 指南压 TWFE 至 `3–13%` 但叠加上下文线索反弹至 `85–97%`，揭露高披露缺口 | 基础收录 |
 | ⭐ [MAST](./%5BNeurIPS%202025%20Spotlight%5D%20MAST%20%28Berkeley%29/) | **NeurIPS 2025 Spotlight** (`2503.13657`) | **UC Berkeley** | 跨 7 个 MAS 框架标注 `1,600+` 轨迹（`MAST-Data`），建立 3 大类 **14 种多智能体失效分类法**（$\kappa=0.88$） | 基础收录 |
 | [SWE-TaskFlow](./%5BArxiv%202610.09633%5D%20SWE-TaskFlow%20%28JetBrains%29/) | arXiv 2610.09633 | **JetBrains Research** | 统计 `4,782` 条真实 IDE 会话并将静态 SWE 基准重构为多轮混合意图 TaskFlow；多轮交互使成本约翻倍并改变排序 | 基础收录 |
+| [When-Summaries-Become-Instructions](./%5BArxiv%202611.06545%5D%20When-Summaries-Become-Instructions%20%28University%20at%20Albany%29/) | arXiv 2611.06545 | University at Albany | 在同一快照重放，判断摘要里新增的规则是否改变后续行为 | 基础收录 |
+| [Multi-Agent-Memory-Inconsistency](./%5BArxiv%202611.22245%5D%20Multi-Agent-Memory-Inconsistency%20%28UCSD-HPE-Intel%29/) | arXiv 2611.22245 | UCSD-HPE-Intel | 跟踪一对冲突证据从读取到最终报告的逐层流失 | 基础收录 |
+| [Preregistered-Handoffs](./%5BArxiv%202612.04274%5D%20Preregistered-Handoffs%20%28UMass%20Amherst-Duke-UIUC%29/) | arXiv 2612.04274 | UMass Amherst-Duke-UIUC | 用多轮预注册复验交接格式与合并时回查原问的效果 | 基础收录 |
+| [Facts-Without-Rules](./%5BFindings%20of%20EMNLP%202026%5D%20Facts-Without-Rules%20%28UIUC%29/) | Findings of EMNLP 2026 | UIUC | 分别测量事实内容与约束其使用范围的元数据能否共同保留 | 基础收录 |
+| [Commit-Time-Authorization](./%5BArxiv%202607.10487%5D%20Commit-Time-Authorization/) | arXiv 2607.10487 | 未列机构 | 分别检查过去观察到的授权和当前动作实际适用的授权 | 基础收录 |
 
 ---
 

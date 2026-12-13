@@ -3,7 +3,7 @@
 本目录系统收录 **Agent 静态/运行时 Harness 与上下文工程** 及 **递归自我改进（RSI）、代码/算法演化、Harness 自进化、权重×Harness 共演化、验证器共演化与 RSI 综述/元审计** 的核心论文与全景文献时间线（2026-12-03 由原 `Skill-Evolution/` 升级重构；2026-12-10 起将 5 篇聚焦 `SKILL.md` / 技能包构造演化本身的工作迁入独立子方向 [Agent/Skills](../Skills/)；2026-12-12 将原 `Agent/Harness/` 与 `Agent/RSI/` 合并为 `Agent/Harness-RSI/`，实现静态框架基线与动态自进化闭环同处对读）。
 
 - **全景文献时间线（245 篇，2023–2026-12-11，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
-- **已收录重点卡片（73 篇）**：**静态/运行时 Harness 与上下文工程基线（9 篇）** + **RSI 综述与元审计（6 篇）** + **5 大 RSI 方向及 12-07 / 12-11 增补（58 篇）**（其中 `RADAR`、`InsightPro`、`Letting Models Manage Their Own Context`、`AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`HarnessForge`、`BaseRSI`、`Survey-RSI-Experience-Structure` 共 **18 篇**已完成通读与红框图解；`SkillGen ✅` 等纯 Skill 优化条目见 [Agent/Skills](../Skills/)）。
+- **已收录重点卡片（77 篇）**：**静态/运行时 Harness 与上下文工程基线（13 篇）** + **RSI 综述与元审计（6 篇）** + **5 大 RSI 方向及 12-07 / 12-11 增补（58 篇）**（其中 `RADAR`、`InsightPro`、`Letting Models Manage Their Own Context`、`AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`HarnessForge`、`BaseRSI`、`Survey-RSI-Experience-Structure` 共 **18 篇**已完成通读与红框图解；`SkillGen ✅` 等纯 Skill 优化条目见 [Agent/Skills](../Skills/)）。
 
 > Zotero 同步状态（2026-12-12）：待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 统一补建 `Agent/Harness-RSI` collection 与条目。
 
@@ -39,11 +39,11 @@
 
 ---
 
-## 重点论文收录（73 篇）
+## 重点论文收录（77 篇）
 
-### 0a. 静态 / 运行时 Harness 与上下文工程基线（9 篇）
+### 0a. 运行时框架、上下文工程与验证缓存（13 篇）
 
-> 不改权重或以运行时结构为主角：上下文折叠/压缩、极简 Bitter Lesson 基线、受控组件解剖与防静默错误校验，为下方所有做加法的自动演化 Harness 提供最强对照底线。
+> 这组工作讨论运行时结构、执行检查以及采样阶段的工具结果复用。使用训练方法的论文重点看其运行时机制及评测假设。
 
 | 论文 | 发表 / ID | 机构 | 核心关注 | 状态 |
 | --- | --- | --- | --- | --- |
@@ -56,6 +56,10 @@
 | ⭐ [Freehand](./%5BArxiv%202612.02442%5D%20Freehand%20%28Microsoft%29%20%E2%AD%90/) | arXiv 2612.02442 (2026-12) | **Microsoft Research Asia** × XJTU / ZJU / Fudan | **Bitter Lesson 极简 Harness**：仅提供 Shell + 自管理记忆 + 用量计量器（Meter），其余决策全交模型；5 域 × 3 前沿家族 11 设置全胜各自官方 CLI（`+5.1` 分、成本 `-49%`、提速 17–62%），而在弱模型上原生预设反胜 | 基础收录 |
 | [OpenHands-SDK](./%5BMLSys%202026%5D%20OpenHands-SDK%20%28OpenHands-CMU%29/) | MLSys 2026 (`2511.03690`) | OpenHands / **CMU** | **事件溯源生产级代理运行时**：不可变 Event Stream + 无状态 `step()` + `AgentDelegateAction` 隔离派生 + 非破坏性 `Condenser` 遮蔽事件（`OpenHands/software-agent-sdk`） | 基础收录 |
 | [Isolation-First-Class](./%5BEMNLP%202026%20Findings%5D%20Isolation-First-Class%20%28%E6%B8%AF%E7%A7%91%E5%A4%A7-NYU%29/) | Findings of EMNLP 2026 (`2607.12406`) | **HKUST** / **NYU** / SWUPL / MODEIO.AI | **五边界安全隔离原则综述**：建立 User-Agent / Agent-Tool / Agent-Execution / Agent-Agent / System-Env 隔离分类学与防跨域污染防御原语 | 基础收录 |
+| [TVCache](./%5BICML%202026%5D%20TVCache%20%28Cornell%29/) | [ICML 2026](https://proceedings.mlr.press/v306/kumar26d.html) | Cornell | 以有状态的调用历史为键，在并行采样中共用工具和测试结果 | 基础收录 |
+| [SPROUT](./%5BArxiv%202610.14405%5D%20SPROUT%20%28%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%A4%A7-Amazon-%E5%8D%97%E5%A4%A7%29/) | [arXiv 预印本](https://arxiv.org/abs/2610.14405v1) | 上海交大-Amazon-南大 | 比较调用历史、工作区哈希与轻量状态表示对断点重用的影响 | 基础收录 |
+| [Sherlock](./%5BArxiv%202511.00330%5D%20Sherlock%20%28UT%20Austin-Microsoft%29/) | [arXiv 预印本](https://arxiv.org/abs/2511.00330v1) | UT Austin-Microsoft | 选择检查位置，让后续工作与验证重叠执行，并在失败时回滚 | 基础收录 |
+| [Stochastic-Tool-Caches](./%5BArxiv%202609.26866%5D%20Stochastic-Tool-Caches/) | [arXiv 预印本](https://arxiv.org/abs/2609.26866v1) | 独立研究者 | 分析共用随机工具输出对组内相关性和策略更新的影响 | 基础收录 |
 
 ### 0b. 综述与元审计（6 篇）
 
