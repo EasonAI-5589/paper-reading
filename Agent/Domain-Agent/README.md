@@ -29,7 +29,7 @@
 | ⭐ [BigFinanceBench](./Finance/%5BArxiv%202606.03829%5D%20BigFinanceBench%20%28OpenAI%29%20%E2%AD%90/) | arXiv 2606.03829 | Rogo / **OpenAI** | **从业者金融研究基准**：928 道投行/买方研究题（15,656 条 Rubric）；榜首仅 `58.8%`，差距主要在检索与口径定义 | 基础收录 |
 | [ATLAS-Finance](./Finance/%5BArxiv%202611.22085%5D%20ATLAS-Finance%20%E2%9C%85/) | arXiv 2611.22085 | Handshake AI | **模拟投行长程建模基准**：13 模拟投行工作区 100 道长程建模题 + 14,280 条 Rubric；最强 `Pass@1` 仅 `10.7%`，`53.8%` 为金融逻辑错误；信息一次给全可涨 +7.5～+11.8 分，Python 影子模型与 Excel 同错致 13/13 自检全过 | 已通读 |
 | [FrontierFinance](./Finance/%5BArxiv%202608.11683%20TR%5D%20FrontierFinance/) | arXiv 2608.11683 | Samaya AI | **公开开放域投研基准**：220 题 / 11,543 条溯源 Rubric 的全公开开放域投研工作流基准 | 基础收录 |
-| [Finance-Last-Exam](./Finance/%5BArxiv%202612.10511%20TR%5D%20Finance-Last-Exam%20%28MiniMax%29/) | arXiv 2612.10511 (TR) | **MiniMax** | **MD 级硬门禁长程金融工作流基准**：5 垂类 28 题（至多 587 污染文件）+ 1,346 细则含 89 条硬红线门禁；Brief 无门禁 `49.8` → 硬门禁 `27.6`（`0/8 ≥ 40`），Mechanical vs. Judgment 剪刀差 `+10.5 pp`；三家族裁判净自偏好压至 `≤ 0.41 pp` | 基础收录 |
+| [Finance-Last-Exam](./Finance/%5BArxiv%202612.10511%20TR%5D%20Finance-Last-Exam%20%28MiniMax%29%20%E2%9C%85/) | arXiv 2612.10511 (TR) | **MiniMax** | **MD 级硬门禁长程金融工作流基准**：5 垂类 28 题（至多 587 污染文件）+ 1,346 细则含 89 条硬红线门禁；Brief 无门禁 `49.8` → 硬门禁 `27.6`（`0/8 ≥ 40`），Mechanical vs. Judgment 剪刀差 `+10.5 pp`；三家族裁判净自偏好压至 `≤ 0.41 pp` | 已通读（含全图与红框图解） |
 
 ## 跨子方向关联
 

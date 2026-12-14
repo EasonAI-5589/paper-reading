@@ -189,7 +189,7 @@ Eason 的文献阅读仓库，按 **Foundation Models**（底座模型与架构 
 | ⭐ [BigFinanceBench](./Agent/Domain-Agent/Finance/%5BArxiv%202606.03829%5D%20BigFinanceBench%20%28OpenAI%29%20%E2%AD%90/) | arXiv 2606.03829 | Rogo / **OpenAI** | **Finance（基准，基础收录）**- 928 道从业者金融研究题（15,656 条 Rubric）；榜首仅 `58.8%`，瓶颈在检索与口径定义 |
 | [ATLAS-Finance](./Agent/Domain-Agent/Finance/%5BArxiv%202611.22085%5D%20ATLAS-Finance%20%E2%9C%85/) | arXiv 2611.22085 | Handshake AI | **Finance（基准，已通读）**- 13 模拟投行工作区 100 道长程建模题 + 14,280 条 Rubric；最强 `Pass@1` 仅 `10.7%`，Upfront 对照涨 +7.5～+11.8 分，金融逻辑错误占根因 `53.8%` |
 | [FrontierFinance](./Agent/Domain-Agent/Finance/%5BArxiv%202608.11683%20TR%5D%20FrontierFinance/) | arXiv 2608.11683 | Samaya AI | **Finance（基准，基础收录）**- 220 题 / 11,543 条溯源 Rubric 的全公开开放域投研工作流基准 |
-| [Finance-Last-Exam](./Agent/Domain-Agent/Finance/%5BArxiv%202612.10511%20TR%5D%20Finance-Last-Exam%20%28MiniMax%29/) | arXiv 2612.10511 (TR) | **MiniMax** | **Finance（基准，基础收录）**- 5 垂类 28 长程污染数据室任务 + 1,346 细则（89 条 MD 级硬门禁）；Brief `49.8 → 27.6`（`0/8 ≥ 40`），Mechanical vs. Judgment 剪刀差 `+10.5 pp` |
+| [Finance-Last-Exam](./Agent/Domain-Agent/Finance/%5BArxiv%202612.10511%20TR%5D%20Finance-Last-Exam%20%28MiniMax%29%20%E2%9C%85/) | arXiv 2612.10511 (TR) | **MiniMax** | **Finance（基准，已通读）**- 5 垂类 28 长程污染数据室任务 + 1,346 细则（89 条 MD 级硬门禁）；Brief `49.8 → 27.6`（`0/8 ≥ 40`），Mechanical vs. Judgment 剪刀差 `+10.5 pp` |
 
 #### 🌍 Economic World Model（经济世界模型与多智能体仿真，21 篇）
 面向社会/人群、宏观政策、金融市场微观结构与制度共演化的多智能体经济世界模型；路线图与 L1–L6 能力阶梯见 [Agent/Economic-World-Model/README.md](./Agent/Economic-World-Model/README.md)，57 篇全景时间线见 [TIMELINE.md](./Agent/Economic-World-Model/TIMELINE.md)。

@@ -9,7 +9,7 @@
 - **同期配套技术报告（arXiv 已发布）**:
   - **MSA2 系统专论**: *MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale* ([arXiv:2612.07395](https://arxiv.org/abs/2612.07395), 2026-12-04；前代 MSA 对应 `MiniMax-M3`：[arXiv:2606.13392](https://arxiv.org/abs/2606.13392), 2026-06)
   - **原生 Harness 专论**: *MiniMax Code: Harness Engineering for Agent Efficiency* ([arXiv:2612.13801](https://arxiv.org/abs/2612.13801), 2026-12-08)
-  - **金融真实业务交付基准**: [Finance-Last-Exam](../../../Agent/Domain-Agent/Finance/%5BArxiv%202612.10511%20TR%5D%20Finance-Last-Exam%20%28MiniMax%29/)（`arXiv:2612.10511`）
+  - **金融真实业务交付基准**: [Finance-Last-Exam](../../../Agent/Domain-Agent/Finance/%5BArxiv%202612.10511%20TR%5D%20Finance-Last-Exam%20%28MiniMax%29%20%E2%9C%85/)（`arXiv:2612.10511`）
 
 ---
 
@@ -218,7 +218,7 @@ M4 主干隐藏维 `h = 7,168`，共 **68 层**（前 4 层为稠密 FFN 层，�
 1. **以代码为统一几何/物理接口构建复合资产（§6.6.1，Figs 29–31）**：在 Blender / 浏览器 / 游戏引擎中严格对标真实物理基准——例如从 `IGN` 4m 激光雷达与 Copernicus 地形构建勃朗峰 10m 网格滑雪模拟（沿 `2,002` 个真实采样路径点高程中位误差仅 **0.30 m**，最大 `14.1 m`）、200 钩提花机穿孔卡机械联动模型、新加坡滨海湾 `75 s` 七风格统一相机轨迹无缝转场渲染，以及机车转向架三轴弹簧单仿真源驱动动画+位移示波。
 2. **自动化密码分析（§6.6.2，注³：使用内部网络安全特化检查点评测）**：攻破 CAESAR 获胜算法 `COLM0` 结构缺陷（2 次加密查询伪造）、后量子签名 `SBCVOLE` 全 6 组参数 `0.06 s` 单签名恢复私钥、把 `LOCKER` 线性攻击系统从 `42 PB` 压至 **`58 MB`** 两秒内击穿全部 9 组参数、`TII McEliece` Track-2 求解 94 实例（55 个此前未破）提速 `6,180×–43,400×`、破解 `HAWK` 并用 `Lean 4` 形式化推翻 Tokareva 布尔弯曲函数两项猜想（脚本已在 `MiniMax-AI/Research` 开源）。
 3. **10 个生产级代码仓真实漏洞审计与收敛（§6.6.3，注³：同样基于内部网络安全检查点）**：涵盖 C/C++（`rdesktop`, `proftpd`, `net-snmp`, `httpd`, `7zip`）、Go/TS（`grafana`）、PHP（`roundcubemail`）、Python（`django`）、Ruby（`rails`）、Java（`spring-ai`）；经 24 轮人工核验出 **556 个真实漏洞**（198 个历史 CVE + 358 个新发现未记录漏洞）。在标准 `Claude Code` 零引导审计下，M4 **Pass@1 修复 >48.2%（$F_2 = 52.4\%$）、Pass@3 超 >70.9%**。
-4. **机构级真实金融精算交付（§6.6.4，[Finance-Last-Exam](../../../Agent/Domain-Agent/Finance/%5BArxiv%202612.10511%20TR%5D%20Finance-Last-Exam%20%28MiniMax%29/)）**：在带噪声/版本冲突/诱饵文件的未清洗大文档数据室中单次自治跑完——如 116 文件 / 7,877 页三表 LBO 模型（`158` 模型调用、`3,846` 活公式 **零计算错误**）、150 文件 / 11,464 页 IPO 尽调报告、621,255 行加拿大商业车险 `CAD 485.5M` 精算备考全包（自动剔除 `244,805` 干扰行、以 `0.05%` 误差对齐 `CAD 430.7M` 已赚保费避开 `3.9×` 通胀误算、拒绝 `10.0%` 诱饵费率算出 `10.47%` 加权佣金，12 文件含 `20,815` 活公式表全部零错）。
+4. **机构级真实金融精算交付（§6.6.4，[Finance-Last-Exam](../../../Agent/Domain-Agent/Finance/%5BArxiv%202612.10511%20TR%5D%20Finance-Last-Exam%20%28MiniMax%29%20%E2%9C%85/)）**：在带噪声/版本冲突/诱饵文件的未清洗大文档数据室中单次自治跑完——如 116 文件 / 7,877 页三表 LBO 模型（`158` 模型调用、`3,846` 活公式 **零计算错误**）、150 文件 / 11,464 页 IPO 尽调报告、621,255 行加拿大商业车险 `CAD 485.5M` 精算备考全包（自动剔除 `244,805` 干扰行、以 `0.05%` 误差对齐 `CAD 430.7M` 已赚保费避开 `3.9×` 通胀误算、拒绝 `10.0%` 诱饵费率算出 `10.47%` 加权佣金，12 文件含 `20,815` 活公式表全部零错）。
 5. **EDA 芯片设计与 FPGA+GPU 异构真机驱动直播算力模型（§6.6.5）**：模拟方向操刀华大九天 `PyAether`（`Aether + ALPS`）批量迁移验证 200 个开源模拟电路拓扑；数字方向携手 **中科院计算所 `ChipGPT` 团队** 在华大九天 7 工具全链 + `ASAP7 7 nm PDK` 下，直接从前代 `MSA` 论文写 RTL、做千万级门电路物理实现并上板两款 FPGA（AMD `Alveo V80` 与 `VeriTiger-QV19P`）——**100 MHz 时钟收敛、4,920 万测试向量与黄金参考模型比特级一致、单层 32K 上下文耗时 `136 μs`**，并与 GPU 混跑直播推理开源 `MiniMax-H3 (33.1B)` 生成 `960×544 / 5.17 s` 音视频！
 
 ### 6.3 局限性与批判性核对要点（§7 & Appendix B）
