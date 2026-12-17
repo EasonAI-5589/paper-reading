@@ -1,16 +1,16 @@
 # 基础模型与底层基础设施（Foundation Models & Infra）
 
-本主线为整个仓库的最底层底座，集中收录 **近一年（2025-12 – 2026-12）** 大厂旗舰底座模型技术报告、核心模型架构创新、训推效率基础设施（Infra）及纯底座能力评测（Evaluation），按 **5 个正交二级子目录**组织（共 **90 篇**）：
+本主线为整个仓库的最底层底座，集中收录 **近一年（2025-12 – 2026-12）** 大厂旗舰底座模型技术报告、核心模型架构创新、训推效率基础设施（Infra）及纯底座能力评测（Evaluation），按 **5 个正交二级子目录**组织（共 **91 篇**）：
 
 - **语言、全模态与旗舰 Agentic 底座 + 架构（`./LLM/`，22 篇）**：合并原 `LLM/` 与 `Agent/` 底座子目录，统一收齐 DeepSeek、ByteDance Seed、Moonshot Kimi、Alibaba Qwen、Tencent Hunyuan、Zhipu GLM、MiniMax、Google DeepMind `Gemma 4` 等旗舰技术报告（14 篇），以及 `mHC`、`Engram`、`AttnRes`、`KDA+`、`ID Balancing`、`HiLS-Attention`、`T⁵ Twin-Critic` 等注意力/MoE/残差/后训练架构（8 篇）；
-- **原生视频与音画交互生成底座（`./Video-Generation/`，9 篇）**：`Seedance 2.0` / `1.5 Pro`、快手 `Kling-Omni`、阿里 `Wan-Streamer` / `Wan-Move` / `Wan-Weaver`、NVIDIA-清华 `Causal-rCM`、生数-清华 `Vidu S3` 与 `LTX-2`；
+- **原生视频与音画交互生成底座（`./Video-Generation/`，10 篇，1 篇 `✅`）**：含精读 [`Scaling Diffusion RL ✅`](./Video-Generation/%5BArxiv%202612.26994%5D%20Scaling-Diffusion-RL%20%28NUS-%E5%BF%AB%E6%89%8B-%E6%B8%AF%E7%A7%91%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/)，以及 `Seedance 2.0` / `1.5 Pro`、快手 `Kling-Omni`、阿里 `Wan-Streamer` / `Wan-Move` / `Wan-Weaver`、NVIDIA-清华 `Causal-rCM`、生数-清华 `Vidu S3` 与 `LTX-2`；
 - **物理世界模型与交互仿真引擎（`./World-Model/`，6 篇）**：World Labs（李飞飞）`Atlas`、NVIDIA `Cosmos 3` / `Cosmos Interactive Sim` / `Lyra 2.0`、阿里 `Qwen-RobotWorld` 与腾讯 `VideoWorld 2`；
 - **底座训练并行内核与推理加速基础设施（[`./Infra/`](./Infra/README.md)，51 篇，22 篇 `✅`）**：按 `Kernels-Compilation/`（8，含精读 [`µSmith ✅`](./Infra/Kernels-Compilation/%5BArxiv%202612.02898%5D%20muSmith%20%28NVIDIA-UToronto%29%20%E2%9C%85/)、`CAKE`、`FlashQLA`、`CODA`、`ParallelKittens`、`FlashInfer`、`ThunderKittens`、`FlashAttention-3`）、`Serving-KV/`（9，含精读 [`Evolving Infra ✅`](./Infra/Serving-KV/%5BArxiv%202611.12304%5D%20Evolving-Infra%20%28GIT-UIUC-Berkeley-MIT%29%20%E2%9C%85/)、`TideCache`、`Agency`、`DSpark`、`PrfaaS`、`DualPath`、`MegaScale-Infer`、`Mooncake`、`SGLang`）、`Training-RL-Infra/`（9，含精读 [`DSec ✅`](./Infra/Training-RL-Infra/%5BArxiv%202609.22978%5D%20DSec%20%28DeepSeek-%E6%B8%85%E5%8D%8E%29%20%E2%9C%85/)、`TideSand`、`Prorsa`、`Full-Pipeline-FP8-RL`、`MegaScale-Omni`、`Laminar`、`AReaL`、`MegaScale-MoE`、`veRL`）、`Quantization/`（6，`SealKV`、`VR-SparseQuant`、`QDA`、`H-Scale`、`SAW-INT4`、`SVDQuant`）与视觉 Token 压缩专题 [`./Infra/Token-Compression/`](./Infra/Token-Compression/README.md)（19 篇全精读 `✅`）五大子方向组织；
 - **纯底座能力与防污染评测（`./Evaluation/`，2 篇）**：无工具循环的底座原生能力评测基准，包括预训练外上下文即时学习 `CL-bench` 与反人工插针真实长文证据追踪 `WildTrace`（从 `Agent/Evaluation-Benchmark/` 边界切分迁入）。
 
 > **三层技术栈导航**：底座之上是数字/软环境 Agent 系统与方法主线 [`Agent/`](../Agent/)（Skills / RSI / Harness / Memory / Tool-Use / Evaluation-Benchmark / Domain-Agent / Economic-World-Model），以及物理世界具身智能主线 [`Embodied-AI/`](../Embodied-AI/)（VLA-WM / VLA-RTC / Embodied-Agent）。各子目录收什么、不收什么及跨层关联见对应目录 `README.md`。
 
-## 已收录论文（90 篇，2025-12 – 2026-12 主力 + Infra 51 篇全谱系）
+## 已收录论文（91 篇，2025-12 – 2026-12 主力 + Infra 51 篇全谱系）
 
 ### 1. 语言、全模态底座与底层架构 LLM（`./LLM/`，22 篇）
 
@@ -48,10 +48,11 @@
 
 ---
 
-### 2. 原生视频与音画交互生成底座（`./Video-Generation/`，9 篇）
+### 2. 原生视频与音画交互生成底座（`./Video-Generation/`，10 篇，1 篇 `✅`）
 
 | 标题 | 发布 | 机构 | 核心架构 / 技术亮点 | 状态 |
 |---|---|---|---|---|
+| ⭐ [Scaling Diffusion RL ✅](./Video-Generation/%5BArxiv%202612.26994%5D%20Scaling-Diffusion-RL%20%28NUS-%E5%BF%AB%E6%89%8B-%E6%B8%AF%E7%A7%91%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/) | arXiv 2612.26994 (2026-12) | **NUS** / **Kling AI** / **HKUST** | **扩散/视频 RL 统一机理与高噪稀疏配方**：以 `Signed MSE` 输出力→响应率 $\kappa_F$→保留率 $\gamma$ 打通 Reverse/Forward/Mixed RL，形式化 `Flow-GRPO-Fast`、提出 `DiffusionART-Flash`（更新采样对省 **8×**）与 `MiniMax-H3` 64 卡音视频配方 | **精读 `✅`（19图+5红框）** |
 | ⭐ [Causal-rCM](./Video-Generation/%5BArxiv%202606.25473%20TR%5D%20Causal-rCM%20%28NVIDIA-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) | arXiv 2606.25473 (2026-06) | **NVIDIA** / **Tsinghua** | **流式自回归视频少步蒸馏开源配方**：统一 Teacher-Forcing sCM 与 Self-Forcing DMD，实现实时 **1–2 步**交互流生成 | 基础收录 |
 | ⭐ [Wan-Streamer](./Video-Generation/%5BArxiv%202606.25041%5D%20Wan-Streamer%20%28%E9%98%BF%E9%87%8C%29%20%E2%AD%90/) | arXiv 2606.25041 / 2607.04443 | **Alibaba Wan** | **端到端实时全双工音视频交互底座**：`v0.1` 抛弃级联、`v0.2` 用 `Thinker-Performer + Ulysses` 推理扩至 **4× 分辨率 + 30 FPS** | 基础收录 |
 | ⭐ [Wan-Move](./Video-Generation/%5BNeurIPS%202025%5D%20Wan-Move%20%28%E9%98%BF%E9%87%8C-%E6%B8%85%E5%8D%8E%29%20%E2%AD%90/) | NeurIPS 2025 (`2512.08765`) | **Alibaba Wan** / **Tsinghua** | **零架构改动潜空间轨迹引导**：稠密点轨迹传播首帧特征注入 `Wan-I2V-14B`，已从待读清单正式入库 | 基础收录 |
@@ -109,4 +110,4 @@
   - `Engram` / `Qwen3.8-Next`（预训练静态查表）↔ [Agent/Memory](../Agent/Memory/) 的 [Titans](../Agent/Memory/%5BArxiv%202501.00663%5D%20Titans%20%28Google%29%20%E2%9C%85%E2%AD%90/) 与 [In-Place TTT](../Agent/Memory/%5BICLR%202026%5D%20In-Place%20TTT%20%28%E5%AD%97%E8%8A%82Seed-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/)（推理期动态测试时写入）；
   - `Seed1.8` / `Seed2.0` / `Qwen3.8-Omni` / `GLM-5` / `MiniMax-M2` ↔ [Agent/Harness](../Agent/Harness-RSI/)、[Agent/Skills](../Agent/Skills/)、[Agent/Tool-Use](../Agent/Tool-Use/) 与 [Agent/RSI](../Agent/Harness-RSI/)；
   - `CL-bench` / `WildTrace` ↔ [Agent/Evaluation-Benchmark](../Agent/Evaluation-Benchmark/)（Agent 闭环任务、Skills 净收益与 `Harness Tax`）。
-- **向上支撑 [Embodied-AI/](../Embodied-AI/) 主线**：`World-Model/` 与 `Video-Generation/` 的通用物理世界底座（`Cosmos 3`、`Cosmos Interactive Sim`、`Qwen-RobotWorld`、`VideoWorld 2`、`Wan-Move`、`Seedance 2.0`），与 [Embodied-AI/VLA-WM](../Embodied-AI/VLA-WM/) 中具身 VLA / 动作世界模型（[Cosmos Policy](../Embodied-AI/VLA-WM/%5BArxiv%202601.16163%5D%20Cosmos-Policy%20%28NVIDIA-Stanford%29%20%E2%9C%85%E2%AD%90/)、[Ctrl-World](../Embodied-AI/VLA-WM/%5BICLR%202026%5D%20Ctrl-World%20%28Stanford-%E6%B8%85%E5%8D%8E%29%20%E2%9C%85%E2%AD%90/)、[Motus](../Embodied-AI/VLA-WM/%5BArxiv%202512.13030%5D%20Motus%20%28%E6%B8%85%E5%8D%8E-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/)）形成从底座世界生成到真机策略执行的完整链路；`Infra/Token-Compression` 与 [ME-VLM](../Embodied-AI/Embodied-Agent/%5BArxiv%202609.24526%20TR%5D%20ME-VLM%20%28%E7%90%86%E6%83%B3%E6%B1%BD%E8%BD%A6%29%20%E2%AD%90/) 端侧视觉压缩呼应。
+- **向上支撑 [Embodied-AI/](../Embodied-AI/) 主线**：`World-Model/` 与 `Video-Generation/` 的通用物理世界底座（`Cosmos 3`、`Cosmos Interactive Sim`、`Qwen-RobotWorld`、`VideoWorld 2`、`Wan-Move`、`Seedance 2.0`），与 [Embodied-AI/VLA-WM](../Embodied-AI/VLA-WM/) 中具身 VLA / 动作世界模型（[Cosmos Policy](../Embodied-AI/VLA-WM/%5BArxiv%202601.16163%5D%20Cosmos-Policy%20%28NVIDIA-Stanford%29%20%E2%9C%85%E2%AD%90/)、[Ctrl-World](../Embodied-AI/VLA-WM/%5BICLR%202026%5D%20Ctrl-World%20%28Stanford-%E6%B8%85%E5%8D%8E%29%20%E2%9C%85%E2%AD%90/)、[Motus](../Embodied-AI/VLA-WM/%5BArxiv%202512.13030%5D%20Motus%20%28%E6%B8%85%E5%8D%8E-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/)）形成从底座世界生成到真机策略执行的完整链路；`Video-Generation/` 的 [Scaling Diffusion RL ✅](./Video-Generation/%5BArxiv%202612.26994%5D%20Scaling-Diffusion-RL%20%28NUS-%E5%BF%AB%E6%89%8B-%E6%B8%AF%E7%A7%91%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/) 进一步把扩散 RL 机理与少步蒸馏兼容性边界对接至 `World-Model/`（`Atlas`、`Cosmos 3`）、`Embodied-AI/VLA-WM/` 后训练及 [`Infra/Training-RL-Infra`](./Infra/Training-RL-Infra/README.md)；`Infra/Token-Compression` 与 [ME-VLM](../Embodied-AI/Embodied-Agent/%5BArxiv%202609.24526%20TR%5D%20ME-VLM%20%28%E7%90%86%E6%83%B3%E6%B1%BD%E8%BD%A6%29%20%E2%AD%90/) 端侧视觉压缩呼应。

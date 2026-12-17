@@ -81,3 +81,5 @@
 | 2026-12-14 | MAS-Orchestra (2601.14652) | 读法 | 合成数据按轴、档位和原始提示串分别计数，汇总配置先去重再核对划分，不能用总行数替代样本数 | Table A.1 与 HF 发布文件 | `paper-reading` | 待回流 |
 | 2026-12-14 | AOrchestra (2602.03786) | 读法 | 先比对预印本与正式版，再把成本表回代正文百分比，并追到摘要和裁判的调用入口 | PMLR Table 3、Fig. 5、引言 | `paper-reading` | 待回流 |
 | 2026-12-14 | Scaling Agent Systems (2512.08296) | 写法 | 报架构选优率时写出留出单位、分母、并列规则及可用的先验，再报简单决策基线和距最优的差 | Methods、架构决策 CSV | `research-paper-writing` | 待回流 |
+| 2026-12-18 | Scaling Diffusion RL (2612.26994) | 读法 | 读宣称“训练阶段加速 N×”的扩散/RL 后训练论文时，必交叉核对三处口径：① 摘要/导言总加速倍数与附录实测拆解（仅计 update 步/样本对缩减 vs 含完整 rollout 与 RM 打分的端到端 wall-clock）的差值；② 主曲线是 `Train reward` 还是 `held-out eval`；③ 离线等模长概念换算系数（如 $\lambda_{\text{match}}$）与大规模实训超参的量级落差 | Intro (p.2), Table 2 (p.16), App. F.1–F.2 & Fig 12–13 (p.25–26) | `paper-reading` | 待回流 |
+| 2026-12-18 | Scaling Diffusion RL (2612.26994) | 写法 | 剖析多个看似冲突的 RL/优化算法时，先用反直觉最小消融（无偏好自拟合 5 步崩溃、中心偏 `±0.01` 崩盘、1 步 vs 2 步更新超参反转）制造机制悬念，再用统一中间观测量（输出力 $F_i$ → 单样本响应率 $\kappa_i$ → 聚合保留率 $\gamma$）逐层排查并给跨方法对齐的诊断表 | Sec 3, Sec 5.2–5.3, Sec 6, Fig 4–8 & Table 2 (p.5–16) | `research-paper-writing` | 待回流 |
