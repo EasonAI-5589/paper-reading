@@ -2,8 +2,8 @@
 
 本目录系统收录 **Agent 静态/运行时 Harness 与上下文工程** 及 **递归自我改进（RSI）、代码/算法演化、Harness 自进化、权重×Harness 共演化、验证器共演化与 RSI 综述/元审计** 的核心论文与全景文献时间线（2026-12-03 由原 `Skill-Evolution/` 升级重构；2026-12-10 起将 5 篇聚焦 `SKILL.md` / 技能包构造演化本身的工作迁入独立子方向 [Agent/Skills](../Skills/)；2026-12-12 将原 `Agent/Harness/` 与 `Agent/RSI/` 合并为 `Agent/Harness-RSI/`，实现静态框架基线与动态自进化闭环同处对读）。
 
-- **全景文献时间线（246 篇，2023–2026-12-28，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
-- **已收录重点卡片（78 篇）**：**静态/运行时 Harness 与上下文工程基线（13 篇）** + **RSI 综述与元审计（6 篇）** + **5 大 RSI 方向及 12-07 / 12-11 / 12-28 增补（59 篇）**（其中 `RADAR`、`InsightPro`、`Letting Models Manage Their Own Context`、`AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`HarnessForge`、`BaseRSI`、`Survey-RSI-Experience-Structure` 共 **18 篇**已完成通读与红框图解；`SkillGen ✅` 等纯 Skill 优化条目见 [Agent/Skills](../Skills/)）。
+- **全景文献时间线（247 篇，2023–2026-12-28，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
+- **已收录重点卡片（79 篇）**：**静态/运行时 Harness 与上下文工程基线（13 篇）** + **RSI 综述与元审计（6 篇）** + **5 大 RSI 方向及 12-07 / 12-11 / 12-28 增补（60 篇）**（其中 `RADAR`、`InsightPro`、`Letting Models Manage Their Own Context`、`AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`HarnessForge`、`BaseRSI`、`Survey-RSI-Experience-Structure` 共 **18 篇**已完成通读与红框图解；`SkillGen ✅` 等纯 Skill 优化条目见 [Agent/Skills](../Skills/)）。
 
 > Zotero 同步状态（2026-12-12）：待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 统一补建 `Agent/Harness-RSI` collection 与条目。
 
@@ -39,7 +39,7 @@
 
 ---
 
-## 重点论文收录（78 篇）
+## 重点论文收录（79 篇）
 
 ### 0a. 运行时框架、上下文工程与验证缓存（13 篇）
 
@@ -125,7 +125,7 @@
 
 > 注：纯 Skill 演化论文 [AGL-SKILL ⭐](../Skills/%5BArxiv%202611.31794%5D%20AGL-SKILL%20%28Microsoft%29%20%E2%AD%90/) 与 [SKILLTIDE ⭐](../Skills/%5BArxiv%202612.04441%5D%20SKILLTIDE%20%28%E6%AD%A6%E5%A4%A7-%E8%85%BE%E8%AE%AF%29%20%E2%AD%90/)（以及 `SkillOpt ✅`、`SkillForge` 等）已集中收录在 [Agent/Skills](../Skills/)。
 
-### 4. Harness × 模型权重协同演化（15 篇）
+### 4. Harness × 模型权重协同演化（16 篇）
 
 | 论文 | 发表 / ID | 机构 / 作者 | 核心机制 | 状态 |
 | --- | --- | --- | --- | --- |
@@ -144,6 +144,7 @@
 | ⭐ [VHD-Play](./%5BArxiv%202609.27321%5D%20VHD-Play%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/) | arXiv 2609.27321 | **Alibaba Qwen** | 逆转生成流：先精确求解数学动态机制再渲染为有状态黑盒工具集，单环境几美分且天生自带 100% 确定性奖励 | 基础收录 |
 | ⭐ [MetaExp](./%5BArxiv%202610.21492%5D%20MetaExp%20%28%E9%98%BF%E9%87%8CQwen-%E4%B8%AD%E7%A7%91%E9%99%A2%29%20%E2%AD%90/) | arXiv 2610.21492 | **Alibaba Qwen** / CAS | `Shared-Tool` / `Shared-Workflow` 跨任务可验证家族隔离训练，将非参数化经验归纳迁移能力内化进模型 | 基础收录 |
 | [BaseRSI](./%5BArxiv%202611.24578%5D%20BaseRSI%20%28%E6%B8%AF%E4%B8%AD%E6%B7%B1-NUS%29%20%E2%9C%85/) | arXiv 2611.24578 | CUHK-Shenzhen / NUS 等 | 外层进化 Harness、内层免反传写进 VLM 权重（注：实测约 2/3 增益来自提高看图分辨率） | 已通读（含红框图解） |
+| [AgentCR](./%5BArxiv%202612.11277%5D%20AgentCR%20%28%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E4%BA%BA%E5%A4%A7%29/) | arXiv 2612.11277 | 小红书 / 人大 | 反思记忆留存 + 先验保持最小改动标签 LoRA SFT 内化，把激进重排收敛为选择性干预（工业 `R@1` `25.38%→32.89%` 胜 `SASRec` `29.39%`，误伤 `484→160`） | 基础收录 |
 
 ### 5. 验证器共演化 & RSI 祛魅 / 组合门控（6 篇）
 

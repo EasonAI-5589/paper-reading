@@ -1,6 +1,6 @@
-# Agent RSI 与自进化文献时间线（246 篇）
+# Agent RSI 与自进化文献时间线（247 篇）
 
-整理日期：2026-11-25 基础版 + 2026-12-02 补录至 2026-11-30 + 2026-12-03 补录 4 篇核心 RSI + AlphaEvolve 二代谱系 3 篇 + 2026-12-04 标定大厂掌门人机构归属并补录字节 Seed / 腾讯混元 / 微软 Freehand / NexAU-AHE 等 12 篇 + 2026-12-09 补录 SkillGen + 2026-12-11 补录 ASSAY 与 Trace Evolution Bench 交叉条目 + 2026-12-28 补录 NovaHarness（脱敏归档，共 246 篇，其中 `⭐` 标注顶级机构、大厂掌门人与代表大佬工作 54 篇）。
+整理日期：2026-11-25 基础版 + 2026-12-02 补录至 2026-11-30 + 2026-12-03 补录 4 篇核心 RSI + AlphaEvolve 二代谱系 3 篇 + 2026-12-04 标定大厂掌门人机构归属并补录字节 Seed / 腾讯混元 / 微软 Freehand / NexAU-AHE 等 12 篇 + 2026-12-09 补录 SkillGen + 2026-12-11 补录 ASSAY 与 Trace Evolution Bench 交叉条目 + 2026-12-28 补录 NovaHarness 与 AgentCR（脱敏归档，共 247 篇，其中 `⭐` 标注顶级机构、大厂掌门人与代表大佬工作 54 篇）。
 
 - 路线图与 63 篇重点论文卡片见 [README.md](./README.md)；大厂掌门人与实验室追踪见 [../../WATCHLIST.md](../../WATCHLIST.md)。
 
@@ -416,8 +416,9 @@
 | 2026-10-10 | [Trace Evolution Bench](https://arxiv.org/abs/2610.15055)（[本地卡片](../Evaluation-Benchmark/%5BArxiv%202610.15055%5D%20Trace-Evolution-Bench/)） | MatrixOrigin（Fangfei Li / Lv Guo 等） | 评测基准 （主列在 [Bench 时间线](../Evaluation-Benchmark/TIMELINE.md)） | 归因优先自进化评测协议（锁定留出 ID + 验证门控 + 四遍 `no_evolve` 噪声带 + 配对超额），揭露 `GEPA/ACE/ExpeL` 跨模型均无法稳超噪声带且退步达 `0.21–0.48`。 |
 | 2026-12-10 | [ASSAY](https://arxiv.org/abs/2612.17171)（[本地卡片](./%5BArxiv%202612.17171%5D%20ASSAY%20%28UChicago-MIT-Stanford%29/)） | UChicago、MIT、Stanford | 改 Harness | 前缀树定位成败分叉状态 + 离线触发筛查 + 激活点配对 ON/OFF 反事实续写 + 留出序贯准入，4 基准 × 2 模型 `8/8` 全胜（均超最强基线 `+5.6` 分）。 |
 
-### 2026 年 12 月 28 日补录（1 篇）
+### 2026 年 12 月 28 日补录（2 篇）
 
 | 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 |
 |---|---|---|---|---|
 | 2026-12-04 | [NovaHarness](https://arxiv.org/abs/2612.07186)（[本地卡片](./%5BArxiv%202612.07186%5D%20NovaHarness/)） | NashNova Research（Ziyang He / Yong Hu） | 改 Harness | 针对金融高方差非二元任务，以 7 环证据链对比诊断 + 随机开关池混测（8 变更省时 `62.2%`），三金融基准均超 Self-Harness（`+13.4%`）与 Finance Agent v2。 |
+| 2026-12-07 | [AgentCR](https://arxiv.org/abs/2612.11277)（[本地卡片](./%5BArxiv%202612.11277%5D%20AgentCR%20%28%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E4%BA%BA%E5%A4%A7%29/)） | Xiaohongshu Inc.、Renmin University of China | 同时改权重 | 反思经验留存 + 先验保持最小改动标签 LoRA SFT 内化，使重排 Agent 学会选择性干预（减少误伤原 Top-1），工业 `R@1` 从 `25.38%` 提至 `32.89%` 反超 `SASRec`（`29.39%`）。 |
