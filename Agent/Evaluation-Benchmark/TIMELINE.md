@@ -1,6 +1,6 @@
-# Agent 评测与基准文献时间线（81 篇）
+# Agent 评测与基准文献时间线（82 篇）
 
-整理日期：2026-12-11（共 **81 篇**：含本目录纳入时间线 **42 篇**通用基准/审计卡片 + **8 篇**跨列或迁入 [Domain-Agent](../Domain-Agent/) / [Harness](../Harness-RSI/) / [Foundation-Models/Evaluation](../../Foundation-Models/Evaluation/) 的带档案条目 + **20 篇**源自 [RSI 时间线](../Harness-RSI/TIMELINE.md) 的交叉条目 + 其余支柱与衍生工作对照条目；本目录全量共 **45 篇**本地目录，其中 `⭐` 标注代表性谱系、大厂掌门人主导与高影响工作 **47 篇**）。
+整理日期：2026-12-28（共 **82 篇**：含本目录纳入时间线 **43 篇**通用基准/审计卡片 + **8 篇**跨列或迁入 [Domain-Agent](../Domain-Agent/) / [Harness](../Harness-RSI/) / [Foundation-Models/Evaluation](../../Foundation-Models/Evaluation/) 的带档案条目 + **20 篇**源自 [RSI 时间线](../Harness-RSI/TIMELINE.md) 的交叉条目 + 其余支柱与衍生工作对照条目；本目录全量共 **46 篇**本地目录，其中 `⭐` 标注代表性谱系、大厂掌门人主导与高影响工作 **47 篇**）。
 
 - 本目录导览与 45 篇逐篇通用卡片见 [README.md](./README.md)（另有垂直领域基准归入 [../Domain-Agent/README.md](../Domain-Agent/README.md)）；大厂掌门人追踪见 [../../WATCHLIST.md](../../WATCHLIST.md)；自进化方法侧全景见 [RSI/TIMELINE.md](../Harness-RSI/TIMELINE.md)；强关联跨子方向代表作参见 [RADAR](../Harness-RSI/%5BArxiv%202609.32528%5D%20RADAR%20%E2%9C%85/)（Harness 运行时静默错误审计）与 [HSAD](../Harness-RSI/%5BArxiv%202610.13000%20TR%5D%20HSAD%20%E2%9C%85/)（结构化建议蒸馏回归对照）。
 
@@ -70,21 +70,21 @@
 
 ---
 
-## 分类统计（共 81 篇）
+## 分类统计（共 82 篇）
 
 | 类别 | 篇数 | 说明 |
 |---|---|---|
 | 环境与支柱基准 | 22 | 通用代码/从零建仓/科研超 SOTA、OS/终端/移动端混合容器、对话双控制与多基准统一适配基础设施（含环境扩展立场文献及 Terminal-Bench 官方家族全版本） |
-| 办公、金融与长程任务 | 17 | 长程经济与实证研究工作、投资研究/投行建模、办公协同、宽/深搜、动态需求演进编码、指令遵循与规划基准 |
+| 办公、金融与长程任务 | 18 | 长程经济与实证研究工作、投资研究/投行建模、办公协同、宽/深搜、动态需求演进编码、指令遵循与规划基准 |
 | 技能与持续学习基准 | 26 | 技能/Context 学习增益、记忆/自进化流、归因优先轨迹演化协议、Harness 创造与优化评测基准（含 20 篇交叉自进化线基准） |
 | 失败归因、裁判与安全审计 | 7 | 多/单智能体决定性错误定位、反事实因果修复与安全裁判基准 |
 | 榜单、难度与转换审计 | 9 | 揭示榜单不可辨识、真假难混杂、维护债务、奖励投机、评估器分歧、Harness Tax、计量决策分叉与技能发现转化漏斗的实证审计 |
 
 ---
 
-## 全部文献时间线（共 81 篇）
+## 全部文献时间线（共 82 篇）
 
-> 说明：凡本仓库 `Agent/Evaluation-Benchmark/`（含跨目录归入 `Domain-Agent/`、`Harness/` 与 `Foundation-Models/Evaluation/`）已建档并收入本时间线的全部 **50 篇**带本地档案条目均在标题后附本地相对链接（`本地通读` = 12 篇全文/全图精读；`本地卡片` = 38 篇结构化收录卡片）。
+> 说明：凡本仓库 `Agent/Evaluation-Benchmark/`（含跨目录归入 `Domain-Agent/`、`Harness/` 与 `Foundation-Models/Evaluation/`）已建档并收入本时间线的全部 **51 篇**带本地档案条目均在标题后附本地相对链接（`本地通读` = 12 篇全文/全图精读；`本地卡片` = 39 篇结构化收录卡片）。
 
 ### 2023–2024 年（7 篇）
 
@@ -121,11 +121,12 @@
 | 2025-11-25 | ⭐ [Evo-Memory](https://arxiv.org/abs/2511.20857) | UIUC、Google DeepMind（交叉：[RSI 线](../Harness-RSI/TIMELINE.md)） | 技能与持续学习基准 | 将 10 套数据集改造为任务流评测 10+ 记忆模块；简洁 `ExpRAG` 击败复杂设计，收益依赖任务相似度。 |
 | 2025-12-14 | ⭐ [NL2Repo-Bench](./%5BICML%202026%5D%20NL2Repo-Bench%20%28%E5%AD%97%E8%8A%82Seed-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/)（ICML 2026，[本地通读](./%5BICML%202026%5D%20NL2Repo-Bench%20%28%E5%AD%97%E8%8A%82Seed-%E5%8C%97%E5%A4%A7%29%20%E2%9C%85%E2%AD%90/)） | **ByteDance Seed** / PKU / M-A-P | 环境与支柱基准 | 单份 ~18.8K tokens 需求文档从零构建 104 个 Python 仓库 + 上游 `pytest` 验真；榜首 `40.2%`（`Pass@1=3`），全量暴露测试上界仅 `59.4%`。 |
 
-### 2026 年 1–8 月（30 篇）
+### 2026 年 1–8 月（31 篇）
 
 | 首次发表 | 论文 | 机构或作者 | 类别 | 一句话机制 / 核心发现 |
 |---|---|---|---|---|
 | 2026-01-17 | ⭐ [Terminal-Bench](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)（**【官方正代 · TB 2.0（含 TB 1.0）】**，ICLR 2026，[本地通读](./%5BICLR%202026%5D%20Terminal-Bench%20%28Stanford-Anthropic%29%20%E2%9C%85%E2%AD%90/)） | Stanford / Laude / Anthropic 等 40+ 机构 | 环境与支柱基准 | 89 题 CLI 容器基准 + Harbor（26 外部适配器）+ 纯 `tmux` `Terminus 2`；32,155 试跑最强 `<65%`，命令错 35.1% 源自调用（`Command not found` 24.1%）。 |
+| 2026-01-20 | [APEX-Agents](./%5BArxiv%202601.14242%5D%20APEX-Agents%20%28Mercor%29/)（[本地卡片](./%5BArxiv%202601.14242%5D%20APEX-Agents%20%28Mercor%29/)） | Mercor | 办公、金融与长程任务 | 480 道开源跨应用长程白领任务（投行分析师 / 管理顾问 / 公司律师）+ `Archipelago` 执行评测栈；`Gemini 3 Flash (High)` `Pass@1` `24.0%`。 |
 | 2026-01-26 | ⭐ [DeepPlanning](./%5BArxiv%202601.18137%5D%20DeepPlanning%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)（[本地卡片](./%5BArxiv%202601.18137%5D%20DeepPlanning%20%28%E9%98%BF%E9%87%8CQwen%29%20%E2%AD%90/)） | Qwen Team, Alibaba | 办公、金融与长程任务 | 离线数据库沙盒评测主动取数、隐式环境约束与全局预算/时空优化（240 题）；榜首 `GPT-5.2-high` 局部 85 分但整案通过仅 `44.6%`。 |
 | 2026-01-28 | [AgentIF-OneDay](https://arxiv.org/abs/2601.20613)（交叉：收录于 [AgentIF](./%5BNeurIPS%202025%20Spotlight%5D%20AgentIF%20%28%E6%B8%85%E5%8D%8E-%E6%99%BA%E8%B0%B1%29%20%E2%AD%90/)） | xbench 团队 | 办公、金融与长程任务 | 104 道日常多附件任务与 767 条正负 Rubric；`Manus 0.645 / Genspark 0.635 / ChatGPT-Agent 0.626` 持平，共同卡在从附件反推隐式规则。 |
 | 2026-01-28 | ⭐ [DeepSearchQA](./%5BArxiv%202601.20975%5D%20DeepSearchQA%20%28DeepMind%29%20%E2%AD%90/)（[本地卡片](./%5BArxiv%202601.20975%5D%20DeepSearchQA%20%28DeepMind%29%20%E2%AD%90/)） | Google DeepMind / Search / Kaggle | 办公、金融与长程任务 | 900 道 17 领域多跳集合召回题，设“夹带冗余（对冲）”独立分桶；榜首 F1 `81.9` 但严格全对仅 `66.1%`，受困 Excel 盲区与停搜准度。 |
@@ -133,7 +134,7 @@
 | 2026-02-10 | ⭐ [EcoGym](./%5BNeurIPS%202026%5D%20EcoGym%20%28OPPO%29%20%E2%9C%85/)（NeurIPS 2026，[本地通读](./%5BNeurIPS%202026%5D%20EcoGym%20%28OPPO%29%20%E2%9C%85/)） | OPPO AI Agent Team | 办公、金融与长程任务 | 统一 POMDP 三经济沙盒（Vending/Freelance/Operation）365 天千步连续决策；`Gemini-3-Pro` 赢前两项而 `Claude-Sonnet-4.5` 统治 Operation（超人类 1,404）。 |
 | 2026-02-13 | ⭐ [SkillsBench](./%5BNeurIPS%202026%5D%20SkillsBench%20%28Berkeley-Stanford-CMU%29%20%E2%AD%90/)（NeurIPS 2026，[本地卡片](./%5BNeurIPS%202026%5D%20SkillsBench%20%28Berkeley-Stanford-CMU%29%20%E2%AD%90/)） | UC Berkeley / Stanford / CMU / OSU 等 | 技能与持续学习基准 | 87 题 × 18 配置 `No Skills vs Curated Skills`（`33.9%→50.5%`, `+16.6 pp`）；自写 Skill 全线跌分 `-8.1~-11.5 pp`，`1–3` 个聚焦简短 Skill 最优。 |
 | 2026-03-16 | [SWE-Skills-Bench](https://arxiv.org/abs/2603.15401) | Tingxu Han 等（交叉：[RSI 线](../Harness-RSI/TIMELINE.md)） | 技能与持续学习基准 | 把 98 个公开技能配到固定代码仓跑 3,920 组配对实验；92 个无显著效应，总通过率仅从 `76.6% → 76.9%`。 |
-| 2026-04-07 | [FrontierFinance (Computer-Use)](https://arxiv.org/abs/2604.05912) | Michael Krumdick 等 | 办公、金融与长程任务 | **同名早发基准**：25 道平均需 >18 小时人工的长程财务建模 Computer-Use 任务及专家基线（人类显著优于前沿 LLM）。 |
+| 2026-04-07 | [FrontierFinance (Computer-Use)](../Domain-Agent/Finance/%5BArxiv%202604.05912%5D%20FrontierFinance-CU/)（[本地卡片](../Domain-Agent/Finance/%5BArxiv%202604.05912%5D%20FrontierFinance-CU/)） | Kensho / S&P Global / MIT | 办公、金融与长程任务 | **同名早发基准**：25 道平均需 >18 小时人工的长程财务建模 Computer-Use 任务及专家基线（人类显著优于前沿 LLM）。 |
 | 2026-05-18 | ⭐ [Scalable Environments Drive Generalizable Agents](https://arxiv.org/abs/2605.18181) | Jiayi Zhang, Fanqi Kong, Guibin Zhang 等 | 环境与支柱基准 | 提出环境规则集分布扩展（Environment Scaling）分类学，论证通用代理需跨越可执行规则集而非只堆轨迹/题量。 |
 | 2026-05-18 | [EvoMemBench](https://arxiv.org/abs/2605.18421) | Yuyao Wang 等（交叉：[RSI 线](../Harness-RSI/TIMELINE.md)） | 技能与持续学习基准 | 15 种记忆方法对照长上下文基线；长上下文仍具竞争力，程序性记忆仅在经验与任务结构吻合时生效。 |
 | 2026-05-29 | [Controlled SkillsBench Study](https://arxiv.org/abs/2605.31408) | Xiaonan Xu, Wenjing Wu | 技能与持续学习基准 | 在 SkillsBench 30 题子集跑 1,800 次受控实验：有/无 Skill 差 `+18~+36 pp`，但抽象粒度与单示例对比差值不确定且跨零。 |

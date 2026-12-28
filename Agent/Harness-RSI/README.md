@@ -2,8 +2,8 @@
 
 本目录系统收录 **Agent 静态/运行时 Harness 与上下文工程** 及 **递归自我改进（RSI）、代码/算法演化、Harness 自进化、权重×Harness 共演化、验证器共演化与 RSI 综述/元审计** 的核心论文与全景文献时间线（2026-12-03 由原 `Skill-Evolution/` 升级重构；2026-12-10 起将 5 篇聚焦 `SKILL.md` / 技能包构造演化本身的工作迁入独立子方向 [Agent/Skills](../Skills/)；2026-12-12 将原 `Agent/Harness/` 与 `Agent/RSI/` 合并为 `Agent/Harness-RSI/`，实现静态框架基线与动态自进化闭环同处对读）。
 
-- **全景文献时间线（245 篇，2023–2026-12-11，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
-- **已收录重点卡片（77 篇）**：**静态/运行时 Harness 与上下文工程基线（13 篇）** + **RSI 综述与元审计（6 篇）** + **5 大 RSI 方向及 12-07 / 12-11 增补（58 篇）**（其中 `RADAR`、`InsightPro`、`Letting Models Manage Their Own Context`、`AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`HarnessForge`、`BaseRSI`、`Survey-RSI-Experience-Structure` 共 **18 篇**已完成通读与红框图解；`SkillGen ✅` 等纯 Skill 优化条目见 [Agent/Skills](../Skills/)）。
+- **全景文献时间线（246 篇，2023–2026-12-28，含 `⭐` 顶级机构与大厂掌门人精选 54 篇）**：[TIMELINE.md](./TIMELINE.md)（人物清单见 [WATCHLIST.md](../../WATCHLIST.md)）
+- **已收录重点卡片（78 篇）**：**静态/运行时 Harness 与上下文工程基线（13 篇）** + **RSI 综述与元审计（6 篇）** + **5 大 RSI 方向及 12-07 / 12-11 / 12-28 增补（59 篇）**（其中 `RADAR`、`InsightPro`、`Letting Models Manage Their Own Context`、`AlphaEvolve`、`Google-ERA`、`ShinkaEvolve`、`ArchAgent v2`、`TTT-Discover`、`AutoHarness`、`JIT-Agent`、`RRSI`、`HSAD`、`Harness²`、`SIM`、`Terminal-RSI`、`HarnessForge`、`BaseRSI`、`Survey-RSI-Experience-Structure` 共 **18 篇**已完成通读与红框图解；`SkillGen ✅` 等纯 Skill 优化条目见 [Agent/Skills](../Skills/)）。
 
 > Zotero 同步状态（2026-12-12）：待本机打开 Zotero 桌面端后，按 [zotero/README.md](../../zotero/README.md) 统一补建 `Agent/Harness-RSI` collection 与条目。
 
@@ -39,7 +39,7 @@
 
 ---
 
-## 重点论文收录（77 篇）
+## 重点论文收录（78 篇）
 
 ### 0a. 运行时框架、上下文工程与验证缓存（13 篇）
 
@@ -93,7 +93,7 @@
 
 > 注：纯 `Meta-Skill` 递归优化论文 [Skill^∞](../Skills/%5BArxiv%202610.35434%5D%20Skill-Infinity%20%28NUS%29/) 已迁入 [Agent/Skills](../Skills/)。
 
-### 3. 冻结权重 Harness 自改进（24 篇；Skill 专项迁入 [Agent/Skills](../Skills/)）
+### 3. 冻结权重 Harness 自改进（25 篇；Skill 专项迁入 [Agent/Skills](../Skills/)）
 
 | 论文 | 发表 / ID | 机构 / 作者 | 核心机制 | 状态 |
 | --- | --- | --- | --- | --- |
@@ -121,6 +121,7 @@
 | [MASH](./%5BArxiv%202611.38998%5D%20MASH%20%28NUS-%E4%B8%AD%E7%A7%91%E5%A4%A7-CMU%29/) | arXiv 2611.38998 | NUS / USTC / **CMU** / PolyU | 沿 Node/Edge/Graph 三层做信息缺口根因去重诊断与渐进筛查 | 基础收录 |
 | [MESH](./%5BArxiv%202612.00733%5D%20MESH/) | arXiv 2612.00733 | GWU | 显式全局假设信念（Beliefs）与候选解双层共演化，MLGym & MLE-bench 19 题拿 17 项第一 | 基础收录 |
 | [ASSAY](./%5BArxiv%202612.17171%5D%20ASSAY%20%28UChicago-MIT-Stanford%29/) | arXiv 2612.17171 | UChicago / **MIT** / **Stanford** | 前缀树定位成败分叉状态 + 离线触发筛查 + 激活点配对 ON/OFF 反事实续写 + 留出序贯准入，4 基准 × 2 模型 8/8 全胜（均超最强基线 `+5.6` 分） | 基础收录 |
+| [NovaHarness](./%5BArxiv%202612.07186%5D%20NovaHarness/) | arXiv 2612.07186 | NashNova Research | 7 环金融证据链高低分对比诊断 + 随机开关池混测（8 变更省时 `62.2%`）；三金融基准均超 Self-Harness（`+13.4%`）与 Finance Agent v2 | 基础收录 |
 
 > 注：纯 Skill 演化论文 [AGL-SKILL ⭐](../Skills/%5BArxiv%202611.31794%5D%20AGL-SKILL%20%28Microsoft%29%20%E2%AD%90/) 与 [SKILLTIDE ⭐](../Skills/%5BArxiv%202612.04441%5D%20SKILLTIDE%20%28%E6%AD%A6%E5%A4%A7-%E8%85%BE%E8%AE%AF%29%20%E2%AD%90/)（以及 `SkillOpt ✅`、`SkillForge` 等）已集中收录在 [Agent/Skills](../Skills/)。
 
